@@ -131,7 +131,8 @@ export function detectChapters(pages) {
       if (!m || l.length > 120) continue;
       const n = /^\d+$/.test(m[2]) ? Number(m[2]) : ROMAN[m[2].toLowerCase()];
       if (!n) continue;
-      let title = m[3].replace(/\.{3,}.*$/, "").replace(/\s+\d+\s*$/, "").trim();
+      // Drop dot leaders, page numbers and margin labels ("Notes") that -layout puts on the same line.
+      let title = m[3].replace(/\.{3,}.*$/, "").replace(/\s{2,}(Notes|\(c\).*)$/i, "").replace(/\s+Notes$/, "").replace(/\s+\d+\s*$/, "").trim();
       if (!title && lines[li + 1] && lines[li + 1].length < 100 && !HEADING.test(lines[li + 1])) title = lines[li + 1];
       heads.push({ n, word: m[1].toLowerCase(), title, line: li, dotted: /\.{3,}|\s\d+\s*$/.test(l) });
     }
@@ -152,7 +153,8 @@ export function detectChapters(pages) {
     tocPages: toc.map((t) => t.page),
     chapters: starts.map((s, i) => ({
       number: s.n,
-      title: s.title || tocTitles.get(s.n) || "",
+      // The contents page has the full title on one line; headings in the body often wrap.
+      title: tocTitles.get(s.n) || s.title || "",
       pages: [s.page, (starts[i + 1]?.page ?? pages.length + 1) - 1],
     })),
   };
@@ -486,6 +488,12 @@ function cmdWrite() {
     name: path.basename(semesterDir).replace(/^semester-(\d+)$/, "Semester $1"),
     field: "subjects", childFolder: subject, childIdent: toIdentifier(subject),
   });
+  // A new semester must also be listed in the course, or the app never shows it.
+  const courseIndex = path.join(path.dirname(semesterDir), "index.ts");
+  if (fs.existsSync(courseIndex))
+    wireIndex(courseIndex, {
+      type: "Course", field: "semesters", childFolder: path.basename(semesterDir), childIdent: toIdentifier(path.basename(semesterDir)),
+    });
 
   // Provenance: where every question came from and how it was checked. Not shown to students.
   const source = readJson(path.join(dir, "source.json"));
