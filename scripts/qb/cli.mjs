@@ -299,7 +299,9 @@ function cmdCheck() {
   };
   writeJson(path.join(dir, "check.json"), result);
   printFindings(findings);
-  console.log(`\n${errors.length} errors on ${failedIds.size} items, ${findings.length - errors.length} warnings, ${compiled} programs compiled and run -> ${rel(path.join(dir, "check.json"))}`);
+  const c = result.counts;
+  console.log(`\nChecked ${c.mcq} MCQs, ${c.brief} briefs, ${c.case_study} case studies, ${compiled} programs compiled and run.`);
+  console.log(`${errors.length} errors on ${failedIds.size} failing items, ${findings.length - errors.length} warnings -> ${rel(path.join(dir, "check.json"))}`);
   process.exit(errors.length ? 1 : 0);
 }
 

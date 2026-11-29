@@ -197,15 +197,18 @@ export function checkEvidence(item, where, source) {
   const out = [];
   const ev = evidenceList(item);
   if (!ev.length) return [f("error", "evidence-missing", where, "No evidence: every item needs a page and an exact quote from the PDF.")];
+  // Compared without spaces or punctuation, so line-break hyphenation ("end-to-\nend",
+  // "imple-\nmentation") matches the quote either way. Quotes are at least 5 words, so this stays strict.
+  const compact = (s) => looseText(s).replace(/ /g, "");
   for (const e of ev) {
-    const quote = looseText(e.quote);
-    if (quote.split(" ").length < 5) {
+    if (looseText(e.quote).split(" ").length < 5) {
       out.push(f("error", "evidence-short", where, `Quote "${e.quote}" is too short to prove anything (min 5 words).`));
       continue;
     }
+    const quote = compact(e.quote);
     const pages = [e.page - 1, e.page, e.page + 1].map((p) => source.pages.get(p)).filter(Boolean).join(" ");
-    if (!looseText(pages).includes(quote)) {
-      const anywhere = source.loose.includes(quote);
+    if (!compact(pages).includes(quote)) {
+      const anywhere = source.compact.includes(quote);
       out.push(f("error", "evidence-not-found", where,
         anywhere ? `Quote is in the PDF but not near page ${e.page}.` : `Quote not found in the PDF: "${String(e.quote).slice(0, 80)}…"`));
     }
@@ -223,7 +226,7 @@ export function loadSource(file) {
     last = { n: Number(m[1]), end: re.lastIndex };
   }
   if (last) pages.set(last.n, text.slice(last.end));
-  return { text, pages, loose: looseText(text) };
+  return { text, pages, loose: looseText(text), compact: looseText(text).replace(/ /g, "") };
 }
 
 export function checkCandidates(cand, source, { coding = false } = {}) {
