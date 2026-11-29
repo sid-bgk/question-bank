@@ -1,0 +1,1909 @@
+{
+  "source": {
+    "pdf": "Introduction_to_Enterprise_Resource_PlanningF-CSIT312.pdf",
+    "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
+    "pages": 329
+  },
+  "generatedAt": "2026-11-29T18:22:12.138Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "6a7507b0e8d1": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "noticing that most companies were combining newly created technology with processes that were already in place but were fundamentally inefficient"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c50314207a39": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "A number of signs that suggest it could be time to start working on a BPR project."
+        },
+        {
+          "page": 9,
+          "quote": "There is a slow follow-up on sales leads that has been seen."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "96ad0998d9e2": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Cost savings, increased speed, and improved quality are the primary motivators for the BPR."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "05b20a105cfe": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Not only does BPR have an influence within an organisation, but it also has an effect on the firm’s external suppliers and customers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ecd07e545294": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "First, you should concentrate on the business process rather than the information, and then you should apply the appropriate IT tools to that process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "adbba3596196": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "primary activities (inbound logistics, operations, outbound logistics, marketing and sales, and service), or support activities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "f5ae2cbb1a48": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "enterprise resource planning tools make it easier to integrate the many different functional operations that comprise an organization’s value chain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "08daeec73faf": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "The Enterprise Resource Planning system gives producers the ability to track how and where their inventory is placed across the supply chain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b282966a05de": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "The ability to access and edit data depending on the responsibilities of individual users is one way that conventional ERP systems combat theft."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "53ac8c36fefc": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Quality control (Proofreading and editing advertisements from Marketing& sales)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "77c713566661": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "ERP was created to make it easier to share information between different functions, hence reducing inconsistency and effort duplication."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7be7e87769a4": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "This may involve divisions like sales and marketing, call centre assistance, as well as activities like lead prioritisation, lead engagement data, sales pipeline management, and customer retention."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d0ebd0e736e6": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "Key performance indicators (KPIs) for specific people, job titles, and departments may also be monitored and measured by HR managers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "544d2eeb547c": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "ERP systems only offer the most recent state, such as open orders. Managers frequently need to go beyond status to uncover trends and patterns"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ef871b4482f4": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "proposes IT solutions without considering the impact on the company and its workforce is doomed to fail before takeoff."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3eda3031b333": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "A DSS is created to solve problems that are semi-structured and unstructured, and it primarily assists top management decision-making."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b1f473864839": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "MIS aids in the handling of transactions and record-keeping as data processing tasks."
+        },
+        {
+          "page": 19,
+          "quote": "MIS serves a number of functional domains and makes use of an integrated database."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2c74fd0bfe5a": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "The potential performance deterioration on the operational system that might arise from the analysis procedures has always been the main justification for separating data for business analysis from the operational data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "740489abcf20": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Shared: This refers to the system implementing all confidentiality security needs, including concurrent update locking at the proper level when multiple write access is required."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "49e3a228d272": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "each entity along the supply chain—marketing, distribution, planning, production, and purchasing—operated separately. These groups each have distinct goals that frequently clash."
+        },
+        {
+          "page": 22,
+          "quote": "One tactic for achieving such integration is supply chain management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "23fbe26a3605": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "Establish the organisation for re-engineering. ●● Locate BPR possibilities. ●● Recognize the current procedure. ●● Redesign the procedure"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "672649617da4": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 23,
+          "quote": "The issue with BPR is that it is more expensive to install the larger you are."
+        },
+        {
+          "page": 23,
+          "quote": "a startup may make a pivot that involves business process reengineering and only incurs minor resources to carry out."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3932ae5a205f": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "Reengineering is far less necessary if processes are controlled effectively during runtime."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "df192bff0ef3": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "initiatives confront several of the following difficulties: ●● Resistance ●● Tradition ●● Time requirements ●● Cost ●● Job losses"
+        },
+        {
+          "page": 24,
+          "quote": "It is adaptable. ●● It is extensible and scalable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ffa53ee10318": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "Create a high-level process map based on the value chain model to illustrate how processes are interdependent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "cb654f2c3e09": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "Process owners of the reengineered processes should monitor the process’s performance indicators in order to assess the effects of BPR and make continual improvements to the process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e89cd41936a0": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "Don’t simply automate existing business processes; use IT to make new ones possible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "77a571f950eb": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "Generating tasks are carried out at specific periods. To activate it, no message is required."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dfd861a475a5": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "Roles play a crucial part in process reengineering since they are utilised to identify the roles and individuals who will be most impacted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "bebc209152e4": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "This is due to the fact that the Integrator cannot entirely automate the knowledge or skilled labour performed by the process participants."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9518d5a52b7c": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "No more connections to or from that process may be established after the cross appears, thus the diagram must be redrew in a different way."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "1d54f614b58e": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "The letter “C” denotes that a resource from the designated department has contributed to or is actively involved in the process. The letter “R” denotes ownership or responsibility for the procedure is with the designated department."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "097283cb59bf": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "first, an inventory is taken of the materials and components that are already available, then a list of the extra items that are required is compiled, and finally, a plan is devised for their manufacture or acquisition"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "1d68924f4a01": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "MRP is a collection of methodologies that uses the master production schedule, data from inventory, and the bill of material to determine the requirements for materials"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "44fe5a274aa2": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "MRP II was dubbed “MRP II” because it broadened the planning process to include other resources in the company."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4a05300a125b": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "The responses to these questions give clarity on what materials are necessary, how many are needed, and when they need to be fulfilled in order to meet the requisite demand."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0506a5bb8ae7": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "Shelf Life is the period of time that a product may remain in the warehouse and is essential for the planning component of an MRP system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "76608a9f14ad": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "It is possible to make adjustments to the system in order to determine whether or not it is capable of managing greater load by including the orders of potential new clients."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c1b7f82634d9": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Ordering an excessive quantity of stock, which drives up carrying costs and holds up additional cash in overhead inventory space that may be put to better use elsewhere."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3e70611d7955": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "the market capacity as well as the production capacity may exceed the total demand in the market. Because of the ease with which a buyer may influence the market, this situation is referred to as a buyer’s market."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6e56e0697ae4": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "The lead time shouldn’t be too long because that would require more safety stock to be kept on hand."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "43aba7c65645": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "Each department will still have its own system, but with ERP software, all of the departments’ systems will be accessible through a single application with a unified user interface."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "25b03c1d7e6a": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "These ideas are often referred to as “Classical Inventory Management” or “Scientific Inventory Control Methods” in common parlance. The terms Economic Order Quantity (EOQ) and Bill of Material (BOM), among others, were the ones that were used the most frequently."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "78c3c7acf78d": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "The early MRP systems, which scheduled the order releases, came into existence as a direct result of the imperative to reduce the huge inventory levels that are often associated with these businesses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "161ecbaadf16": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Not just from the standpoint of the availability of materials, but also from the perspective of other resources, MRP II systems were able to assess whether or not a certain production schedule could be carried out."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "769bc55ac8bd": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "The integration of production and accounting is necessary for activity-based costing to even be a theoretical possibility."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "6a620dc9d23d": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "which has resulted in the emergence of extended ERP, also known as web-enabled ERP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1b6e94dbadfb": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "It is the software package that has improved the functionality of the original ERP system by adding features such as customer relationship management, knowledge management, workflow management, and human resource management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dcc886a9791a": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Although these modules are designed to work independently of one another, they are connected inside the ERP system so that there is a continuous flow of data and information from one module to the next."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ac55ce05d144": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Because all of the data is only entered and saved once, and then used concurrently by all of the departments, this helps prevent data-entry mistakes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8cd0e0782e25": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "These systems feature an open system design, which enables them to connect or detach any module whenever and however it is necessary without impacting the functionality of the other modules."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "86a3198287cc": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "Automatic Generation of Information - An enterprise resource planning system (ERP) offers a variety of business intelligence capabilities, including executive information systems, decision support systems, simple warning systems"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "eac5f6ebd715": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "One way to think about ERP reporting capabilities is as the instruments or channels via which analysis is communicated to end users."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "05eac61ccee1": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "ERP software may automate a variety of mundane responsibilities, like as order entry, payroll, accounting, invoicing, and reporting, amongst others."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ed248c7160fe": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 54,
+          "quote": "It is possible to incorporate checks into an ERP system so as to ensure that procedures are followed. This, in turn, leads to consistent quality working practises, which is the most important component in obtaining ISO accreditation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "6c82982e94c3": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 54,
+          "quote": "This lack of visibility can be expensive and frustrating, and it indicates that rather than being proactive, you are probably acting in a reactive manner."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fc318e735d55": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "it places orders for essential raw materials well in advance of the stock falling below a predetermined threshold level."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "50fe14faf181": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 56,
+          "quote": "it can automatically update the out-of-stock materials that are displayed on your website. This ensures that your clients will not place orders for products that you do not currently have in your storage facility."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f3a8c198c32b": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 56,
+          "quote": "brings together data from all of the many departments of your company to give an accurate and comprehensive picture of it. As a result, it contributes to the destruction of information silos."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "91ee633009d7": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "It keeps a record of previous conversations so that if a certain client is given to a new sales people, that individual will know what to speak with the customer about and how to send the message."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7ac514bda86a": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "is a method for conducting multidimensional analysis on business information. It allows users to do intricate computations, examine trends, and build complex data models."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e999a7bf81f3": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 59,
+          "quote": "to provide the client with the greatest amount of feedback within around five seconds, with the most rudimentary analysis lasting no more than one second and very few taking more than 20 seconds."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "0da1022335af": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 59,
+          "quote": "The system should be able to handle many updates in a timely and safe manner; this is especially important for the growing number of features that ask customers to write data back."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "995ab997c0fb": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "The goal is to fortify connections with clients, which will aid in retaining existing clients and fueling business growth."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "fc142aed172d": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "Prerecorded audio can be used as a kind of automation in contact centres to help with problem-solving and information dissemination. The purpose of this form of automation is to lessen the routine tasks required by call centre employees."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "519920802b4a": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "Instead of purchasing yearly subscriptions from a cloud CRM provider, this strategy calls for the business to make an up-front purchase of licences."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1b864359cbd9": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "Cloud-based computing solutions raise serious concerns about data security since the organisation does not have direct physical control over the storage and maintenance of its data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "67387d9aabe3": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "Customer relationship management systems are at their most effective when firms first invest effort in cleaning up their existing customer data by deleting duplicate and incomplete records"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "db7e5e3b3312": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "refers to a standardised electronic format that may be used in place of paper-based documents such as invoices and purchase orders."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6d0b6da46b67": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Value-added network (VAN): In most cases, a mail boxing paradigm is utilised by a third-party network in order to handle data transfer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "caf37a54c453": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Metalanguages like JavaScript Object Notation (JSON) and Extensible Markup Language (XML), among others, are not intended to replace EDI but rather to supplement it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5f25ebff751c": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "a technique that is methodical and disciplined, with the goal of lowering organisational expenses and eliminating duplicate business processes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "de37a5830f2c": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "The reengineering of business processes has benefited significantly from the contributions of IS professionals."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "50f7764eba8a": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "functional activities that could be separated and identified as primary activities (inbound logistics, operations, outbound logistics, marketing and sales, and service), or support activities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8447262693c9": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "Information is the most valuable resource for any company in the present economic climate since it can be used in so many different ways."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e2e2f39a55ce": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "CRM modules, which concentrate on how a firm engages with its customers, can be included into ERP platforms."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "a4f808085058": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "MIS aids in the handling of transactions and record-keeping as data processing tasks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8ae37fe31f14": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Data mining is the process of extracting from databases reliable, fresh, possibly practical, and finally understandable information that is then utilised to make important business choices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "46eebd43ab63": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "procedures and continue to be the method of choice for the exchange of documents and transactions between companies of all sizes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "0f9b2231383c": {
+      "section": "brief",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "An enterprise-wide reengineering initiative needs a vision. A new common vision ought to be developed with employee input."
+        },
+        {
+          "page": 25,
+          "quote": "Create a high-level baseline process model of the current process in AS-IS condition."
+        },
+        {
+          "page": 26,
+          "quote": "Sub-processes can be streamlined, parallelized, merged, or deleted."
+        },
+        {
+          "page": 26,
+          "quote": "Continuous process improvement (CPI) should be used and put into practise so that changes may be made to the process constantly."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b80414ceb78d": {
+      "section": "brief",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "enterprise resource planning tools make it easier to integrate the many different functional operations that comprise an organization’s value chain."
+        },
+        {
+          "page": 13,
+          "quote": "The ERP system consolidates all of your data into a single repository and provides insight throughout the whole organisation."
+        },
+        {
+          "page": 13,
+          "quote": "ERP systems are also able to bridge the gap between all of the participants in the supply chain."
+        },
+        {
+          "page": 14,
+          "quote": "When compared to manual methods, ERP systems offer total visibility throughout the whole supply chain network."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f07a21b2b856": {
+      "section": "brief",
+      "sectionRef": "1.3",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "These ideas are often referred to as “Classical Inventory Management” or “Scientific Inventory Control Methods” in common parlance."
+        },
+        {
+          "page": 46,
+          "quote": "These MRP II systems handled the complete manufacturing function, rather than simply a specific job within the manufacturing function."
+        },
+        {
+          "page": 47,
+          "quote": "Therefore, electronic enterprise resource planning (E-ERP) is a development in the field of enterprise resource planning that facilitates the activities of a business by using the technology of the internet and the world wide web (WWW)."
+        },
+        {
+          "page": 47,
+          "quote": "It is the software package that has improved the functionality of the original ERP system by adding features such as customer relationship management, knowledge management, workflow management, and human resource management."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9196a7f999d3": {
+      "section": "brief",
+      "sectionRef": "1.2",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "After the total output has been computed, the quantity of each component may be found by multiplying the total number of units by the total number of parts."
+        },
+        {
+          "page": 42,
+          "quote": "There is a possibility that the demand for the product may be intermittent, as is the case with electric rice makers. In other instances, such as with woollen items, it may be a seasonal thing."
+        },
+        {
+          "page": 43,
+          "quote": "In the event that the organisation has a lack of available labour, manufacturing will be unable to take place."
+        },
+        {
+          "page": 43,
+          "quote": "especially in situations when the quantity of the actual stock on hand is less than what is listed in the stock orders."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "996daf61709d": {
+      "section": "case_study",
+      "sectionRef": "1.3",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "Electronic data exchange, often known as EDI, refers to the process of exchanging business documents between different companies using a standardised file format."
+        },
+        {
+          "page": 64,
+          "quote": "Value-added network (VAN): In most cases, a mail boxing paradigm is utilised by a third-party network in order to handle data transfer."
+        },
+        {
+          "page": 66,
+          "quote": "This kind of software takes data like names, addresses, currency amounts, part numbers, and quantities, and maps them from the forms used by business applications into those used by standardised papers"
+        },
+        {
+          "page": 67,
+          "quote": "A Value Added Network (VAN), for instance, is a third-party service that functions as an electronic post office and stores and sends the transactional data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "49f379987bdc": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Value-added network (VAN): In most cases, a mail boxing paradigm is utilised by a third-party network in order to handle data transfer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "bd3d27d11363": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "This kind of software takes data like names, addresses, currency amounts, part numbers, and quantities, and maps them from the forms used by business applications into those used by standardised papers"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "be0cab283a47": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "The location of information inside a document format as well as the sequence in which it should be presented are both specified by EDI standards."
+        },
+        {
+          "page": 64,
+          "quote": "It is possible that the EDI document will not be processed properly if some information is absent or located in the incorrect location."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "120394748571": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Internet transmission protocols that are used for EDI include Secure File Transfer Protocol (SFTP), Applicability Statement 2 or AS2, a protocol that is based on HTTPS"
+        },
+        {
+          "page": 64,
+          "quote": "ODETTE, TRADACOMS, GS1, Peppol, and the Accredited Standard Committee X12 are some of the organisations that are responsible for defining the EDI message standards"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "cdd96756073a": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Trading partner agreements (TPA): Clarification of terms and conditions, establishment of standards for business documentation, and definition of communications and business procedures between trade partners are all provided by"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2b7e6ac06525": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "The use of electronic data interchange (EDI) technology helps businesses save time and money by automating processes that were previously carried out manually using paper documents."
+        },
+        {
+          "page": 65,
+          "quote": "Adherence to EDI provides smaller enterprises with better opportunities for integration with larger firms that have both substantial resources and significant influence."
+        },
+        {
+          "page": 66,
+          "quote": "Even if two parties come to an agreement over which EDI document should be used, each may have distinct formatting requirements that need to be handled."
+        },
+        {
+          "page": 66,
+          "quote": "In light of these and other considerations, many businesses have decided to outsource the management of their EDI systems."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "484bb205dcff": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Senders and receivers are given the ability to wrap and unwrap transactions thanks to these characteristics, which make it possible for EDI messages to be sent in huge batches."
+        },
+        {
+          "page": 66,
+          "quote": "It is necessary to have routing mechanisms in place once a message has been de-encapsulated in order to sort the messages into distinct groups and deliver them to the right recipients."
+        },
+        {
+          "page": 64,
+          "quote": "Envelopes are used to organise a variety of data kinds and transport information on the sender and the recipient"
+        },
+        {
+          "page": 66,
+          "quote": "including agreement on document formats, means of secure transmission, and the necessary hardware and software"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "453faaef8d7c": {
+      "section": "case_study",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "A number of signs that suggest it could be time to start working on a BPR project."
+        },
+        {
+          "page": 38,
+          "quote": "MRP is a collection of methodologies that uses the master production schedule, data from inventory, and the bill of material to determine the requirements for materials"
+        },
+        {
+          "page": 49,
+          "quote": "Because all of the data is only entered and saved once, and then used concurrently by all of the departments, this helps prevent data-entry mistakes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 5
+      }
+    },
+    "088d7fd8c766": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "A number of signs that suggest it could be time to start working on a BPR project."
+        },
+        {
+          "page": 9,
+          "quote": "When experienced personnel quit or take leave, disorder reigns supreme in the workplace."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "a85674095ad6": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "Create a high-level baseline process model of the current process in AS-IS condition. Use activity-based costing if the BPR project"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4e1eddacd8a9": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "MRP is a collection of methodologies that uses the master production schedule, data from inventory, and the bill of material to determine the requirements for materials"
+        },
+        {
+          "page": 44,
+          "quote": "An MRP is unable to define the production build timetable and needed materials if the data isn"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0473c9384929": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "especially in situations when the quantity of the actual stock on hand is less than what is listed in the stock orders."
+        },
+        {
+          "page": 44,
+          "quote": "the accuracy of the planning will only be as good as the data that is entered into the solution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "1c74f075a74c": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "Through the use of OLAP, end-clients are given the ability to do ad hoc analyses of records across several dimensions"
+        },
+        {
+          "page": 59,
+          "quote": "it also functions roll-up and drill-down ways either inside a dimension or across dimensions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "897d4af2e078": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "An enterprise-wide reengineering initiative needs a vision. A new common vision ought to be developed with employee input."
+        },
+        {
+          "page": 26,
+          "quote": "Sub-processes can be streamlined, parallelized, merged, or deleted."
+        },
+        {
+          "page": 26,
+          "quote": "Resistance from individuals to the implementation of drastic changes is the most challenging problem the BPR team is now experiencing."
+        },
+        {
+          "page": 27,
+          "quote": "Stakeholders’ interests must be taken into consideration from the start in order to mobilise support and reduce resistance."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "bc1624c0e0aa": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Because all of the data is only entered and saved once, and then used concurrently by all of the departments, this helps prevent data-entry mistakes"
+        },
+        {
+          "page": 55,
+          "quote": "places orders for essential raw materials well in advance of the stock falling below a predetermined threshold level."
+        },
+        {
+          "page": 50,
+          "quote": "Users, for instance, are able to view purchase history as well as information on customers within the same system when integrated customer relationship management (CRM) is used."
+        },
+        {
+          "page": 39,
+          "quote": "Its goal is to improve a company’s overall efficiency while simultaneously cutting down on unnecessary inventory and keeping the supply-demand cycle intact."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,1307 @@
+{
+  "source": {
+    "pdf": "Introduction_to_Enterprise_Resource_PlanningF-CSIT312.pdf",
+    "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
+    "pages": 329
+  },
+  "generatedAt": "2026-11-29T18:22:13.431Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "208d3586db88": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "Data integration is the process of finding, retrieving, and compiling information (or data) from several sources into an uniform and organised picture."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "47c2d1ff907c": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "Process integration allows for the optimisation and orchestration of workflows and processes that span several applications and systems, which transforms operations and boosts efficiency."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9916cdffb46d": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "The goal of ERP integration is to create a single source of truth by ensuring automatic and consistent information sharing between the two systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "225f244ecca2": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "Without eCommerce connection, the company must manually update both its eCommerce application AND its ERP system’s inventory count."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5196c237485b": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "businesses who are building an ecosystem integration model, giving high importance to their external customer and trade partner links and incorporating those data flows into their internal systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b239e6a3e4c5": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 93,
+          "quote": "Information mapping adheres to the principle that various types of information should not be combined. Don’t, for instance, put a notion in a process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "018944a92976": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 93,
+          "quote": "Many major businesses employ Information Mapping. Analysis, organisation, and presentation are its three components."
+        },
+        {
+          "page": 93,
+          "quote": "Presentation refers to the way information is shown. For instance: Bulleted lists and numbered lists"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a90dd06e91a2": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 94,
+          "quote": "Integrated graphics - The visuals should be as near to the pertinent text as feasible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "98ba37ac0bf8": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 95,
+          "quote": "When a single database is used and houses all the data for different software modules, an ERP system is considered to be perfect."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "42975dbdd191": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 96,
+          "quote": "You might not notice any advantage at all if you simply install the software without altering how people go about their work; in fact, the new software might slow you down"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "909fb11af18c": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 96,
+          "quote": "Systems integration is the process of physically or functionally connecting various computing systems and applications so that they perform as a cohesive unit."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "dbabb9dc1cf6": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "A crucial business-to-business connection is EDI (Electronic Document Integration/Interchange). Its capabilities include electronic rules and the trading of reports without paper."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "12042c077af7": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "there are many different information sources (or data sets) available, and you need to be able to access them all from a single location."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f57c1f51542b": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "The system integration design step is the most time-consuming and difficult of all the stages."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6682e95e754c": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "it is inflexible and harder to maintain over time because every new functionality calls for its own functional “silo.”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9a813a300e20": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "Another advantage of this approach is that any sub-system may be modified or even replaced without requiring the interfaces of any other systems to be redone."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "414d742193d5": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "The common data format strategy, which was developed to address this issue, allows each system to just do one data translation from its native format to the common (and vice versa)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a0ccf0da8754": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "The majority of failures are caused by problems with project and change management rather than the actual integration technology used or technical issues with the systems included in the scope."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4ac572ff7878": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "If a single party manages the system integration project, that party is also (typically contractually) accountable for the project’s success and there is no doubt about who is responsible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "748bceeafd11": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 102,
+          "quote": "logical or human systems concentrate on integrating business processes and personnel changes for effective system usage."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "90baa7fe96f1": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "For the desired data integration application, these models depict the logical extract, data quality, transform, and load needs. These paradigms are still seen as being independent of technology."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "81570c3b9751": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 102,
+          "quote": "The fourth step involves middleware tools, which are a temporary workaround for the issue and are used to support outdated systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1a7df950408e": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "As a result, there is no longer a need to wait for data to manually sync across several systems over extended periods of time."
+        },
+        {
+          "page": 104,
+          "quote": "Because users are less likely to access outdated data thanks to automated updating and synchronisation, accuracy is increased."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7542c57af97f": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "Once your systems are integrated, any fraud or attack might have access to all of your data instead than just a portion of it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c6ab16e34659": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "Integration just connects different programmes; it does not transform them into a single programme. They still require separate upgrades in the interim."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f79dd4e09174": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "ERP systems have pre-built workflows for a wide range of standard company operations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7fe6abb2ca3d": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "systems compel businesses to prioritise updating and getting rid of legacy systems, as well as to increase flexibility and fluidity across the board."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3a55df466169": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "For businesses lacking the resources or time to engage developers, system integration is a great alternative to custom software development."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b1bdc15c7f0e": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "The BOM lists every component that goes into creating a finished good, along with the amount needed and the assembly sequence."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "189e3d313441": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "If the BOM is incorrect, production may stop while missing parts are found, a new production order is started, or the proper method of assembly is identified, which raises operational expenses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f15ec82a8a0b": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "a BOM explosion shows how an assembly at the highest level is broken down into its individual components and parts at the lowest level."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "faa749b56544": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "Manufacturing bills of materials (BOMs) detail every part and assembly required to create a product in its final, shippable form. Everything from the products itself to the packing materials required for transport to the customer is covered."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "01b0c6517519": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "The engineering bill of materials (BOM) is often organised by engineers with the help of a CAD design. For any given finished product, more than one engineering BOM might have been created."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "e91df1c4cf7d": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "Time phasing of component needs based on the BOM’s structure is the key to MRP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "546ae80ac01a": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "The MPS is the quantity of finished items and the deadline by which you’ll generate them. Examine your client orders and demand projections to estimate this."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "09a410a5a076": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "The ISF contains data about your inventory that is current. You may use this information to see what you presently have in stock and where it is being stored."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7490bd35ea82": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Closed-loop MRP employs capacity planning and feedback to increase the production system’s capacity to carry out tasks as intended."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "68b1b3663f64": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "For controlling a complete manufacturing organisation, closed-loop MRP has been expanded into MRP II. MRP II systems provide cross-functional communication and give information that is beneficial to all functional areas."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8a2e17450fd0": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "A technique for connecting consumer orders to finished items in the MPS is order promising. This enables sales staff to provide consumers with precise delivery dates"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1822f7bb4165": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Manufacturing resource planning establishes the optimal order quantity and frequency for raw materials by analysing historical usage, forecasted replenishment lead times, and the required safety stock to prevent stock-outs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "15644397e93a": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "DRP incorporates the physical distribution system into the MRP logic. It offers a method of linking the production planning and scheduling system with the physical distribution system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8848e799b4da": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "inventory in transit to the distribution centre (which is analogous to scheduled receipts in MRP), transportation lead-time, safety stock requirements, and standard shipping quantities (analogous to time phased planned orders in MRP)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b398044e9b38": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "DRP offers a basis for making allocation decisions, such as giving preference to the best customers or ensuring that inventory is provided to last for the same length of time at each distribution centre"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3173581f13c3": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "When data is “changed,” what really occurs is that a modified copy of the data, signed and dated, is kept in the vault with the original data, which is preserved as a permanent record."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "18dfbb265e36": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "While process management examines the effects of tasks on data, project management solely handles the delegation of tasks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "61c5a16c6f63": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "They control how information is shared between people (workflow management)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fc90b104f926": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "This informal re-routing does not impair the formal workflow process since the authorization to alter the state of the file is not sent with the packet."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "493adfa8ce2a": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "As a user may have been making changes to a design for several weeks without any change in its status, this might leave significant gaps in the workflow history."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "851beacf2889": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "Reduced Time-to-Market: A PDM system’s main advantage. Your ability to introduce a product quickly is constrained by three reasons."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2efe62ec0159": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "Master data is only stored once in a secure “vault” where its integrity can be guaranteed and all modifications can be tracked, managed, and documented."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "88cd769ef38b": {
+      "section": "brief",
+      "sectionRef": "2.2",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "System integration combines many applications to run efficiently without interfering with one another or requiring users to take identical tasks."
+        },
+        {
+          "page": 104,
+          "quote": "Because it eliminates the need for repetitive human data entry, an integrated system boosts productivity."
+        },
+        {
+          "page": 104,
+          "quote": "The necessity for many data stores to hold the same data is eliminated by the central storage."
+        },
+        {
+          "page": 105,
+          "quote": "Integration just connects different programmes; it does not transform them into a single programme. They still require separate upgrades in the interim."
+        },
+        {
+          "page": 105,
+          "quote": "Despite the fact that system upkeep might be cheaper, you still have to pay for each software separately."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "374e68dc34d8": {
+      "section": "brief",
+      "sectionRef": "2.1",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "The goal of ERP integration is to create a single source of truth by ensuring automatic and consistent information sharing between the two systems."
+        },
+        {
+          "page": 90,
+          "quote": "Without eCommerce connection, the company must manually update both its eCommerce application AND its ERP system’s inventory count."
+        },
+        {
+          "page": 95,
+          "quote": "When a single database is used and houses all the data for different software modules, an ERP system is considered to be perfect."
+        },
+        {
+          "page": 95,
+          "quote": "The order is automatically forwarded to the following department via the ERP system after one department has completed it."
+        },
+        {
+          "page": 96,
+          "quote": "You might not notice any advantage at all if you simply install the software without altering how people go about their work"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "5354816e1059": {
+      "section": "case_study",
+      "sectionRef": "2.2",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "With this technique, any subsystem may communicate with all other subsystems linked to the common interface layer via a single interface (i.e., with ten system, there are only ten connections)."
+        },
+        {
+          "page": 103,
+          "quote": "Contrarily, physical systems integration entails creating a system architecture that can support a wide range of applications and make them operate together without any glitches."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "0d6bce219cc9": {
+      "section": "case_study",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "According to this strategy, connecting 10 systems would need 45 individual integrations, and if one system were to change, nine connections could also need to be redone."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "13902b0fc27b": {
+      "section": "case_study",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "Another advantage of this approach is that any sub-system may be modified or even replaced without requiring the interfaces of any other systems to be redone."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "3e6b4edb0e2f": {
+      "section": "case_study",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "The common data format strategy, which was developed to address this issue, allows each system to just do one data translation from its native format to the common (and vice versa)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "a77f70e4de1c": {
+      "section": "case_study",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "An organisation may need to improve its legacy system’s hardware and software, add middleware, or remove it before implementing an ERP system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9634cc9f67ac": {
+      "section": "case_study",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "If a single party manages the system integration project, that party is also (typically contractually) accountable for the project’s success and there is no doubt about who is responsible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "298294049f62": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "According to this strategy, connecting 10 systems would need 45 individual integrations, and if one system were to change, nine connections could also need to be redone."
+        },
+        {
+          "page": 100,
+          "quote": "With this technique, any subsystem may communicate with all other subsystems linked to the common interface layer via a single interface (i.e., with ten system, there are only ten connections)."
+        },
+        {
+          "page": 99,
+          "quote": "it is inflexible and harder to maintain over time because every new functionality calls for its own functional “silo.”"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "6271ea257c41": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 102,
+          "quote": "By encouraging individuals to communicate information across functional domains with a reasonable level of ease, logical or human systems concentrate on integrating business processes and personnel changes for effective system usage."
+        },
+        {
+          "page": 103,
+          "quote": "The first-cut source mappings, business rules, and target data sets (table/ file) are all captured in a logical data integration model"
+        },
+        {
+          "page": 106,
+          "quote": "An organisation may need to improve its legacy system’s hardware and software, add middleware, or remove it before implementing an ERP system."
+        },
+        {
+          "page": 106,
+          "quote": "ERP systems mandate that businesses concentrate on business processes rather than functions."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "43fbb16932f9": {
+      "section": "case_study",
+      "sectionRef": "2.3",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "If the BOM is incorrect, production may stop while missing parts are found, a new production order is started, or the proper method of assembly is identified"
+        },
+        {
+          "page": 112,
+          "quote": "DRP incorporates the physical distribution system into the MRP logic. It offers a method of linking the production planning and scheduling system with the physical distribution system."
+        },
+        {
+          "page": 113,
+          "quote": "Master data is only stored once in a secure “vault” where its integrity can be guaranteed and all modifications can be tracked, managed, and documented."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "8b7af9e6eb62": {
+      "section": "case_study",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "The ISF, or inventory status file, The ISF contains data about your inventory that is current."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1817c79f71a3": {
+      "section": "case_study",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "whereas a BOM explosion shows how an assembly at the highest level is broken down into its individual components and parts at the lowest level."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d805ba0511be": {
+      "section": "case_study",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "A business can expand MRP to satisfy the needs of both systems rather of maintaining separate accounting and production systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5a52d3aaa04c": {
+      "section": "case_study",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "DRP offers a basis for making allocation decisions, such as giving preference to the best customers or ensuring that inventory is provided to last for the same length of time at each distribution centre"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1b80553cf731": {
+      "section": "case_study",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "On the other side, duplicate reference copies of the master data may be freely given to users in other departments for design, review, and approval."
+        },
+        {
+          "page": 115,
+          "quote": "reference copies of it will be made accessible to them in their own packets, even if only one user can be working on a “master” design at a time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "67b09026cbf4": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Three essential resource management and manufacturing process inputs are required when developing an MRP system:"
+        },
+        {
+          "page": 110,
+          "quote": "Closed-loop MRP employs capacity planning and feedback to increase the production system’s capacity to carry out tasks as intended."
+        },
+        {
+          "page": 111,
+          "quote": "A business can expand MRP to satisfy the needs of both systems rather of maintaining separate accounting and production systems."
+        },
+        {
+          "page": 112,
+          "quote": "DRP makes ongoing modifications, distributing inventory to the distribution hubs where they are most required from the central warehouse or manufacturing plant."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "16aa9673008d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "When data is “changed,” what really occurs is that a modified copy of the data, signed and dated, is kept in the vault with the original data"
+        },
+        {
+          "page": 114,
+          "quote": "They control how information is shared between people (workflow management)"
+        },
+        {
+          "page": 117,
+          "quote": "Historically, managing information—looking for it, getting it, waiting for copies of drawings, archiving new data, etc.—would take up to 25% to 30% of a design engineer’s work."
+        },
+        {
+          "page": 117,
+          "quote": "Therefore, even when people are working simultaneously, overlapping or inconsistent designs are removed."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

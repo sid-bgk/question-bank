@@ -1,0 +1,1609 @@
+{
+  "source": {
+    "pdf": "Introduction_to_Enterprise_Resource_PlanningF-CSIT312.pdf",
+    "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
+    "pages": 329
+  },
+  "generatedAt": "2026-11-29T18:22:15.469Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "c304e9b7588c": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "A clear return procedure is essential to avoid damaging your brand. The business can then return these low-quality, flawed, or expired items to its suppliers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ef71f8ffa5bd": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "A corporation uses the rapid chain model to try to take advantage of a trend, create products quickly, and make sure the product is completely sold before the trend expires."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c9018ff88a53": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "Companies influenced by seasonality benefit most from the flexible approach."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d7348ae8d260": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "This model places an emphasis on adaptability because a business may have a particular requirement at any time and has to be ready to change course accordingly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "684e6b6d6e67": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "This is different from customer-relations management in that it emphasises customer and corporate interactions rather than a more strategic management method."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "d82283ae952f": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "This stage entails locating the suppliers who can deliver the products and services you want when you require them."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "30ef8f88c935": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "Today's supply chains are about the management of data, services, and goods packaged into solutions, whereas yesterday's supply chains were concentrated on the availability, transportation, and pricing of physical assets."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "f93839fb4d72": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "Customers and suppliers are included in the product concept and the development process to shorten time to market. The corporation stays competitive by reducing the product life cycle."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eb1726776fd9": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "Companies frequently depend only on historical data when utilising spreadsheets and ERP systems for planning, leaving little flexibility for adjustment should supply or demand interruptions arise."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6a72fdb59889": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "Track and trace, previously a movement centred on radio frequency identification (RFID), will continue to be employed in novel ways."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ab6568686da7": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "the integration of businesses from end user through original suppliers that provides products, services, and information that add value for customers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ffb8824d2be6": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "This entails changing business from an inward-looking model to one that produces everything efficiently according to market need."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7adcb060f2c3": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "competing aims of good customer service, minimal inventory investment, and low unit cost, the purpose of supply chain management is to synchronise the requirements of the customer with the flow of material from suppliers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d09d8ee12f8e": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "Inventory, capacity, and service are the levers used to create balance; the functional goals serve as the driving forces behind it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "4fb303d07bd4": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "The layout of the supply chain in terms of the locations of important facilities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f4b612661d3d": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "Creating a cost model is often the first step. This is required because traditional cost accounting and measurement techniques used by many businesses do not efficiently allocate expenses associated with organisational activities to specific products or market segments."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "94ed7093f4bf": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "The emphasis on cost reduction rather than performance enhancement is a defining feature of this degree of integration."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "2cdb569aa5b2": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "The organisation that assigns responsibility for various supply chain operations to distinct, essentially autonomous departments is an example of Stage 1 (\"baseline\")."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "59ae10e423d4": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 206,
+          "quote": "coordinating the customer's demand with the manufacturing plan and the flow of material from suppliers in order to reap significant benefits by replacing inventory with information."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7cfc7e73a40f": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 206,
+          "quote": "it also denotes a shift in mentality from one of conflict and competition to one of collaboration and support."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6ae9094e00f7": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "Providing the Right Product, at the Right Time, Place, and at the Right Cost to the Customer is referred to as the Art of Management in SCM."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "0675636bf677": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "Any supply chain has five main flows: the flow of goods, the flow of money, the flow of information, the flow of value, and the flow of risk."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bd77a387cf74": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "Additionally, there is a material flow that is backward (or upstream), primarily connected to product returns."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "001ce706249e": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "The final customer, who is frequently the only source of \"real\" money in a supply chain, sends money (Revenues)"
+        },
+        {
+          "page": 211,
+          "quote": "back via the other parts in the network (typically retailers, distributors, processors and suppliers)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "de5dada31f68": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "Even when the product isn't changed or updated at the retailer stage, he still adds value by making the goods available in small numbers in a handy location."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "29605eb9bdd8": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Business risks - brought on by adjustments to key individuals, management, reporting relationships, or operational procedures."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a949737a8391": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Physical hazards, which have to do with the state of a supplier's actual facilities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8cbcbe3bdea5": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "There are two-way information flows throughout the supply chain. The efficacy of the supply chain is increased by faster and better information flow"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8ab81f967372": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "The working capital cycle serves as a helpful illustration of how money moves through a supply chain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "09f5a4c97811": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 208,
+          "quote": "By promoting a seamless flow of raw materials between a supplier and a firm and movement of finished items between a company and customers, the holding period of both raw materials and finished goods is decreased."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "832f0e8d7275": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "These numerous warehouses demonstrate the distributor’s responsiveness, but they also reduce his efficiency because he is paying a large price for warehousing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "b13dec66b0cb": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "The power of senior management at the company’s headquarters is constrained if the manufacturing facilities or locations are located distant from it."
+        },
+        {
+          "page": 214,
+          "quote": "if a company had two factories, one close to the main office and the other farther away, the farthest factory would be closed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8cf4e41cadaf": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "Using this strategy, the manufacturer physically possesses the inventory, but the supplier retains ownership. Manufacturers pay suppliers the cost of used inventory when they use a portion of their stock."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "f4a7163b6859": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "This strategy reduces the danger of inflation while maintaining low inventory holding costs. However, this strategy’s drawback is the inventory capital investment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "ad9baf479745": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "However, this strategy is constrained by the impossibility of timely raw material delivery."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "39279f0cf348": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "the structure of the supply chain, the customer demand requirements, and the firm’s negotiating position with the supplier."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "00bc2d85b39c": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Horizontal cooperation refers to a partnership between manufacturing companies and distribution companies of comparable size and status."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "61ad66fb73d6": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Smart freight refers to the development and application of new technologies by businesses to identify the entire freight unit as opposed to the old identification method of barcodes for individual items."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "491f0fd7e4e5": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Adhere to the 80/20 rule, which states that a business must communicate with the top 20% of consumers who account for 80% of its revenue."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "fe81254bc535": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "Disruptive innovation: IKEA, Canon, and Ryanair are examples of companies that use cheap initial prices to draw customers before gradually raising prices to demonstrate commercial growth."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "3eccd4674edf": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "Psychological pricing; under this strategy, businesses set prices based more on emotional than on rational responses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c6a1909afe15": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "This phenomenon, often referred to as the bullwhip effect, frequently comes from communication delays on changes in supply and demand."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "299b4609ca34": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "according to the rule of 10, the cost to replace or repair an item multiplies by ten at each stage of the development."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a599d0dae926": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "The easiest method to address this issue is to improve your expense management through meticulous planning and constant vigilance. It is possible to do this by focusing on providing effective warehouse management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "9aecec33ae32": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "the solution is for their market value to rise as it becomes more difficult to find dedicated professionals in their sector. Currently, internal promotions and hiring are the most cost-effective choices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "30d5288083a0": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "Reporting, business intelligence, and sound decision-making are made more challenging by siloed data and a lack of visibility."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d619e118a4fc": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "Because of the multiplicity of these expenditures and the absence of accountability for their reduction, operational costs may increase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d5b785446103": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "Higher prices, longer wait times, and slower customs processing are all the effect of tariffs being enforced along trade routes due to politics and protectionism."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "28e18010a93e": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "Just-in-time manufacturing-based speed to market - This necessitates confidence regarding the availability of raw materials, components, and finished goods."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "65820730428b": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "Single-entry data input, in which the same data is entered across a complex accounting document, is available in a number of systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e13886a69401": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "small firms may now benefit from SCM systems’ competitive edge without incurring prohibitively expensive initial fees. In order to use many cloud-based programmes, small monthly membership fees are required."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6b5fc9760bff": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "These customers are more likely to choose reputable businesses like SAP and Oracle since they provide the broadest range of services, charge reasonable prices, and satisfactorily meet their customers’ expectations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "72acb023b41f": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "the SCM is a more detailed, focused software that focuses on operations and organisations that get the raw materials into stock."
+        },
+        {
+          "page": 232,
+          "quote": "Comparatively, ERP is a more comprehensive programme than SCM is to programme."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0bc6f3720022": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "SCM considers partnerships with outside suppliers as well as factors like delivering supplies. This helps with inventory and supply procurement."
+        },
+        {
+          "page": 233,
+          "quote": "However, ERP systems manage a company’s key business operations and are more primarily focused on activities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "bc9caffa174c": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "The beginning of the supply chain occurs when raw materials are sent from a supplier to a manufacturer, and it ends when the final good or service is delivered to the customer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "13c65bc17416": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "Beginning and defining the criteria: It is advisable to start by assembling a project team of individuals who share a shared interest in the vendor selection procedure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "407311594e2d": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "You could carry out a so-called “Request for Information” if you need more details from vendors in order to make a short list (RfI)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "ae679aed653f": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "Some of the standards ought to be known as “Killer Criteria” (typically: price and key requirements)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "23cf83f77d7f": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "When they are near to one another, which occurs frequently in practise, the pricing and overall vendor impression will be the deciding factors."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2976e51484b9": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "This phase’s goals include obtaining an assessment based on objective criteria as well as avoiding political games and minimising human emotions"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "308d87b83a61": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "A comprehensive set of tools necessary for controlling the sourcing cycle is provided to automotive suppliers and manufacturers by the supply chain management software Dassault Systemes SCM."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cb6ccba242f3": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "Descartes SCM’s core capabilities include broker and forwarder enterprise systems, global logistics network, mobile, routing, and telematics, customs and regulatory compliance, and transportation management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "eb1354450126": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 238,
+          "quote": "With the help of complex features like tail expenditure control, which enables you to conserve strategic resources on tactical categories, Perfect Commerce is a supply chain management programme."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "824168a3e8ad": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "The Category Management solution from JDA SCM manufacturing and distribution enables customers to work with retailers to develop localised assortments and planograms for store-level execution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "324c69451946": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "S&OP, demand and supply planning, and inventory optimization are all integrated into real-time supply chain planning software called SAP Integrated Business Planning"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6fe9ffb5d978": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "A network that links a corporation to raw material suppliers is known as a supply chain. Customers can also receive a product through it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f4f0daa0ea0a": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "Supply chain planning now relies on historical forecasts, but artificial intelligence (AI) and machine learning (ML) are poised to change that for good."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "12d0a7210a4c": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "The mechanisms by which the strategic objectives can be achieved should be the main emphasis of the tactical viewpoint."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "72ef4ea11748": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "The effective running of the supply chain should be a priority from an operational standpoint. It focuses on the specific systems and processes and makes sure that the necessary performance metrics and controls are in place."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "affcefabce81": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "Phase III: Supply Chain Development The creation of a supply chain strategy and a tactical plan for putting that strategy into action is the last step."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "344f810df21f": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "Downsizing occurs when manufacturing and other facilities are shut down in a company. Before closing one location out of a group of two or more"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "61ded0612f85": {
+      "section": "brief",
+      "sectionRef": "4.2",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "The organisation that assigns responsibility for various supply chain operations to distinct, essentially autonomous departments is an example of Stage 1"
+        },
+        {
+          "page": 205,
+          "quote": "Stage 2 firms often use MRP or MRPII methodologies for time phased planning in the materials and manufacturing management portions of their planning and control systems."
+        },
+        {
+          "page": 206,
+          "quote": "Stage 3 businesses often employ DRP systems that are coupled with an MRPII system for materials management."
+        },
+        {
+          "page": 206,
+          "quote": "Full supply chain integration is not attained until Stage 4, when suppliers and consumers are included to the integration's external scope."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3a7fd26c7fc4": {
+      "section": "brief",
+      "sectionRef": "4.3",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "Any supply chain has five main flows: the flow of goods, the flow of money, the flow of information, the flow of value, and the flow of risk."
+        },
+        {
+          "page": 211,
+          "quote": "Funds flow in two directions: receivables (funds intake) and payables (funds outflow)"
+        },
+        {
+          "page": 211,
+          "quote": "Physical manufacturing and distribution flows occur at each level, and the goods or services also gain some value at each stage."
+        },
+        {
+          "page": 212,
+          "quote": "Risks can be internal or external and travel in either direction with the passage of a product, of money, of knowledge, or of value."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "07a8a90b26a0": {
+      "section": "brief",
+      "sectionRef": "4.4",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "Inventory speculation, involves maintaining inventory with company in accordance with timely delivery of raw material for manufacture. The just-in-time delivery of goods in this situation is advantageous, but it comes at a significant cost"
+        },
+        {
+          "page": 216,
+          "quote": "Inventory postponement; this strategy takes into account the delay in ordering inventory. It implies that businesses utilising this strategy are completely devoid of cost speculation, holding costs, and sizable speculative capital investments."
+        },
+        {
+          "page": 216,
+          "quote": "Manufacturing companies may utilise inventory promptly and cost-free in this way. The drawback of this strategy is that inventory price inflation could happen."
+        },
+        {
+          "page": 216,
+          "quote": "Reverse inventory consignment: With this method, the supplier holds the physical inventory while the manufacturer retains ownership and pays the supplier."
+        },
+        {
+          "page": 216,
+          "quote": "the structure of the supply chain, the customer demand requirements, and the firm’s negotiating position with the supplier."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "660c397a6e5a": {
+      "section": "brief",
+      "sectionRef": "4.6",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "It entails locating possible suppliers, requesting quotations or proposals from companies with competitive bids, assessing vendors by getting references and using a list of the company’s vendor selection criteria, and contracting."
+        },
+        {
+          "page": 233,
+          "quote": "Obtaining a preliminary short list of suppliers for whom you wish to launch a Request for Proposal is the aim of this phase"
+        },
+        {
+          "page": 234,
+          "quote": "You may get the overall score for each vendor by weighing each of the criteria and comparing each seller’s answer to these criteria."
+        },
+        {
+          "page": 235,
+          "quote": "The selection procedure for vendors is crucial since it will protect your company against unreliable or dishonest suppliers. Through competitive bidding, your business obtains better terms and fair pricing."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "7c2c03ef1e9b": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "In Stage 1, business planning is extremely short term, nearly reactive, heavily reliant on rapid fixes, and lurches from crisis to crisis."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "94e8c0406a76": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "if he merely has a few warehouses that are located in strategic locations, he is less responsive but more efficient due to the lower cost of his warehouses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "98554ee67cec": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "organisations are instructed to retain fresh supply in their inventory and check and balance on the shelf life of their stock. Inventory must be used up before it expires."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4420b89c3597": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "It entails locating possible suppliers, requesting quotations or proposals from companies with competitive bids, assessing vendors by getting references and using a list of the company’s vendor selection criteria, and contracting."
+        },
+        {
+          "page": 234,
+          "quote": "When they are near to one another, which occurs frequently in practise, the pricing and overall vendor impression will be the deciding factors."
+        },
+        {
+          "page": 235,
+          "quote": "The selection procedure for vendors is crucial since it will protect your company against unreliable or dishonest suppliers. Through competitive bidding, your business obtains better terms and fair pricing."
+        },
+        {
+          "page": 248,
+          "quote": "This would allow the return on investment to be realised in stages as each module was implemented and leveraged."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b4010b740293": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "Enterprise resource planning software concentrates on a company’s internal work operations, whereas supply chain management software works with the data of raw materials from external suppliers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "48b79550a10b": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "Local logistics and quick last-mile delivery are required for eCommerce websites that sell directly to customers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "2702d1316e08": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "As a solution, always have some extra supplies on hand. Using an efficient warehouse management system, you can anticipate the arrival of certain supplies and factor in a buffer zone in case of unforeseen delays."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3a415b734d9c": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Events either upstream or downstream in the supply chain can act as a catalyst for external risks:"
+        },
+        {
+          "page": 212,
+          "quote": "Business hazards - they include dangers posed by unstable management or financial conditions of suppliers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "789237bcc161": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "given the popularity of cloud-based deployment techniques, small firms may now benefit from SCM systems’ competitive edge without incurring prohibitively expensive initial fees."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f9ca2da129bd": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "Business software created to store and handle all corporate data is referred to as the ERP."
+        },
+        {
+          "page": 232,
+          "quote": "Comparatively, ERP is a more comprehensive programme than SCM is to programme."
+        },
+        {
+          "page": 233,
+          "quote": "SCM considers partnerships with outside suppliers as well as factors like delivering supplies. This helps with inventory and supply procurement."
+        },
+        {
+          "page": 228,
+          "quote": "Many SCM platforms have tools that let users evaluate and contrast the services and"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
