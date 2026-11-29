@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "split-questionbank": "node scripts/split-questionbank.js"
+    "split-questionbank": "node scripts/split-questionbank.js",
+    "qb": "node scripts/qb/cli.mjs",
+    "qb:validate": "node scripts/qb/cli.mjs validate --ci",
+    "qb:selftest": "node scripts/qb/selftest/run.mjs"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",

@@ -1,0 +1,60 @@
+// Self-test: proves the checks still catch bad questions. Runs in CI and with `npm run qb:selftest`.
+// Uses a generated 8-page PDF and candidates.json, which has one good question and four planted faults.
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const cli = path.join(here, "..", "cli.mjs");
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "qb-selftest-"));
+const env = { ...process.env, QB_WORK_DIR: path.join(tmp, "work") };
+const SUBJECT = "selftest-uni/bca/semester-1/selftest-subject";
+const MODULE = `${SUBJECT}/module-3-programming-sockets-in-c`;
+let failures = 0;
+
+const qb = (...args) => spawnSync(process.execPath, [cli, ...args], { env, encoding: "utf8" });
+function expect(name, ok, detail = "") {
+  console.log(`${ok ? "ok  " : "FAIL"} ${name}${ok || !detail ? "" : "\n     " + detail}`);
+  if (!ok) failures++;
+}
+
+try {
+  const pdf = path.join(tmp, "selftest.pdf");
+  spawnSync(process.execPath, [path.join(here, "make-pdf.mjs"), pdf]);
+
+  const ex = qb("extract", pdf, "--subject", SUBJECT);
+  expect("extract succeeds", ex.status === 0, ex.stderr);
+  const chapters = JSON.parse(fs.readFileSync(path.join(tmp, "work", ...SUBJECT.split("/"), "chapters.json"), "utf8"));
+  expect("contents page detected", JSON.stringify(chapters.tocPages) === "[2]", JSON.stringify(chapters.tocPages));
+  expect("3 modules found with correct page ranges",
+    JSON.stringify(chapters.modules.map((m) => m.pages)) === "[[3,4],[5,6],[7,8]]", JSON.stringify(chapters.modules));
+  expect("module folders named from titles", chapters.modules[2]?.id === "module-3-programming-sockets-in-c", chapters.modules[2]?.id);
+
+  const sp = qb("split", "--subject", SUBJECT);
+  expect("split succeeds", sp.status === 0, sp.stderr);
+  const src = fs.readFileSync(path.join(tmp, "work", ...MODULE.split("/"), "source.txt"), "utf8");
+  expect("split keeps original page numbers", src.startsWith("=== page 7 ===") && src.includes("=== page 8 ==="));
+
+  const ck = qb("check", path.join(here, "candidates.json"), "--coding");
+  expect("check fails on planted faults", ck.status === 1, ck.stdout + ck.stderr);
+  const result = JSON.parse(fs.readFileSync(path.join(tmp, "work", ...MODULE.split("/"), "check.json"), "utf8"));
+  const at = (i) => new Set(result.findings.filter((f) => f.where === `mcq[${i}]` && f.severity === "error").map((f) => f.check));
+  const hasCompiler = !result.findings.some((f) => f.check === "no-compiler");
+  expect("good question passes", at(0).size === 0, [...at(0)].join(", "));
+  expect("evidence quote not in PDF is caught", at(3).has("evidence-not-found"), [...at(3)].join(", "));
+  expect("AI phrasing and give-away answer caught", at(4).has("ai-phrasing") && at(4).has("longest-answer"), [...at(4)].join(", "));
+  if (hasCompiler) {
+    expect("wrong output answer caught by running the code", at(1).has("wrong-answer") && at(1).has("distractor-is-correct"), [...at(1)].join(", "));
+    expect("undefined behaviour (i++ + ++i) rejected", at(2).has("compile-failed") || at(2).has("undefined-behaviour"), [...at(2)].join(", "));
+  } else console.log("skip code checks: no C compiler found");
+
+  qb("blind", path.join(here, "candidates.json"));
+  const blind = fs.readFileSync(path.join(tmp, "work", ...MODULE.split("/"), "blind.json"), "utf8");
+  expect("blind file hides answers and explanations", !/"answer"|"explanation"|"evidence"|"verify"/.test(blind));
+} finally {
+  fs.rmSync(tmp, { recursive: true, force: true });
+}
+console.log(failures ? `\n${failures} self-test failure(s)` : "\nAll self-tests passed.");
+process.exit(failures ? 1 : 0);

@@ -1,0 +1,115 @@
+{
+  "module": "selftest-uni/bca/semester-1/selftest-subject/module-3-programming-sockets-in-c",
+  "mcq": [
+    {
+      "question": "What is printed by the following program?",
+      "kind": "code-output",
+      "level": "apply",
+      "section": "3.1",
+      "codeBlock": "int sum = 0;\nfor (int i = 1; i <= 5; i++) sum += i;\nprintf(\"%d\", sum);",
+      "language": "c",
+      "options": [
+        "15",
+        "10",
+        "5",
+        "16"
+      ],
+      "answer": "15",
+      "explanation": "The loop adds 1 + 2 + 3 + 4 + 5, which is 15.",
+      "evidence": {
+        "page": 7,
+        "quote": "The following program prints the sum of the first five natural numbers."
+      },
+      "verify": {
+        "expect": "output",
+        "program": "#include <stdio.h>\nint main(void) {\nint sum = 0;\nfor (int i = 1; i <= 5; i++) sum += i;\nprintf(\"%d\", sum);\nreturn 0;\n}"
+      }
+    },
+    {
+      "question": "What is printed when the loop condition is changed to i < 5?",
+      "kind": "code-output",
+      "level": "apply",
+      "section": "3.1",
+      "codeBlock": "int sum = 0;\nfor (int i = 1; i < 5; i++) sum += i;\nprintf(\"%d\", sum);",
+      "language": "c",
+      "options": [
+        "15",
+        "10",
+        "5",
+        "14"
+      ],
+      "answer": "15",
+      "explanation": "Wrong on purpose.",
+      "evidence": {
+        "page": 7,
+        "quote": "A for loop repeats its body while the condition remains true."
+      },
+      "verify": {
+        "expect": "output",
+        "program": "#include <stdio.h>\nint main(void) {\nint sum = 0;\nfor (int i = 1; i < 5; i++) sum += i;\nprintf(\"%d\", sum);\nreturn 0;\n}"
+      }
+    },
+    {
+      "question": "What does this program print?",
+      "kind": "code-output",
+      "level": "apply",
+      "section": "3.1",
+      "codeBlock": "int i = 1;\nprintf(\"%d\", i++ + ++i);",
+      "language": "c",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": "4",
+      "explanation": "UB on purpose.",
+      "evidence": {
+        "page": 7,
+        "quote": "A for loop repeats its body while the condition remains true."
+      },
+      "verify": {
+        "expect": "output",
+        "program": "#include <stdio.h>\nint main(void) {\nint i = 1;\nprintf(\"%d\", i++ + ++i);\nreturn 0;\n}"
+      }
+    },
+    {
+      "question": "Which layer of the TCP/IP model sits directly above the internet layer?",
+      "kind": "concept",
+      "level": "understand",
+      "section": "3.1",
+      "options": [
+        "Transport",
+        "Application",
+        "Network access",
+        "Session"
+      ],
+      "answer": "Transport",
+      "explanation": "Made-up quote on purpose.",
+      "evidence": {
+        "page": 7,
+        "quote": "the transport layer sits directly above the internet layer"
+      }
+    },
+    {
+      "question": "In today's digital world, which statement plays a crucial role in repetition?",
+      "kind": "concept",
+      "level": "recall",
+      "section": "3.1",
+      "options": [
+        "The for loop, which repeats its body while its condition remains true",
+        "if",
+        "switch",
+        "goto"
+      ],
+      "answer": "The for loop, which repeats its body while its condition remains true",
+      "explanation": "Slop on purpose.",
+      "evidence": {
+        "page": 7,
+        "quote": "A for loop repeats its body while the condition remains true."
+      }
+    }
+  ],
+  "brief": [],
+  "case_study": []
+}

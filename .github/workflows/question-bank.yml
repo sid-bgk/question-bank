@@ -1,0 +1,30 @@
+name: Question bank checks
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/qb/**", ".github/workflows/question-bank.yml"]
+  pull_request:
+    paths: ["data/**", "scripts/qb/**", ".github/workflows/question-bank.yml"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # Only typescript is needed (to read the .ts data files), so the app's dependencies are not installed.
+      - name: Install typescript
+        run: |
+          npm install --prefix "$RUNNER_TEMP/qb" --no-audit --no-fund typescript@5.7.3
+          echo "QB_TYPESCRIPT=$RUNNER_TEMP/qb/node_modules/typescript" >> "$GITHUB_ENV"
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Compilers
+        run: node scripts/qb/cli.mjs toolchain
+      - name: Self-test (the checks still catch planted bad questions)
+        run: node scripts/qb/selftest/run.mjs
+      - name: Validate question data (fails on errors not in scripts/qb/baseline.json)
+        run: node scripts/qb/cli.mjs validate --ci

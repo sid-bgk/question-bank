@@ -1,0 +1,158 @@
+---
+name: generate-questions
+description: Generate exam questions (MCQs, coding MCQs, briefs, case studies) for a subject from its PDF in pdfs/, with automatic quality control - every question backed by an exact quote from the PDF, every code block compiled and run, a blind reviewer agent, then written into data/. Use when the user asks to generate, create, add or regenerate questions for a subject or module, or runs /generate-questions.
+argument-hint: <pdf path> [modules, e.g. "module 4 and 5"] [regenerate]
+---
+
+# Generate questions from a PDF
+
+Goal: exam-quality questions taken **only from the PDF**, with as little human work as possible.
+Quality is enforced by checks, not by trust: the `qb` toolkit (`npm run qb -- <command>`, code in
+`scripts/qb/`) rejects anything it cannot prove, and a blind reviewer agent must reach each answer
+on its own. Work through the steps below without stopping to ask, except where a step says to.
+
+Arguments: `$ARGUMENTS`
+
+## Rules that never bend
+
+- **PDF only.** Nothing from general knowledge. If the PDF does not say it, do not ask it.
+- **Never edit or delete existing questions** in `data/`. A module that already has questions is
+  skipped unless the user named it and said to regenerate/replace it (then use `qb write --force`).
+- **Never weaken a check** to get items through. Fix or drop the item instead. Items that still fail
+  after the repair rounds are dropped; `qb write` only writes items that passed everything.
+- Commit to a branch (`questions/<subject>`), never to `main`. Push only if the user asked.
+- PDFs and `qb-work/` are gitignored course material: never commit them, never quote more than the
+  short evidence quotes.
+
+## 0. Preflight
+
+```
+npm run qb -- toolchain
+```
+gcc and clang must be found for coding subjects. If not, stop and tell the user to install WinLibs
+(`winget install BrechtSanders.WinLibs.POSIX.UCRT.LLVM`).
+
+## 1. Extract and split chapter-wise
+
+The PDF should be at `pdfs/<university>/<course>/<semester>/<subject>.pdf`; the subject key is that
+path without `pdfs/` and `.pdf`. If it is elsewhere, pass `--subject <key>`.
+
+```
+npm run qb -- extract <pdf>
+```
+This writes `qb-work/<subject>/full.txt` (with `=== page N ===` markers) and a proposed split in
+`qb-work/<subject>/chapters.json`. If it warns that pages have no text, the PDF is scanned: stop
+and tell the user it needs OCR.
+
+**Check the split yourself** before using it: read the contents page(s) it reports and the first
+page of each detected module in `full.txt`. Fix `chapters.json` so that:
+- every module has the right `number`, a `name` like `Module 4: Network Layer` and the right page range;
+- front matter, the course-wide index and appendices are excluded;
+- each module's range includes its end-of-module exercises ("Check your understanding", summary,
+  self-assessment) because those questions are the best source material;
+- `id` reuses the existing folder name when the subject already has that module in `data/`.
+
+Then:
+```
+npm run qb -- split --subject <subject key>
+```
+
+Pick the modules to do: the ones the user named, otherwise every module whose folder in `data/` has
+no questions yet. Report skipped modules (already have questions) in the final summary.
+
+## 2. Plan each module
+
+Read `qb-work/<key>/source.txt` completely. Write `qb-work/<key>/plan.json`:
+
+```json
+{
+  "name": "Module 4: Network Layer, IP Addressing and Subnetting",
+  "subjectName": "Network Basics",
+  "coding": false,
+  "language": "",
+  "sections": [
+    { "id": "4.1", "title": "Network Layer Protocols", "pages": [112, 118], "budget": { "mcq": 9, "brief": 1 } }
+  ],
+  "checkYourUnderstanding": { "pages": [150, 151], "count": 12 },
+  "targets": { "mcq": 70, "brief": 5, "case_study": 2 }
+}
+```
+
+- `coding: true` when the module teaches programming (code listings, syntax, algorithms in code);
+  `language` is `c` or `cpp`.
+- Budget by content, not a fixed number: about 1 MCQ per 120-150 words of real teaching text, at
+  least 2 per section, usually 40-100 per module. Thin sections get fewer, never filler.
+- Level mix across the module: about 30% recall, 45% understand, 25% apply.
+- Coding modules: at least 35% of MCQs carry code (output, find-the-error, missing line,
+  complexity/behaviour); one brief and one case study solve a coding problem.
+
+## 3. Write questions (question-writer agents)
+
+Split the sections into 2-4 groups of similar size and start one **question-writer** agent per group,
+in parallel. Give each one:
+- the module key, its page range, and its sections with budgets from `plan.json`;
+- which part types to write: MCQs for every group; briefs and case studies split between groups;
+  the group that holds the "Check your understanding" pages also converts those questions to MCQs
+  (`kind: "check-your-understanding"`);
+- the output file `qb-work/<key>/parts/<group>.json`;
+- the path of the existing module's mcq.ts files in the same subject, so it avoids repeats.
+
+The agent reads its rules from `.claude/skills/generate-questions/templates/`. Then:
+```
+npm run qb -- merge <key>
+```
+
+## 4. Automatic checks and repair (up to 2 rounds)
+
+```
+npm run qb -- check qb-work/<key>/candidates.json
+```
+It checks: evidence quotes really appear on the cited PDF pages, 4 distinct options with the answer
+among them, give-away answers, AI phrasing, "according to the document", duplicates (also against the
+rest of the subject), and **compiles and runs every code block** with gcc -O0/-O2 and clang with
+the undefined-behaviour sanitizer. Output answers must equal what the program actually prints.
+
+If it fails, fix each failing item in `candidates.json` using `check.json`:
+- `wrong-answer`: use the real output it reports, and make sure no distractor equals it;
+- `evidence-not-found`: copy the quote exactly from `source.txt` (one page, 8-40 words), or drop the
+  item if the PDF does not support it;
+- undefined behaviour / compile errors: rewrite the code so it is valid standard C, or drop it;
+- give-away / phrasing: rewrite options or wording.
+Re-run `check`. After 2 rounds, leave remaining failures: `write` drops them.
+
+## 5. Blind review (question-reviewer agent)
+
+```
+npm run qb -- blind qb-work/<key>/candidates.json
+```
+Start the **question-reviewer** agent with the paths of `blind.json` and `source.txt` and the output
+path `qb-work/<key>/review.json`. Do not give it `candidates.json` or any answers. Then:
+```
+npm run qb -- score qb-work/<key>/candidates.json qb-work/<key>/review.json
+```
+For failed items, do one repair round: rewrite the item (an ambiguous question needs one clearly
+correct option; a wrong key means re-read the PDF and fix it or drop it), re-run `check`, then
+`blind --pending`, review again with the agent (new output file `review-2.json`), and `score` with it.
+`score` keeps the earlier passes.
+
+## 6. Write, verify, report
+
+```
+npm run qb -- write qb-work/<key>/candidates.json
+npm run qb -- report <key>
+npm run qb:validate
+npx tsc --noEmit -p .
+```
+`write` keeps only items that passed both `check` and `score`, shuffles options, writes `mcq.ts`,
+`brief.ts`, `case-study.ts`, `index.ts`, wires the subject and semester `index.ts`, and saves
+`provenance.json` (page, quote, verified program and review scores per question).
+If the subject is new, also check that its semester is wired into the course `index.ts`.
+`qb:validate` and `tsc` must pass. Fix any error they report before continuing.
+
+## 7. Commit and summarise
+
+Commit only `data/` changes on branch `questions/<subject>`, one commit per module
+(`Add <subject> module N questions (generated from PDF)`). Then tell the user, per module:
+kept/generated counts, how many programs were compiled and run, the main reasons items were dropped,
+and the path of `qb-work/<key>/report.md` (it has 5 random questions with their PDF quotes for a
+quick spot-check). Mention modules that were skipped because they already had questions.

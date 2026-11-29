@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# question generation: source PDFs and working files stay local (course material)
+/pdfs/**
+!/pdfs/**/
+!/pdfs/README.md
+/qb-work/
+!/pdfs/**/.gitkeep
