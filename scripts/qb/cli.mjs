@@ -74,12 +74,21 @@ function summarize(list) {
 
 // ---------------- extract / split ----------------
 const PDF_DIR = path.join(ROOT, "pdfs");
+// Margin labels that -layout glues onto body lines ("(c) Amity University Onlineall of the…",
+// "Notes   You may compare…"). Removing them keeps sentences intact for exact-quote matching.
+const MARGIN_LABELS = [
+  [/\(c\)\s*Amity University Online/g, " "],
+  [/^(\s*)Notes(?=\s{2,}|\s*$)/gm, "$1"],
+  [/\s{2,}Notes\s*$/gm, ""],
+  [/^\s*Amity Directorate of Distance & Online Education\s*$/gm, ""],
+];
+const cleanPage = (body) => MARGIN_LABELS.reduce((s, [re, by]) => s.replace(re, by), body);
 const pageBlock = (n, body) => `=== page ${n} ===\n${body.replace(/[ \t]+$/gm, "")}`;
 
 function pdfPages(pdf) {
   const r = spawnSync("pdftotext", ["-layout", "-enc", "UTF-8", pdf, "-"], { encoding: "utf8", maxBuffer: 512 * 1024 * 1024 });
   if (r.error || r.status !== 0) fail("pdftotext failed (install poppler/xpdf): " + (r.stderr || r.error));
-  const pages = r.stdout.split("\f");
+  const pages = r.stdout.split("\f").map(cleanPage);
   if (pages.length && !pages[pages.length - 1].trim()) pages.pop();
   return pages;
 }
