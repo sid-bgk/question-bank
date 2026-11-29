@@ -363,7 +363,9 @@ function cmdMerge() {
 }
 
 // Pass rules: the reviewer must reach the keyed answer on its own and rate the item well.
-const MIN_SCORE = { grounded: 4, clarity: 4, distractors: 3, depth: 3, accuracy: 4, completeness: 3 };
+// depth 2 = recall of a key definition, which a module's ~30% recall questions are meant to be;
+// depth 1 = page trivia (years, step numbers, names) and fails.
+const MIN_SCORE = { grounded: 4, clarity: 4, distractors: 3, depth: 2, accuracy: 4, completeness: 3 };
 
 function cmdScore() {
   const cand = readJson(args._[1] ?? fail("give the candidates.json path"));
