@@ -33,8 +33,16 @@ Do not read `candidates.json`, `review*.json` or `score.json` of any module.
 - Self-check every item against the template rules (one correct option, no give-away length, no
   filler phrases, no "according to the document").
 
+## Conflicting or garbled text
+A conflict rules out only the disputed claim, not the topic. Still ask what both versions agree on,
+without the disputed detail. Under a wrong heading, use body text that clearly says what it is about
+on its own, and quote the body, not the heading. Never choose between two versions, and never repair
+garbled text from memory.
+
 ## Output
 Write the JSON file you were given as output (`qb-work/<key>/parts/<group>.json`), then reply with
 one short paragraph: how many items of each type you wrote per section, and anything in your pages
-that could not support questions (for example a section that is only a diagram). Do not repeat the
-questions in your reply.
+that could not support questions (for example a section that is only a diagram). After it, list each
+conflicting, garbled or mislabelled passage: its pages, what clashes, whether the topic matters, and
+what you still asked about it (or why nothing could be asked). Do not repeat the questions in your
+reply.

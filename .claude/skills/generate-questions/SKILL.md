@@ -142,6 +142,22 @@ The agent reads its rules from `.claude/skills/generate-questions/templates/`. T
 npm run qb -- merge <key>
 ```
 
+### Coverage and conflicts (before the first check)
+
+Do this now, so that anything added goes through the same `check` and first blind review as the rest.
+
+- **Coverage.** Go through each section of `source.txt` and list its important topics (headings,
+  defined terms, named lists, comparisons, end-of-module exercise topics). For each one with no
+  candidate question or brief, add one to `candidates.json` following the templates, or note why the
+  PDF cannot support it.
+- **Conflicts.** Collect every conflicting, garbled or mislabelled passage that you or the writers
+  found. A conflict rules out only the disputed claim, not the topic:
+  - ask what both versions agree on, without the disputed detail (two different percentages that
+    both make one type the largest: ask which is largest, with no number);
+  - under a wrong heading, use body text that clearly says what it is about on its own, and quote
+    the body, not the heading;
+  - never choose between two versions, and never repair garbled text from memory.
+
 ## 4. Automatic checks and repair (up to 2 rounds)
 
 ```
@@ -208,6 +224,21 @@ command exited 0 and the new text is in the file) before you report it as fixed.
 
 The "supported, rejected for quality" group (trivia, duplicates, give-away options) stays dropped.
 
+### Conflict notes
+
+If the module has conflicts or apparent errors in the PDF, write `qb-work/<key>/conflicts.md` so the
+user does not lose them when revising. For each: the pages, what the PDF says (each version), whether
+it matters for study, and what was still asked about the topic.
+
+For the ones that matter, you may search the web to see which version is right. This is **only for
+this note**:
+- nothing found online goes into a question, option, answer, explanation or evidence, and it never
+  changes a review result;
+- search for the bare fact: no PDF quotes, course or university names, or personal details;
+- record the source link, and write "not checked" or "sources disagree" when that is the case;
+- label the PDF's version and the web's version separately. The exam may follow the PDF, so tell the
+  user to confirm with their instructor or the official answer key.
+
 ## 7. Write, verify, report
 
 ```
@@ -234,4 +265,7 @@ pull request (`git push` prints it for a new branch). Then tell the user, per mo
 kept/generated counts, how many programs were compiled and run, the main reasons items were dropped,
 and the paths of `qb-work/<key>/report.md` (it has 5 random questions with their PDF quotes for a
 quick spot-check) and `rejected.md`. From the audit, say how many rejected items had a quote not
-found, what you concluded about the disputed and beyond-the-PDF ones, and any errors in the PDF itself. Mention modules that were skipped because they already had questions.
+found, what you concluded about the disputed and beyond-the-PDF ones, and any errors in the PDF itself
+(with the path of `conflicts.md`, if written). From the final coverage table in `report.md` and
+`rejected.md`, name the thin sections and the important topics left with no kept question. Mention
+modules that were skipped because they already had questions.
