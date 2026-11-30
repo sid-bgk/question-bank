@@ -1,0 +1,1601 @@
+{
+  "source": {
+    "pdf": "Introduction_to_Enterprise_Resource_PlanningF-CSIT312.pdf",
+    "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
+    "pages": 329
+  },
+  "generatedAt": "2026-11-29T18:22:16.578Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "8277428ecf26": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "In the world of computer processing, SAP stands for Systems, Applications, and Products (German acronym)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fb4b29700a0c": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 262,
+          "quote": "SE is an abbreviation for societas Europaea, which refers to a public corporation that is registered in accordance with the corporate legislation of the European Union."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "79e84ec2e8d0": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "SAP is credited with establishing the worldwide standard for enterprise resource planning (ERP) software with the release of its early versions of the SAP R/2 and SAP R/3 software."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4e22a10ca6c7": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "it combines the flow of information across different business processes and fundamental transactions with the financial system of the firm in real time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "1fcb44573486": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "operational data pertaining to business operations with experience data pertaining to emotional elements such as customer feedback and the experience of making a purchase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6ec197d993c6": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "SAP technical focuses on the more in-depth technical parts of the software, such as coding, programming, and system management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5f94e910238f": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "End User – The end user will only have access to entry-level functions, such as creating FI entries, PRs, and purchase orders, among other things."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c8bed8d0507e": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 265,
+          "quote": "Core User- will work for, and in the event that a significant issue arises, he will be responsible for resolving it. If he is unable to find a solution to it, he will send it to a specialist."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2f190043080c": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 265,
+          "quote": "There are two distinct kinds of material management procedures included in the module: the material need planning and the consumption-based planning."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "76145be5a188": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 265,
+          "quote": "It is in charge of managing the whole process, from placing an order to delivering a product or service. The primary function of this module is to handle the processing and pricing of sales orders received from customers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0a2a774a8d28": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 266,
+          "quote": "duplicating data across several departments not only raises the danger of data inaccuracies but also the expenses associated with IT storage."
+        },
+        {
+          "page": 266,
+          "quote": "SAP software gives many business operations a unified view of the truth by consolidating their data management into a single location."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ba1fba17fb6f": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "The SAP Business Technology Platform (SAP BTP) is a single platform that brings together data and analytics, artificial intelligence, application development, and automation and integration."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2ed5bdde859c": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 272,
+          "quote": "Your customers will access SAP through a web browser; unlike traditional desktop applications, they will not be required to install any software on their personal computers or portable devices"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "0a43f4bb61ed": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 273,
+          "quote": "The SAP System Architecture is made up of three layers: the Presentation layer, the Application layer, and the Database layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8f3cde470a5f": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 273,
+          "quote": "Before any other element of the organisation can make use of the information, it must first be received and parsed by this layer of the architecture."
+        },
+        {
+          "page": 273,
+          "quote": "it is the application layer’s final duty to check that the data has been adequately protected against unauthorised access."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "1c8a9aaf23a6": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 274,
+          "quote": "A system architecture that places an emphasis on manufacturing and inventory, for instance, would provide the most benefit to a company that manufactures bikes and scooters."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "efdc75a34db4": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 274,
+          "quote": "It is the responsibility of the Message Server to manage communication amongst the many ABAP Dispatchers that are located across the system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "116bac331d4c": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 274,
+          "quote": "This may be the case owing to the scale of the system, the need to comply with regulations, or for other reasons related to business. In circumstances like these, the utilisation of three-tier application servers is an absolute need."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9f2d16a32581": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "End users expect a decent response time whenever they interact with software systems, but system managers are more concerned with meeting needed system throughput within a certain amount of information technology spending."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "586649d3c1bd": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "A computer system’s performance is measured by its throughput, individual reaction time, and availability."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "3374b5a8f09c": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 276,
+          "quote": "Scaling out – This adds servers to an existing set of identical servers that process user requests in parallel, so increasing the number of processing nodes and hence boosting throughput."
+        },
+        {
+          "page": 276,
+          "quote": "Scaling up – This entails switching out an old server for a new, more capable server"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "be2a8be7cfdf": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 277,
+          "quote": "Expanding the initiative by means of the process of institutionalisation or policy change is an example of the vertical scaling up strategy."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "32c10e4721d8": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 277,
+          "quote": "This replication is not a “copy” in the strict sense of the word; rather, it preserves the fundamental components while adapting the flexible components to fit the setting."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b382a53f7b1c": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 278,
+          "quote": "Franchise: The piloting entity provides the rules for the initiative concept to another entity that will reproduce it. This type of transfer often occurs in a top-down manner"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c5447858e3e": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 278,
+          "quote": "The integration is what guarantees that the business information is accurate and consistent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1d85267eda8d": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "the majority of businesses begin the SAP installation process by implementing the SAP Financial Accounting (FI) and SAP Controlling (CO) modules."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "80c74cc64f46": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "Because of the several processes involved in the processing of a business case and the necessary data interchange with other modules, SD creates a significantly larger load than FI does."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cc97393c5ed3": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "It is feasible to build up a dedicated server within the normal SAP R/3 system to carry out the availability to promise (ATP) calculation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fa3cdd1e2b83": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "many businesses have found it necessary to construct a specialised HR system that is distinct from the other systems in order to limit the amount of downtime required for the implementation of legal updates"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4f694e88475f": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "ALE automates the data communication across separate systems (R /3,R /2 ®,or external). In this manner, ALE offers the capacity to synchronise the databases of SAP systems"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f7df8def3667": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 281,
+          "quote": "CCMS is limited to the management of SAP and database systems alone. It is advised to use a management system such as HP OpenView in order to control the entire infrastructure"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "be5754694b22": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 283,
+          "quote": "without having to execute separate logons to each of these systems. This saves the user time and effort. The Single Sign-On concept of the mySAP.com Workplace system is responsible for the management of the security."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "11731900a940": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 284,
+          "quote": "The Internet Transaction Server, often known as ITS, is the component of SAP that is accountable for converting SAPGUI displays into HTML ® pages that can be seen in any standard web browser."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e80aeb6255ea": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 285,
+          "quote": "Because of the adjustments, it is not always possible to apply standard maintenance (hot) packages to an information systems (IS)."
+        },
+        {
+          "page": 285,
+          "quote": "it is commonly advised that a distinct configuration be used for each Industry Solution, which is then connected via ALE to a conventional SAP R/3 system or another system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6161b6f2fa0f": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 286,
+          "quote": "The functional modules of SAP offer an interface for real-time functionality that may be utilised by your company. On the other side, SAP technical modules are primarily concerned with the operations that take place in the background"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b45810e6c131": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 286,
+          "quote": "SAP Basis: SAP Basis is referred to as the system administration of SAP systems and is responsible for providing the technical basis"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d964ecc509b2": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 287,
+          "quote": "computing to store data that has been compressed into RAM rather than using relational databases that are stored on hard drives."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3fe3689a4966": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 287,
+          "quote": "The SAP PM module serves as a software package that simplifies entire maintenance management by encompassing inspection, preventative maintenance, and technical system repairs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "316ce8cdf20d": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 288,
+          "quote": "SAP CO delivers information to corporate decision-makers so that they may better understand and optimise how a company spends its money."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "51c57b72d633": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 288,
+          "quote": "So, an ERP system is SAP. But SAP is not the same as ERP. In a broad sense, we might consider SAP to be a component of ERP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b45afcf081ab": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 289,
+          "quote": "Tier I ERPs provide assistance for major businesses that operate on a worldwide scale and manage all aspects of internationalisation, such as currency, language, alphabet, postal code, accounting regulations, and so on."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "168d8f84ebce": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 290,
+          "quote": "Tier IV ERPs are often oriented toward accounting and are created with small businesses in mind."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "04b1446a7f39": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 292,
+          "quote": "Generic solutions are incapable of addressing the unique issues posed by distinct industries. Because of this, SAP developed software that includes best practises, procedures, and tools that are specialised to a certain industry."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "72bd88dd3a61": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 294,
+          "quote": "This process converts the data into a more universally accepted format. After that, these IDOCs are utilised as a medium for the transfer of data to and from SAP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "75fa6cf89e9c": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "Holistic Integration is SAP's hybrid integration Platform, which enables end-to-"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f253883b219f": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "machine learning capabilities that are built in SAP Processes in order to give context-based assistance and automate processes via Intelligent Robotic Process Automation (RPA) Services."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b6700645ca17": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "If you are looking at a real-time SAP Integration situation, RFC, which stands for remote function call, is most likely the best option for you to take."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "429b372c96cb": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 297,
+          "quote": "If you are working with older programmes, such as mainframes, in the landscape, it is quite probable that your integration choices will be constrained in some way."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e06155514b42": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 296,
+          "quote": "they are broadcast to an Event Broker in a “fire and forget” fashion. The Event Broker is responsible for managing all of these messages and distributing them to the proper dashboards, apps, or monitoring"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0220c0efe362": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 297,
+          "quote": "ABSL/BODL is a programming language that is similar to C and compiles into ABAP. This language is used by SAP Business ByDesign."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "84d3ed4f6287": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "BAPIs are application programming interfaces that may be used by programmes that are not developed by SAP. In most situations, BAPIs are utilised in two-way communication settings"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1113ee458c91": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 294,
+          "quote": "SAP has a variety of checks and business rules that are specified, in addition to the organization's basic master and transaction data. Reconstructing the identical thing in the other application would serve no use."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e0c68564a817": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 294,
+          "quote": "Both the transfer of master data and transaction data are under the control of the integration model. The ERP system is the one that generates it"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c8584a50b149": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 301,
+          "quote": "Therefore, there is a requirement for an interconnection layer to be placed between SAP and these many other systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f767ee971bc4": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 302,
+          "quote": "Enterprise performance management (EPM) software is part of any full-featured enterprise resource planning (ERP) solution. The purpose of this programme is to aid in the preparation of financial plans, budgets, forecasts, and reports."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d26077c24679": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 302,
+          "quote": "well-specified data structure (schema) and use a central database. This ensures that all of the company's data is consistent and uses the same definitions and user-experience benchmarks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "007c419575b8": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 302,
+          "quote": "Consider a company that makes autos and buys parts and components from a number of suppliers. An ERP system may be used to keep tabs on the ordering and receiving of these supplies"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "81088b9fe4e7": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 303,
+          "quote": "Reduced risk as a result of enhanced data integrity and control systems for the finances"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c34bff7f41c2": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "Small-business packages often have less complicated features than midmarket solutions, which typically have more advanced capabilities. Enterprise-grade systems are the most difficult to implement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c331dfda152c": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "At the most fundamental level, this apparatus often consists of components such as a general ledger, accounts receivable and accounts payable, reporting, and payroll."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2c62348432e7": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 306,
+          "quote": "You will be able to determine which clients should be given region-"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0625da673165": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 307,
+          "quote": "if you link an HR application to your ERP, you will be able to immediately exchange the data from your CRM with that application, which may then automatically administrate any earned incentives."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "42563fcdd90e": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 307,
+          "quote": "An implementation of an ERP system is not an information technology project but rather a business-oriented development. As a result, in addition to the Chief Information Officer, this committee ought to be composed of all of the functional heads"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2f36080ad9ec": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "Common examples of commercial perquisites are cost, reference sites, high level project plan, resumes of consultants, post-implementation assistance, local presence"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "615e315d4ebb": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "In most cases, the criteria for selection are presented in the form of a questionnaire and a point system"
+        },
+        {
+          "page": 308,
+          "quote": "The use of these techniques helps to ensure that the selection process is objective and open to public scrutiny."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "310f07cb4d9e": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "After a selection of packages has been narrowed down, the individual suppliers should be invited to reply to the RFP in the manner specified by it."
+        },
+        {
+          "page": 308,
+          "quote": "After the committee has settled on the most optimal plan for the package, it is essential to travel to relevant reference locations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e99d5176f8d0": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "Super User- The role of the super user is to provide support for the end user. He is able to find a solution to any kind of situation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fb89b49b120f": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "Scalability is one of the primary advantages offered by the architecture utilised by SAP. It is possible to enhance the number of application servers that are associated with each component"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2e49680a3016": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 283,
+          "quote": "The mySAP.com Workplace is an intranet portal that gives users role-based, customised web access to all of the systems, functions, and services"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "838e83644385": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 283,
+          "quote": "The mySAP.com Workplace Server, often known as the WPS, is responsible for user administration throughout the entirety of the mySAP.com system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f06514a0018d": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 291,
+          "quote": "SAP S/4HANA can analyse large amounts of data in real time and may be deployed in on-premises, cloud, or hybrid settings."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6c72465d8ab1": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "IDocs is a standard data format designed by SAP that is used to communicate data between SAP applications and apps that are not developed by SAP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cf85bb30d07f": {
+      "section": "brief",
+      "sectionRef": "5.2",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "Scalability is one of the primary advantages offered by the architecture utilised by SAP. It is possible to enhance the number of application servers that are associated with each component"
+        },
+        {
+          "page": 275,
+          "quote": "Consolidating several SAP systems and mySAP.com components onto a single box is now possible thanks to more modern servers with increased performance."
+        },
+        {
+          "page": 276,
+          "quote": "Scaling up – This entails switching out an old server for a new, more capable server in order to increase throughput by a factor of two by doubling the processing power."
+        },
+        {
+          "page": 276,
+          "quote": "Greater loads may be managed with an increased amount of hardware without an accompanying slowdown in reaction time."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b364ecbaf451": {
+      "section": "brief",
+      "sectionRef": "5.2",
+      "evidence": [
+        {
+          "page": 283,
+          "quote": "The mySAP.com Workplace is an intranet portal that gives users role-based, customised web access to all of the systems, functions, and services that are necessary for them to do their work."
+        },
+        {
+          "page": 283,
+          "quote": "The transactions, information, and services that a user is able to access through the mySAP.com Workplace are determined by the role that the user has been assigned."
+        },
+        {
+          "page": 284,
+          "quote": "With single sign-on (SSO), a user may access all of the application components of mySAP.com without having to input his or her user ID and password for authentication on a regular basis."
+        },
+        {
+          "page": 284,
+          "quote": "Internet Transaction Server (also known as ITS), Business Connector (also known as BC), and DCOM Connector are the components that make up the middleware."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "19155a5adb97": {
+      "section": "brief",
+      "sectionRef": "5.3",
+      "evidence": [
+        {
+          "page": 297,
+          "quote": "In this approach, a file is created within the source system, and it is stored in a certain directory once it has been created."
+        },
+        {
+          "page": 298,
+          "quote": "IDOCs may be thought of as XML if you have a better understanding of web technology. IDOCs are made up of data segments that are very well specified, and they have both parent and child nodes."
+        },
+        {
+          "page": 298,
+          "quote": "Utilizing these RFCs, third-party apps are able to interact with SAP in order to validate business processes and engage in real-time communication"
+        },
+        {
+          "page": 298,
+          "quote": "IDocs is a standard data format designed by SAP that is used to communicate data between SAP applications and apps that are not developed by SAP."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "ff73cc157851": {
+      "section": "brief",
+      "sectionRef": "5.4",
+      "evidence": [
+        {
+          "page": 307,
+          "quote": "The selection of a suitable ERP package is one of the most important factors in determining the success of an ERP installation."
+        },
+        {
+          "page": 307,
+          "quote": "This study should define the functional expectations that various business divisions, such as finance, procurement, and warehousing, have of any possible ERP product."
+        },
+        {
+          "page": 308,
+          "quote": "Following that, invitations are extended to the top two or three suppliers for demonstration and presentation."
+        },
+        {
+          "page": 308,
+          "quote": "Typical topics of discussion during negotiations include the cost of the licence and any yearly maintenance fees, the payment plan (which may include a lease option), support difficulties"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "13b98dbab65e": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 266,
+          "quote": "SAP software gives many business operations a unified view of the truth by consolidating their data management into a single location."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "46751a611c61": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "The stock is always under control due to the fact that every material movement is promptly documented by the warehouse management (LE-WM) module"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "062b7efe8f9d": {
+      "section": "case_study",
+      "level": "understand",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "Significant strain is placed on the system as a result of the batch processing operations for capacity needs planning (CRP) and material requirements planning (MRP) (hot spots)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8404289bf958": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 265,
+          "quote": "Core User- will work for, and in the event that a significant issue arises, he will be responsible for resolving it. If he is unable to find a solution to it, he will send it to a specialist."
+        },
+        {
+          "page": 265,
+          "quote": "Consultant – will work on programming and system application to find solutions to problems and design programmes, and will have a solid understanding of all SAP systems."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "025da44b8402": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 307,
+          "quote": "An implementation of an ERP system is not an information technology project but rather a business-oriented development."
+        },
+        {
+          "page": 307,
+          "quote": "As a result, in addition to the Chief Information Officer, this committee ought to be composed of all of the functional heads, and it ought to be directed by a representative of senior management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "26ad32c4fd69": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 289,
+          "quote": "Large businesses that operate in numerous countries but do not have a worldwide reach might benefit from ERPs of the Tier II variety."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "224828a96888": {
+      "section": "case_study",
+      "level": "understand",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "At this point, participants are removed from the competition if they do not satisfy a critical condition that has been set. Following that, invitations are extended to the top two or three suppliers for demonstration and presentation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b67ae37847c5": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "It is the responsibility of the seller to supply reference sites that are comparable in terms of size and sector, have a same version, and belong to the same geographic region."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "12bf72c3dfc0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 307,
+          "quote": "As a result, in addition to the Chief Information Officer, this committee ought to be composed of all of the functional heads, and it ought to be directed by a representative of senior management."
+        },
+        {
+          "page": 308,
+          "quote": "In most cases, the criteria for selection are presented in the form of a questionnaire and a point system, with each question representing a different kind of technical or commercial necessity."
+        },
+        {
+          "page": 308,
+          "quote": "The firm has to determine a few packages that are the greatest fit for them by reviewing the product material provided by the vendor, discovering which product is being used by their comparable organisations"
+        },
+        {
+          "page": 308,
+          "quote": "Typical topics of discussion during negotiations include the cost of the licence and any yearly maintenance fees, the payment plan (which may include a lease option), support difficulties"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

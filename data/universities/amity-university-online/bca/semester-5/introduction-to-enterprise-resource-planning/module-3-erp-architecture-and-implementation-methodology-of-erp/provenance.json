@@ -1,0 +1,1408 @@
+{
+  "source": {
+    "pdf": "Introduction_to_Enterprise_Resource_PlanningF-CSIT312.pdf",
+    "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
+    "pages": 329
+  },
+  "generatedAt": "2026-11-29T18:22:14.459Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "28e9257659e1": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "The heart of all ERP systems connects financial activities with those in logistics; as a result, we can argue that this integration is what distinguishes an IT system from an actual ERP system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f3c06f6084d7": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "The ERP’s instance strategy (single instance, regional instances, or business division instances)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c369873a4847": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "To execute necessary operations, they will need several modifications, adaptations, integrations, and add-ons, which significantly raises cost and risk."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "09055aa8c6cc": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "It gains an advantage by remembering what items a consumer has already bought and suggesting related items."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "bd6968ca657b": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "The client no longer interacts with the database directly in the three-tier architecture because a layer in charge of implementing the business logic has been added."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1376a569f2bf": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "To facilitate device mobility across the internet, the presentation layer is divided into two components: web services and web browsers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fd5be0fa25e3": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "However, as the institute expands, remote access becomes necessary, and a web-enabled architecture is a remedy."
+        },
+        {
+          "page": 147,
+          "quote": "An architecture that has been modified to become web-enabled due to new demands and extra requirements is known as a web-enabled architecture."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8972bb74e11d": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "The SOA is not dependent on a specific technology or networking approach, unlike the three-tier and web-based systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "23a5eff6288f": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "The service interfaces permit loose coupling, so they may be used without deep knowledge of the underlying integration."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dafc07426fc4": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "The supplier can advertise their services by publishing a contract in a registry that details the service’s characteristics, usage instructions, necessary components, and associated costs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0def9018cc1c": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "One such important interaction pattern is service choreography, which involves the coordinated interaction of services without a central point of control."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "16f4160e0099": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "Extensive overhead: input parameters are checked each time two services communicate, which slows things down by adding extra work and delaying answers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9d301b93a28a": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "The module has the potential to automate the requesting of quotes, as well as the monitoring and assessment of the resulting bids."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "eb9f001c620c": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "Material requirements planning (MRP) systems are the ancestors of modern enterprise resource planning (ERP) software."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "93726208c756": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "The warehouse management module allows for a number of picking strategies, such as batch picking, wave picking, and zone picking, to be used."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c8dbaba1bc7a": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "Utilizing a professional services automation (PSA) module, also known as a service resource management (SRM) module, may help a business organise and control its projects."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5888ac098119": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "In addition, there is a great deal of pressure to do jobs accurately since errors might affect the entire company’s operations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3b6bf728fa11": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "These steps can be organised in accordance with whatever company division, geographical area, or manufacturing site is involved."
+        },
+        {
+          "page": 150,
+          "quote": "The phased strategy takes longer to implement but is safer than the big bang method since any mistakes won’t have a widespread impact on the business."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c17248838eb9": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "Because of this, you may rely on the previous systems in the event that the new system fails catastrophically, lowering the implementation risks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d41d9dd96996": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "the most crucial (and time-consuming) step in the ERP decision process is determining how the functionality of software products and services fits with your company."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "db94c4878259": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "TOTAL COST OF OWNERSHIP (TCO) - You should consider both direct and indirect costs when choosing an ERP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e6f72666ac13": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "Product viability: How long has the product been available on the market? What is the product’s future software roadmap? How much money has been spent on research and development?"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "249e902765bf": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "For this reason, you require a test case. When? between seeing the demonstrations and choosing what to buy."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "953e0920a846": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "Division Level POC - POC can be created for one of the client’s divisions or departments to save time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6f35108b253e": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Before choosing any ERP solutions, the discovery phase involves a thorough research process that gathers data on an organization’s current systems and processes to detail the problem landscape."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e79aeb2e5a23": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "A thorough business case that defines the project objectives and how they will be met by the ERP implementation strategy is often the result of this."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4b4c20da673c": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Your change management plan should contain standards for general communication, how serious concerns should be handled, and how progress will be tracked in addition to detailing the implementation roadmap, goals, and activities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "22b0a1840693": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "Process maps, which visually depict the work flow the system will enable and how the ERP system will be experienced by the end-user, are a major output of the design phase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7c382e8369ec": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "The implementation team will need to create clear rules for managing incomplete or missing data and make sure that inaccurate data is cleaned up or eliminated prior to migration"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "3ef5bfc55e6c": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "As resources are needed to maintain and operate two systems, this lowers the chance of data loss but is more expensive."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dbc827abda94": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "A phased approach can take longer, but it does provide you greater freedom to test certain ERP system components as they are made online."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "60204a70302d": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "It’s crucial for businesses to assess a new system’s effectiveness versus the initial business case after it has been implemented by looking at return on investment, cost savings, and employee happiness."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c33c07385d1a": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 163,
+          "quote": "integration testing to make sure the system’s components work together, and unit testing for each component of the system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ad4c85622333": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 163,
+          "quote": "simply refers to an out-of-the-box implementation approach that makes minimal to no changes to the ERP system code’s fundamental design."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0b9f8b45199b": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "vanilla ERPs are constructed according to the 80/20 rule, with 80% of its functionality precisely suiting your business’s needs."
+        },
+        {
+          "page": 164,
+          "quote": "As opposed to choosing an ERP that is fully customised, it is wise to invest in customization for the remaining 20% or less of the system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "17a5e673eff4": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "Vanilla ERPs have less vendor dependence than customised ERPs, which rely heavily on the system developer and present a severe threat to business continuity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "a6d5ef899411": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "Limits your possibilities for innovation and R&D because your rivals can quickly copy your ideas if you use non-customized solutions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6632569c45e8": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "Implementation of measures to reduce customizations, as companies need to keep customizations to a minimal to make updates less expensive and disruptive."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "518b00741066": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "To assist your company in balancing bank statement balances with the amount in the General Ledger cash accounts, your prospective ERP solution must have a function called Bank Reconciliation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f41f168daa0f": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "A CRP module is crucial for your ERP if you need to identify the resources needed to achieve production needs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d2d502dfbac5": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "Use services like Dun & Bradstreet to check on financial stability/status, as we have previously advised in our CRM checklist."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9918c37374a0": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "Having sophisticated allocations capabilities in your ERP is essential if you want to reduce closing cycles and increase overall efficiency, financial reporting accuracy, and efficiency."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0b48630369fd": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "Rolling out a subpar ERP solution can result in not just a waste of the initial investment but also a company’s commitment to a solution that may limit operational"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "449baf5a3f81": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "To integrate all of the key business operations, your chosen ERP package needs connection between modules and optionally (but frequently required) additional 3rd party platform APIs. Information should flow across the organisation so that BI reports on organization-wide results."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2abc9f64b5e2": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "An executive steering committee, a project management team, and a core implementation group should all be included in some way."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "eb21d24d2bec": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "However, the ERP project team is without a doubt the most important success factor, one that can mean the difference between a project that succeeds and one that fails."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "430850acdbaa": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "The process of creating a project management structure is heavily influenced by two design criteria. These are the level of expertise, and the requirement for coordination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e7100265f684": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "In order to foster innovation and creativity, the education component requires a framework that is more open and informal, where the time horizon is longer and there is a greater emphasis on idea development and sharing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5edd3e468bc5": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "The project work is organised around a work breakdown structure (WBS) that breaks down the overall project goals into specific activities or tasks for each project area or component."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "794afa4f5593": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "The project owner or project champion is the individual responsible for ensuring that the team accomplishes the goals of the firm."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "796a5ddbb78b": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "Super users are those who have undergone extensive training to fully comprehend the capabilities and features of the ERP system."
+        },
+        {
+          "page": 174,
+          "quote": "He or she can convey the features to the end users and aid with training."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "827afc9116be": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "Its primary objective is to give distant users access to the ERP system. Similar to a three-tier design"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c83e32c529dc": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "When a service consumer locates the service details in the registry, he or she may then create the client components required to bind and utilise the service."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2a36ab38bd7a": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "Proof of concept is the “evidence which proves that a business model or idea is possible.” This effective technique aids in"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a94916432995": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "The implementation team will begin organising the data migration from older systems into the unified ERP system during the migration phase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "283234fca5db": {
+      "section": "brief",
+      "sectionRef": "3.2",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "The term “service-oriented architecture” (SOA) refers to a framework for designing reusable software by way of “service interfaces.”"
+        },
+        {
+          "page": 148,
+          "quote": "When a service consumer locates the service details in the registry, he or she may then create the client components required to bind and utilise the service."
+        },
+        {
+          "page": 148,
+          "quote": "Services may aggregate information and data obtained from other services or create service processes in order to satisfy a specific request made by a service customer. This approach is known as service orchestration."
+        },
+        {
+          "page": 149,
+          "quote": "Effortless upkeep: Since individual services are independent of one another, they may be independently updated and modified."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "60824e6a0570": {
+      "section": "brief",
+      "sectionRef": "3.3",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "the most crucial (and time-consuming) step in the ERP decision process is determining how the functionality of software products and services fits with your company."
+        },
+        {
+          "page": 152,
+          "quote": "It is crucial to know if the vendor and the implementation partner have had success in your sector."
+        },
+        {
+          "page": 153,
+          "quote": "TOTAL COST OF OWNERSHIP (TCO) - You should consider both direct and indirect costs when choosing an ERP."
+        },
+        {
+          "page": 154,
+          "quote": "Risk may be reduced by carefully mapping out the major business processes that are crucial to your company’s operations and utilising that map as a guide during the ERP selection and installation process."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "eec2ae43ad28": {
+      "section": "brief",
+      "sectionRef": "3.4",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Before choosing any ERP solutions, the discovery phase involves a thorough research process that gathers data on an organization’s current systems and processes to detail the problem landscape."
+        },
+        {
+          "page": 158,
+          "quote": "it is crucial that an ERP implementation plan be prepared to outline the resources needed, the schedule for implementation, and the management strategy for the transition."
+        },
+        {
+          "page": 159,
+          "quote": "The implementation team will begin organising the data migration from older systems into the unified ERP system during the migration phase."
+        },
+        {
+          "page": 160,
+          "quote": "The goal of a parallel deployment is to guarantee that the new system is entirely operational before the ancient system is degraded."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b0870113de04": {
+      "section": "brief",
+      "sectionRef": "3.6",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "The overall implementation process is monitored by an oversight committee or steering committee. Senior executives and decision-makers, including CEOs, COOs, CFOs, and different VPs, make up the committee."
+        },
+        {
+          "page": 173,
+          "quote": "The project owner may serve as a liaison between the core team and top management if the organisation forms a committee."
+        },
+        {
+          "page": 174,
+          "quote": "The report writer is responsible for reviewing existing report processes and implementing new report procedures utilising the specified ERP system."
+        },
+        {
+          "page": 172,
+          "quote": "The size of the organisation and the scope of the project will determine how the implementation team is structured."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "d063b1b46873": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "ERP software is implemented using the big bang technique, which calls for its simultaneous rollout across the whole organisation."
+        },
+        {
+          "page": 150,
+          "quote": "there is a great deal of pressure to do jobs accurately since errors might affect the entire company’s operations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e00ac363e204": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "Every stage of the estimated timeline should include a contingency that may be used if necessary, and the budget should have at least a 25% contingency for unforeseen expenses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "56f321d6a054": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 142,
+          "quote": "The closeness, approachability, and desire of the ERP supplier to engage with you to discover comprehensive answers to your difficulties are more significant than the ERP name and worldwide coverage."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7417981e562b": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "As opposed to choosing an ERP that is fully customised, it is wise to invest in customization for the remaining 20% or less of the system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c1bea796b32c": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "The project owner or project champion is the individual responsible for ensuring that the team accomplishes the goals of the firm."
+        },
+        {
+          "page": 173,
+          "quote": "The project owner may serve as a liaison between the core team and top management if the organisation forms a committee."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e2c8010680ae": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "The phased strategy takes longer to implement but is safer than the big bang method since any mistakes won’t have a widespread impact on the business."
+        },
+        {
+          "page": 151,
+          "quote": "In the parallel approach, new ERP software is introduced while the existing software continues to function in parallel."
+        },
+        {
+          "page": 160,
+          "quote": "A phased approach can take longer, but it does provide you greater freedom to test certain ERP system components as they are made online."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "dd3b5456c065": {
+      "section": "case_study",
+      "sectionRef": "3.3",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "POC Approach is a more thorough and immediate method of choosing an ERP system. POC is proof that shows how well a solution will work to meet your company’s present and future demands."
+        },
+        {
+          "page": 146,
+          "quote": "However, as the institute expands, remote access becomes necessary, and a web-enabled architecture is a remedy."
+        },
+        {
+          "page": 163,
+          "quote": "“Plain vanilla” simply refers to an out-of-the-box implementation approach that makes minimal to no changes to the ERP system code’s fundamental design."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "b5358050b24a": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "Its primary objective is to give distant users access to the ERP system. Similar to a three-tier design"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "142051499206": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "The amount of services that must be provided grows as institutes expand. In such case, a single system could not handle the volume of transactions. As a result, a system is launched for each service."
+        },
+        {
+          "page": 147,
+          "quote": "Organizations may quickly alter and personalise their ERP system thanks to SOA. Additionally, SOA promotes the reuse of current services."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6f3fef531527": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "Division Level POC - POC can be created for one of the client’s divisions or departments to save time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9bfa39cad519": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "These systems primarily deal with accounting and finance, with relatively limited operation-related functionality."
+        },
+        {
+          "page": 141,
+          "quote": "To execute necessary operations, they will need several modifications, adaptations, integrations, and add-ons, which significantly raises cost and risk."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "5bb1586439b6": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "To get them on board and avoid any issues once the tool is operational, just ask them to participate in the test case."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "689628e8e2a6": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "To facilitate device mobility across the internet, the presentation layer is divided into two components: web services and web browsers."
+        },
+        {
+          "page": 147,
+          "quote": "An architecture that has been modified to become web-enabled due to new demands and extra requirements is known as a web-enabled architecture. This will undoubtedly reduce the capability and functionality of remote systems."
+        },
+        {
+          "page": 147,
+          "quote": "it is still unclear whether a reputable institution would be prepared to entrust a third party to store and manage all of its data."
+        },
+        {
+          "page": 149,
+          "quote": "The initial cost of implementing SOA is very high."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "74f0dae5ae18": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "Generally speaking, Vanilla ERPs are developed on the Pareto’s principle or 80- 20 rule, recognising that 80% of the procedures are same for most of the firms."
+        },
+        {
+          "page": 164,
+          "quote": "Vanilla ERPs have less vendor dependence than customised ERPs, which rely heavily on the system developer and present a severe threat to business continuity."
+        },
+        {
+          "page": 165,
+          "quote": "Limits your possibilities for innovation and R&D because your rivals can quickly copy your ideas if you use non-customized solutions."
+        },
+        {
+          "page": 166,
+          "quote": "Implementation of measures to reduce customizations, as companies need to keep customizations to a minimal to make updates less expensive and disruptive."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
