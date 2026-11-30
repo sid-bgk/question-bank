@@ -38,6 +38,21 @@ try {
   const src = fs.readFileSync(path.join(tmp, "work", ...MODULE.split("/"), "source.txt"), "utf8");
   expect("split keeps original page numbers", src.startsWith("=== page 7 ===") && src.includes("=== page 8 ==="));
 
+  const chaptersPath = path.join(tmp, "work", ...SUBJECT.split("/"), "chapters.json");
+  const corrected = JSON.parse(fs.readFileSync(chaptersPath, "utf8"));
+  corrected.modules[0].name = "Module 1: Corrected By Hand";
+  fs.writeFileSync(chaptersPath, JSON.stringify(corrected));
+  const firstName = () => JSON.parse(fs.readFileSync(chaptersPath, "utf8")).modules[0].name;
+  const again = qb("extract", pdf, "--subject", SUBJECT);
+  expect("same PDF reuses the checked split", /REUSING CHECKED SPLIT/.test(again.stdout) && firstName() === "Module 1: Corrected By Hand", again.stdout);
+  qb("extract", pdf, "--subject", SUBJECT, "--resplit");
+  expect("--resplit proposes the split again", firstName() !== "Module 1: Corrected By Hand", firstName());
+  qb("split", "--subject", SUBJECT);
+  fs.appendFileSync(pdf, "\n% edited\n"); // different bytes, same pages
+  const changed = qb("extract", pdf, "--subject", SUBJECT);
+  expect("a changed PDF is split again", changed.status === 0 && !/REUSING/.test(changed.stdout), changed.stdout + changed.stderr);
+  qb("split", "--subject", SUBJECT);
+
   const ck = qb("check", path.join(here, "candidates.json"), "--coding");
   expect("check fails on planted faults", ck.status === 1, ck.stdout + ck.stderr);
   const result = JSON.parse(fs.readFileSync(path.join(tmp, "work", ...MODULE.split("/"), "check.json"), "utf8"));

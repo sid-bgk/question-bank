@@ -79,7 +79,11 @@ This writes `qb-work/<subject>/full.txt` (with `=== page N ===` markers) and a p
 `qb-work/<subject>/chapters.json`. If it warns that pages have no text, the PDF is scanned: stop
 and tell the user it needs OCR.
 
-**Check the split yourself** before using it: read the contents page(s) it reports and the first
+If it prints **REUSING CHECKED SPLIT**, the PDF is unchanged since the split was last checked: do not
+re-read or edit `chapters.json`; go straight to `qb split` below. (Only if the user says the split is
+wrong, run `extract` again with `--resplit` and check it.)
+
+Otherwise, **check the split yourself** before using it: read the contents page(s) it reports and the first
 page of each detected module in `full.txt`. Fix `chapters.json` so that:
 - every module has the right `number`, a `name` like `Module 4: Network Layer` and the right page range;
 - front matter, the course-wide index and appendices are excluded;

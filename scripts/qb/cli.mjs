@@ -22,7 +22,8 @@ const HELP = `qb - question bank toolkit
                                       Whole-subject PDF -> qb-work/<subject>/full.txt and a proposed
                                       chapter split in chapters.json (or pass --subject <key>).
   split --subject <subject key>       Apply chapters.json: one source.txt per module, original
-                                      page numbers kept.
+                                      page numbers kept. Marks the split as checked: later extracts
+                                      of the identical PDF keep it (extract --resplit to redo).
   extract <pdf> --module <key>        One-module PDF -> qb-work/<key>/source.txt
   merge <key>                         Merge qb-work/<key>/parts/*.json -> candidates.json.
   check <candidates.json> [--coding]  Strict checks on generated questions: evidence quotes,
@@ -200,6 +201,16 @@ function cmdExtract() {
   writeJson(path.join(dir, "source.json"), { subject: subjectKey, ...meta });
   warnSource(meta, subjectKey);
 
+  // A split that already went through `qb split` is kept while the PDF is byte-for-byte the same.
+  const chaptersFile = path.join(dir, "chapters.json");
+  const saved = fs.existsSync(chaptersFile) ? readJson(chaptersFile) : null;
+  if (saved?.checkedFor === meta.sha256 && !args.resplit) {
+    console.log(`Extracted ${meta.pages} pages, ${meta.words} words -> ${rel(path.join(dir, "full.txt"))}`);
+    for (const m of saved.modules) console.log(`  ${m.id.padEnd(60)} pages ${m.pages[0]}-${m.pages[1]}`);
+    console.log(`REUSING CHECKED SPLIT: same PDF as before, ${rel(chaptersFile)} kept. No need to check it again (--resplit to redo). Next: npm run qb -- split --subject ${subjectKey}`);
+    return;
+  }
+
   const { chapters, tocPages } = detectChapters(pages);
   // Reuse existing module folder names (module-1-exploring-network) where the subject already has them.
   const subjectDir = path.join(DATA_DIR, ...subjectKey.split("/"));
@@ -213,7 +224,7 @@ function cmdExtract() {
       return { id: folder, number: c.number, name: `Module ${c.number}${c.title ? ": " + c.title : ""}`, pages: c.pages, exists: existing.includes(folder) };
     }),
   };
-  writeJson(path.join(dir, "chapters.json"), proposal);
+  writeJson(chaptersFile, proposal);
   console.log(`Extracted ${meta.pages} pages, ${meta.words} words -> ${rel(path.join(dir, "full.txt"))}`);
   console.log(tocPages.length ? `Contents page(s): ${tocPages.join(", ")}` : "No contents page detected.");
   if (!chapters.length) console.log("No Module/Unit/Chapter headings found: edit chapters.json by hand from the PDF's contents.");
@@ -243,6 +254,7 @@ function cmdSplit() {
     writeJson(path.join(mdir, "source.json"), { module: key, name: m.name, ...meta, pageRange: m.pages, words: wordCount(body.join("\n")) });
     console.log(`${m.id.padEnd(60)} pages ${m.pages[0]}-${m.pages[1]} -> ${rel(path.join(mdir, "source.txt"))}`);
   }
+  writeJson(path.join(dir, "chapters.json"), { ...plan, checkedFor: meta.sha256 });
 }
 
 // ---------------- check ----------------
