@@ -20,7 +20,8 @@ Arguments: `$ARGUMENTS`
   skipped unless the user named it and said to regenerate/replace it (then use `qb write --force`).
 - **Never weaken a check** to get items through. Fix or drop the item instead. Items that still fail
   after the repair rounds are dropped; `qb write` only writes items that passed everything.
-- Commit to a branch (`questions/<subject>`), never to `main`. Push only if the user asked.
+- Always commit and push the `questions/<subject>` branch, without asking. Never commit or push
+  question data to `main` and never merge into it: the user does that through a pull request.
 - PDFs and `qb-work/` are gitignored course material: never commit them, never quote more than the
   short evidence quotes.
 
@@ -208,10 +209,15 @@ npx tsc --noEmit -p .
 If the subject is new, also check that its semester is wired into the course `index.ts`.
 `qb:validate` and `tsc` must pass. Fix any error they report before continuing.
 
-## 8. Commit and summarise
+## 8. Commit, push and summarise
 
 Commit only `data/` changes on the `questions/<subject>` branch chosen in step 0, one commit per module
-(`Add <subject> module N questions (generated from PDF)`). Then tell the user, per module:
+(`Add <subject> module N questions (generated from PDF)`). Then push it:
+```
+git push -u origin questions/<subject>
+```
+If the push fails, show the user the output; never force it. Give the user the link to open the
+pull request (`git push` prints it for a new branch). Then tell the user, per module:
 kept/generated counts, how many programs were compiled and run, the main reasons items were dropped,
 and the paths of `qb-work/<key>/report.md` (it has 5 random questions with their PDF quotes for a
 quick spot-check) and `rejected.md`. From the audit, say how many rejected items had a quote not
