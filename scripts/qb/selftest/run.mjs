@@ -5,6 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { applyRecallQuota, duplicateTarget, repairPending } from "../rules.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const cli = path.join(here, "..", "cli.mjs");
@@ -63,6 +64,28 @@ try {
   const audited = JSON.parse(fs.readFileSync(path.join(work, "audit.json"), "utf8"));
   expect("audit flags the rejected item whose quote is not in the PDF",
     au.status === 1 && audited.dropped.filter((d) => d.group === "quote-problem").length === 1, au.stdout + au.stderr);
+
+  // recall quota: 7 deeper questions leave room for exactly 3 recall ones; the weakest are dropped
+  const mk = (depth, clarity = 5) => ({ section: "mcq", pass: true, reasons: [], scores: { grounded: 5, clarity, distractors: 4, depth } });
+  const res = {};
+  for (let i = 0; i < 7; i++) res["deep" + i] = mk(4);
+  for (let i = 0; i < 6; i++) res["recall" + i] = mk(2, i < 3 ? 5 : 4);
+  const over = applyRecallQuota(res, Object.keys(res));
+  const kept = Object.keys(res).filter((k) => res[k].pass);
+  expect("recall quota keeps at most 30%, strongest first", over === 3 && kept.filter((k) => k.startsWith("recall")).join() === "recall0,recall1,recall2", kept.join());
+
+  const marks = new Map([["a", { duplicateOf: "b" }], ["b", { duplicateOf: "a" }], ["c", { duplicateOf: "b" }]]);
+  expect("duplicates fail, but a mutual pair keeps one",
+    duplicateTarget("c", marks) === "b" && [duplicateTarget("a", marks), duplicateTarget("b", marks)].filter(Boolean).length === 1);
+
+  const failedItem = { section: "brief", pass: false, reasons: ["factual error: x"] };
+  expect("repair round is required while fixable items remain", repairPending({ rounds: ["review.json"], results: { x: failedItem } }, new Set()).length === 1);
+  expect("second round lifts the repair requirement", repairPending({ rounds: ["review.json", "review-2.json"], results: { x: failedItem } }, new Set()).length === 0);
+
+  const scored = JSON.parse(fs.readFileSync(path.join(work, "score.json"), "utf8"));
+  const blocked = repairPending(scored, new Set(JSON.parse(fs.readFileSync(path.join(work, "check.json"), "utf8")).failedItems));
+  const wr = blocked.length ? qb("write", path.join(here, "candidates.json")) : null;
+  expect("write refuses before the repair round", wr !== null && wr.status !== 0 && /repair round not done/.test(wr.stderr), wr?.stderr);
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });
 }

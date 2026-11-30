@@ -26,8 +26,20 @@ Read only those two files. Never open `candidates.json`, `check.json`, `score.js
    - `clarity`: one reading, no trick wording, stands on its own.
    - `distractors`: wrong options are plausible to a half-prepared student, not absurd, and none is
      a give-away (the right option is not the longest or the only specific one).
-   - `depth`: tests understanding or application, not page trivia (1 = "in which year", 5 = applying a rule).
+   - `depth`: 1 = page trivia (years, counts, step numbers, names, a blanked filler word); 2 = plain
+     recall of a key definition or fact; 3 = explaining or comparing; 4-5 = applying a rule to a new
+     situation. Score honestly: only 30% of a module's MCQs may be depth 2, so do not round recall up.
 6. `verdict`: `accept` or `reject`, with `problems` (one sentence) for anything below 4.
+
+## Repeats (all MCQs and briefs)
+After answering everything, group the items by the fact or rule they test. Two items repeat each
+other when a student who knows the answer to one gets the other for free, even if the wording,
+scenario or direction differs (e.g. "which is X?" and "X is which?"). Check module MCQs against each
+other **and** against case-study MCQs, and briefs against case-study briefs. If `blind.json` has an
+`alreadyPassed` list, check your items against those too (they are not under review).
+In each repeat, keep the stronger item and set `"duplicateOf": "<id of the stronger one>"` on the
+weaker one, with verdict `reject`. When one of the two is an `alreadyPassed` or case-study item,
+mark the other one. Never mark both.
 
 ## For each brief (sections `brief`, `case_study_brief`)
 - `factualErrors`: every statement in the answer that contradicts or goes beyond the PDF (quote it).

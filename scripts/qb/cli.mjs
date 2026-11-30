@@ -9,6 +9,7 @@ import {
   toIdentifier, shuffle, seededRandom, parseArgs, wordCount,
 } from "./lib.mjs";
 import { checkModule, checkAcrossModules, checkCandidates, checkEvidence, loadSource, fingerprint, evidenceList, LANGUAGES } from "./checks.mjs";
+import { applyRecallQuota, duplicateTarget, isRepairable, repairPending } from "./rules.mjs";
 import { verifyItem, auditLegacyBlock, toolchain, execute } from "./code.mjs";
 
 const BASELINE = path.join(ROOT, "scripts", "qb", "baseline.json");
@@ -330,14 +331,21 @@ function cmdBlind() {
   const key = normKey(cand.module);
   let items = blindItems(cand);
   const scoreFile = path.join(workDir(key), "score.json");
+  let alreadyPassed;
   if (args.pending && fs.existsSync(scoreFile)) {
     // Only items that have not passed review yet (new or rewritten ones get a new id).
     const prev = readJson(scoreFile).results;
-    const pendingCases = new Set(items.filter((b) => b.caseStudy && !prev[b.id]?.pass).map((b) => b.caseStudy));
-    items = items.filter((b) => !prev[b.id]?.pass || pendingCases.has(b.id) || (b.caseStudy && pendingCases.has(b.caseStudy)));
+    // Duplicates and over-quota recall are final unless rewritten (a new question text gets a new id).
+    const open = (b) => !prev[b.id]?.pass && !prev[b.id]?.overQuota && !prev[b.id]?.duplicateOf;
+    const pendingCases = new Set(items.filter((b) => b.caseStudy && open(b)).map((b) => b.caseStudy));
+    const all = items;
+    items = items.filter((b) => open(b) || pendingCases.has(b.id) || (b.caseStudy && pendingCases.has(b.caseStudy)));
+    // So the reviewer can still spot repeats of questions that are already in. No answers here.
+    const underReview = new Set(items.map((b) => b.id));
+    alreadyPassed = all.filter((b) => !underReview.has(b.id) && prev[b.id]?.pass).map((b) => ({ id: b.id, section: b.section, question: b.question ?? b.title }));
   }
   const out = path.join(workDir(key), "blind.json");
-  writeJson(out, { module: key, source: rel(path.join(workDir(key), "source.txt")), items });
+  writeJson(out, { module: key, source: rel(path.join(workDir(key), "source.txt")), items, alreadyPassed });
   console.log(`${items.length} items -> ${rel(out)} (MCQ answers removed; briefs keep their answers for fact-checking)`);
 }
 
@@ -365,7 +373,7 @@ function cmdMerge() {
 }
 
 // Pass rules: the reviewer must reach the keyed answer on its own and rate the item well.
-// depth 2 = recall of a key definition, which a module's ~30% recall questions are meant to be;
+// depth 2 = recall of a key definition, capped at 30% of a module's MCQs (see rules.mjs);
 // depth 1 = page trivia (years, step numbers, names) and fails.
 const MIN_SCORE = { grounded: 4, clarity: 4, distractors: 3, depth: 2, accuracy: 4, completeness: 3 };
 
@@ -381,13 +389,22 @@ function cmdScore() {
     if (item.verify?.expect === "output") compilerChecked.add(itemId(item));
   }
   const scoreFile = path.join(workDir(key), "score.json");
-  const previous = fs.existsSync(scoreFile) ? readJson(scoreFile).results : {};
+  const before = fs.existsSync(scoreFile) ? readJson(scoreFile) : { results: {} };
+  const previous = before.results;
+  const rounds = [...new Set([...(before.rounds ?? []), ...(reviews.size ? [path.basename(args._[2])] : [])])];
+  const checkFile = path.join(workDir(key), "check.json");
+  const failedChecks = new Set(fs.existsSync(checkFile) ? readJson(checkFile).failedItems : []);
   const results = {};
   for (const b of blindItems(cand)) {
     const r = reviews.get(b.id);
     const reasons = [];
     const notes = [];
-    if (!r && previous[b.id]?.pass) { results[b.id] = previous[b.id]; continue; } // passed in an earlier round
+    const prev = previous[b.id];
+    if (!r && (prev?.pass || prev?.overQuota)) { // passed review in an earlier round; the quota is re-applied below
+      results[b.id] = { ...prev, pass: true, overQuota: false, reasons: [] };
+      continue;
+    }
+    if (!r && prev?.duplicateOf) { results[b.id] = prev; continue; }
     if (!r) reasons.push("not reviewed");
     else {
       if (answers.has(b.id)) {
@@ -402,18 +419,26 @@ function cmdScore() {
       for (const [k, min] of Object.entries(MIN_SCORE)) if (r.scores && k in r.scores && r.scores[k] < min) reasons.push(`${k} ${r.scores[k]}/5`);
       if (r.verdict === "reject") reasons.push("reviewer rejected: " + (r.problems || "no reason given"));
     }
-    results[b.id] = { section: b.section, pass: reasons.length === 0, reasons, notes, scores: r?.scores, problems: r?.problems };
+    const duplicateOf = duplicateTarget(b.id, reviews) ?? undefined;
+    if (duplicateOf) reasons.push("duplicate: tests the same fact as " + duplicateOf);
+    results[b.id] = { section: b.section, pass: reasons.length === 0, reasons, notes, scores: r?.scores, problems: r?.problems, duplicateOf };
   }
   // A case study only passes if its own text and all its questions pass.
   for (const b of blindItems(cand)) if (b.caseStudy && !results[b.id].pass) {
     results[b.caseStudy].pass = false;
     results[b.caseStudy].reasons.push(`its question ${b.id} failed`);
   }
+  const eligible = Object.keys(results).filter((id) => results[id].section === "mcq" && results[id].pass && !failedChecks.has(id));
+  const overQuota = applyRecallQuota(results, eligible);
+  for (const [id, v] of Object.entries(results)) v.repairable = isRepairable(id, v, failedChecks);
   const out = path.join(workDir(key), "score.json");
   const failed = Object.entries(results).filter(([, v]) => !v.pass);
-  writeJson(out, { module: key, scoredAt: new Date().toISOString(), results });
+  writeJson(out, { module: key, scoredAt: new Date().toISOString(), rounds, results });
   for (const [id, v] of failed) console.log(`FAIL ${v.section} ${id}: ${v.reasons.join("; ")}`);
   console.log(`\n${Object.keys(results).length - failed.length} passed, ${failed.length} failed -> ${rel(out)}`);
+  if (overQuota) console.log(`${overQuota} recall MCQs dropped by the recall quota.`);
+  const todo = repairPending({ rounds, results }, failedChecks);
+  if (todo.length) console.log(`REPAIR REQUIRED before write: ${todo.length} items can be fixed ("repairable": true in score.json). Fix them, then check, blind --pending, review into review-2.json, score.`);
   process.exit(failed.length ? 1 : 0);
 }
 
@@ -467,6 +492,9 @@ function cmdWrite() {
   const score = readJson(scoreFile).results;
   const failedChecks = new Set(readJson(checkFile).failedItems);
   const ok = (item) => score[itemId(item)]?.pass === true && !failedChecks.has(itemId(item));
+
+  const todo = repairPending(readJson(scoreFile), failedChecks);
+  if (todo.length) fail(`repair round not done: ${todo.length} items can be fixed (${todo.slice(0, 5).join(", ")}${todo.length > 5 ? ", …" : ""}). Fix them, run check and blind --pending, review into review-2.json, then score.`);
 
   const moduleDir = path.join(DATA_DIR, ...key.split("/"));
   const hasContent = ["mcq.ts", "brief.ts", "case-study.ts"].some((f) => fs.existsSync(path.join(moduleDir, f)) && fs.statSync(path.join(moduleDir, f)).size > 200);

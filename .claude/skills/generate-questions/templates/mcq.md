@@ -13,7 +13,10 @@ question must be answerable by a student who studied this module, and only from 
   prove that option right.
 - Vary the question form: direct question, scenario (2-3 sentences), "which is NOT" (write NOT in
   capitals, use rarely), cause/effect, matching a definition, ordering steps.
-- No two questions may test the same fact in different words.
+- No two questions may test the same fact in different words, direction or scenario. The reviewer
+  drops the weaker one.
+- **At most 30% of your MCQs may be plain recall** (a definition or single fact). Recall beyond that
+  is dropped automatically after review, so aim for about 25% and make the rest explain, compare or apply.
 
 ## Wording
 - Each question stands alone: never "according to the document/text/module/passage".
@@ -36,6 +39,9 @@ question must be answerable by a student who studied this module, and only from 
 clause why the most tempting distractor is wrong.
 
 ## "Check your understanding" questions
-If your pages include end-of-module exercises, convert each one into an MCQ (`kind:
-"check-your-understanding"`). Keep the question's intent; build options from the module text. If the
-PDF gives the answer, use it; otherwise the answer must still be provable with a quote from the module.
+If your pages include end-of-module exercises, use them as source material, **not** as a list to copy.
+Convert only those that test a concept worth asking in an exam (`kind: "check-your-understanding"`),
+rewritten as a proper question where needed. **Skip** ones that test a year, count, step number or
+name, blank a single guessable word, repeat another question, or have a key the teaching text does
+not support. List what you skipped and why in your reply. If the PDF gives the answer, use it;
+otherwise the answer must still be provable with a quote from the module.

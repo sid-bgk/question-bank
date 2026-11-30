@@ -117,7 +117,8 @@ Read `qb-work/<key>/source.txt` completely. Write `qb-work/<key>/plan.json`:
   `language` is `c` or `cpp`.
 - Budget by content, not a fixed number: about 1 MCQ per 120-150 words of real teaching text, at
   least 2 per section, usually 40-100 per module. Thin sections get fewer, never filler.
-- Level mix across the module: about 30% recall, 45% understand, 25% apply.
+- Level mix across the module: about 25% recall, 50% understand, 25% apply. More than 30% recall is
+  dropped automatically by `qb score`.
 - Coding modules: at least 35% of MCQs carry code (output, find-the-error, missing line,
   complexity/behaviour); one brief and one case study solve a coding problem.
 
@@ -127,8 +128,8 @@ Split the sections into 2-4 groups of similar size and start one **question-writ
 in parallel. Give each one:
 - the module key, its page range, and its sections with budgets from `plan.json`;
 - which part types to write: MCQs for every group; briefs and case studies split between groups;
-  the group that holds the "Check your understanding" pages also converts those questions to MCQs
-  (`kind: "check-your-understanding"`);
+  the group that holds the "Check your understanding" pages also converts the worthwhile ones to MCQs
+  (`kind: "check-your-understanding"`) and skips trivia, as `templates/mcq.md` says;
 - the output file `qb-work/<key>/parts/<group>.json`;
 - the path of the existing module's mcq.ts files in the same subject, so it avoids repeats.
 
@@ -165,10 +166,18 @@ path `qb-work/<key>/review.json`. Do not give it `candidates.json` or any answer
 ```
 npm run qb -- score qb-work/<key>/candidates.json qb-work/<key>/review.json
 ```
-For failed items, do one repair round: rewrite the item (an ambiguous question needs one clearly
-correct option; a wrong key means re-read the PDF and fix it or drop it), re-run `check`, then
-`blind --pending`, review again with the agent (new output file `review-2.json`), and `score` with it.
-`score` keeps the earlier passes.
+`score` also fails duplicates the reviewer marked, and recall MCQs beyond 30% of the module. Those
+two are final: do not repair them.
+
+**The repair round is required.** `qb write` refuses to write while items marked
+`"repairable": true` in `score.json` have had no second review. For each one: rewrite it from the PDF
+(an ambiguous question needs one clearly correct option; a wrong key means re-read the PDF and fix
+it; a brief loses every claim the PDF does not make; a failed case study needs its failed question
+fixed or replaced). If it cannot be fixed, leave it as it is. Then re-run `check`, `blind --pending`,
+review again with the agent (new output file `review-2.json`), and `score` with it. `score` keeps the
+earlier passes. Confirm your edits were saved before the second review. If you are running low on
+context or usage, stop and tell the user: never get round this step by deleting items from
+`candidates.json` or editing `score.json`.
 
 ## 6. Audit the rejected items
 

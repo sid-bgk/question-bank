@@ -30,6 +30,9 @@ pdfs/<uni>/<course>/<semester>/<subject>.pdf
 | Comes from the PDF | Each item has a page and an exact quote; the quote must be on that page of the extracted text. |
 | Answer is correct | A blind reviewer answers without the key; any disagreement or ambiguity fails the item. |
 | Code works | Every code block's program is compiled with gcc -O0, gcc -O2 and clang + undefined-behaviour sanitizer. Output answers must equal the real output; the builds must agree. |
+| Limited recall | At most 30% of a module's MCQs may be plain recall; the weakest extras are dropped. |
+| No repeated facts | The reviewer marks questions that test the same fact; the weaker one is dropped. |
+| Repairs happen | `qb write` refuses until fixable items have had a second review round. |
 | No give-aways | 4 distinct options, answer among them, answer not much longer than the others, no "all/none of the above", positions shuffled. |
 | No AI filler | Leftover `[cite]` tags, stock phrases, "according to the document". |
 | No copies | Exact and near duplicates within the subject; whole modules copied from another module; the same PDF used for two modules. |
