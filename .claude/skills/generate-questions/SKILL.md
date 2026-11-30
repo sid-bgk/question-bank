@@ -135,7 +135,32 @@ correct option; a wrong key means re-read the PDF and fix it or drop it), re-run
 `blind --pending`, review again with the agent (new output file `review-2.json`), and `score` with it.
 `score` keeps the earlier passes.
 
-## 6. Write, verify, report
+## 6. Audit the rejected items
+
+```
+npm run qb -- audit <key>
+```
+This re-checks the quote of **every** item that will not reach `data/` and writes
+`qb-work/<key>/rejected.md`, grouped by reason. Run it after the last `score`. Then read these
+groups against `source.txt` yourself (Grep the key terms, read around the cited page):
+
+- **Quote NOT found** (exit code 1): the item is not proven to come from the PDF. Never repair it
+  from memory: copy a real quote that supports it, or leave it dropped.
+- **Claims beyond the PDF** and **answer disputed**: decide for each whether (a) the writer was wrong
+  (invented claim, wrong key, options that belong to another question), (b) the reviewer was wrong
+  (the PDF does support it: cite the page), or (c) the PDF contradicts itself or is wrong.
+- **Passed, but dropped with its case study**: good questions lost to one failed sibling. If the
+  failed sibling can be fixed from the PDF, repair it in the repair round of step 5.
+
+A quote found in the PDF shows where an item came from, not that its answer is right: never mark an
+item as passed on the quote alone. A reviewer being wrong does not let an item through either: it
+only passes through `check`, a new blind review and `score`. If you change `candidates.json` now, go
+back through those steps, then audit again. **After any scripted edit, confirm it was saved** (the
+command exited 0 and the new text is in the file) before you report it as fixed.
+
+The "supported, rejected for quality" group (trivia, duplicates, give-away options) stays dropped.
+
+## 7. Write, verify, report
 
 ```
 npm run qb -- write qb-work/<key>/candidates.json
@@ -149,10 +174,11 @@ npx tsc --noEmit -p .
 If the subject is new, also check that its semester is wired into the course `index.ts`.
 `qb:validate` and `tsc` must pass. Fix any error they report before continuing.
 
-## 7. Commit and summarise
+## 8. Commit and summarise
 
 Commit only `data/` changes on branch `questions/<subject>`, one commit per module
 (`Add <subject> module N questions (generated from PDF)`). Then tell the user, per module:
 kept/generated counts, how many programs were compiled and run, the main reasons items were dropped,
-and the path of `qb-work/<key>/report.md` (it has 5 random questions with their PDF quotes for a
-quick spot-check). Mention modules that were skipped because they already had questions.
+and the paths of `qb-work/<key>/report.md` (it has 5 random questions with their PDF quotes for a
+quick spot-check) and `rejected.md`. From the audit, say how many rejected items had a quote not
+found, what you concluded about the disputed and beyond-the-PDF ones, and any errors in the PDF itself. Mention modules that were skipped because they already had questions.

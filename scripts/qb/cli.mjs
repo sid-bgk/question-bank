@@ -8,7 +8,7 @@ import {
   ROOT, DATA_DIR, WORK_DIR, rel, readJson, writeJson, listModuleDirs, loadModule, collapse, itemId,
   toIdentifier, shuffle, seededRandom, parseArgs, wordCount,
 } from "./lib.mjs";
-import { checkModule, checkAcrossModules, checkCandidates, loadSource, fingerprint, evidenceList, LANGUAGES } from "./checks.mjs";
+import { checkModule, checkAcrossModules, checkCandidates, checkEvidence, loadSource, fingerprint, evidenceList, LANGUAGES } from "./checks.mjs";
 import { verifyItem, auditLegacyBlock, toolchain, execute } from "./code.mjs";
 
 const BASELINE = path.join(ROOT, "scripts", "qb", "baseline.json");
@@ -34,6 +34,8 @@ const HELP = `qb - question bank toolkit
                                       Write the passing items into data/, shuffle options,
                                       wire index.ts files, save provenance.json.
   report <key>                        Write qb-work/<key>/report.md (coverage, drops, samples).
+  audit <module or subject key>       Re-check every rejected item's quote against the PDF and group
+                                      by reason -> rejected.md. Exit 1 if a quote is not found.
   validate [--ci] [--code] [--update-baseline] [--module <key>]
                                       Check everything in data/. --ci fails only on errors that are
                                       not in scripts/qb/baseline.json. --code also compiles legacy
@@ -511,9 +513,9 @@ function cmdWrite() {
   // Provenance: where every question came from and how it was checked. Not shown to students.
   const source = readJson(path.join(dir, "source.json"));
   const items = {};
-  for (const [item, , section] of walkCodeItems(cand)) {
+  for (const [item, where, section] of walkCodeItems(cand)) {
     const id = itemId(item);
-    if (!score[id]?.pass || failedChecks.has(id)) continue;
+    if (!ok(item) || (where.includes("].") && !ok(cand.case_study[Number(where.match(/\d+/)[0])]))) continue;
     items[id] = { section, sectionRef: item.section, level: item.level, kind: item.kind, evidence: evidenceList(item), verify: item.verify, review: score[id]?.scores };
   }
   writeJson(path.join(moduleDir, "provenance.json"), {
@@ -566,6 +568,91 @@ function cmdReport() {
   const out = path.join(dir, "report.md");
   fs.writeFileSync(out, L.join("\n") + "\n");
   console.log(`Report -> ${rel(out)}`);
+}
+
+// ---------------- audit ----------------
+// Every item that does not reach data/: is it still derived from the PDF, and why was it rejected?
+const AUDIT_GROUPS = {
+  "quote-problem": "Quote NOT found in the PDF (not proven to come from it)",
+  "claims-beyond-pdf": "Claims or knowledge beyond the PDF (reviewer)",
+  "answer-disputed": "Answer disputed, ambiguous or weakly supported",
+  "check-failed": "Quote is in the PDF, failed another automatic check",
+  "not-reviewed": "Quote is in the PDF, never reviewed",
+  "rejected-for-quality": "Supported by the PDF, rejected for quality",
+  "case-study-child-failed": "Case studies dropped because one of their questions failed",
+  "passed-dropped-with-case-study": "Passed everything, dropped only with their case study",
+};
+
+function auditModule(key) {
+  const dir = workDir(key);
+  for (const f of ["candidates.json", "source.txt", "check.json", "score.json"])
+    if (!fs.existsSync(path.join(dir, f))) fail("audit " + key + ": missing " + f + "; run qb check and qb score first");
+  const cand = readJson(path.join(dir, "candidates.json"));
+  const source = loadSource(path.join(dir, "source.txt"));
+  const check = readJson(path.join(dir, "check.json"));
+  const score = readJson(path.join(dir, "score.json")).results;
+  const reviews = new Map(); // later review rounds override earlier ones
+  for (const f of fs.readdirSync(dir).filter((f) => /^review(-\d+)?\.json$/.test(f)).sort())
+    for (const r of readJson(path.join(dir, f)).items ?? []) reviews.set(r.id, r);
+  const failed = new Set(check.failedItems);
+  const passes = (item) => score[itemId(item)]?.pass === true && !failed.has(itemId(item));
+
+  const dropped = [];
+  let total = 0;
+  for (const [item, where] of walkCodeItems(cand)) {
+    total++;
+    const nested = where.includes("].");
+    const parent = nested ? cand.case_study[Number(where.match(/\d+/)[0])] : null;
+    if (passes(item) && (!parent || passes(parent))) continue;
+    const id = itemId(item);
+    const s = score[id];
+    const r = reviews.get(id) ?? {};
+    const quoteErrors = checkEvidence(item, where, source).map((x) => x.message);
+    const checkErrors = check.findings.filter((x) => x.id === id && x.severity === "error").map((x) => x.message.split("\n")[0]);
+    let group;
+    if (quoteErrors.length) group = "quote-problem";
+    else if (failed.has(id)) group = "check-failed";
+    else if (s?.pass) group = "passed-dropped-with-case-study";
+    else if (!reviews.has(id)) group = "not-reviewed";
+    else if (!nested && where.startsWith("case_study") && s?.reasons?.every((x) => x.startsWith("its question"))) group = "case-study-child-failed";
+    else if (r.outsideSource || r.factualErrors?.length) group = "claims-beyond-pdf";
+    else if (r.ambiguous || (item.options && collapse(r.chosen) !== collapse(item.answer)) || (r.scores?.grounded ?? 5) < 4) group = "answer-disputed";
+    else group = "rejected-for-quality";
+    dropped.push({ id, where, group, question: collapse(item.question ?? item.title), answer: item.options ? item.answer : undefined,
+      evidence: evidenceList(item), reasons: [...new Set([...quoteErrors, ...checkErrors, ...(s?.reasons ?? [])])] });
+  }
+
+  const count = (g) => dropped.filter((x) => x.group === g).length;
+  const L = ["# Rejected items: " + key, "",
+    dropped.length + " of " + total + " items do not reach data/. Every quote was re-checked against the PDF text: " + count("quote-problem") + " item(s) with a quote not found.",
+    "", "A quote found in the PDF shows where an item came from. It does not prove the answer is right.", ""];
+  for (const [g, title] of Object.entries(AUDIT_GROUPS)) {
+    if (!count(g)) continue;
+    L.push("## " + title + " (" + count(g) + ")", "");
+    for (const x of dropped.filter((d) => d.group === g)) {
+      L.push("- **" + x.where + "** (" + x.id + ") " + x.question);
+      if (x.answer) L.push("  - Keyed answer: " + x.answer);
+      for (const e of x.evidence) L.push("  - PDF p." + e.page + ': "' + collapse(e.quote) + '"');
+      if (x.reasons.length) L.push("  - Why: " + x.reasons.join("; "));
+    }
+    L.push("");
+  }
+  fs.writeFileSync(path.join(dir, "rejected.md"), L.join("\n") + "\n");
+  writeJson(path.join(dir, "audit.json"), { module: key, total, dropped });
+  console.log(key.split("/").pop() + ": " + dropped.length + "/" + total + " rejected -> " + rel(path.join(dir, "rejected.md")));
+  for (const [g, title] of Object.entries(AUDIT_GROUPS)) if (count(g)) console.log("  " + String(count(g)).padStart(4) + "  " + title);
+  return count("quote-problem");
+}
+
+// A module key audits one module; a subject key audits every scored module of that subject.
+function cmdAudit() {
+  const arg = String(args._[1] ?? args.module ?? fail("give a module or subject key")).replace(/\\/g, "/").replace(/\/+$/, "");
+  let keys = [arg];
+  if (arg.split("/").length === 4)
+    keys = fs.readdirSync(workDir(arg)).filter((d) => fs.existsSync(path.join(workDir(arg), d, "score.json"))).sort().map((d) => arg + "/" + d);
+  if (!keys.length) fail("no scored modules under " + arg);
+  const unproven = keys.map((k) => auditModule(normKey(k))).reduce((a, b) => a + b, 0);
+  process.exit(unproven ? 1 : 0);
 }
 
 // ---------------- validate ----------------
@@ -648,7 +735,7 @@ function cmdToolchain() {
   console.log(`languages ${LANGUAGES.join(", ")}`);
 }
 
-const commands = { run: cmdRun, extract: cmdExtract, split: cmdSplit, merge: cmdMerge, check: cmdCheck, blind: cmdBlind, score: cmdScore, write: cmdWrite, report: cmdReport, validate: cmdValidate, toolchain: cmdToolchain };
+const commands = { run: cmdRun, extract: cmdExtract, split: cmdSplit, merge: cmdMerge, check: cmdCheck, blind: cmdBlind, score: cmdScore, write: cmdWrite, report: cmdReport, audit: cmdAudit, validate: cmdValidate, toolchain: cmdToolchain };
 if (!commands[cmd]) {
   console.log(HELP);
   process.exit(cmd && cmd !== "help" ? 2 : 0);

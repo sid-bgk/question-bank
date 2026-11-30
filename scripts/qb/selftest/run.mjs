@@ -53,6 +53,16 @@ try {
   qb("blind", path.join(here, "candidates.json"));
   const blind = fs.readFileSync(path.join(tmp, "work", ...MODULE.split("/"), "blind.json"), "utf8");
   expect("blind file hides answers and explanations", !/"answer"|"explanation"|"evidence"|"verify"/.test(blind));
+
+  const work = path.join(tmp, "work", ...MODULE.split("/"));
+  const items = JSON.parse(blind).items.map((b) => ({ id: b.id, chosen: b.options?.[0], scores: { grounded: 5, clarity: 5, distractors: 4, depth: 3 } }));
+  fs.writeFileSync(path.join(work, "review.json"), JSON.stringify({ items }));
+  qb("score", path.join(here, "candidates.json"), path.join(work, "review.json"));
+  fs.copyFileSync(path.join(here, "candidates.json"), path.join(work, "candidates.json")); // where the pipeline keeps it
+  const au = qb("audit", MODULE);
+  const audited = JSON.parse(fs.readFileSync(path.join(work, "audit.json"), "utf8"));
+  expect("audit flags the rejected item whose quote is not in the PDF",
+    au.status === 1 && audited.dropped.filter((d) => d.group === "quote-problem").length === 1, au.stdout + au.stderr);
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });
 }
