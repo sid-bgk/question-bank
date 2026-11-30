@@ -26,6 +26,40 @@ Arguments: `$ARGUMENTS`
 
 ## 0. Preflight
 
+### Sync git first
+
+Do this before anything else. `<subject>` is the last part of the subject key (the PDF file name
+without `.pdf`, or the end of `--subject`).
+
+1. `git status --porcelain --untracked-files=no`: if it prints anything, **stop** and tell the user
+   which files have uncommitted changes. Never stash, discard or commit them yourself.
+   (Untracked files are fine.)
+2. Update `main`:
+   ```
+   git switch main
+   git pull --ff-only origin main
+   ```
+3. Choose the working branch. Look for `questions/<subject>` with
+   `git fetch origin` and `git branch --all --list "*questions/<subject>"`.
+   - **It does not exist:** `git switch -c questions/<subject>`.
+   - **It exists and is not yet merged into `main`** (`git log --oneline main..<branch>` prints
+     commits): it holds modules already generated, so continue on it, or they would be generated
+     again. `git switch questions/<subject>`; if it is also on origin,
+     `git pull --ff-only origin questions/<subject>`; then `git merge --no-edit main` to get the
+     latest tools.
+   - **It exists but is fully merged** (no commits in `main..<branch>`):
+     `git switch questions/<subject>` and `git merge --ff-only main`.
+4. If any command fails (no network, diverged history, merge conflict), **stop** and show the user
+   the output. For a conflict, run `git merge --abort` first. Never force, reset or rebase.
+5. If switching or pulling changed anything under `.claude/skills/generate-questions/`, read this
+   file again and follow the new version.
+
+Tell the user in one line which branch you are on. If `git branch --no-merged main --list
+"questions/*"` lists branches for **other** subjects in the same semester, also say that their
+questions are not on `main` yet, so merging both later may conflict in the semester's `index.ts`.
+
+### Check the tools
+
 ```
 npm run qb -- toolchain
 ```
@@ -176,7 +210,7 @@ If the subject is new, also check that its semester is wired into the course `in
 
 ## 8. Commit and summarise
 
-Commit only `data/` changes on branch `questions/<subject>`, one commit per module
+Commit only `data/` changes on the `questions/<subject>` branch chosen in step 0, one commit per module
 (`Add <subject> module N questions (generated from PDF)`). Then tell the user, per module:
 kept/generated counts, how many programs were compiled and run, the main reasons items were dropped,
 and the paths of `qb-work/<key>/report.md` (it has 5 random questions with their PDF quotes for a
