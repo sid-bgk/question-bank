@@ -1,0 +1,1202 @@
+{
+  "source": {
+    "pdf": "Introduction_to_Artificial_F-CSIT361_.pdf",
+    "sha256": "ab6e23b76728114023927b57f99a8410f95ff8370b4ea6fa257fe6ebaceef341",
+    "pages": 239
+  },
+  "generatedAt": "2026-12-05T12:14:14.774Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "4560b0154b22": {
+      "section": "mcq",
+      "sectionRef": "3.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "Games don’t require a lot of knowledge; all we need to know is the game’s rules, acceptable moves, and circumstances under which we can win or lose."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "438fa11f5b3a": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "In such a game, the gains of the winners are precisely equal to the losses of the losers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2ad8ab6d6ee2": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "A pure strategy is one that a player continually employs without considering the tactics of other players."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5b0f5ee63239": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Mixed strategies are a group of tactics that a player selects with a certain fixed probability on a specific move in a game. There is a probabilistic situation as a result."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2aa2cf6469e7": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "The ideal strategy is one that, regardless of the opponent’s approach, puts the player in the best advantageous position. Any departure from this plan would reduce his reward."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "386993420d4f": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Instead, it seems that people use a high level heuristic examination and base their conclusions on information from past, present, or recent interactions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4b6d80026d97": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "Exploitation selects the best action that has been identified thus far, whereas exploration selects a different alternative option to enhance the current policy."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "942c8fea18b0": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "Because their scripts are static, agents frequently lack flexibility and make mistakes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "72cdb38e1943": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "such as character recognition and design reinforcement, where characters in video games would learn from their own actions and evolve accordingly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fd2278951ba8": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "Certain plays are risky or ineffective since it is evident that they would end the engagement or result in a piece loss right away with no chance of capturing the opposing player."
+        },
+        {
+          "page": 114,
+          "quote": "By using a plausible move generator in place of the legal move generator, these moves can be avoided."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "534f7950b3dc": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "It involves the maintenance of two threshold values, one of which represents the lower bound on the value that may finally be assigned to a maximising node"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "32eebb1e2652": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "it becomes apparent that alpha is a bound that grows bigger as higher values of the evaluation function are discovered at a certain level."
+        },
+        {
+          "page": 116,
+          "quote": "Similar to this, as additional nodes are opened at the 2-ply level in Fig. 5.8, the value of beta will fall."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "64347352cff2": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "If a node’s static evaluation function value exceeds the β-value for minimisers, reject it."
+        },
+        {
+          "page": 118,
+          "quote": "The tree under T is pruned because any nodes with values higher than this value are unacceptable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2eb3cb52ba75": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "for which static values must be computed for all bd leaf nodes, and the best scenario, for which static values must be computed for around 2bd/2 leaf nodes."
+        },
+        {
+          "page": 118,
+          "quote": "The amount of static evaluations actually tends to be closer to the best case scenario than the worst one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b555c87f5f1a": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "In the worst-case scenario, normal minimax evaluation remains unaffected."
+        },
+        {
+          "page": 118,
+          "quote": "The actual outcome must fall somewhere between the worst scenario, for which static values must be computed for all bd leaf nodes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5bc4f49e325f": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "It should be emphasised that the ordering of the nodes at the lower levels of the tree is crucial to the effectiveness of alpha-beta pruning."
+        },
+        {
+          "page": 118,
+          "quote": "It is a lower bound that, depending on how well the actions are actually organised, may or may not be close to the actual outcome."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "faab9a0f5874": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "Alpha-beta pruning can significantly narrow the search and give the option of much deeper game tree exploration with the same amount of evaluations. As a result, this heuristic is virtually always used"
+        },
+        {
+          "page": 119,
+          "quote": "The α-β method does not stop the explosive exponential growth; it just gets a little reprieve from its effects."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "89823ce17316": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "When we have two consecutively occupied cells and the third cell is empty, it ought to offer a greater value."
+        },
+        {
+          "page": 121,
+          "quote": "We are literally one move away from the third cell now that we have occupied the first two in a row, so it is a very advantageous situation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3e8bfa65f77f": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "King is typically worth more than the combined values of all the pieces, ensuring that he should be preserved even if all other pieces must be sacrificed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d8116c0e0d0f": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "Take the scenario where the opponent’s king can only move to two positions, both of which can be the pawn’s next killing locations. The positional value of the pawn in this scenario could be greater than 1000"
+        },
+        {
+          "page": 123,
+          "quote": "The placement of the pieces on the board is decided by one."
+        },
+        {
+          "page": 123,
+          "quote": "This pawn’s positional power is far greater than that of a queen, who is not endangering the king."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "e6e90f188d53": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 124,
+          "quote": "More parts entail more computing, which takes more time. We can explore more states if we can limit the number of components we keep to those that make sense."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2537ed246641": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 124,
+          "quote": "In a nutshell, the parts were created just for playing Gary. Against a different player, that might not be effective."
+        },
+        {
+          "page": 124,
+          "quote": "IBM created the Deep Blue particularly to defeat Gary, and it contains many of the previous manoeuvres Gary used."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2ef9f7dc5a1e": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "the game tree, which depicts the process of a game with a tree whose nodes and edges indicate states and actions"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2809ad86ff10": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "As we can see, a game matrix presupposes simultaneous action from every participant. Since the matrix must exhaustively expand the game tree to include"
+        },
+        {
+          "page": 127,
+          "quote": "all potential histories in order to describe sequential decisions, as seen in the above picture, this representation is unscalable for sequential decision games."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4b4cceafbc1c": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "Poker and Mahjong are two examples where it is impossible to predict your opponents’ card stacks."
+        },
+        {
+          "page": 128,
+          "quote": "Players cannot see the actual game state s in a game with imperfect information, hence we cannot represent strategy with π(a|s)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "9fc833c9120c": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 128,
+          "quote": "One item receives two bids, and the highest bidder wins the auction. However, each participant just knows his own appraisal of the object and is unaware of the rival’s assessment"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "87e3fe07b977": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "perfect recall, which implies that every player can memorise every event that occurs during the game process, regardless of the game category."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d950e9b8bf7c": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 134,
+          "quote": "We increase the total reward of each state by R(sₑ) for every state along the route from the leaf state to the root state. It is clear that n.acc_reward / n.visit is a neutral estimator for u(s)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "7e1675921b61": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "it may result in a suboptimal subtree dominating if it initially appears superior, which would violate the second criterion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "35358a0e4bb0": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "If s’ is only visited a few number of times, it is clear that the exploratory term is enormous, indicating that there is significant uncertainty in the estimation of u(s’)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2240e72eaebe": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "Publishers are more likely to fund games with a well-guaranteed market since big licences, like Tomb Raider, Sonic, and movie crossover titles, sell regardless of how good the game is made."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "deba4d8ad0a8": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "it may happen during game play (online generation) or game development (offline generation)."
+        },
+        {
+          "page": 140,
+          "quote": "whether it is entirely stochastic and uses a seed that is generated at random, or whether it is deterministic and uses a parameter vector to generate content."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "663ac21d8193": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "The alternative is to use a generation and testing strategy, where a lot of information is produced, goes through a validation stage, and is then discarded if it doesn’t adhere to the limits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "82a221c1fc55": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "a generic game player (GGP) is a piece of gaming software that excels in playing a range of games rather than concentrating on just one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e9e3afc83b64": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "Player Experience Modeling: To locate the game appropriately, one must be aware of the player’s potential and level of enthusiasm. This may include particular game difficulty tweaking."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a2ec387ab4ed": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "This feature enables the game creators to identify how players use the game, the pass they are playing most frequently, and the reasons they stop playing in general."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "07e2689f4463": {
+      "section": "mcq",
+      "sectionRef": "Check Your Understanding",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "A depth-first technique is used in the minimax procedure. The value can then be transferred up the path one level at a time after one path has been explored as far as time will allow."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "06cb607d66b0": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "Gaming analytics powered by artificial intelligence creates distinctive experiences and enables developers to quickly identify actual faults. The right fix may be sent before it has any impact on the game"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fcdde9791da4": {
+      "section": "brief",
+      "sectionRef": "3.1.1",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "A pure strategy is one that a player continually employs without considering the tactics of other players."
+        },
+        {
+          "page": 110,
+          "quote": "By selecting pure strategies with set probability, each participant aims to maximise predicted gains or minimise expected losses."
+        },
+        {
+          "page": 109,
+          "quote": "The value of the game is the anticipated result when players employ their ideal strategy."
+        },
+        {
+          "page": 110,
+          "quote": "For instance, in an election between two candidates, the gains of one candidate are equal to the losses of the other candidate in terms of votes."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c9971846ad1a": {
+      "section": "brief",
+      "sectionRef": "3.1.3",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "It involves the maintenance of two threshold values, one of which represents the lower bound on the value that may finally be assigned to a maximising node"
+        },
+        {
+          "page": 118,
+          "quote": "If any node’s static evaluation function value is smaller than the α -value for maximisers, reject it."
+        },
+        {
+          "page": 118,
+          "quote": "The amount of static evaluations actually tends to be closer to the best case scenario than the worst one."
+        },
+        {
+          "page": 119,
+          "quote": "The α-β method does not stop the explosive exponential growth; it just gets a little reprieve from its effects."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "a76795d9fb86": {
+      "section": "brief",
+      "sectionRef": "3.1.4",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "Heuristics are used by static evaluation functions to determine the worth of non-terminal states."
+        },
+        {
+          "page": 122,
+          "quote": "The benefit of having numerous open sequences is that we can still attempt another even if the opponent blocks one."
+        },
+        {
+          "page": 123,
+          "quote": "The placement of the pieces on the board is decided by one. They are given more points if they occupy critical locations"
+        },
+        {
+          "page": 124,
+          "quote": "More parts entail more computing, which takes more time. We can explore more states if we can limit the number of components we keep to those that make sense."
+        },
+        {
+          "page": 124,
+          "quote": "For instance, if we are playing against a player who excels at forking, we must give the danger of forking more weight."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1a6f8a18e4e4": {
+      "section": "brief",
+      "sectionRef": "3.1.5",
+      "evidence": [
+        {
+          "page": 128,
+          "quote": "The Bellman equation serves as the foundation for most reinforcement learning techniques. Surprisingly, it derives from the state utility’s plain definition, commonly known as value function V:"
+        },
+        {
+          "page": 129,
+          "quote": "It claims that there is a Nash equilibrium strategy (NES) for every finite game in which no player can gain anything by simply altering their strategy."
+        },
+        {
+          "page": 129,
+          "quote": "Like a result, although not optimal, as in the prisoner’s dilemma, a Nash equilibrium strategy is conservative yet good and functions well in practise."
+        },
+        {
+          "page": 130,
+          "quote": "The core concept of MCTS is how to construct game trees based on the current game state sₒ and determine utility functions u(s) or u(s, a) for future states."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "ed4f660484a4": {
+      "section": "brief",
+      "sectionRef": "3.1.6",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "The ability to procedurally generate content could lower the cost of engaging numerous designers to produce it manually. It could also serve as a source of inspiration for the designers"
+        },
+        {
+          "page": 140,
+          "quote": "When it comes to how the content is produced, it may happen during game play (online generation) or game development (offline generation)."
+        },
+        {
+          "page": 140,
+          "quote": "The latter strategy, which is now the one that the research community uses most frequently, is based on the content search inside the space of potential solutions."
+        },
+        {
+          "page": 141,
+          "quote": "Authors of a genetic algorithm for the development of levels for the video game Angry Birds presented one with a similar purpose"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "327de177846f": {
+      "section": "case_study",
+      "sectionRef": "3.1.3",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "may reduce the average branching from a node in chess from 30 to 10, which would reduce the number of nodes that need to be evaluated in a 6 ply search from 729 million to just 1 million."
+        },
+        {
+          "page": 117,
+          "quote": "When the values are shifted back, Q takes the minimum of 6 and 8 and R takes the minimum of 3 and 9."
+        },
+        {
+          "page": 118,
+          "quote": "A minimiser is Q. S and T are maximizers, and the values of their static evaluation function serve as the maximum values of their descendants."
+        },
+        {
+          "page": 119,
+          "quote": "After looking at node G, we may conclude that moving toward B is assured and has a score of 3, whereas moving along C has a static evaluation function value of 3.2."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "66068bd16cca": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "may reduce the average branching from a node in chess from 30 to 10, which would reduce the number of nodes that need to be evaluated in a 6 ply search from 729 million to just 1 million."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "50013a908b9d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "When the values are shifted back, Q takes the minimum of 6 and 8 and R takes the minimum of 3 and 9."
+        },
+        {
+          "page": 118,
+          "quote": "As a result, the value of is set to 6, which is the lowest value a maximiser node can acquire."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "196a7d3bc002": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "R has a value of 3, which is below the cut-off value, in the tree above. Consequently, every branch under R is completely discarded."
+        },
+        {
+          "page": 118,
+          "quote": "If any node’s static evaluation function value is smaller than the α -value for maximisers, reject it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "335ee6b8ac05": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 119,
+          "quote": "We should stop investigating C since, on a scale of 0–10, 3.2 is only very marginally better than 3."
+        },
+        {
+          "page": 119,
+          "quote": "As a result, we can spend more time investigating other branches of the tree that might be more beneficial."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e49afc93b2a1": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 119,
+          "quote": "Still, as the depth increases, the quantity of work necessary grows impossible. The α-β method does not stop the explosive exponential growth; it just gets a little reprieve from its effects."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "56934d4b7a47": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "Being a maximizer, P will undoubtedly choose Q. Moving to node Q ensures a value of 6 for P, the maximiser."
+        },
+        {
+          "page": 118,
+          "quote": "This figure of serves as a benchmark. Any node with a value greater than this value is accepted, whereas any node with a value lower than this value is rejected."
+        },
+        {
+          "page": 118,
+          "quote": "When Q is minimised, it will shift to S. The highest value that a minimiser can be allocated is used as a reference and is denoted by the value of S (6)."
+        },
+        {
+          "page": 118,
+          "quote": "If a node’s static evaluation function value exceeds the β-value for minimisers, reject it."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "29963935e9f6": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "may reduce the average branching from a node in chess from 30 to 10, which would reduce the number of nodes that need to be evaluated in a 6 ply search from 729 million to just 1 million."
+        },
+        {
+          "page": 119,
+          "quote": "The “α-β” operation can also be used to obstruct new paths that, at most, offer only marginal improvements over previously investigated paths."
+        },
+        {
+          "page": 119,
+          "quote": "aids in stopping the exploration of a subtree that only has a small window of opportunity for improvement over other well-known portions."
+        },
+        {
+          "page": 115,
+          "quote": "Alpha-beta pruning can significantly narrow the search and give the option of much deeper game tree exploration with the same amount of evaluations."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2522c03219db": {
+      "section": "case_study",
+      "sectionRef": "3.1.5",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "The game tree is initially created with the current state as the root node, as illustrated below. Subsequent calls to the build function add nodes to the game tree and incrementally update utilities."
+        },
+        {
+          "page": 135,
+          "quote": "Up until the point where a node is not fully expanded, we always choose the best child; at that point, we expand the node by inserting a new child in accordance with the prior probability"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "0a34c463b49c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "Examples are the games of chess, go, soduku, and tic tac toe, in which every player action is made public and the game board represents the entire game state."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "aa2438bb950f": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "The closer π(a|sₒ) approximates to the ideal strategy, the more budget we have and the more times we call construct."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e027f84b82ed": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "Backprop: Update the utilities for all nodes along the path by propagating the reward data backward from node i to the root."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eab8b08b9c84": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "When playing games against opponents, we can emulate the opponent policy by using the minimax search to select the worst child rather than the best."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "e35fc29ffee2": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "We can also employ alternative techniques, just as Alpha Go estimates utility in addition to rollout using value function V(s)."
+        },
+        {
+          "page": 137,
+          "quote": "Use a linear combination of the utility function’s delta and the value network’s v_θ(s) rollout result"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "102a3a1b25ed": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 134,
+          "quote": "Locate the ideal child state and take the root state’s recommended action to"
+        },
+        {
+          "page": 135,
+          "quote": "Due to statistical randomness, the second term can assist us in avoiding local optima."
+        },
+        {
+          "page": 136,
+          "quote": "The reward distribution of MCTS fluctuates over time, but an important finding is that it also tends to converge with time because the game tree will eventually grow to its full extent."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "aa415bf28882": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "Monte Carlo Rollout (Rollout): Return the payout for the terminal state after simulating the game from node i’s state to the finish."
+        },
+        {
+          "page": 133,
+          "quote": "In actuality, the utility function in MCTS won’t need to be explicitly defined. We merely need to declare the utility function’s “delta,” such as the rollout outcome, then use backprop to accumulate deltas."
+        },
+        {
+          "page": 137,
+          "quote": "Instead of the exploratory phrase UCT, use PUCT."
+        },
+        {
+          "page": 137,
+          "quote": "Use a tree expanding prior probability and an RL trained policy network as the rollout policy."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
