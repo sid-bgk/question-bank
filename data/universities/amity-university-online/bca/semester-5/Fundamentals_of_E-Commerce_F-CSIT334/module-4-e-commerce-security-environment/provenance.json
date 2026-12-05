@@ -1,0 +1,3013 @@
+{
+  "source": {
+    "pdf": "Fundamentals_of_E-Commerce_F-CSIT334.pdf",
+    "sha256": "078289141f00303c2f51438bc1165d2b85f60df7f80d48ccc0d52ac78ff998b1",
+    "pages": 313
+  },
+  "generatedAt": "2026-12-05T05:32:04.276Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "574b7963008c": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "The Internet lacks several fundamental security protections seen in older networks like the telephone system or broadcast television networks since it was never intended to be a global marketplace with billions of users."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4c51d8732cc5": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "These authentications do not provide absolute assurance of a person’s identity. The system doesn’t care who is on the other side as long as the password and the security question answers match."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "804066385139": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "The decision to declare payments made or received using electronic payment systems is up to the business. It is simple to cheat taxes because the IRS has no way of knowing if a person is telling the truth or not."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bfb6c9aa8cfc": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "After each pay period concludes, it is crucial to verify our pay slip often to make sure everything is correct. Failure to do so could lead to payment conflicts brought on by anomalies and technological problems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "aab72a7171ca": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "E-cash is a paperless cash system that makes anonymous money transfers possible. E-cash is free for the consumer, but it costs the vendors money."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d5c84b0db214": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "It is a form of attack that gets around standard authentication procedures to provide an attacker unauthorised access to a system. It operates in the background and conceals itself from the user"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "36135ff7037b": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "The targeting system continues to function normally without interference, so neither the sender nor the recipient of the messages are aware that their discussion is being tracked."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e59b1e972db1": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "It entails installing a data-skimming gadget in the ATM card reader. The information is transferred from the magnetic strip to the device when the customer swipes their card through the ATM card reader."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dbbf76a18a53": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "At the time of a POS transaction, it is frequently done in merchant stores. In this scenario, the salesman stealthily copies the card information from the customer’s card while taking it for payment processing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ab570010645e": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "These calls and SMSs seem to be coming from a reputable source, but they are fraudulent. Vishing and phishing’s primary goals are to obtain a customer’s PIN, account information, and passwords."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "eddad37c0a65": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "The integrity of the message has been compromised, for instance, if an unauthorised person intercepts and modifies the contents of an online communication, such as by rerouting a bank wire transfer into a different account."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2e973d34d497": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "A cryptographic hash function accepts an arbitrary block of data as input and outputs a fixed-size string or hash value"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c4ccc8123468": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Any given set of data’s hash can be easily calculated. ◌◌ It is challenging to create a text with a specific hash."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "47525f81b655": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "The credit card issuer will normally side with the consumer because the merchant lacks legally sufficient evidence that the customer placed the order for the goods because merchants typically do not receive a physical copy of a signature."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ae04f77b127b": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "The capacity to ensure that messages and data are only accessible to those who are allowed to read them is referred to as confidentiality."
+        },
+        {
+          "page": 217,
+          "quote": "privacy refers to the power to manage how information about a client provided to an online retailer is handled."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4889c56d0958": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "if hackers obtain credit card or other information from an e-commerce site, they violate both the privacy of the people who provided the information and the confidentiality of the data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "43dd375b820a": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "The configuration data and include files in a Web application should be located outside the root directory that is provided by the Web server in order to preserve their confidentiality."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0fb457eacd73": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "Software is said to be “survivable” if it can recover as quickly and with as little damage as possible from any assaults that it cannot withstand or repel"
+        },
+        {
+          "page": 219,
+          "quote": "protect itself from the majority of known attacks as well as as many novel ones as feasible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d62a51ae424e": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "The programme may alter its response times to successive requests through “graceful degradation,” resulting in a lesser level of service yet maintaining some level of availability."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4d74876cedf5": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "A number of “carding forums” (websites that enable the sale of stolen credit card and debit card numbers), including Shadowcrew, Carderplanet, and Cardersmarket"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0fc5d3030539": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "Security is a business and technology expense that might interfere with conducting business. Profitability can be harmed by excessive security, while business failure could result from insufficient security."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "211e1f5dd243": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "Since there have been so many high-profile data breaches in recent years, customers’ tolerance for better security has grown."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "184ffa40bdf9": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "there is an unavoidable conflict between citizens’ needs to act anonymously (and conceal their identities) and government authorities’ obligations to uphold public safety"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8efa8e25c5d3": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "Malicious code used to be frequently written by lone hackers with the intention of simply slowing down computers. These days, however, it’s more likely to be created by a group of hackers or a group supported by a nation-state"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5d010060bbf9": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "Because using an exploit kit usually doesn’t require a lot of technical knowledge, even beginners can become cybercriminals."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "22b4564b2b83": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "Malvertising is a term for the practise of embedding malicious code in an online advertising chain, including Google and other ad networks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0f507bdfb0dc": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "The majority of malicious advertising in previous years took the form of drive-by downloads that took advantage of the numerous zero-day security flaws that frequently affected Adobe Flash"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "548e03e6ce7e": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "Malware that is downloaded together with an accidently or purposely requested file is known as a drive-by download."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0566cea9c87a": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "Most computer viruses have the capacity to proliferate as well as generate a “payload.” The payload may be mildly destructive—deleting files, formatting the computer’s hard disc"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "69e8df2edb2e": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "A worm is made to spread from computer to computer, rather than just from file to file. The replication of a worm does not always require its activation by a user or application."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "84f619158e41": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "In order to conceal their transactions from authorities, hackers frequently demand that their victims pay with Bitcoin."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "068983659f61": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "The Trojan horse is not a virus in and of itself because it does not replicate, but it is frequently a means of introducing viruses or other harmful code onto a computer system"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "575c5bd7bd50": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "When the bot is installed, your computer becomes a “zombie” that may be controlled by an outsider (the “bot-herder”) and responds to external commands given by the attacker."
+        },
+        {
+          "page": 225,
+          "quote": "of seized computers that are used for criminal purposes such spamming, DDoS attacks, credential stuffing campaigns (false login attempts)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7b2ec4b0cc79": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "Malicious programming that operates at the server level has the power to shut down a whole website, preventing millions of users from accessing it. Such occurrences don’t happen very often. At the client level, malicious code attacks happen far more frequently"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1a4199b786ef": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "Despite the fact that the download agreement contains all the information required for informed permission, marketing companies objected to having their products referred to as spyware"
+        },
+        {
+          "page": 227,
+          "quote": "PUPs are distinguished by McAfee from other forms of malware, such as viruses, Trojan horses, and worms, which may be fairly presumed to be user-"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3dcf93351e48": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "It’s possible that the box has already been checked, and the opt-out options may be purposefully vague."
+        },
+        {
+          "page": 226,
+          "quote": "Without paying close attention, the user may consent to download the unsolicited and perhaps harmful software if they rush through this process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1114d6290b8d": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "A programme that can monitor and alter a user’s browser settings, such as changing the browser’s home page or transferring information about the websites visited to a remote computer, is known as a browser parasite"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2c55f780100b": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "cryptojacking involves the installation of a browser parasite that uses a computer’s processing capacity to mine cryptocurrencies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0898140b519b": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "A user’s keystrokes, copies of emails and instant conversations, and even screenshots can all be obtained using spyware (and thereby capture passwords or other confidential data)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0f811d7de4fb": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "By allowing other users of a Wi-Fi network to covertly hijack the browser and gather any data entered into it, Superfish inadvertently exposed users to a security risk."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3703f1ea9270": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "In order to deter manufacturers from releasing products containing adware programmes, Microsoft and reliable security companies have redefined adware programmes as malware."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b982a5f4cea7": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "Scammers frequently try to convince their victims that they must provide personal information immediately, or they would suffer serious consequences like having their accounts frozen or getting hurt."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3bdfeb47188f": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "Never click on links or open attachments unless you are certain the source is trustworthy. Instead of clicking the link, type the address into your browser."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b5f7eddf6568": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "mimicking or spoofing the recognisable, trusted logos of well-known, legal businesses, phishing scammers give their prey a false sense of security, or they pose as friends or family members of their victims."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7a642de718ec": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "Digital vandalism simply aims to harm, destroy, or render inoperable data, computers, or networks, as opposed to digital espionage, which has as its goal the theft and exploitation of data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6fbe762e997c": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "The business can find gaps in the computer system’s defences by paying hackers to attack the system from the outside."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "43ba9ca3d75d": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "doxing in their attacks on institutions, businesses, and even people (gathering and exposing personal information of public figures, typically from e-mails, social network posts, and other documents)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "14e988b1cc5c": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "Hacktivism gives hacking a political spin. Politicians are frequently targeted by hacktivists who use tactics including data theft, distributed denial of service attacks,"
+        },
+        {
+          "page": 230,
+          "quote": "Sharing previously private information is part of their objective since they frequently have a strong belief that knowledge should be available to everyone."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "351a5bec1fe3": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "type of cybervandalism called “Zoombombing” emerged in 2020 amid the Covid-19 pandemic, which increased interest in using the videoconferencing programme Zoom."
+        },
+        {
+          "page": 230,
+          "quote": "Hackers were able to infiltrate Zoom meetings and broadcast pornography, racial slurs, and other disruptive content to meeting participants by exploiting numerous Zoom security flaws."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "22756be6db26": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "However, their acts raise red flags, particularly when such hackers expose security holes that make it simpler for other thieves to access a system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "844ac5327f53": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "As the merchant (the website) is no longer protected by the benefits of physical verification such as signature check, photo ID, etc., the card not present situation, such as when purchasing online, offers a higher threat."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a64e1f7155ee": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "It is nearly impossible to reverse the chargeback if the merchant does not have any physical evidence (such as a delivery signature) to refute the cardholder’s claim."
+        },
+        {
+          "page": 235,
+          "quote": "As a result, the merchant will be required to pay the full cost of the fraudulent transaction."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "182260fb1800": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "When a card is stolen from the postal service before it reaches its owner’s destination, it becomes a not-received item (NRI), also known as a postal intercept."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "37fe4f0d9abb": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "the fraudster contacts the card company to request that mail be forwarded to a different address. The fraudster requests a replacement card and reports the card as lost."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4629c56632d1": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "employees and cashiers at commercial businesses carry pocket skimming devices, a battery-operated electronic magnetic stripe reader, with which they swipe customer cards to obtain customer card information."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "bdac599e2eae": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "A fraudster can change cards by re-embossing them, which involves applying heat and pressure to the information that was originally embossed on the card"
+        },
+        {
+          "page": 233,
+          "quote": "by re-encoding them, which involves using computer software to change the way the magnetic stripe data on the card is encoded."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1afb500c2078": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "The magnetic stripe data on this card is authentic, but it has the appearance of a hotel room key, allowing fraudsters to use it at POS machines that don’t require card validation or verification"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2279bae6db12": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "Once they have these credentials, fraudsters use stolen credit card information to make purchases from a legitimate website. The scammer then uses the customer’s credit card numbers to buy other items."
+        },
+        {
+          "page": 234,
+          "quote": "Products are provided at steep discounts and shipped without requiring payment. The phoney website mimics a real auction or a conventional sales website."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "cbf4fbad0aee": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "Most of these websites make the promise to be free, but in order to verify an individual’s age, they need a legitimate credit card number."
+        },
+        {
+          "page": 235,
+          "quote": "The purpose of these websites is to collect as many credit card numbers as they can."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3bc5e4c10716": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 236,
+          "quote": "if a merchant’s chargeback rate for any three-month period exceeds the predetermined rate (1% of all transactions or 2.5% of the total dollar volume, for example), the merchant may be charged a fee for each chargeback."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6cdbef2def9e": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 236,
+          "quote": "in the absence of fraud protection measures, one or more fraudsters could quickly cause serious harm to a company before the affected stakeholders even become aware of the issue."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0494d5a39ee0": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "A faked email can, for example, have a forged sender email address that is intended to deceive the recipient about who sent the email."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8ff912a801c1": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "IP spoofing is the process of creating TCP/IP packets using another person’s source IP address to make it appear as though the packets are coming from a reliable host."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "018f98fea71f": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "Pharming, which automatically directs a web link to a different location from the one intended, can be used to spoof a website by having the site appear to be the intended destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "73a4e7c33256": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "Spoofing and pharming compromise a site’s integrity even though they don’t physically harm files or network servers."
+        },
+        {
+          "page": 237,
+          "quote": "Spoofing not only compromises integrity but also authenticity because it is impossible to identify the real source of a message."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7a04ca5325e5": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "These are websites that falsely claim to provide a certain good or service but are actually nothing more than a collection of adverts for other websites, some of which are harmful."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "230e0d23c331": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "Sniffers are useful for locating potential network problems when used properly, but when used illegally, they can cause harm and are challenging to find."
+        },
+        {
+          "page": 237,
+          "quote": "Passwords, emails, business files, and private reports can all be stolen by hackers using sniffers, which can be installed anywhere on a network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2032f45d20de": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 238,
+          "quote": "While sniffing attacks normally entail passive monitoring, man-in-the-middle (MitM) attacks are more active and involve active listening."
+        },
+        {
+          "page": 238,
+          "quote": "This enables the attacker to alter the communication’s content."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "63235949e718": {
+      "section": "mcq",
+      "sectionRef": "4.1.8",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 238,
+          "quote": "In actuality, insider theft poses a greater financial threat to commercial entities than robberies. More money is stolen by bank staff than by bank robbers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d852ca677d46": {
+      "section": "mcq",
+      "sectionRef": "4.1.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "Both malicious insiders and unintended data breaches caused by user carelessness must be a concern for businesses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ec08d3513624": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "DoS assaults frequently involve attempts to coerce site owners into paying hackers tens of thousands or even hundreds of thousands of dollars in exchange for ending the DoS attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "28798f3408c1": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "hackers were able to guess the administrator passwords of popular devices (which are frequently admin or 12345, which are factory defaults)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a7c901410bde": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "On the other hand, fulfilling a request places a heavy burden on the server because it must create all the pages, process any queries, and load the database’s results in accordance with the request."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2ce58f460e43": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "Volumetric attacks concentrate on consuming network bandwidth and saturating it through amplification or a botnet to reduce the users’ access to it."
+        },
+        {
+          "page": 240,
+          "quote": "Examples: NTP Amplification, DNS Amplification, UDP Flood attack, and TCP Flood attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "24f418e6c850": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "By sending SYN messages with a fake IP address, a SYN attack takes advantage of the TCP Handshake. The victim server continues to respond despite not getting a concluding acknowledgement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f3ffa92f0752": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "it involves contacting a DNS server from a spoof IP address and arranging your request so that the DNS server replies to the intended victim with a substantial amount of data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "790a221ac574": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "It is effective at slowing down web scrapers and brute-force login attempts. However, rate restriction alone is not likely to stop compound DDoS attacks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "719a61ef8f4a": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "whitelisting describes a system that grants access to the network’s resources only to the IP addresses, URLs, domain names, etc. that are listed in the list."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dd94d923dffd": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "Ease of detection/mitigation: A DoS originates from a single site, making it simpler to identify its source and break the connection."
+        },
+        {
+          "page": 243,
+          "quote": "On the other hand, a DDoS attack hides its source by emanating from numerous distant sites."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c7b034023432": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "Multiple hosts that have been infected with malware (bots) are coordinated by a DDoS assault to form a botnet that is controlled by a command-and-control (C&C) server."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "277da6d945e6": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "The process of converting ordinary text or data into cypher text, which can only be read by the sender and the recipient, is known as encryption."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "64a37cd01276": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "Nonrepudiation—prevents the user from denying he or she sent the message."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6bcb64d0d0ff": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "the word “Hello” in plain text would be changed into the cypher text “JGNNQ” if we employed the cypher “letter plus two,” which means to replace every letter in a word with a new letter two places forward."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "428c80dc35b5": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "Each word’s letter order is altered in a transposition cypher in a methodical manner. Leonardo Da Vinci wrote his shop notes backwards so that they could only be read with a mirror."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "63b6ff02af94": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "In symmetric key cryptography, the communication is encrypted and decrypted using the same key by both the sender and the recipient."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "66eb4b5871a3": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "They must send the key across a supposedly unsafe media where it could be taken and used to decode messages in order for them to share the same key."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1a4255b6b13d": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "Third, you would need a secret key for each party you transacted with in commercial use, when we are not all on the same team."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "eb6b45330712": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "he or she may use a modern desktop PC to decode the message in a matter of seconds by brute-forcing all 256 possible keys."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4ec733b341f6": {
+      "section": "mcq",
+      "sectionRef": "4.2.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "Today, Advanced Encryption Standard (AES), which supports key sizes of 128, 192, and 256 bits, is the most popular symmetric key algorithm."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7e251ffecdf8": {
+      "section": "mcq",
+      "sectionRef": "4.2.1b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "The issue of exchanging keys is resolved via public key cryptography, also known as asymmetric cryptography."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "02a29eff813a": {
+      "section": "mcq",
+      "sectionRef": "4.2.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "Two digital keys—a public key and a private key—that are connected mathematically are utilised in this procedure. The owner keeps the private key a secret, while the public key is made available to the public."
+        },
+        {
+          "page": 246,
+          "quote": "The same key, however, cannot be used to decrypt a message after it has been encrypted using the keys."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f65d510feda4": {
+      "section": "mcq",
+      "sectionRef": "4.2.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "The keys are generated using one-way functions, which are mathematical methods."
+        },
+        {
+          "page": 246,
+          "quote": "The keys (128, 256, and 512 bits) are sufficiently long that it would require a tremendous amount of processing power, even on the most powerful and fastest computers, to deduce one key from the other."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0316ea56ab8f": {
+      "section": "mcq",
+      "sectionRef": "4.2.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "sender, even while we may be certain the message was not read or understood by a third party (message secrecy)."
+        },
+        {
+          "page": 247,
+          "quote": "Furthermore, there is no guarantee that the communication was not modified in some way while in transit."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c53e6efb2aca": {
+      "section": "mcq",
+      "sectionRef": "4.2.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "A digest of the message is initially created using a hash function to validate its integrity and make sure it hasn’t been changed while in transit."
+        },
+        {
+          "page": 248,
+          "quote": "After receiving a message, the recipient applies the hash function to it and verifies that the same result is produced. If that’s the case, the message hasn’t changed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d4eeb654a935": {
+      "section": "mcq",
+      "sectionRef": "4.2.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "In order to verify the authenticity of the communication, the recipient of this signed cypher text first utilises the sender’s public key."
+        },
+        {
+          "page": 248,
+          "quote": "The recipient uses his or her private key to acquire the hash value and original message after authentication."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2909f9c7e50e": {
+      "section": "mcq",
+      "sectionRef": "4.2.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "The digital signature, when used to sign a hashed document, is exclusive to a certain person as well as specific to the content and varies for each document."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a1a231facad8": {
+      "section": "mcq",
+      "sectionRef": "4.2.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "One approach is to encrypt and send the symmetric key using public key cryptography while using the more effective symmetric encryption and decryption for large documents."
+        },
+        {
+          "page": 248,
+          "quote": "The recipient’s public key is used to encrypt the symmetric key, which is necessary to decrypt the document."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0c6f45fb2884": {
+      "section": "mcq",
+      "sectionRef": "4.2.1c",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "The name of the subject or company, the subject’s public key, a digital certificate serial number, an expiration date, an issuance date, the certification authority’s (CA) digital signature"
+        },
+        {
+          "page": 246,
+          "quote": "The owner keeps the private key a secret, while the public key is made available to the public."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2f22da696e6a": {
+      "section": "mcq",
+      "sectionRef": "4.2.1c",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "How can we be certain that individuals and organisations are who they say they are? Anyone can pretend to be someone else by inventing a private key and public key pair."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "58a4f01e37c5": {
+      "section": "mcq",
+      "sectionRef": "4.2.1c",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "The CAs and digital certificate processes that are recognised by all parties are referred to as public key infrastructure (PKI)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ce05cd333d9d": {
+      "section": "mcq",
+      "sectionRef": "4.2.1c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "The URL of a “secure” site will start with “https,” and your browser will display a closed lock image when you sign in. This indicates that the website has a digital certificate from a reputable CA."
+        },
+        {
+          "page": 251,
+          "quote": "The majority of e-commerce websites do not keep client data in encrypted form."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c2c3fef05da8": {
+      "section": "mcq",
+      "sectionRef": "4.2.1c",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "The user generates a public/private key pair and submits a request for certification to a CA with the user’s public key in order to create a digital certificate."
+        },
+        {
+          "page": 250,
+          "quote": "The CA then signs the message digest with its private key after creating it from the certificate itself (much like a hash digest)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8c6db6870ef4": {
+      "section": "mcq",
+      "sectionRef": "4.2.1c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 251,
+          "quote": "known as code signing. The developer’s identity and the integrity of the code are verified when end users decrypt the signature with the matching public key."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dc2776c1fef0": {
+      "section": "mcq",
+      "sectionRef": "4.2.1c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 251,
+          "quote": "PKI is primarily used to safeguard Internet messages in transit and is ineffective against insiders—employees—who have authorised access to company networks and consumer data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1e03d1e21f60": {
+      "section": "mcq",
+      "sectionRef": "4.2.1c",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 251,
+          "quote": "According to several digital signature regulations, even if you weren’t the one using the private key, you are still liable for anything it does."
+        },
+        {
+          "page": 251,
+          "quote": "This differs significantly from the credit card policies that apply to mail-order or telephone orders, where you have the option to contest the credit card charge."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8e9748b31d90": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 252,
+          "quote": "However, adding security just above TCP is another broadly applicable method. The Secure Sockets Layer (SSL) and its companion Internet standard, Transport Layer Security, serve as the best examples of this strategy"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "53065e21ee42": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 252,
+          "quote": "In essence, SSLv3.1 can be seen as the Internet standard TLS, which is backwards compatible with SSLv3 and quite similar to it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "48fb21c53708": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 252,
+          "quote": "It is clear that one layer directly uses TCP. This layer, often known as the SSL Record Protocol, gives various higher layer protocols the fundamental security functions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "32f7b9754019": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 253,
+          "quote": "For SSL connections, this protocol offers the following two services: ◌◌ Confidentiality - using conventional encryption. ◌◌ Message Integrity - using a Message Authentication Code (MAC)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8bbf1bc01a62": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 253,
+          "quote": "An application message is transferred after being broken up into smaller, more manageable pieces."
+        },
+        {
+          "page": 253,
+          "quote": "The compressed data is then used to calculate a message authentication code using a shared secret key."
+        },
+        {
+          "page": 253,
+          "quote": "Then, symmetric encryption is used to encrypt the compressed message and MAC."
+        },
+        {
+          "page": 253,
+          "quote": "The last step is to prepend a header with the fields listed below:"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "500d5e9cb0f6": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 254,
+          "quote": "done to update the cypher suite that will be applied to this connection by copying the pending state into the current state."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "dbdac2d0a11a": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "CipherSuite: List of cryptoalgorithms supported by client in decreasing order of preference."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "3a03ee9fd21a": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "If requested, the client sends a certificate (if none available then it sends a no certificate alert instead). The client then transmits the client key exchange message."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9bb1a5af3a7e": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 257,
+          "quote": "A firewall creates a barrier between an internal network that is believed to be reliable and secure and another network (such as the Internet) that is not believed to be reliable and secure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6d9f3bb0438e": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 257,
+          "quote": "A packet will be let to pass without additional processing if the firewall’s status table determines that it matches an existing connection."
+        },
+        {
+          "page": 257,
+          "quote": "A packet will be assessed in accordance with the rule defined for new connections if it does not match an already established connection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "539e0ed6aaf0": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 257,
+          "quote": "Stateless firewalls require less memory and can operate more quickly with basic filters that don’t need to seek up sessions."
+        },
+        {
+          "page": 257,
+          "quote": "Nevertheless, they are unable to make more difficult choices based on the level of host-to-host communication."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "345b93812ccb": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 258,
+          "quote": "Firewalls can limit or completely stop the transmission of networked computer worms and trojans by checking all packets for improper content."
+        },
+        {
+          "page": 258,
+          "quote": "The forwarding of packets to their destination may take longer as a result of the additional inspection criteria."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9a898661dca9": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 258,
+          "quote": "Socket filters are another name for application firewalls that intercept socket calls."
+        },
+        {
+          "page": 258,
+          "quote": "application firewalls operate by applying filtering rules (allow/ block) per process rather than by filtering connections by port."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bf7a0d640728": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 259,
+          "quote": "The NAT function was initially created to address the restricted number of IPv4 routable addresses that could be used or assigned to businesses or individuals"
+        },
+        {
+          "page": 259,
+          "quote": "An ever-more-important safeguard against network spying is hiding the addresses of protected devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3bc81c501177": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 260,
+          "quote": "Firewalls are unable to defend against social engineering and other non-technical security concerns."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7d13eb789b48": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 257,
+          "quote": "network layer firewalls, also known as packet filters, prevent packets from passing through the firewall unless they comply with the established rule set."
+        },
+        {
+          "page": 259,
+          "quote": "Firewalls are unable to stop the transmission of software or files that are tainted with viruses."
+        },
+        {
+          "page": 259,
+          "quote": "Firewalls are unable to stop password abuse. ◌◌ Incorrectly configured security policies will not be protected by firewalls."
+        },
+        {
+          "page": 260,
+          "quote": "Firewalls are unable to protect compromised systems. It is advised to keep all Internet-capable devices updated as a result."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7ef8c53f1b04": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 260,
+          "quote": "Routinely changing the router’s username and password, checking the security configurations, and putting up a guest network for guests are all possible ways to protect a router."
+        },
+        {
+          "page": 259,
+          "quote": "A firewall should not be the sole factor taken into consideration for defending the home network due to the constantly changing nature of cyber threats."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3f9467ee9e5f": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "Availability: The capacity to guarantee that an e-commerce site continues to operate as planned is referred to as availability."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6024606098b0": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "Ransomware is a sort of malware that locks your computer or files to prevent you from accessing them"
+        },
+        {
+          "page": 223,
+          "quote": "ransomware frequently displays a warning stating as much and requesting payment in order to open the machine and prevent prosecution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7e8be7a0af31": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "Site cloning: Site cloning is the practise of con artists copying a full website or just the pages where you make your purchase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ecc5e0ddb3f8": {
+      "section": "mcq",
+      "sectionRef": "4.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "They are also known as attacks due to state exhaustion. The protocol stack’s layer 3 and layer 4 vulnerabilities are the main targets of these attacks."
+        },
+        {
+          "page": 240,
+          "quote": "Examples: SYN Flood attack and Ping of Death."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f9f56a844e75": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "A direct access attack occurs when a hacker physically gains access to the computer in order to perform an unauthorised action or install different kinds of software to undermine security."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2228588524d9": {
+      "section": "brief",
+      "sectionRef": "4.1.1",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "Integrity is the capacity to guarantee that data being shown on a website, or transferred or received over the Internet, has not been modified in any way by an unauthorised person."
+        },
+        {
+          "page": 217,
+          "quote": "The capacity to prevent e-commerce players from repudiating (or denying) their online acts is referred to as nonrepudiation."
+        },
+        {
+          "page": 218,
+          "quote": "The capacity to guarantee that an e-commerce site continues to operate as planned is referred to as availability."
+        },
+        {
+          "page": 219,
+          "quote": "These six dimensions are protected by e-commerce security. Security as a whole is endangered if even one of them is compromised."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "86c855cd3f23": {
+      "section": "brief",
+      "sectionRef": "4.1.2",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "A virus is a computer programme that has the ability to replicate or make copies of itself, and spread to other files."
+        },
+        {
+          "page": 223,
+          "quote": "A worm is made to spread from computer to computer, rather than just from file to file."
+        },
+        {
+          "page": 224,
+          "quote": "The Trojan horse is not a virus in and of itself because it does not replicate, but it is frequently a means of introducing viruses or other harmful code onto a computer system"
+        },
+        {
+          "page": 224,
+          "quote": "Viruses, worms, and Trojan horses all have backdoors that let an attacker get remote access to a compromised machine."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3fe65a3ea92d": {
+      "section": "brief",
+      "sectionRef": "4.1.6",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "An existing card that has been obtained illegally can be tampered with by deleting the metallic strip with a strong electro-magnet."
+        },
+        {
+          "page": 233,
+          "quote": "Almost all credit cards now feature holograms, which are incredibly challenging to effectively fake."
+        },
+        {
+          "page": 233,
+          "quote": "The majority of counterfeit fraud cases involve skimming, which is the electronic copying of one card’s magnetic stripe’s original data onto another."
+        },
+        {
+          "page": 234,
+          "quote": "The magnetic stripe data on this card is authentic, but it has the appearance of a hotel room key, allowing fraudsters to use it at POS machines that don’t require card validation or verification"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "24b1e898fbaa": {
+      "section": "brief",
+      "sectionRef": "4.1.6",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "since consumer responsibility for credit card transactions is often limited by law, cardholders are the party who suffers the least damage from fraudulent credit card transactions."
+        },
+        {
+          "page": 235,
+          "quote": "Because they must assume complete responsibility for the losses caused by fraud, merchants are the party most impacted by credit card fraud, especially in card-not- present transactions."
+        },
+        {
+          "page": 236,
+          "quote": "The merchant is required to pay an extra processing fee to the acquiring bank for every chargeback in addition to the fines imposed by card associations."
+        },
+        {
+          "page": 236,
+          "quote": "By implementing sophisticated IT systems for fraud detection, issuers and acquirers must also invest heavily in combating fraud."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3cecc7cf0e29": {
+      "section": "brief",
+      "sectionRef": "4.1.9",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "DoS attacks are system-on-system attacks, whereas DDoS attacks include multiple systems attacking a single system."
+        },
+        {
+          "page": 242,
+          "quote": "Because DDoS attacks originate from various sources and make it difficult to distinguish between malicious and benign sites, preventing them is more difficult than preventing DoS attacks."
+        },
+        {
+          "page": 243,
+          "quote": "A DDoS assault uses multiple remote machines (zombies or bots), which enables it to deliver significantly more traffic from numerous locations at once and quickly overload a server while evading detection."
+        },
+        {
+          "page": 243,
+          "quote": "Tracking the true origin of a DDoS assault is far more difficult than tracing the origin of a DoS attack since a botnet is used."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1cf672578e90": {
+      "section": "brief",
+      "sectionRef": "4.2.1a",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "In a substitution cypher, every instance of a specific letter is routinely replaced by a different letter."
+        },
+        {
+          "page": 244,
+          "quote": "In symmetric key cryptography, the communication is encrypted and decrypted using the same key by both the sender and the recipient."
+        },
+        {
+          "page": 245,
+          "quote": "The entire encryption process fails if the secret key is misplaced or taken."
+        },
+        {
+          "page": 245,
+          "quote": "The size of the binary key used to encrypt the data serves as a proxy for the effectiveness of modern security measures."
+        },
+        {
+          "page": 245,
+          "quote": "A 56-bit encryption key is used by DES. The Triple DES Encryption Algorithm (TDEA), which essentially encrypts the data three times with independent keys"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "63dcad2903dc": {
+      "section": "brief",
+      "sectionRef": "4.2.1b",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "Authentication, nonrepudiation, and integrity can be achieved with public key cryptography used in a more complex way."
+        },
+        {
+          "page": 248,
+          "quote": "Using the recipient’s public key, the sender then encrypts the hash result plus the original message to create a single block of encrypted text."
+        },
+        {
+          "page": 248,
+          "quote": "The sender encrypts the full block of cypher text once again using the sender’s private key to ensure both the message’s validity and nonrepudiation."
+        },
+        {
+          "page": 248,
+          "quote": "The recipient then uses the same hash function on the original text as a final step, comparing the results to those sent by the sender."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9597e4893fe3": {
+      "section": "brief",
+      "sectionRef": "4.2.2",
+      "evidence": [
+        {
+          "page": 252,
+          "quote": "It is clear that one layer directly uses TCP. This layer, often known as the SSL Record Protocol, gives various higher layer protocols the fundamental security functions."
+        },
+        {
+          "page": 254,
+          "quote": "The server and client can negotiate a MAC algorithm, cryptographic keys, and an encryption method to employ to safeguard data sent in an SSL record."
+        },
+        {
+          "page": 255,
+          "quote": "Set up security features such as the protocol version, session ID, cypher suite, compression technique, and initial random numbers."
+        },
+        {
+          "page": 256,
+          "quote": "The end of the hello message phase is signalled by the server sending certificates, keys for exchange, and requests for certificates."
+        },
+        {
+          "page": 256,
+          "quote": "The client and server can now exchange application layer data because the secure connection has been established."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a296ba6b79fc": {
+      "section": "brief",
+      "sectionRef": "4.2.3",
+      "evidence": [
+        {
+          "page": 257,
+          "quote": "An applied rule set governs the incoming and outgoing network traffic in a firewall, which is a network security system."
+        },
+        {
+          "page": 257,
+          "quote": "Stateful firewalls keep track of the context of running sessions and utilise this “state information” to accelerate packet processing."
+        },
+        {
+          "page": 258,
+          "quote": "Insofar as it serves as a proxy on behalf of the network user, a proxy server serves as a gateway between one network to another for a particular network application."
+        },
+        {
+          "page": 259,
+          "quote": "Because users can still access harmful websites, firewalls are susceptible to internal threats or attacks."
+        },
+        {
+          "page": 260,
+          "quote": "Firewalls are unable to defend against social engineering and other non-technical security concerns."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "615e022866a8": {
+      "section": "case_study",
+      "sectionRef": "4.1.4",
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "The C2C juggernaut discovered an unauthorised database session in their primary servers scanning password files somewhere in the first few days of March 2014."
+        },
+        {
+          "page": 269,
+          "quote": "The criminals wanted to get hold of the staff login details for eBay in order to gain access to their database and steal user data."
+        },
+        {
+          "page": 227,
+          "quote": "Phishing is a sort of identity theft that depends on victims unknowingly disclosing personal information or data that can be used for evil."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "743b229a4329": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "The attacker would ask someone who already knew the password for it, either by pretending to be the original site or another, completely unrelated site."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cfa89bd28239": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "Staff members cannot log in unless they have both the password and a physical item, such as a USB key or an asymmetric public key generator, in their possession."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "507acdfae970": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "Scammers frequently try to convince their victims that they must provide personal information immediately, or they would suffer serious consequences like having their accounts frozen or getting hurt."
+        },
+        {
+          "page": 228,
+          "quote": "Phishing websites frequently employ URLs that resemble legitimate websites but contain a simple typo"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3e0ae69e3795": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "use that information for personal Phishing assaults (presenting themselves as e-Bay to the user, proving that with valid secret information and then asking for credit card numbers)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d1cd5859dbf9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "For the purpose of identity fraud, cybercriminals use many of the methods previously discussed, including malware, phishing, data breaches, and credit card theft."
+        },
+        {
+          "page": 229,
+          "quote": "Criminals can use this information to get loans, buy goods, or get other services like mobile phone or utility services."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0ca4e64497c9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "Staff members cannot log in unless they have both the password and a physical item, such as a USB key or an asymmetric public key generator, in their possession."
+        },
+        {
+          "page": 269,
+          "quote": "The workers would probably never have used a default password and would have known the difference between a legitimate eBay page and a phishing effort if they had been made aware of the deception involved in phishing."
+        },
+        {
+          "page": 228,
+          "quote": "When in doubt, hover your cursor over the sender’s email address to make sure it corresponds to the one you expect."
+        },
+        {
+          "page": 228,
+          "quote": "Use two-factor authentication, a phishing-detection browser, and maintain your systems’ security up to date."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c5f25c60c4ad": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "Because most people use the same password across the board, e-Bay themselves admitted that one of their own had fallen victim to the behavioural engineering ploy known as Phishing."
+        },
+        {
+          "page": 269,
+          "quote": "Then, they may either utilise the hijacked user accounts to bring down the entire e-Bay operation or, more likely, use that information for personal Phishing assaults"
+        },
+        {
+          "page": 229,
+          "quote": "For the purpose of identity fraud, cybercriminals use many of the methods previously discussed, including malware, phishing, data breaches, and credit card theft."
+        },
+        {
+          "page": 228,
+          "quote": "If you are uncertain about an email or website, call the business. Never reply to emails with personal details."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "fc56ea9d42f4": {
+      "section": "case_study",
+      "sectionRef": "4.1.9",
+      "evidence": [
+        {
+          "page": 270,
+          "quote": "Such an attack targeted PayPro, a well-known multinational provider of e-commerce. Since it was a layer 7 attack in this instance, the application was overloaded."
+        },
+        {
+          "page": 269,
+          "quote": "this is the equivalent of a swarm of slackers occupying the entire staff, packing the store to capacity, and keeping something on sale for themselves while preventing actual customers from seeing it."
+        },
+        {
+          "page": 240,
+          "quote": "These attacks concentrate on layer 7, which is where webpages are produced in response to requests made by end users."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "debec3cc653e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "These attacks concentrate on layer 7, which is where webpages are produced in response to requests made by end users."
+        },
+        {
+          "page": 240,
+          "quote": "Examples: HTTP Flood attack and attack on DNS Services."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "783a04a9cb97": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 270,
+          "quote": "An application level DDoS only requires one session, but that session asks the application to process a lot of data, therefore it consumes very little network resources."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fbfeb8bca042": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 270,
+          "quote": "Distraction - A more time-consuming attack, like brute-force technique cracking, may go undetected while the security staff is busy unblocking the internet."
+        },
+        {
+          "page": 240,
+          "quote": "DDoS smokescreening is another trend, in which attackers employ DDoS to divert attention while simultaneously introducing malware or viruses or stealing data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "82eb5c8328da": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "These assaults are expensive for busy e-commerce sites because they prevent customers from making purchases while the site is offline. Additionally, the reputation of a site suffers more harm the longer it remains offline."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "510300195f55": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "Network traffic is routed to a “black hole” in blackhole routing. Both malicious and non-malicious traffic is lost in the black hole in this scenario."
+        },
+        {
+          "page": 242,
+          "quote": "Controlling the rate of traffic sent or received by a network interface is known as rate limitation."
+        },
+        {
+          "page": 242,
+          "quote": "Blacklisting is a method of allowing traffic from all other sources while preventing traffic from the IP addresses, URLs, domain names, etc. listed in the list."
+        },
+        {
+          "page": 270,
+          "quote": "Fortunately, DDoS defence doesn’t need a totally devoted engineer because it can identify bad connections or requests and let only legitimate customers pass through."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "17c8eac98c17": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 270,
+          "quote": "Extortion - assault a website for a little time and then demand payment in a “ransom note” to stop another, much longer attack."
+        },
+        {
+          "page": 270,
+          "quote": "picture potential consumers passing by, noting how busy the business is, and thinking they would prefer shop elsewhere with fewer people than stand in line there."
+        },
+        {
+          "page": 240,
+          "quote": "According to a recent analysis by Neustar, 90% of the businesses that faced a DDoS attack also disclosed some kind of breach or related activity."
+        },
+        {
+          "page": 239,
+          "quote": "Even while these attacks don’t delete data or get access to protected regions of the server, they can ruin a company’s online presence."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
