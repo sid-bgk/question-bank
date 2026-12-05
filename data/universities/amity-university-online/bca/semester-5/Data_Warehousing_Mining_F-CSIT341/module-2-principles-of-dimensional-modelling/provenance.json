@@ -1,0 +1,1902 @@
+{
+  "source": {
+    "pdf": "Data_Warehousing_Mining_F-CSIT341.pdf",
+    "sha256": "779f66af2d89bbe2dc869f54aacf5f4cd8351aeb0b74f64333a7213df623d561",
+    "pages": 289
+  },
+  "generatedAt": "2026-12-05T06:16:32.833Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "425ed1275a03": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "The transaction record is separated into “facts,” which are often numerical transaction data, and “dimensions,” which are the reference data that places the facts in context."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "db36fa04e14f": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "A dimensional model is a tool used in data warehouses to read, summarise, and analyse numerical data such as values, balances, counts, weights, etc."
+        },
+        {
+          "page": 64,
+          "quote": "Relational models, on the other hand, are designed for the insertion, updating, and deletion of data in an online transaction system that is live."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "37178bbd17a4": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "Facts that are non-additive cannot be added at all. Averages are one illustration of this."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "490b3b2dfee9": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "Some of the dimensions can be aggregated with semi-additive facts whereas others cannot. Inventory levels are one instance of this,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2d71f3979fc6": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "From a modelling perspective, the fact table’s primary key is typically a composite key made up of all of its foreign keys."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e33aef17a930": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "There should be a fact table specific to each business function, and there presumably will be some unique dimension tables as well."
+        },
+        {
+          "page": 66,
+          "quote": "Typically, each business function has its own schema, which includes a fact table, a number of conforming dimension tables, and a few dimension tables that are special to that business function."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "71a94ac8d724": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The use of dimensional modelling offers a method for enhancing summary report query efficiency without compromising data integrity."
+        },
+        {
+          "page": 63,
+          "quote": "However, the extra storage capacity required to achieve that performance has a price. In general, a dimensional database needs a lot more room than its relational cousin."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "08d4b6ec5cd8": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "If separate schemas make use of various versions of a dimension table, the data and reports for summarization won’t match."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b9ec00426e10": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "A dimension table’s records create many-to-one relationships with the fact table. For instance, several sales of the same product or multiple sales to a same consumer may occur."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a9da9cf745fd": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "For instance, the product category field in the OLTP database might only be a simple integer, but the dimension table ought to have the text for the category."
+        },
+        {
+          "page": 68,
+          "quote": "If it’s necessary for maintenance, the code could also be stored in the dimension table."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "91beb97a8f4f": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "However, if a dimension attribute changes regularly, creating a snowflake dimension by assigning the attribute to its own table may make maintenance simpler."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0a16cc60cd3e": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "When the dimensional dependencies between the quarter and the year are understood, the database, for instance, can aggregate previous sales revenue on a quarterly basis to a yearly aggregation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "f78bca46b004": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "By lowering the amount of foreign keys in fact table records, this can significantly minimise the size of the fact table."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8e58b5e83fd8": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "More columns can be added to dimension tables without having an impact on currently running business intelligence applications that use these tables."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d402e6cee2f1": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "De-normalization is especially used when retrieval is crucial when insert, update, and delete operations are few, as they are when dealing with historical data in a data warehouse."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "279450e49012": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "De-normalization involves combining smaller tables to create larger ones in order tominimise joining procedures."
+        },
+        {
+          "page": 71,
+          "quote": "whereas in the de-normalized case, we would have a single table called EMP DEPT with the following attributes: eno, ename, job, sal, deptno, and dname."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3a9069ddf952": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 72,
+          "quote": "The term “measure” refers to values that depend on dimensions."
+        },
+        {
+          "page": 72,
+          "quote": "It has rupees_sold and units_sold as measure or aggregations, as well as time_key, item_code,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "760383bcb6fa": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 72,
+          "quote": "Foreign keys and measure columns are two common sorts of columns found in fact tables."
+        },
+        {
+          "page": 72,
+          "quote": "foreign keys are connected to dimension tables, and measures are made up of numerical facts. Dimension tables are often smaller in size than fact tables."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2955a6f0d021": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "The majority of the queries, such as aggregation, joining, and grouping, which are notoriously challenging to run over tabular databases, are pre-calculated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b8125abf02dc": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "First, a data model that is more understandable to business users than a tabular model must be made available to them. A dimensional model is what this one is known as."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5c235b635f89": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "To ensure that when the number of dimensions or the size of the database rises, the users do not notice any appreciable reduction in documentation performance."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5d554fc86258": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "Each dimension should be treated equally by an OLAP method in terms of its operational capability and organisational structure."
+        },
+        {
+          "page": 75,
+          "quote": "Selected dimensions may be given access to new operational capabilities, but all dimensions should be able to receive these additional jobs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d48ff3fe22cd": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "To achieve and keep up a constant level of performance when faced with a sparse matrix, the system must be simple to dynamically assume the distribution of the information and modify the storage and access."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "0ed7f6909967": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "Fundamental data manipulation includes drill-down and roll-up operations, as well as other manipulations that can be carried out organically and precisely using point-and-click and drag-and-drop techniques"
+        },
+        {
+          "page": 75,
+          "quote": "It does not require the usage of a menu or repeated visits to the user interface."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "f00d6bf3b0bd": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "Not all functions require the user to write data back, but an increasing number do, so the system should be able to manage multiple updates in a timely, secure manner."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "203d5ec83819": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 77,
+          "quote": "Drill-down can be finished by either showing new dimensions or going down a concept hierarchy for a dimension."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "64c375132801": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 77,
+          "quote": "By eliminating the time dimension, roll-up can be used to aggregate total sales by place rather than by location and by time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "db5537728fe3": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 78,
+          "quote": "Another way is to assess costs and reduce them as much as possible without impacting sales."
+        },
+        {
+          "page": 78,
+          "quote": "It may be expensive to hire a good salesperson, but the income they provide can make the expense worthwhile."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eb7629717aa2": {
+      "section": "mcq",
+      "sectionRef": "2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "The key distinction is that in a data warehouse, information is gathered from numerous operating systems as sources."
+        },
+        {
+          "page": 79,
+          "quote": "Therefore, preparing data for the data warehouse requires a distinct staging space."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "592c0cfd1d07": {
+      "section": "mcq",
+      "sectionRef": "2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "It could be expensive initially to buy tools from other sources. On the other hand, internal programmes could incur continuing costs for development and upkeep."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5f9853eede23": {
+      "section": "mcq",
+      "sectionRef": "2.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 80,
+          "quote": "Rectification and homogenization are the main data cleansing functions present in ETL technologies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "94c9469e8913": {
+      "section": "mcq",
+      "sectionRef": "2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "You resolve synonyms when two or more terms from several source systems have the same meaning. You resolve the homonym when a single term has several meanings across separate source systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "4ecfff7831d7": {
+      "section": "mcq",
+      "sectionRef": "2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "primary keys are not allowed to have predefined meanings"
+        },
+        {
+          "page": 81,
+          "quote": "The assignment of substitute keys derived from the major system keys of the source system is another aspect of data transformation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5f0b8caaa21c": {
+      "section": "mcq",
+      "sectionRef": "2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "it might not be required to maintain the data at this degree of granularity in the data warehouse."
+        },
+        {
+          "page": 82,
+          "quote": "In these circumstances, an appropriate summarization would be part of the data transformation process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "254d3d318729": {
+      "section": "mcq",
+      "sectionRef": "2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "The Data Warehouse only receives the updates that were made to the original data. Normally, an update is performed without erasing or changing previously stored data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "476635fc862b": {
+      "section": "mcq",
+      "sectionRef": "2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "which are normally executed in batch mode, should be automatically generated by the ETL tool once all mappings and transformations have been set."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "63b815208aff": {
+      "section": "mcq",
+      "sectionRef": "2.4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "Because of the de-normalization of the data, it has a good query performance because less join operations are needed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6ab5bfb0d4e0": {
+      "section": "mcq",
+      "sectionRef": "2.4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 84,
+          "quote": "Patiala and Amritsar. The records for these cities could lead to data duplication for the characteristics state and country."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "a18b8defbba3": {
+      "section": "mcq",
+      "sectionRef": "2.4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "The normalised properties of the snowflake schema reduce storage requirements despite the complexity of the source query joins."
+        },
+        {
+          "page": 87,
+          "quote": "It has poor query speed due to joins needed for normaliseddata;"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bd00bb6b5ad1": {
+      "section": "mcq",
+      "sectionRef": "2.4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "Fact constellation, which is a collection of many fact tables sharing dimension tables, is a metric for online analytical processing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c3bab4f7da11": {
+      "section": "mcq",
+      "sectionRef": "2.4.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "the fact tables shipping and sales share the dimension tables, namely location, item, and time,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8478a7d8634b": {
+      "section": "mcq",
+      "sectionRef": "2.4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "Due to data redundancy, which normalised schemas are intended to prevent, inserts and changes in star schemas may cause data anomalies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "23a275bc5b8a": {
+      "section": "mcq",
+      "sectionRef": "2.4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "This schema’s primary drawback is its intricate design, which was necessitated by taking several aggregation versions into account."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cd4de41c1925": {
+      "section": "mcq",
+      "sectionRef": "2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "For starters, not all the required elements were available. Most likely, the positioning of the remaining elements was also incorrect. Your data warehouse’s success depends on the right architecture."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "95925de25f21": {
+      "section": "mcq",
+      "sectionRef": "2.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "Online transaction processing is built into production applications including payroll, accounts payable, product purchasing, and inventory control (OLTP)."
+        },
+        {
+          "page": 90,
+          "quote": "These comprise tools including trend analysis, profiling, summary reporting, and forecasting."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "66f9c2d693c3": {
+      "section": "mcq",
+      "sectionRef": "2.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "It consists of all the software and application interfaces needed for data extraction from operational systems, preparation of the extracted data, and then loading the data into the data warehouse itself."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2f52e383b540": {
+      "section": "mcq",
+      "sectionRef": "2.5.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "It retains detailed, lightly summarised, and highly summarised information levels. Additionally, it keeps track of mete data, or data about data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bf92e72a3aa6": {
+      "section": "mcq",
+      "sectionRef": "2.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "This architecture has a vulnerability since it does not separate analytical and transactional processing as required."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ceb6e9301a2e": {
+      "section": "mcq",
+      "sectionRef": "2.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 93,
+          "quote": "in reality, it consists of four consecutive stages of data flow:"
+        },
+        {
+          "page": 93,
+          "quote": "The so-called Extraction, Transformation, and Loading Tools (ETL) may extract, transform, clean, validate, filter, and load source data into a data warehouse while combining disparate schemata."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8267db017484": {
+      "section": "mcq",
+      "sectionRef": "2.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 95,
+          "quote": "When one department is asked for data, it frequently responds slowly or with reluctance. They can be concerned about losing control or ownership of data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ec6effdf2976": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 96,
+          "quote": "An approach is data-driven because business requirements from the subjects for creating data marts are developed after the information has been obtained and integrated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "935ad05acbbd": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 96,
+          "quote": "Data from various sources are vetted, reorganised, and saved in a normalised (up to 3NF) database as the data warehouse."
+        },
+        {
+          "page": 97,
+          "quote": "To suit the data delivery needs of data warehouses, a denormalized dimensional database is modified in place of a normalised database for the data warehouse."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c33c5b3b1af7": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 97,
+          "quote": "it is necessary to build the data marts with conformed dimensions, which ensures that common items are represented consistently throughout all of the data marts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "92da85f04b7d": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 97,
+          "quote": "The benefit of the “bottom-up” design method is that it has a quick return on investment (ROI), as it requires far less time and effort to create a data mart"
+        },
+        {
+          "page": 98,
+          "quote": "New business units can be added to the data warehouse as needed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "341c496fcc1e": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "This could be useful in a variety of circumstances, but it’s especially useful when adhoc integrations are required, such when a new group or product is introduced to an organisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a260c2968cd8": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "In order to enable quick and effective access to the data, this step involves building the physical database and the logical structures related to the data mart."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6fffaf8668ff": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 102,
+          "quote": "In this step, the data mart’s lifespan management is included. The following management tasks are carried out in this step: 1. Providing safe access to the data. 2. Controlling the expansion of the data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "464c1629f257": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "The navigational map of the data warehouses is the end-user metadata. It makes it possible for end users to locate data in data warehouses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "15c6169aa21a": {
+      "section": "mcq",
+      "sectionRef": "2.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "Data about the removal of data from the source systems, such as data extraction frequencies, methods, and business rules, are included in the metadata for data extraction and transformation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7860b77456ed": {
+      "section": "mcq",
+      "sectionRef": "2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "By adding a new dimension or descending a concept hierarchy for an existing dimension, it gives extensive information."
+        },
+        {
+          "page": 108,
+          "quote": "In this example, the time dimension runs down from the level of quarter to the level of month on moving down."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2e5c27928063": {
+      "section": "mcq",
+      "sectionRef": "2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "In order to choose one dimension from a three-dimensional cube and create a two-dimensional slice, the user performs a slice operation."
+        },
+        {
+          "page": 110,
+          "quote": "the information returned is consequently more like a two-dimensional rectangle than a cube."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "88dc5a1e3f3d": {
+      "section": "mcq",
+      "sectionRef": "2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Without a reduction in the number of dimensions, the dice operation is comparable to the slice procedure. By choosing two or more dimensions from a predetermined cube, the Dice operation creates a new sub-cube."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "65b1d912e70a": {
+      "section": "mcq",
+      "sectionRef": "2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "The underlying RDBMS determines the ROLAP technology’s data size restriction. As a result, ROLAP does not place a storage cap on the volume of data that can be kept."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b1d5ec70450c": {
+      "section": "mcq",
+      "sectionRef": "2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "All array elements are defined in MOLAP, as opposed to ROLAP, which only saves records with non-zero facts; as a result, the arrays tend to be sparse"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c59ee2f3b4c3": {
+      "section": "mcq",
+      "sectionRef": "2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "Large amounts of data cannot be kept in the cube itself since all calculations must be done at the time the cube is constructed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "85d98c9589eb": {
+      "section": "mcq",
+      "sectionRef": "2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "HOLAP architecture is exceedingly complex because it allows both MOLAP and ROLAP servers, and there is a higher possibility of overlap, especially in their capabilities."
+        },
+        {
+          "page": 114,
+          "quote": "The advantages of MOLAP and ROLAP are combined in HOLAP, which also offers rapid access at all aggregation levels."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "da19dee1c097": {
+      "section": "mcq",
+      "sectionRef": "CS",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "When a deal isn’t in place, we’ll put a specific record in the dimension table with a descriptive string like “No Deal Applicable” to prevent null keys."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "951bb6ee834c": {
+      "section": "mcq",
+      "sectionRef": "CS",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "As a result, the Fact Table won’t show us the agreement that was in effect on a particular day if the products weren’t sold."
+        },
+        {
+          "page": 118,
+          "quote": "Additionally, we can use a type 2 SCD technique because this will be a slowly changing dimension (SCD) with shifting deals."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a4befc92b446": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "A schema is a logical definition of a database that logically connects fact and dimension tables. Star, Snowflake, and Fact Constellation schema are used to maintain Data Warehouse."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8b778b07db7f": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "ETL, which stands for Extraction, Transformation, and Loading, is the term used to describe the process of taking data from source systems and bringing it into the data warehouse."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "130a5bb6feab": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "In the snowflake schema, some dimension tables are normalised, which separates the data into additional tables. In a star schema, normalising the dimension tables is the procedure known as “snowflaking.”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "79180195f06f": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "The phrase “data mart” refers to a tiny, localised data warehouse created for a single function and is used to describe a department-specific data warehouse."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c1105eae9616": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "This stage involves obtaining data from the source, cleaning it up, transforming it into the appropriate format and level of detail, and transferring it into the data mart."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "9ed71e311bfe": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "In this step, the data is put to use through querying, analysis, report creation, chart and graph creation, and publication."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bebd8a5212ba": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "Literally, “data about data” is what meta data is. It describes the many types of information in the warehouse, where they are kept, how they relate to one another, where they originate"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bd5211d01182": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "In these circumstances, an appropriate summarization would be part of the data transformation process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "120da268dcb5": {
+      "section": "mcq",
+      "sectionRef": "2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 95,
+          "quote": "High upkeep is required for a data warehouse. The data warehouse may be impacted by changes to business processes or the organisation of source systems"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "567032b3b0a1": {
+      "section": "brief",
+      "sectionRef": "2.1",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "Both columns that hold numerical facts (commonly referred to as measurements) and columns that are foreign keys to dimension tables are common in fact tables."
+        },
+        {
+          "page": 65,
+          "quote": "Simple arithmetic addition can be used to group additive information together. Sales are an instance of this frequently. Facts that are non-additive cannot be added at all."
+        },
+        {
+          "page": 65,
+          "quote": "The relatively static data in the warehouse is stored in dimension tables, which are also referred to as lookup or reference tables."
+        },
+        {
+          "page": 65,
+          "quote": "From a modelling perspective, the fact table’s primary key is typically a composite key made up of all of its foreign keys."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "cb7636bc9ac4": {
+      "section": "brief",
+      "sectionRef": "2.3.1",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "The majority of the queries, such as aggregation, joining, and grouping, which are notoriously challenging to run over tabular databases, are pre-calculated."
+        },
+        {
+          "page": 76,
+          "quote": "OLAP systems must offer a multidimensional conceptual representation of the data, including full support for hierarchies."
+        },
+        {
+          "page": 76,
+          "quote": "All the data required by the apps should be able to be stored on the system. It is important to handle data sparsity effectively."
+        },
+        {
+          "page": 77,
+          "quote": "When used in conjunction with a data warehouse, OLAP can help to speed up data retrieval, reduce query drag, and reduce the backlog of applications."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b6c26588179c": {
+      "section": "brief",
+      "sectionRef": "2.4",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "The key distinction is that in a data warehouse, information is gathered from numerous operating systems as sources."
+        },
+        {
+          "page": 80,
+          "quote": "Rectification and homogenization are the main data cleansing functions present in ETL technologies."
+        },
+        {
+          "page": 81,
+          "quote": "You resolve synonyms when two or more terms from several source systems have the same meaning. You resolve the homonym when a single term has several meanings across separate source systems."
+        },
+        {
+          "page": 83,
+          "quote": "Typically, refresh is combined with static extraction to first populate a data warehouse."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3ac5d679d1f8": {
+      "section": "brief",
+      "sectionRef": "2.4.3",
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "Because of the de-normalization of the data, it has a good query performance because less join operations are needed."
+        },
+        {
+          "page": 86,
+          "quote": "the snowflake schema is a variation of the star schema that supports dimension table normalisation."
+        },
+        {
+          "page": 87,
+          "quote": "It has poor query speed due to joins needed for normaliseddata;"
+        },
+        {
+          "page": 88,
+          "quote": "the former always includes one fact table while the latter always includes several."
+        },
+        {
+          "page": 89,
+          "quote": "This schema’s primary drawback is its intricate design, which was necessitated by taking several aggregation versions into account."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "fcb9aff91f2c": {
+      "section": "brief",
+      "sectionRef": "2.5.2",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "Literally, “data about data” is what meta data is. It describes the many types of information in the warehouse, where they are kept, how they relate to one another, where they originate"
+        },
+        {
+          "page": 105,
+          "quote": "A unique identifier is required to avoid any confusion occurring between two fields of the same name from different sources."
+        },
+        {
+          "page": 106,
+          "quote": "We must be able to link the information we provide to end consumers back to the original data sets. All of this information regarding the operational data sources is contained in operational metadata."
+        },
+        {
+          "page": 104,
+          "quote": "Partitioning of data - refers to the breakup of data into separate physical units that can be handled independently."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "3e9673c8ccd7": {
+      "section": "case_study",
+      "sectionRef": "CS",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "Dimensional modelling is done in four steps using the Kimball method."
+        },
+        {
+          "page": 117,
+          "quote": "The role-playing dimensions are presented as views in the categories of City, Date, Customer Type, and Customer."
+        },
+        {
+          "page": 117,
+          "quote": "a bridge table with dual keys to represent the many-to-many link between customers and contracts. The primary key of the bridge table is a composite key made up of the contract ID and customer ID."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "e4d1ec935634": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "In this instance, shipment invoicing is the business process. The dimensional model’s highest level of detail is called granularity."
+        },
+        {
+          "page": 116,
+          "quote": "In our example, there is one row for each line item on the invoice."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "67b65220e1f4": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "The role-playing dimensions are presented as views in the categories of City, Date, Customer Type, and Customer. The corresponding tables include descriptions of the roles."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3b396be0257e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "Shipment mode and Shipment Class have a low attribute cardinality and are connected. Therefore, the technique for the shipment dimension is Type 4"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "09fa0f856b49": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "a bridge table with dual keys to represent the many-to-many link between customers and contracts. The primary key of the bridge table is a composite key made up of the contract ID and customer ID."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c98ad9c20831": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "Sessions with business representatives can help us grasp the demands of the organisation and its key performance indicators, compelling business problems, decision-making procedures, and supporting analytical requirements."
+        },
+        {
+          "page": 116,
+          "quote": "We have greater freedom when we learn more things since we have more information about the fact measurement, i.e., the smaller the atomic granularity."
+        },
+        {
+          "page": 117,
+          "quote": "A primary key to foreign key join is used to connect each dimension table to the fact table; however, the dimension tables are not connected to one another."
+        },
+        {
+          "page": 118,
+          "quote": "This situation emphasises how crucial it is to comprehend business requirements and the four-step dimensional modelling methodology."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "87712f86b153": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "When a deal isn’t in place, we’ll put a specific record in the dimension table with a descriptive string like “No Deal Applicable” to prevent null keys."
+        },
+        {
+          "page": 118,
+          "quote": "Additionally, we can use a type 2 SCD technique because this will be a slowly changing dimension (SCD) with shifting deals. We must add the Valid-From and Valid-To dates as characteristics for deals."
+        },
+        {
+          "page": 117,
+          "quote": "A join between a fact table and numerous dimension tables is known as a star query."
+        },
+        {
+          "page": 117,
+          "quote": "Star queries are identified by the cost-based optimizer, which also produces effective execution plans for them."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c3c384ead627": {
+      "section": "case_study",
+      "sectionRef": "CS",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "In this case, separate multiple data marts are first constructed, and then a data warehouse is designed using them. This method requires the integration of data marts because each data mart is independently built."
+        },
+        {
+          "page": 114,
+          "quote": "HOLAP, on the other hand, utilises cube technology for information that is summarised quickly. Cubes are smaller than MOLAP because detailed data is kept in a relational database."
+        },
+        {
+          "page": 103,
+          "quote": "Once in use, it becomes difficult to expand their coverage to other departments due to intrinsic design limits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "51e8841d3a52": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "In this case, separate multiple data marts are first constructed, and then a data warehouse is designed using them. This method requires the integration of data marts because each data mart is independently built."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "783f69edab86": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "HOLAP, on the other hand, utilises cube technology for information that is summarised quickly. Cubes are smaller than MOLAP because detailed data is kept in a relational database."
+        },
+        {
+          "page": 114,
+          "quote": "On the one hand, the higher scalability of ROLAP improves HOLAP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "23a47b8ae743": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Rotation is another name for the pivot action. To provide a different data presentation, this action rotates the data axes in view. It might entail switching the columns and rows."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6fa472f01f81": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "Once in use, it becomes difficult to expand their coverage to other departments due to intrinsic design limits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9bade6135f4a": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "The underlying RDBMS determines the ROLAP technology’s data size restriction. As a result, ROLAP does not place a storage cap on the volume of data that can be kept."
+        },
+        {
+          "page": 114,
+          "quote": "Large amounts of data cannot be kept in the cube itself since all calculations must be done at the time the cube is constructed."
+        },
+        {
+          "page": 114,
+          "quote": "HOLAP, on the other hand, utilises cube technology for information that is summarised quickly. Cubes are smaller than MOLAP because detailed data is kept in a relational database."
+        },
+        {
+          "page": 114,
+          "quote": "HOLAP architecture is exceedingly complex because it allows both MOLAP and ROLAP servers, and there is a higher possibility of overlap, especially in their capabilities."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a24702b94c3d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "Initiating the request for a data mart, acquiring information about the needs, and creating the data mart’s logical and physical design are all covered in this step."
+        },
+        {
+          "page": 101,
+          "quote": "This stage involves obtaining data from the source, cleaning it up, transforming it into the appropriate format and level of detail, and transferring it into the data mart."
+        },
+        {
+          "page": 102,
+          "quote": "This layer converts database operations and object names into business terms so that end users can communicate with the data mart using language that is related to business processes."
+        },
+        {
+          "page": 102,
+          "quote": "In this step, the data mart’s lifespan management is included."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
