@@ -1,0 +1,1800 @@
+{
+  "source": {
+    "pdf": "Data_Warehousing_Mining_F-CSIT341.pdf",
+    "sha256": "779f66af2d89bbe2dc869f54aacf5f4cd8351aeb0b74f64333a7213df623d561",
+    "pages": 289
+  },
+  "generatedAt": "2026-12-05T11:24:11.763Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "45116858bb6c": {
+      "section": "mcq",
+      "sectionRef": "4.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "To produce predictions, predictive mining jobs perform inference on the most recent data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "34e8f05af6d4": {
+      "section": "mcq",
+      "sectionRef": "4.1.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "each neuron applies an activation function (often non linear), resulting in an output value that will serve as the entry value that will be broadcast to the rest of the network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "666d2be7ff18": {
+      "section": "mcq",
+      "sectionRef": "4.1.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "An ANN model is defined by its topology (number of neurons and hidden layers and their connections), learning paradigm, and learning method."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b0a39338f684": {
+      "section": "mcq",
+      "sectionRef": "4.1.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "adaptive learning through examples, robustness in handling redundant and erroneous information, and significant parallelism."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f9c0f87d8033": {
+      "section": "mcq",
+      "sectionRef": "4.1.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "methods derived from classical statistics, such as linear discriminant analysis, lack the ability to compute non-linear functions"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f08149e213a6": {
+      "section": "mcq",
+      "sectionRef": "4.1.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "The output layer of a network used for classification typically includes as many nodes as there are classes, and the node of the output layer with the greatest value provides the network’s best guess"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2afc47d38196": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "When all of a branch’s entries have the same value in the output variable (pure leaf node), the division process is complete"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5578c149af21": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "the tree pruning will increase the model’s capacity for generalisation (as measured by test data), but at the expense of decreasing the level of purity of its leaves."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c7579fe8ead6": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "While post-pruning applies the pruning parameters to the entire tree, pre-pruning entails utilising halting criteria during the tree’s formation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3ac81c254dc8": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "creates binary decision trees with each node precisely divided into two branches. This groups many categories in one branch if the input variable is nominal and has more than two categories."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3556fb8d4567": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "The F test is applied if the aforementioned variable is continuous. The Chi-square test is utilised if the output variable is categorical."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e92120363d7e": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "it permits the partition of each node into more than one branch, leading to the creation of significantly wider trees than those produced by binary development techniques."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0323831d5c80": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "If an input variable is nominal categorical, the critical level of a Pearson Chi-square independence contrast between the input variable and the output variable is calculated"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8a1c78af8bf4": {
+      "section": "mcq",
+      "sectionRef": "4.1.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "have a predictive value (rather than just being descriptive) at the point at which their correctness is evaluated from separate data (test data) to those used in the model’s construction"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4fd2206b0174": {
+      "section": "mcq",
+      "sectionRef": "4.1.1c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "However, if we pick a k value that is too high, we will miss some locally interesting behaviour."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7e60bbac14bc": {
+      "section": "mcq",
+      "sectionRef": "4.1.1c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "The distance is determined by the measurement units used for the variables."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fdc398b49a61": {
+      "section": "mcq",
+      "sectionRef": "4.1.1c",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "For each new case to be classified, it can build a different approximation to the goal function, which is helpful when the target function is extremely complex"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9ccd8c99b655": {
+      "section": "mcq",
+      "sectionRef": "4.1.1c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "Then it allocates a class to the observation it wants to classify based on the classes of these neighbouring observations, using the majority vote of the neighbours to decide the class."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "6dfb290174f3": {
+      "section": "mcq",
+      "sectionRef": "4.1.1d",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "It is referred to as a “naive” classifier in this respect because the assumption known as class conditional independence, which holds that the impact of one attribute’s value on a given class is independent of the values of other attributes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "363cf2c0fe1e": {
+      "section": "mcq",
+      "sectionRef": "4.1.1d",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "since P(X) is constant for all classes, the classification procedure just requires us to maximise P(X|Ci)P(Ci)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0757dc534035": {
+      "section": "mcq",
+      "sectionRef": "4.1.1d",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "The technique assumes that a new case with this category in the predictor has zero probability if it is not present in the training data"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6c89b5d47186": {
+      "section": "mcq",
+      "sectionRef": "4.1.1d",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "The link between a continuous response variable and a group of predictor variables is investigated using linear regression. However, linear regression is inappropriate when the response variable is categorical."
+        },
+        {
+          "page": 189,
+          "quote": "Predicting binary variables (with values like as yes/no or 0/1) is its principal use."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "157325391752": {
+      "section": "mcq",
+      "sectionRef": "4.1.1d",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "The linear combination is converted into an interval [0, 1] via the logistic function (Ye, 2003)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "72f4a8e0046c": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "The general characteristics or attributes of a target class of data are summarised in data characterisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "30daa1a0db49": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "Although discrimination descriptions should include comparative measures that aid to discriminate between the target and contrasting classes, the formats of output presentation are similar to those for characteristic descriptions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5208e3f4bb70": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "Many of today’s OLAP systems limit dimensions to non-numeric data, and measures today’s OLAP systems (such as count, total, and average) only apply to numeric data."
+        },
+        {
+          "page": 192,
+          "quote": "In contrast, the database properties for concept development can be of several data types, such as numeric, nonnumeric, spatial, text, or image."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c45d3884e91b": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "The users direct and control the selection of dimensions and the implementation of OLAP operations, such as drill-down, roll-up, slicing, and dicing."
+        },
+        {
+          "page": 192,
+          "quote": "Concept description in data mining, in contrast, aims for a more automated approach that aids in deciding"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ca97cbc79299": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "sales managers may choose to view the data generalised to higher levels, such as aggregated by customer groups according to geographic regions, frequency of purchases per group, and customer income, rather than looking at individual customer transactions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0a66f45d5771": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "Before submitting an OLAP or data mining query for processing, it performs off-line aggregation. On the other hand, the attribute-oriented induction approach is a relational database query-oriented, generalization-based, on-line data analysis tool"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1d0d4c7b28c9": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "computation of multidimensional space can speed up attribute-oriented induction as well, some aggregations in the data cube can be computed online."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "11b717e9fa78": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "Finding even more distinguishing characteristics between the two classes may be aided by expanding or narrowing a dimension, such as occupation, or by including a new dimension, such as income level."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "53206dd651e2": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "A subsequence is a (frequent) sequential pattern if it regularly appears in a database of shoppers’ purchases, such as when a PC, digital camera, and memory card are purchased in that order."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "74d163d45a2b": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "Different structural forms, such as subgraphs, subtrees, or sublattices, which may be combined with item sets or subsequences, might be referred to as substructures."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "08f8fba084f2": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "Two metrics for rule interestingness are rule support and rule confidence. They demonstrate the utility and certainty of established rules, respectively."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9fb05bad5520": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "Strong rules are those that fulfil both a minimum support threshold and a minimum confidence criterion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5b156904e989": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "Find all frequent itemsets: Each of these itemsets must happen at least as frequently as a specific minimum support count, min sup, to be considered by definition."
+        },
+        {
+          "page": 195,
+          "quote": "Generate strong association rules from the frequent itemsets: These regulations must by definition meet minimum support and confidence requirements."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "31d7420c8764": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "Because it has a frequent superset, “{a1, a2, : : : , a100},” we are unable to include “{a1, a2, : : : , a50}” as a maximal frequent itemset."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e9c63ebdcf2d": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "Complete details about the frequent itemsets are contained in the set of closed frequent itemsets. For instance, from C, we can deduce (1) {a2, a45 : 2}"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bdec178d4e1f": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "Since “{I3, I5}” is not a member of “L2,” it is uncommon. So, take off I1, I3, and I5 from C3."
+        },
+        {
+          "page": 198,
+          "quote": "Therefore, C3 = {{I1, I2, I3}, {I1, I2, I5}} after pruning."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0c6067108590": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "The number of transactions that contain the itemsets A and B, as well as the number of transactions that contain the itemset A, are used to describe the conditional probability in terms of itemset support count"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f05919288d23": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "A 2-itemset that has a bucket count in the hash table for the associated item that is less than the support criteria cannot be frequent and ought to be eliminated from the candidate set."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a394c3ff57d6": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "Any frequent (k + 1)-itemsets cannot be present in a transaction that doesn’t contain any frequent k-itemsets. Therefore, since it won’t need to be taken into account"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bdd9fd2db66d": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "To be a frequent itemset, however, a set of items must be potentially frequent with regard to D in at least one of the partitions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "227e9b3ea995": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "We might overlook some of the worldwide frequent itemsets because we are looking for frequent itemsets in S rather than D."
+        },
+        {
+          "page": 202,
+          "quote": "To lessen the likelihood of this happening, we discover the frequent itemsets local to S with a support threshold that is lower than the minimal support"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a4f1d078848e": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "In contrast to Apriori, which decides new candidate itemsets only just before each complete database scan, this variation allows for the addition of new candidate itemsets at any stage in the analysis process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4e092490d696": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "such an expensive candidate generating procedure? Frequent pattern growth, often known as FP-growth, is an intriguing approach in this endeavour that uses the following divide-and-conquer tactic."
+        },
+        {
+          "page": 203,
+          "quote": "The compressed database is then divided into a number of conditional databases (a particular type of projected database), each linked to a single frequent item or “pattern fragment,”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b3aa4adbed14": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "Rule (R1) is misleading, though, because 75% rather than 66% of people are likely to buy videos."
+        },
+        {
+          "page": 204,
+          "quote": "because buying one of these products actually makes it less likely that you’ll buy"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ee9f856e2374": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "The lift of the provided Association rule according to the equation is P(game, video)/(P(game)*P.(video)) = 0.40/(0.60*0.75) = 0.89."
+        },
+        {
+          "page": 206,
+          "quote": "negative link between the occurrence of “game” and “video” because this number is smaller than 1."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "04d115ac826e": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "The lift of the association (or correlation) rule A ⇒ B is also known as Eq (Eq1), and it is identical to P(B|A)/P(B), or conf(A B)/sup(B)."
+        },
+        {
+          "page": 205,
+          "quote": "A and B are independent and there is no correlation between them if the outcome value equals 1."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c57bfc925175": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 209,
+          "quote": "The only two measures that are not null-invariant among the six that are addressed in this paragraph are lift and χ2."
+        },
+        {
+          "page": 208,
+          "quote": "a good interestingness measure should not be influenced by transactions that do not contain the itemsets of interest."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e40b5b7c623f": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "The likelihood of itemset B given itemset A and the probability of itemset A given itemset B, respectively, are the two conditional probabilities that make up this average."
+        },
+        {
+          "page": 207,
+          "quote": "The highest confidence of the two association rules is represented by the max conf measure."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e384adfd1e12": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "with the exception that the square root of the product of the probabilities of A and B is used for cosine."
+        },
+        {
+          "page": 207,
+          "quote": "But because the square root is used, the cosine value is only affected by the supports of A, B, and A B, not by the overall number of transactions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "53a4b9ed496d": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 209,
+          "quote": "IR(A,B) will be zero if the two directional implications between A and B are identical."
+        },
+        {
+          "page": 209,
+          "quote": "This ratio is independent of both the total number of transactions and the number of null transactions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3162cb622218": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "The classification rules may be expanded to include additional data records if the consistency is judged to be sufficient."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "30830c054b9b": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "Role-based practice: All sensitive data is tagged with role-based security restrictions based on internal protection policies and agreement guidelines."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b2183038063a": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "the issue of missing values is resolved by replacing a missing value with the value that occurs the most frequently for that characteristic."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5462140df5d1": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "Relevance Analysis − The unnecessary attributes may also be present in a database. To determine whether any two provided attributes are connected, correlation analysis is employed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e729173a5e07": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "When neural networks or other approaches requiring measurements are used in the learning phase, normalisation is performed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f22871fd7b4d": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "Robustness: It describes a classifier’s or predictor’s capacity to provide accurate predictions from supplied noisy data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e386fd7269fb": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "The accuracy of overall recognition can be increased by combining several models based on the subclasses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "70ef22654c9a": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "depending on the order in which the objects are presented, clustering algorithms may produce drastically different clusterings given a collection of data objects."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2e48d76d6c2a": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "You can cluster homes while taking into account restrictions like the city’s waterways and transportation networks, as well as the kinds and numbers of clients each cluster"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f7387a063c15": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Other times, the clusters might not be mutually exclusive, meaning that a data object might be a member of more than one cluster."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1720ed63ec13": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "Iterative relocation is a technique used in the partitioning method that involves moving an object from one group to another"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "dcd0b2412514": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "the approach cannot go back and change a particular merge or split decision if it later turns out to have been a bad one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "58048ab1a83f": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "The key benefit of this strategy is its quick processing time, which is usually unaffected by the quantity of data items and only depends on the number"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a8107f727053": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "The set of objects that can be clustered is limited by this constraint. Preprocessing makes it simple to manage, and the issue is thus reduced to a case of unrestricted clustering."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0b17ab2d5d5a": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "Pair-wise constraints may be used to accomplish this (i.e., pairs of objects labelled as belonging to the same or different cluster). Semi-supervised clustering is the name given to such a limited clustering procedure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "eb80ff29e4cc": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "However, highdimensional data may contain a large number of unimportant features, making similarity measurements suspect. As a result, clusters discovered throughout the entire space are frequently meaningless."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3d1344d272d5": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "When a computer’s communication behaviour deviates significantly from typical patterns (for example, when a huge number of packages are broadcast in a brief period of time), this behaviour may be regarded as a global outlier"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "87c71f7e74a4": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "If a subset of data objects inside a given data collection considerably deviates from the total data set, the subset becomes a collective outlier. The individual data objects might not all be outliers"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4b7154a09cef": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "prior knowledge of the relationships among data items, such as assessments of object distance or similarity, is required in order to identify collective outliers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "79a1fd83de50": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "Contextual attributes: The context of a data object is determined by its contextual properties. Contextual attributes in the temperature example could include time and place."
+        },
+        {
+          "page": 225,
+          "quote": "The temperature, humidity, and pressure in the temperature example might all be considered behavioural traits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "68b5771c7cc2": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "When the set of contextual attributes is empty, global outlier identification can be thought of as a specific instance of contextual outlier detection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6d5be9b5db67": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "A local outlier is an object in a data set whose density considerably differs from the neighbourhood where it is found."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "171842b12220": {
+      "section": "mcq",
+      "sectionRef": "CS",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "The Apriori technique can be used to construct a set of rules and related confidence levels between programmes by treating user profiles as transactions and the programme ratings contained inside as itemsets."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2dbe19f5b6dc": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "Because clustering lacks the class label information, it is referred to as unsupervised learning."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "36dd2043e6b6": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "After then, it continues to combine groups of items that are close to one another and share characteristics. Up until the termination condition is met, this merging process continues."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "34f04b5d8166": {
+      "section": "mcq",
+      "sectionRef": "4.1.1d",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 190,
+          "quote": "The slope of the regression line is represented by b."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a9e6c7c6c949": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "To eliminate boring rules that would otherwise be displayed to the user, objective interestingness measurements that are based on the statistics “behind” the data might be employed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "3824b93a9db7": {
+      "section": "brief",
+      "sectionRef": "4.1.1a",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "Input nodes, output nodes, and intermediate nodes (hidden layer) are the three primary types of nodes or layers that make up an ANN"
+        },
+        {
+          "page": 184,
+          "quote": "An ANN can be considered to have three benefits that make it particularly appealing for managing data: adaptive learning through examples, robustness in handling redundant and erroneous information, and significant parallelism."
+        },
+        {
+          "page": 184,
+          "quote": "The multilayer perceptron’s appeal is largely a result of its ability to serve as a universal function approximator."
+        },
+        {
+          "page": 184,
+          "quote": "The output layer of a network used for classification typically includes as many nodes as there are classes"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "696392f7b3bf": {
+      "section": "brief",
+      "sectionRef": "4.1.1d",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "since P(X) is constant for all classes, the classification procedure just requires us to maximise P(X|Ci)P(Ci)."
+        },
+        {
+          "page": 189,
+          "quote": "The simplicity, computational efficiency, and effective classification performance of NB classifiers are what make them appealing. Additionally, NB can deal with unknown or missing values with ease."
+        },
+        {
+          "page": 189,
+          "quote": "A generalised linear model (GLM) is a logistic regression (LR). Predicting binary variables (with values like as yes/no or 0/1) is its principal use."
+        },
+        {
+          "page": 190,
+          "quote": "Through a series of rounds, the model’s parameters are calculated using the maximum likelihood technique."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "eb1d0716562b": {
+      "section": "brief",
+      "sectionRef": "4.2",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "In contrast, the database properties for concept development can be of several data types, such as numeric, nonnumeric, spatial, text, or image."
+        },
+        {
+          "page": 192,
+          "quote": "The users direct and control the selection of dimensions and the implementation of OLAP operations, such as drill-down, roll-up, slicing, and dicing."
+        },
+        {
+          "page": 193,
+          "quote": "Before submitting an OLAP or data mining query for processing, it performs off-line aggregation. On the other hand, the attribute-oriented induction approach is a relational database query-oriented, generalization-based, on-line data analysis tool"
+        },
+        {
+          "page": 193,
+          "quote": "computation of multidimensional space can speed up attribute-oriented induction as well, some aggregations in the data cube can be computed online."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "dbc522c7ed9e": {
+      "section": "brief",
+      "sectionRef": "4.3.1",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "A level-wise search is an iterative method used by Apriori to explore (k +1)-itemsets using k-itemsets."
+        },
+        {
+          "page": 196,
+          "quote": "Members of Lk-1 are joinable if their first (k -2) items are shared, and this join is Lk-1 Lk-1."
+        },
+        {
+          "page": 197,
+          "quote": "Therefore, the candidate cannot be frequent either and can be eliminated from Ck if any (k -1)-subset of a candidate k-itemset is not in Lk-1."
+        },
+        {
+          "page": 198,
+          "quote": "Therefore, C3 = {{I1, I2, I3}, {I1, I2, I5}} after pruning."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "d7e8e0c1985b": {
+      "section": "brief",
+      "sectionRef": "4.4",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "Prediction models predict continuous-valued functions, whereas classification models predict categorical class labels."
+        },
+        {
+          "page": 211,
+          "quote": "The creation of the classifier or model and the classification classifier are the two phases of the data classification system."
+        },
+        {
+          "page": 213,
+          "quote": "Preparing the data for classification and prediction is the main problem. The following tasks are involved in data preparation:"
+        },
+        {
+          "page": 214,
+          "quote": "Scalability: Scalability is the capacity to build a classifier or predictor effectively in the presence of a vast amount of data."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "aae3da124ee5": {
+      "section": "brief",
+      "sectionRef": "4.5.1",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "Iterative relocation is a technique used in the partitioning method that involves moving an object from one group to another"
+        },
+        {
+          "page": 219,
+          "quote": "As it is a hard procedure and is not very flexible, once the group is divided or merged, it cannot be undone."
+        },
+        {
+          "page": 219,
+          "quote": "The usual density-based approaches DBSCAN and its extension OPTICS build clusters in accordance with a density-based connectivity analysis."
+        },
+        {
+          "page": 220,
+          "quote": "Application- or user-oriented restrictions are used in the constraint-based clustering approach. The user expectation or the characteristics of the expected clustering results are examples of constraints."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "14069e4513f9": {
+      "section": "case_study",
+      "sectionRef": "CS",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "Collaborative filtering techniques gather and examine a substantial quantity of data on users’ actions, interests, or preferences in order to forecast what users would find appealing based on their shared characteristics with other users."
+        },
+        {
+          "page": 230,
+          "quote": "A matrix of programme similarity is filled out using the confidence values as similarity scores."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "b04d6fdcfeeb": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "Collaborative filtering techniques gather and examine a substantial quantity of data on users’ actions, interests, or preferences in order to forecast what users would find appealing"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5501ec455344": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "A matrix of programme similarity is filled out using the confidence values as similarity scores."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "f91c7bef4265": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "Apriori extends frequent subsets one item at a time (a process known as candidate generation), and then compares groups of candidates to the data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5fe9a819c19b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "We can create rules using direct programme similarities, and we can create new results by chaining these rules together."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d879650f1427": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "In this case study, association rules are extracted from user profiles using the Apriori method. The PVT system is presented as an example."
+        },
+        {
+          "page": 230,
+          "quote": "As part of its “bottom up” methodology, Apriori extends frequent subsets one item at a time (a process known as candidate generation), and then compares groups of candidates to the data."
+        },
+        {
+          "page": 230,
+          "quote": "However, if a connection between Rodies and Indian Idol can be found, it can serve as a foundation for pattern recognition. By locating the support and confidence values, the relationship can be determined."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "54e4f2a71be3": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "The task of clustering involves organising a collection of objects into groups so that objects within a cluster are more similar (in some manner or another) to one another than to those in other groupings (clusters)."
+        },
+        {
+          "page": 228,
+          "quote": "Finding a model that adequately describes the various data classes or concepts is the process of classification. The goal is to be able to forecast the class of objects whose class label is unknown using this model."
+        },
+        {
+          "page": 228,
+          "quote": "Finding anomalies: Finding anomalies, also known as detecting outliers, entails locating data points, events, or observations that deviate from a dataset’s norm."
+        },
+        {
+          "page": 227,
+          "quote": "When only a small portion of information that is not representative of the entire sample group is utilised to support a certain premise, data mining can be problematic."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
