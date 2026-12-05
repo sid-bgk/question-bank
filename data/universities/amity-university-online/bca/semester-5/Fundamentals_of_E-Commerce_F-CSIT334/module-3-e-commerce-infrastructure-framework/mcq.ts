@@ -936,5 +936,304 @@ export const mcq: MCQ[] = [
     ],
     "answer": "Enriched virtual type",
     "explanation": "The **enriched virtual** type is primarily online, with a few offline components that supplement it."
+  },
+  {
+    "question": "An online business sells its own shoes to shoppers through its website. On the same website, independent sellers also list goods that shoppers buy from them. Which pair of e-commerce strategies is it combining?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A direct online retail channel and a third-party online marketplace",
+      "A third-party online marketplace and business-to-business buying and selling",
+      "A direct online retail channel and pre-launch activities for new goods",
+      "A direct online retail channel and electronic data exchange between businesses"
+    ],
+    "answer": "A direct online retail channel and a third-party online marketplace",
+    "explanation": "Selling its own goods straight to shoppers is a **direct retail channel**, while hosting purchases from independent sellers is running a **marketplace**."
+  },
+  {
+    "question": "A developer has working cart objects in a shop application. While the program runs, some of them must gain an extra gift-message capability. Which design technique is meant for this need?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Dependency Injection",
+      "Factories",
+      "Decorators",
+      "Publish and subscribe"
+    ],
+    "answer": "Decorators",
+    "explanation": "**Decorators** add functionality dynamically to objects that already exist. Factories deal with creating objects."
+  },
+  {
+    "question": "A firm needs the part of its business telephony system that routes calls and connects them to and from the public telecommunications network. Which component is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "PBX",
+      "VoIP",
+      "IP desk phone",
+      "PSTN"
+    ],
+    "answer": "PBX",
+    "explanation": "The **PBX (Private Branch Exchange)** acts as the \"brains\" of a business telephony system, routing and connecting calls to and from the public network."
+  },
+  {
+    "question": "A company replaces its on-premises IP telephony system with a hosted one. Which arrangement should it expect afterwards?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The IP-PBX sits at the provider's site; desk phones and some connectivity gear stay on-site",
+      "The IP-PBX stays on-site; desk phones and connectivity gear move to the provider's site",
+      "The IP-PBX and desk phones move to the provider's site; the servers stay on-site",
+      "The IP-PBX stays on-site under the company's control; the provider supplies the desk phones"
+    ],
+    "answer": "The IP-PBX sits at the provider's site; desk phones and some connectivity gear stay on-site",
+    "explanation": "In a **hosted IP PBX** system, the IP-PBX is at a third party's location, and only **IP desk phones** and a few connectivity components are needed on-site."
+  },
+  {
+    "question": "Malicious code gets into a bank's system, where it copies customer data and alters some of it. Under which category of cyberattack does this fall?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Phishing attack",
+      "Denial-of-service attack",
+      "Backdoor attack",
+      "Direct-access attack"
+    ],
+    "answer": "Direct-access attack",
+    "explanation": "Viruses and bugs that get into a system and **copy or modify its data** make up a **direct-access attack**. A backdoor attack exploits non-conventional ways of authentication."
+  },
+  {
+    "question": "A bank's remote banking service runs on equipment that another firm operates for it under an outsourcing contract. How does this affect its status as e-banking?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It is classed as EFT, since an outside firm handles the bank's transactions",
+      "It is not e-banking, since the bank must directly control the equipment",
+      "It is classed as EDI, since two firms now share the work of the service",
+      "It can be e-banking, since equipment may be run under such a contract"
+    ],
+    "answer": "It can be e-banking, since equipment may be run under such a contract",
+    "explanation": "E-banking covers remote services run on equipment **under the bank's direct control or under an outsourcing contract**."
+  },
+  {
+    "question": "In the online banking process, one of the loan policies on offer has to be changed. Which participant has the ability to alter the Loan Management System for this reason?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The Customer",
+      "The Bank",
+      "The Cashier",
+      "The Manager"
+    ],
+    "answer": "The Bank",
+    "explanation": "**The Bank** can set or change its loan policies, so it can alter the **Loan Management System**. The Manager's part is to approve or reject loan requests."
+  },
+  {
+    "question": "Which statement correctly describes how the nature of the banking industry has changed?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It has moved from labour-intensive and variable-cost to capital-intensive and fixed-cost",
+      "It has moved from capital-intensive and variable-cost to labour-intensive and fixed-cost",
+      "It has moved from capital-intensive and fixed-cost to labour-intensive and variable-cost",
+      "It has moved from labour-intensive and fixed-cost to capital-intensive and variable-cost"
+    ],
+    "answer": "It has moved from labour-intensive and variable-cost to capital-intensive and fixed-cost",
+    "explanation": "Banking has changed from a **labour-intensive, variable-cost** industry into a more **capital-intensive, fixed-cost** one."
+  },
+  {
+    "question": "A bank offers Internet banking, but one of its customers has no wish to use it. How may the service still benefit the bank in this customer's case?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "By being available, it can make the customer see the bank as being on the cutting edge",
+      "By being available, it moves this customer's branch dealings to an almost paperless system",
+      "By being available, it spares the bank from giving this customer support through its staff",
+      "By being available, it lowers the bank's cost for each visit this customer makes to a branch"
+    ],
+    "answer": "By being available, it can make the customer see the bank as being on the cutting edge",
+    "explanation": "Offering Internet banking projects a **modern image**: even non-users may feel that their bank is **on the cutting edge**."
+  },
+  {
+    "question": "In the long run, from which combination can a bank save money through Internet banking?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Forgoing customer support costs, and charging more for transactions made at branches",
+      "Forgoing security costs, and shifting legal duties for online dealings to customers",
+      "Forgoing software costs, and paying lower interest to customers who bank online",
+      "Forgoing teller or branch management staff costs, and cheaper Internet transactions"
+    ],
+    "answer": "Forgoing teller or branch management staff costs, and cheaper Internet transactions",
+    "explanation": "A bank can save by **forgoing the cost of employing tellers or branch management**, and **transactions over the internet are less expensive**."
+  },
+  {
+    "question": "How did the work of the committee set up to investigate online banking lead to its introduction in Indian banks?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The government revised its guidelines, and each bank then drew up rules of its own",
+      "The RBI accepted its recommendations, and banks were then given implementation plans",
+      "The IT Act, 2000 was passed on its report, and the committee then licensed each bank",
+      "The banks accepted its recommendations, and the RBI then drafted a law to enforce them"
+    ],
+    "answer": "The RBI accepted its recommendations, and banks were then given implementation plans",
+    "explanation": "The **Reserve Bank of India** acknowledged the Working Committee's recommendations and guiding principles, and as a result **banks were given plans** to implement online banking."
+  },
+  {
+    "question": "An investor's order has been executed and confirmed to both the buyer and the seller. Why must the trade data also be sent back out to the systems that gather and display prices?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "So that the two brokers can swap the money and stock without any settlement period",
+      "So that account details can be recovered if the investor's brokerage firm fails",
+      "So that other market players see the pricing, which enables trading in a wider market",
+      "So that the investor's account balance is kept current for dividends and capital gains"
+    ],
+    "answer": "So that other market players see the pricing, which enables trading in a wider market",
+    "explanation": "The data goes back to price collection and display systems **to enable trading in a larger market** by showing pricing to other participants."
+  },
+  {
+    "question": "A brokerage's e-trading system handles one-off buy and sell orders correctly, but a client cannot set up a monthly transfer from her personal bank account to fund her investments. Which operational requirement is unmet?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Concurrent communication between the exchange and all brokerage systems",
+      "Continuous collection of data on actions taken by companies",
+      "Representation of each available exchange in the electronic interface",
+      "Support for planned recurring transactions as well as occasional ones"
+    ],
+    "answer": "Support for planned recurring transactions as well as occasional ones",
+    "explanation": "The system must support **both sporadic and planned recurrent transactions**, including transfers to and from the investor's personal bank account."
+  },
+  {
+    "question": "An e-trading firm already has a fast and accurate computerised matching engine. For what main reason does it still need backup solutions?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "To keep comparing exchanges so that the best trade price is delivered",
+      "To keep limit orders active for periods of up to several months",
+      "To keep a record showing that each deal was timely and economical",
+      "To keep accounts accessible and tradable whenever markets are open"
+    ],
+    "answer": "To keep accounts accessible and tradable whenever markets are open",
+    "explanation": "**Backup solutions** ensure investors can reach their accounts and trade every minute the markets are open. The other options concern record keeping, order types and price delivery."
+  },
+  {
+    "question": "A shoe company presents itself as the one brand made for people who work standing all day, a place no rival holds in buyers' minds, so that shoppers recall it easily. Which marketing idea is it applying?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Inbound marketing",
+      "Positioning",
+      "Multi-channel marketing",
+      "Sales enablement"
+    ],
+    "answer": "Positioning",
+    "explanation": "**Positioning** places a business, service or product in a different space in the customer's mind, which helps easy brand recall."
+  },
+  {
+    "question": "A shoe brand lets buyers alter a shoe's design and then post their version on social media. Apart from giving buyers control over the product, how can this posting benefit the brand?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The brand can detect each buyer's region and suggest seasonal shoes",
+      "The brand can recommend matching items to the buyer at checkout",
+      "The brand's pages gain meta tags that improve internal optimisation",
+      "Others who see the design may visit the brand's website and buy"
+    ],
+    "answer": "Others who see the design may visit the brand's website and buy",
+    "explanation": "Showing off a design flatters the shopper, and it may bring **more visitors to the website** who then purchase."
+  },
+  {
+    "question": "In a client company, replacements for departed staff must learn a product, and some existing employees missed the earlier training because of timetable clashes. Which feature of on-demand training answers both needs?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Training can be given again whenever a new or absent user needs it",
+      "Training lets each user choose advanced topics suited to a special role",
+      "Training is delivered without variation from one instructor to another",
+      "Training includes interactive tests that check what each user knows"
+    ],
+    "answer": "Training can be given again whenever a new or absent user needs it",
+    "explanation": "On-demand training lets accounts be **quickly re-onboarded** after turnover and also serves those who missed training or need a refresher."
+  },
+  {
+    "question": "An established university decides to use technology to carry out and improve some of its activities. To which kind of business is it most comparable?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A dot-com firm that exists and carries on all of its operations only in virtual form",
+      "A bookshop that closes its store and sells its titles only online",
+      "A brick-and-mortar firm that is also creating an e-commerce platform",
+      "A new online firm that sells content with low barriers to entry"
+    ],
+    "answer": "A brick-and-mortar firm that is also creating an e-commerce platform",
+    "explanation": "Such a university resembles a **brick-and-mortar company adding an e-commerce platform**; the dot-com that exists only virtually corresponds to an online university."
+  },
+  {
+    "question": "A university library stops keeping several bound copies of each prescribed reading and instead offers one scanned version to registered students. Which saving follows?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "No scanning is needed before students can view the reading",
+      "No royalty is payable for protecting the copyright in the reading",
+      "No set of copies has to be inspected for missing or defaced pages",
+      "No technology is needed to limit who can open the reading"
+    ],
+    "answer": "No set of copies has to be inspected for missing or defaced pages",
+    "explanation": "Only **one copy has to be scanned**, instead of several bound copies that must be inspected for missing pages or defaced content. Access still has to be restricted to protect copyright."
+  },
+  {
+    "question": "A student's bursary, renewed only if she passes each year, has to be paid straight into her academic and housing accounts. In an e-commerced university, what might provide for this payment?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Integration of databases",
+      "Meta data attached to course texts",
+      "Software for authoring study material",
+      "Online viewing of prescribed readings"
+    ],
+    "answer": "Integration of databases",
+    "explanation": "A **database integration** might provide direct payment to the student's academic and housing accounts, where bursary renewal often depends on passing."
+  },
+  {
+    "question": "In the mature publishing industry, many businesses that take up electronic publishing see it as having what effect on their printed editions?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It can raise the barriers that keep new rivals out of print",
+      "It can allow the paper edition to be withdrawn to save cost",
+      "It can move most readers of the paper edition to e-books",
+      "It can help make the paper edition more profitable"
+    ],
+    "answer": "It can help make the paper edition more profitable",
+    "explanation": "Many businesses believe that by pursuing electronic publishing **as well**, they can increase the **profitability of the paper edition**."
+  },
+  {
+    "question": "A bookshop processes information electronically along its whole value chain, so order details typed in once are never typed again. Which result follows directly from this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Lower shipping and packaging expenses",
+      "Fewer errors and lower staff expenses",
+      "Extra income from renting out website space",
+      "A wider pool of potential new customers"
+    ],
+    "answer": "Fewer errors and lower staff expenses",
+    "explanation": "Avoiding **re-entry of data** reduces errors, lowers staff expenses and speeds up the procedure. The other benefits come from e-books, online marketing and website advertising."
+  },
+  {
+    "question": "eLearning and distance learning overlap but are described with different emphases. Which of these is stated as the aim of eLearning as a method of instruction?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "To show how technology fills the gap between teacher and student",
+      "To let adults get content without limits set by room capacity",
+      "To set up an online dialogue between instructor and pupil",
+      "To give instruction that no trainer's interpretation can vary"
+    ],
+    "answer": "To set up an online dialogue between instructor and pupil",
+    "explanation": "eLearning **aims to establish an online dialogue** between instructor and pupil; the focus on the gap that technology fills belongs to distance learning."
   }
 ];

@@ -13,8 +13,8 @@ export const case_study: CaseStudy[] = [
         "language": "",
         "options": [
           "How easily a serious problem could swiftly harm the bank's reputation",
-          "How far state and national laws still limit a service that crosses borders",
           "How little online banking appeals to customers with above-average incomes",
+          "How far state and national laws still limit a service that crosses borders",
           "How much high fixed costs raise each transaction as more members join"
         ],
         "answer": "How easily a serious problem could swiftly harm the bank's reputation",
@@ -27,8 +27,8 @@ export const case_study: CaseStudy[] = [
         "options": [
           "It is sound: orders placed on a smartphone need no connection to be sent",
           "It is sound: a mobile device alone lets her follow markets from anywhere",
-          "It is incomplete: convenience also depends on constant internet access",
-          "It is incomplete: online trading also requires regular visits to a broker"
+          "It is incomplete: online trading also requires regular visits to a broker",
+          "It is incomplete: convenience also depends on constant internet access"
         ],
         "answer": "It is incomplete: convenience also depends on constant internet access",
         "explanation": "Online trading suits a person with a device, **constant internet connectivity** and enough technical skill; without a connection it can cause problems."
@@ -38,8 +38,8 @@ export const case_study: CaseStudy[] = [
         "codeBlock": "",
         "language": "",
         "options": [
-          "Inadequate information about the quoted company",
           "Delay caused by waiting for her broker's call",
+          "Inadequate information about the quoted company",
           "High operating cost of getting internet access",
           "Effect of world market changes on Indian shares"
         ],
@@ -51,10 +51,10 @@ export const case_study: CaseStudy[] = [
         "codeBlock": "",
         "language": "",
         "options": [
-          "Brokerage is likely to be lower, and she is accountable for her finances",
-          "Brokerage is likely to be lower, and the platform answers for her results",
           "Brokerage is likely to be higher, and she is accountable for her finances",
-          "Brokerage is likely to be higher, and the platform answers for her results"
+          "Brokerage is likely to be higher, and the platform answers for her results",
+          "Brokerage is likely to be lower, and she is accountable for her finances",
+          "Brokerage is likely to be lower, and the platform answers for her results"
         ],
         "answer": "Brokerage is likely to be lower, and she is accountable for her finances",
         "explanation": "Internet trading brokerage is **less than** a conventional full-service broker's commission, and the online trader **manages and is accountable** for their own finances."
@@ -99,10 +99,10 @@ export const case_study: CaseStudy[] = [
         "codeBlock": "",
         "language": "",
         "options": [
-          "It ran without moving the email budget into additional banner advertisements",
-          "It began without a referral programme for buyers who had already converted",
           "It ended without a poll on how much interest there was in new tea products",
-          "It began without clear objectives, a defined audience or working analytics"
+          "It began without a referral programme for buyers who had already converted",
+          "It began without clear objectives, a defined audience or working analytics",
+          "It ran without moving the email budget into additional banner advertisements"
         ],
         "answer": "It began without clear objectives, a defined audience or working analytics",
         "explanation": "The **strategy phase** identifies objectives and whom to reach before launch, and makes sure website analytics are installed."
@@ -112,10 +112,10 @@ export const case_study: CaseStudy[] = [
         "codeBlock": "",
         "language": "",
         "options": [
+          "A site directory listing that sends more new visitors to the homepage",
           "A longer list of tea blends shown to all visitors before they can leave",
           "An exit intent pop-up offering a discount or free delivery on the cart",
-          "A second banner placement that is priced for each thousand impressions",
-          "A site directory listing that sends more new visitors to the homepage"
+          "A second banner placement that is priced for each thousand impressions"
         ],
         "answer": "An exit intent pop-up offering a discount or free delivery on the cart",
         "explanation": "An **exit intent pop-up** with a discount or time-limited free delivery targets visitors who are interested but not quite ready to buy."
@@ -125,10 +125,10 @@ export const case_study: CaseStudy[] = [
         "codeBlock": "",
         "language": "",
         "options": [
-          "Targeting based on the visitor's geographic location",
           "Easy access to each buyer's past orders and wish list",
+          "Customisation that lets buyers design each tea blend",
           "Recommendations based on the items placed in the cart",
-          "Customisation that lets buyers design each tea blend"
+          "Targeting based on the visitor's geographic location"
         ],
         "answer": "Targeting based on the visitor's geographic location",
         "explanation": "**Geo-location based targeting** serves material that visitors can relate to according to where they are."
@@ -139,9 +139,9 @@ export const case_study: CaseStudy[] = [
         "language": "",
         "options": [
           "The first is internal optimisation, and the second is external optimisation",
+          "The first is external optimisation, and the second is internal optimisation",
           "Both are internal optimisation, as both concern Leafline's own web pages",
-          "Both are external optimisation, as both aim to raise rank on search engines",
-          "The first is external optimisation, and the second is internal optimisation"
+          "Both are external optimisation, as both aim to raise rank on search engines"
         ],
         "answer": "The first is internal optimisation, and the second is external optimisation",
         "explanation": "Page names and meta tags are **internal** website optimisation, whereas links from other optimised sites are **external** optimisation."

@@ -4,7 +4,7 @@
     "sha256": "078289141f00303c2f51438bc1165d2b85f60df7f80d48ccc0d52ac78ff998b1",
     "pages": 313
   },
-  "generatedAt": "2026-11-30T06:48:27.737Z",
+  "generatedAt": "2026-12-05T05:16:36.513Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "a26aebd3d7d7": {
@@ -1367,6 +1367,424 @@
         "depth": 2
       }
     },
+    "e9f3ec5e53b8": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "Online retail sales channels that sell directly to customers ◌◌ Providing or taking part in online marketplaces that handle business-to- consumer or consumer-to-consumer purchases from third parties"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cf0bbcd3e62f": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "implementation). ◌◌ Decorators (dynamically add functionality to existing objects)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1e17a0899dde": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "serves as the “brains” of any business telephony system to route and connect calls to and from the public telecommunications network"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3cccfd3047d5": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "The IP-PBX is situated at a location that is owned and run by a third party or an internet telephony service provider in a hosted"
+        },
+        {
+          "page": 149,
+          "quote": "IP desk phones and a couple of connectivity components are the only pieces of equipment needed on-site."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9ed29ef7f1e7": {
+      "section": "mcq",
+      "sectionRef": "3.2.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "Viruses and bugs that get access to a system and copy or modify its data constitute a direct-access attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b667ec19859b": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "through equipment run either directly under the control or administration of the bank, or in accordance with a contract for outsourcing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "11cd7315c727": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "As it can set or change any loan policies it offers, the Bank has the ability to alter the Loan Management System."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0c286a21fe86": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "Banking has changed from being a labor-intensive, variable-cost industry to one that is more capital-intensive and fixed-cost."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "eeb2fea46a40": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "service’s availability makes them feel as though their bank is on the cutting edge."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "249a1b91d1b7": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "In the long run, a bank can save money by forgoing the cost of employing tellers or branch management. Additionally, using the internet for transactions is less expensive."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "054c89d6d91e": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "The Reserve Bank of India acknowledged the Working Committee’s recommendations and guiding principles, and as a result, banks were given plans to implement online banking in India."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bb848ffe4544": {
+      "section": "mcq",
+      "sectionRef": "3.4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "To enable trading in a larger market, the data must be transmitted back out to the systems that gather and show pricing to other market players."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "f15b5e42c3c7": {
+      "section": "mcq",
+      "sectionRef": "3.4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "Additionally, the system needs to support both sporadic and planned recurrent transactions. Transfers between accounts for account financing, bill payment, estate settlement"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0416979510a1": {
+      "section": "mcq",
+      "sectionRef": "3.4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "To ensure that investors have access to their accounts and can trade every minute the markets are open, backup solutions are required."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ede12ea61cc3": {
+      "section": "mcq",
+      "sectionRef": "3.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "Positioning businesses, services, or products helps with easy brand recall since it takes the approach of occupying a different space in the customer’s mind."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "91716696f351": {
+      "section": "mcq",
+      "sectionRef": "3.5.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "It might result in more people visiting Nike’s website and purchasing their goods."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c927f2a10ce": {
+      "section": "mcq",
+      "sectionRef": "3.6.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "Convenient: When there is turnover, customers and accounts can be quickly re- onboarded by educating new users. On-demand training also provides an answer"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "129a35134946": {
+      "section": "mcq",
+      "sectionRef": "3.6.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "On the other hand, a brick and mortar company that is also creating an e-commerce platform would be comparable to an established institution"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ca55bac19bb1": {
+      "section": "mcq",
+      "sectionRef": "3.6.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "The cost savings are clear because only one copy of the material needs to be scanned rather than several bound copies that need to be inspected for missing pages or defaced content."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f71bb1701470": {
+      "section": "mcq",
+      "sectionRef": "3.6.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "A database integration might provide direct payment to the student’s academic and housing accounts, for instance, where the renewal of a bursary is frequently contingent"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "00b0da7ab693": {
+      "section": "mcq",
+      "sectionRef": "3.6.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "the publishing industry is at a mature level, and many businesses think that by pursuing electronic publishing as well, they can increase the profitability of the paper edition."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5453cec46ec1": {
+      "section": "mcq",
+      "sectionRef": "3.6.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "Since re-entering data is avoided by electronic information processing along the entire value chain, it reduces errors, lowers staff expenses, and speeds up the entire procedure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "70f0e439adec": {
+      "section": "mcq",
+      "sectionRef": "3.6.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "This method of instruction aims to establish an online dialogue between the instructor and the pupil."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
     "fb16c8b30b84": {
       "section": "brief",
       "sectionRef": "3.1.2",
@@ -1607,6 +2025,33 @@
       "review": {
         "accuracy": 5,
         "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "d2c5b10637de": {
+      "section": "brief",
+      "sectionRef": "3.6.4",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "Students who are older and have employment are returning to school to update their skills. Continuous learning throughout one’s life and professional development are becoming more and more important."
+        },
+        {
+          "page": 196,
+          "quote": "A student portal would be available that integrated all parts of their student life, including registration, contact with professors, online timetables, and, if necessary, online tests."
+        },
+        {
+          "page": 197,
+          "quote": "In order to remain competitive and boost profitability, the publishing sector is currently experimenting with new ICTs including the information superhighway and the Internet."
+        },
+        {
+          "page": 197,
+          "quote": "Additionally, the low entry hurdles to starting an online business to sell content on the Internet may pose a long-term danger to the publisher."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
         "clarity": 5
       }
     },
