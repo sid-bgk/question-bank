@@ -4,7 +4,7 @@
     "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
     "pages": 329
   },
-  "generatedAt": "2026-11-29T18:22:12.138Z",
+  "generatedAt": "2026-12-06T06:57:16.807Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "6a7507b0e8d1": {
@@ -223,7 +223,7 @@
       "review": {
         "grounded": 5,
         "clarity": 5,
-        "distractors": 3,
+        "distractors": 4,
         "depth": 3
       }
     },
@@ -1902,6 +1902,954 @@
       "review": {
         "accuracy": 5,
         "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "d7b6db30b205": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "Decision support systems are interactive software and hardware tools.Information systems that generate and present data specifically aimed at assisting management in the decision-making process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6dff2634ca13": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "Digital Equipment Corporation created the DECmodel (DEC). The tool leverages Rdb and KnowledgeCraft and is developed in LISP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "ab93c86a548a": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Step 3: Make connections - It takes time and effort to uncover the connections between the additional value you have found, making it a key stage."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "12f19a50e72b": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "When it comes time to transfer vendors, having data of this nature might assist facilitate more fruitful negotiations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6ec1d776063b": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "communicate crucial information on demand, forecasts, the state of production, and plans for transportation in real time"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c4eed1ce248": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "automating and simplifying operations related to budgeting, cost and cash management, activity-based costing, and other accounting/finance functions"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d998dfd54f7a": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "The data in the ERP application is not connected with other business or division systems and does not incorporate external intelligence."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a68b352d8633": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "How a choice affects the entire organisation is a concern of an EIS. The following factors are taken into account by an EIS:"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5109fc478bac": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Lack of objectivity in data analysis ●● Inability of the human brain to find complicated multi-factorial connections in the data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "f6ca5f2ecdf6": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 23,
+          "quote": "Reorganization through teams reduces the need for management levels, speeds up information flows, and gets rid of mistakes and redo work brought on by several handoffs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7629717f6014": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 23,
+          "quote": "By eliminating task fragmentation and creating distinct process ownership, business process reengineering enhances quality."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "624e05095bd4": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "It is dependent on a number of variables, including resource quantity and availability."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "8112de0f41f7": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "Calculate the costs, advantages, and risks associated with suggested designs. Determine all the unaccounted-for expenses and intangible advantages involved."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f9db52f84b05": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "The core sub-processes that are clogging the system or providing the most additional value ought to be the area of emphasis"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5fb427c7cb4f": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "must be taken into consideration from the start in order to mobilise support and reduce resistance."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cc070e245871": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "A process is modelled and simulated using the Workbench."
+        },
+        {
+          "page": 30,
+          "quote": "A desired business process can be automated by the user using the Integrator."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ffb8ee11dc8d": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "As users descend certain sub-process trees in complicated processes, they may, however, quickly lose sight of where they are in the overall process model."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "338791839be3": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "A simulation is conducted when the process data has been entered into EXCEL."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "e4e2dc6e9bb5": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Transform - Changes the supplied input material into the specified output material."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ef1290c91be4": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "the amount that can wait in an input or output buffer of a resource are known as passive resources."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b701b3e206b2": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "The alternative strategy entails creating the ideal procedure from scratch in a"
+        },
+        {
+          "page": 35,
+          "quote": "It will take several iterations and a lot of labour to finish this procedure, which is quite iterative."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "03295f6a699a": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "When a process is at the conclusion of a message thread, terminating actions are employed. There is/are no message(s) sent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c30bc00dc661": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Following this, the MRP relocates inventory to the appropriate places and generates suggestions for reordering."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c9898f8e41f8": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "MRP aids in the identification of component quantities, availabilities, timings, and production plan for the purpose of fulfilling deadlines."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "19109851e876": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "If there is any kind of holdup, then the production schedule may be adversely affected in the long run. It is essential to do a thorough analysis of the performance of the vendor."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bff4e647d4e1": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "has the ability to dictate the terms of the market. In this scenario, the seller is not concerned about having an excessive amount of merchandise."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1e2b705571e4": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "The production plan needs to be realistic in light of the limitations posed by the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f542b9778c44": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "Spreadsheets are obsoleted by an enterprise resource planning (ERP) system, which also unifies all of your data and provides you with answers in real time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9103558faf4b": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "This may be the result of a lack of support from the vendor, a knowledge gap caused when users leave, or just a plain old lack of functionality"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dc7b068ca0f7": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "When it comes to working with supply chains for big industries such as aerospace, automotive, or defence, there is no tolerance for mistakes or delays."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "72e25f8e274d": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "Many ERP systems available today are able to track completed goods and raw materials from the point of manufacturing all the way through delivery."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c95ef5f706d5": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "Users, for instance, are able to view purchase history as well as information on customers within the same system when integrated customer"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a8dc9aead775": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "It is more probable that skilled personnel will remain with the company for longer periods of time, which will increase the retention rate."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "749f445896af": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "it performs an analysis of the patterns in your spending, which enables you to cut costs, raise profits, and investigate unexplored opportunities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9206ac9daec6": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "The extensive list of secondary vendors is helpful in situations in which the primary vendor is either unavailable or is asking for a price that is higher than the current market price."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ab5a4149b157": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 58,
+          "quote": "An OLAP technique should treat each dimension as being similar with regard to both the structure of the data and its ability to perform operations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4b574addb630": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 59,
+          "quote": "The provision of concurrent data access, data integrity, and access security is a prerequisite for OLAP technologies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9005ea841af7": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 59,
+          "quote": "we do not accept the notion that all application definitions must be pre-programmed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "48fd24fa675d": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "An example of this would be an automated email marketing campaign that is initiated upon a sales lead being uploaded to the system"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ee7a905a9069": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "create geographically targeted advertising campaigns based on your clientele"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e08134dea0a4": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The source code of an open source CRM system is made accessible to the public. This enables businesses to make modifications to the system at no additional expense"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e5862f7ed130": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "and upkeep of the information, falls on the business that is utilising the CRM software"
+        },
+        {
+          "page": 63,
+          "quote": "premises deployments are an option worth considering for businesses that have complicated CRM requirements."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "3000d59c52ae": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "EDI integration increases traceability and reporting since electronic documents may be connected with a variety of IT systems to assist data collection, visibility, and analysis."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5523e73a1ec6": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Even if two parties come to an agreement over which EDI document should be used, each may have distinct formatting requirements that need to be handled."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e8fb36165b3c": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "in place once a message has been de-encapsulated in order to sort the messages into distinct groups and deliver them to the right recipients."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1b6cdb2ae416": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "to design, build, test, install, and become a revenue-generating product within three months."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ebe0ce5d56a8": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "Driving forces are those that are seen to be aiding the change, whilst resistive factors are those that are thought to be acting as obstacles or working against the change."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9bcd40669124": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "attitudes, actions, and perceptions so that the desired condition becomes the new equilibrium and status quo for everyone concerned."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4efddd11e5c5": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 77,
+          "quote": "This project emphasises the value of a project champion in terms of people."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "83baf519d48d": {
+      "section": "brief",
+      "sectionRef": "1.3",
+      "evidence": [
+        {
+          "page": 59,
+          "quote": "the greatest amount of feedback within around five seconds, with the most rudimentary analysis lasting no more than one second and very few taking more than 20 seconds"
+        },
+        {
+          "page": 59,
+          "quote": "This is the most fundamental prerequisite. The OLAP system must give a multidimensional conceptual picture of the data"
+        },
+        {
+          "page": 59,
+          "quote": "The provision of concurrent data access, data integrity, and access security is a prerequisite for OLAP technologies."
+        },
+        {
+          "page": 60,
+          "quote": "decrease in the application backlog, faster data retrieval, and a reduction in query drag when used in conjunction with a data warehouse"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "e99b3290f8bc": {
+      "section": "brief",
+      "sectionRef": "1.3",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "store data on an external, distant network that employees may access anytime and from anywhere they have an internet connection"
+        },
+        {
+          "page": 62,
+          "quote": "The user is normally charged on a subscription basis by the vendor, who may provide the customer the choice to pay on a monthly or annual basis."
+        },
+        {
+          "page": 62,
+          "quote": "this strategy calls for the business to make an up-front purchase of licences."
+        },
+        {
+          "page": 63,
+          "quote": "This enables businesses to make modifications to the system at no additional expense to the business that is using the system."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
         "clarity": 5
       }
     }

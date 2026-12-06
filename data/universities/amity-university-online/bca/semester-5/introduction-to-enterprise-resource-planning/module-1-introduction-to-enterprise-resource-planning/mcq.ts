@@ -1027,5 +1027,642 @@ export const mcq: MCQ[] = [
     ],
     "answer": "EDI",
     "explanation": "**Electronic Data Interchange (EDI)** exchanges business documents between companies in a standardised format and remains the method of choice in B2B procedures."
+  },
+  {
+    "question": "Decision support systems (DSS) are interactive software and hardware ______ that generate and present data specifically aimed at assisting management in decision-making.",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "protocols",
+      "repositories",
+      "standards",
+      "tools"
+    ],
+    "answer": "tools",
+    "explanation": "A **DSS** is a set of interactive software and hardware **tools**; it uses planning and forecasting models, 4th generation languages and artificial intelligence to help managers decide."
+  },
+  {
+    "question": "Which business process re-engineering software tool was created by Digital Equipment Corporation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "DECmodel",
+      "Enterprise Modelling System",
+      "Business Design Facility",
+      "ProcessWise"
+    ],
+    "answer": "DECmodel",
+    "explanation": "**DECmodel** was created by Digital Equipment Corporation; it is written in LISP and runs under VMS/Ultrix. ProcessWise comes from ICL and BDF from Texas Instruments."
+  },
+  {
+    "question": "In a value chain analysis, a firm notices that a rise in open positions in human resource management inside outbound logistics matches the complaints recorded in that primary activity. Which step of the analysis is the firm carrying out?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Searching for opportunities to add value",
+      "Listing the supporting activities for each main activity",
+      "Making connections between the added values found",
+      "Providing auxiliary activities for each support activity"
+    ],
+    "answer": "Making connections between the added values found",
+    "explanation": "Step 3, **make connections**, uncovers links between the additional values identified, such as a link between open HR positions and documented complaints."
+  },
+  {
+    "question": "A purchasing department plans to change suppliers and wants quantitative and qualitative data on each vendor to support better negotiations. Which ERP benefit to the supply chain does this describe?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Information Management and Integration",
+      "Evaluate Vendor Performance",
+      "Global Visibility",
+      "Decrease in Delays"
+    ],
+    "answer": "Evaluate Vendor Performance",
+    "explanation": "ERP makes it simpler to assess each vendor, and this data helps the purchasing department in **evaluating vendor performance** and in negotiating when vendors are transferred."
+  },
+  {
+    "question": "A manufacturer, its distributors and its suppliers want to share demand figures, forecasts, production status and transportation plans in real time. Which ERP benefit to the supply chain supports this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Enhanced Collaboration",
+      "Helps Decision Making",
+      "Information Management and Integration",
+      "Improved Supply Chain Network"
+    ],
+    "answer": "Enhanced Collaboration",
+    "explanation": "**Enhanced Collaboration** lets all members of the supply chain communicate demand, forecasts, production state and transport plans on demand, and shows managers who is responsible for which activity."
+  },
+  {
+    "question": "A company wants an ERP module that automates budgeting, cost and cash management and activity-based costing, and gives real-time data on financial performance. Which functional area fits best?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Human Resources",
+      "Supply Chain Management",
+      "Accounting/Finance",
+      "Manufacturing"
+    ],
+    "answer": "Accounting/Finance",
+    "explanation": "The **Accounting/Finance** module automates operations such as budgeting, cost and cash management and activity-based costing, while helping the firm meet financial requirements."
+  },
+  {
+    "question": "A standalone ERP system holds sales data, but the firm cannot compare it with other divisions' systems or with market information from outside. Which drawback of ERP does this show?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It cannot link the functions of an organisation on a single platform",
+      "Managers cannot create customised reports or queries without a programmer's help",
+      "Its data is not connected with other systems and lacks external intelligence",
+      "It reports only the most recent state, such as open orders, not trends"
+    ],
+    "answer": "Its data is not connected with other systems and lacks external intelligence",
+    "explanation": "One listed drawback is that ERP application data is **not connected with other business or division systems** and does not incorporate external intelligence."
+  },
+  {
+    "question": "A senior executive team needs a decision-support tool that looks at how a choice affects the whole organisation, including corporate goals, strategic planning, crisis management and oversight of all operations. Which system is it?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Executive information system (EIS)",
+      "Decision support system (DSS)",
+      "Data mining system",
+      "Management information system (MIS)"
+    ],
+    "answer": "Executive information system (EIS)",
+    "explanation": "An **EIS** is designed specifically for senior executives and is concerned with how a decision affects the entire organisation, taking into account goals, strategic planning, crisis management and strategic oversight."
+  },
+  {
+    "question": "Besides the sheer volume of data, which two problems arise when human analysts process large data sets, making automated data mining attractive?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Slow query response times and many duplicated records across every one of the departments",
+      "Lack of objectivity and inability to find complicated multi-factorial connections",
+      "Limited storage space and missing external intelligence from other firms",
+      "High licence costs and dependence on programmers for every custom report or query"
+    ],
+    "answer": "Lack of objectivity and inability to find complicated multi-factorial connections",
+    "explanation": "Human analysts lack objectivity and cannot find complicated multi-factorial connections in data; **data mining** lets even a non-expert in statistics or programming oversee extraction of information."
+  },
+  {
+    "question": "How does reorganising work through teams under BPR reduce errors and rework?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It cuts management levels and removes the handoffs that cause mistakes",
+      "It adds review layers so that every handoff is checked twice by managers",
+      "It splits tasks into smaller fragments for specialist staff",
+      "It moves ownership of each process to a central IT department"
+    ],
+    "answer": "It cuts management levels and removes the handoffs that cause mistakes",
+    "explanation": "Team-based reorganisation reduces the need for management levels, speeds up **information flows** and removes errors and redo work brought on by several handoffs."
+  },
+  {
+    "question": "Through which change does BPR improve the quality of work?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Removing task fragmentation and creating distinct process ownership",
+      "Reducing feedback so that staff work without interruption",
+      "Adding extra management levels to inspect each task before it moves on",
+      "Increasing the number of handoffs between departments"
+    ],
+    "answer": "Removing task fragmentation and creating distinct process ownership",
+    "explanation": "BPR enhances quality by **eliminating task fragmentation** and giving each process a clear owner, so employees own their work and can judge success from rapid feedback."
+  },
+  {
+    "question": "Why will BPR not work for every firm, even though it can bring large improvements?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It depends on resource quantity and availability and offers no quick fix",
+      "It can be used only by firms that are less than five months old",
+      "It works only where staff already accept every proposed change",
+      "It suits only firms in one particular industry with a long market history"
+    ],
+    "answer": "It depends on resource quantity and availability and offers no quick fix",
+    "explanation": "BPR **depends on variables such as resource quantity and availability**, so it cannot offer a quick fix for every firm. The need for it depends on what a company is trying to achieve rather than on industry."
+  },
+  {
+    "question": "A BPR team has several alternative process designs. It sets standards for judging them, calculates their costs, advantages and risks, including unaccounted-for expenses and intangible advantages, and then recommends one. Which phase is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Analysing",
+      "Redesigning",
+      "Implementing",
+      "Evaluating"
+    ],
+    "answer": "Evaluating",
+    "explanation": "The **Evaluating** phase sets assessment standards, calculates the costs, advantages and risks of proposed designs and decides on and suggests a reengineered procedure."
+  },
+  {
+    "question": "During the Redesigning phase of BPR, which sub-processes should the redesign effort concentrate on?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Those left unchanged since the last redesign project",
+      "Those that are cheapest to automate with existing software tools",
+      "Those that clog the system or add the most value",
+      "Those performed by the fewest staff in the organisation"
+    ],
+    "answer": "Those that clog the system or add the most value",
+    "explanation": "Sub-processes can be streamlined, parallelised, merged or deleted, and the **core sub-processes that clog the system or add the most value** should be the emphasis."
+  },
+  {
+    "question": "Employees are resisting the drastic changes proposed by a BPR project. What should the BPR team do to mobilise support and reduce resistance?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Implement the new process quickly before staff have time to react",
+      "Consider stakeholders' interests from the start and manage the project as planned change",
+      "Wait until the redesign is complete, then explain the changes to every stakeholder at once",
+      "Hand the whole project to the information technology department to run"
+    ],
+    "answer": "Consider stakeholders' interests from the start and manage the project as planned change",
+    "explanation": "Resistance is the most challenging problem for the BPR team, so the project is managed as **planned change**, with stakeholders' interests considered from the start."
+  },
+  {
+    "question": "A modeller has built and simulated the To-be process in ProcessWise and now wants the information flows and completion notices of that process automated. Which part of ProcessWise is used?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A business object",
+      "The meta-model",
+      "The Integrator",
+      "The Workbench"
+    ],
+    "answer": "The Integrator",
+    "explanation": "The Workbench models and simulates a process, while the **Integrator** automates the desired process, including its information flows and notifications."
+  },
+  {
+    "question": "A modeller working on a complicated process keeps losing track of where they are while descending its sub-process trees, and changes to one sub-process are not updated at other levels. Which BPR tool shows this problem?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Enterprise Modelling System",
+      "DECmodel",
+      "ProcessWise",
+      "Business Design Facility"
+    ],
+    "answer": "ProcessWise",
+    "explanation": "The **ProcessWise** Workbench diagramming technique breaks processes into levels of detail, but users may lose sight of their place and other levels are not updated automatically."
+  },
+  {
+    "question": "How is a business process model simulated in the Business Design Facility (BDF)?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "BDF runs a built-in animated simulation of the process map using its own engine",
+      "A Replicate option runs the model inside BDF itself",
+      "The process data is exported to a spreadsheet through DDE and simulated there",
+      "The simulation is driven by rules written in Prolog"
+    ],
+    "answer": "The process data is exported to a spreadsheet through DDE and simulated there",
+    "explanation": "BDF uses **Dynamic Data Exchange (DDE)** to export process data to a spreadsheet such as Excel, where the simulation is conducted and its outputs examined."
+  },
+  {
+    "question": "In an Enterprise Modelling System (EMS) model, a step changes the supplied input material into the specified output material. Which of EMS's activity categories does it belong to?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Transform",
+      "Receive",
+      "Transport",
+      "Ship"
+    ],
+    "answer": "Transform",
+    "explanation": "**Transform** changes the supplied input material into the specified output material; Receive adds content to the simulation, Ship removes it, and Transport moves materials between resources."
+  },
+  {
+    "question": "In EMS, which of the following is a passive resource?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A human operator carrying out an activity",
+      "An input buffer of a resource",
+      "A machine used on the shop floor",
+      "A computer used to run the task"
+    ],
+    "answer": "An input buffer of a resource",
+    "explanation": "Active resources such as humans, machines and computers carry out activities, whereas **passive resources** are buffers or storage that show how much can wait at a resource's input or output."
+  },
+  {
+    "question": "In EMS, how does creating the To-be process in a green field setting differ from the other approach?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The simulation is skipped and the process is automated",
+      "The As-Is process is evaluated, then modified and re-evaluated over several iterations",
+      "The ideal procedure is built from scratch instead of modifying the As-Is process",
+      "The To-be process is copied from a standard template"
+    ],
+    "answer": "The ideal procedure is built from scratch instead of modifying the As-Is process",
+    "explanation": "The alternative to the iterative modification of the As-Is process is to create the ideal procedure **from scratch**, so the To-be process is a new one."
+  },
+  {
+    "question": "In DECmodel, a modeller defines an activity at the end of a message thread that sends no message after it completes. Which category of activity is it?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Replicating",
+      "Terminating",
+      "Processing",
+      "Generating"
+    ],
+    "answer": "Terminating",
+    "explanation": "A **terminating** activity is used when a process is at the conclusion of a message thread, and no messages are sent."
+  },
+  {
+    "question": "An MRP system shows a planner the stock at each location, items on order or in transit, and items already assigned to another project, then moves inventory to the right places and suggests reorders. Which MRP step is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Checking demand against inventory and allocating resources",
+      "Monitoring progress and notifying delays",
+      "Scheduling the production",
+      "Inputting customer orders and sales predictions into the system"
+    ],
+    "answer": "Checking demand against inventory and allocating resources",
+    "explanation": "When MRP checks demand against inventory it shows what is in stock, on order or assigned elsewhere, then **relocates inventory** and generates suggestions for reordering."
+  },
+  {
+    "question": "How does MRP help reduce both production lead time and delivery lead time?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "By holding a large safety stock of every component so that production never waits for materials",
+      "By producing ahead of customer orders regardless of due dates",
+      "By replacing the bill of materials with demand forecasts",
+      "By identifying component quantities, availabilities and timings against the production plan"
+    ],
+    "answer": "By identifying component quantities, availabilities and timings against the production plan",
+    "explanation": "MRP identifies **component quantities, availabilities, timings and the production plan** for meeting deadlines, which coordinates procurement and production decisions and reduces delay."
+  },
+  {
+    "question": "A plant's vendor often delivers late, and the production schedule suffers as a result. Which factor influencing MRP is at issue, and what does the module advise?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Political climate; delay all production plans",
+      "Installed plant capacity; expand the production line to absorb any late deliveries",
+      "Reliable store-keeping; recount the stock weekly",
+      "An untrustworthy delivery timetable; analyse the vendor's performance thoroughly"
+    ],
+    "answer": "An untrustworthy delivery timetable; analyse the vendor's performance thoroughly",
+    "explanation": "A **reliable delivery schedule** is needed for accurate planning, and any holdup harms the production schedule, so the vendor's performance must be analysed thoroughly."
+  },
+  {
+    "question": "Why is material planning easy in a seller's market?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Buyers can easily influence the market, so planning must be done with great caution and care",
+      "Rivals saturate the market and share the demand",
+      "Production capacity exceeds the total market demand",
+      "The seller dictates market terms and is not concerned about excess merchandise"
+    ],
+    "answer": "The seller dictates market terms and is not concerned about excess merchandise",
+    "explanation": "In a **seller's market** the seller can dictate the terms of the market and does not worry about holding too much merchandise, unlike a buyer's market with many rivals."
+  },
+  {
+    "question": "A production plan calls for more units than the plant can make with its available machines. Which factor influencing MRP is being ignored?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Transportation of materials",
+      "Political climate",
+      "Reliable records and store-keeping",
+      "Installed capacity of the plant"
+    ],
+    "answer": "Installed capacity of the plant",
+    "explanation": "Material planning is tied to what the plant can produce, so the production plan must be **realistic in light of the plant's capacity**."
+  },
+  {
+    "question": "A company keeps data in many spreadsheets and has outgrown them. How does an ERP system address this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It keeps each spreadsheet separate but locks editing",
+      "It stores each department's data apart to improve security",
+      "It adds one more spreadsheet for combined reporting",
+      "It unifies all the data and gives answers in real time"
+    ],
+    "answer": "It unifies all the data and gives answers in real time",
+    "explanation": "ERP makes spreadsheets obsolete by **unifying all of the data** and providing answers in real time."
+  },
+  {
+    "question": "A firm's old system has lost vendor support, and the only employee who understood it has left. Which reason for needing an ERP system does this illustrate?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Insufficient visibility on the work floor",
+      "The need to make as few mistakes as possible",
+      "Existing systems do not adequately meet the demands of the task",
+      "The requirement for ISO certification to facilitate entry into new markets"
+    ],
+    "answer": "Existing systems do not adequately meet the demands of the task",
+    "explanation": "Legacy systems may lack vendor support, suffer a **knowledge gap when users leave**, or lack functionality, so they no longer meet task demands."
+  },
+  {
+    "question": "A firm wants to win supply contracts in aerospace, automotive and defence, where there is no tolerance for mistakes or delays. Which need for ERP does this reflect?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The need to exit the business at a lower price",
+      "The need to cut spreadsheet use",
+      "The need for better functionality such as full traceability",
+      "The need to enter new markets through ISO accreditation of quality"
+    ],
+    "answer": "The need for better functionality such as full traceability",
+    "explanation": "These industries require **full traceability**, stock-level management and production-floor scheduling, which calls for better functionality than older systems offer."
+  },
+  {
+    "question": "A manufacturer tracks finished goods and raw materials from the point of manufacture all the way through delivery so that it can anticipate delays and supply shortages. Which core ERP feature is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Data Analysis",
+      "Human Resource Management",
+      "Integration",
+      "Tracking and Visibility"
+    ],
+    "answer": "Tracking and Visibility",
+    "explanation": "**Tracking and Visibility** lets ERP follow goods and materials from manufacture to delivery, helping the firm understand and anticipate problems such as delays and shortages."
+  },
+  {
+    "question": "With integrated CRM, a user can view a customer's purchase history and details in the same system as orders, working from a single source of information. Which core ERP feature does this show?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Accounting",
+      "Integration",
+      "Automation",
+      "Data Analysis"
+    ],
+    "answer": "Integration",
+    "explanation": "**Integration** makes the ERP features work together, so users see purchase history and customer information in one system and inconsistencies fall."
+  },
+  {
+    "question": "How does the learning management component of an ERP HR module help a company keep its staff?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It reports monthly on employee absences to supervisors",
+      "It replaces recruitment with internal transfers",
+      "It automates tax deductions for every employee on the payroll each month without any checks",
+      "It builds job-relevant skills, and skilled staff are likelier to stay longer"
+    ],
+    "answer": "It builds job-relevant skills, and skilled staff are likelier to stay longer",
+    "explanation": "Learning management helps workers improve performance by developing relevant skills, and skilled personnel tend to **stay longer**, raising the retention rate."
+  },
+  {
+    "question": "How does the financial management module of an ERP system help a business cut costs and raise profits?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It automatically sets the prices of finished goods based on supplier costs",
+      "It reduces the number of suppliers the company uses",
+      "It transfers payments directly between company branches",
+      "It analyses patterns in spending to reveal where costs can fall"
+    ],
+    "answer": "It analyses patterns in spending to reveal where costs can fall",
+    "explanation": "The module tracks transactions such as budgets and payables and **analyses spending patterns**, which enables cutting costs, raising profits and finding new opportunities."
+  },
+  {
+    "question": "A manufacturer's primary vendor suddenly asks for a price above the current market price. How does the SCM component of its ERP help?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Customers are notified of the price increase",
+      "The warehouse floor is reorganised around the vendor",
+      "A maintained list of secondary vendors offers alternatives",
+      "Orders are cancelled until the vendor agrees to lower its prices"
+    ],
+    "answer": "A maintained list of secondary vendors offers alternatives",
+    "explanation": "The SCM component keeps revising its vendor list, and the **extensive list of secondary vendors** helps when the primary vendor is unavailable or too expensive."
+  },
+  {
+    "question": "In an OLAP product, a new operation is added for the Time dimension. Which of Codd's guidelines says this capability should also be available to all other dimensions?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Generic Dimensionality",
+      "Accessibility",
+      "Consistent Reporting Performance",
+      "Multiuser Support"
+    ],
+    "answer": "Generic Dimensionality",
+    "explanation": "**Generic Dimensionality** says every dimension should be treated alike in structure and operational ability; extra capabilities for one dimension should be available to all."
+  },
+  {
+    "question": "Several analysts query and update the same OLAP cube at the same time, and the system must keep the data intact and secure. Which of Codd's guidelines covers this need?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Transparency",
+      "Multiuser Support",
+      "Client/Server Architecture",
+      "Accessibility"
+    ],
+    "answer": "Multiuser Support",
+    "explanation": "**Multiuser Support** requires concurrent data access, data integrity and access security from OLAP technologies."
+  },
+  {
+    "question": "An OLAP product requires every calculation to be pre-programmed, so users cannot define new ad hoc calculations on the data. Which FASMI characteristic does it fail?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Analysis",
+      "Fast",
+      "Share",
+      "Information"
+    ],
+    "answer": "Analysis",
+    "explanation": "The **Analysis** characteristic requires handling business logic and statistical analysis without pre-programming; the module rejects the notion that all application definitions must be pre-programmed."
+  },
+  {
+    "question": "A company's CRM automatically starts an email campaign as soon as a sales lead is uploaded, aiming to turn the lead into a paying customer. Which CRM component is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Contact center automation",
+      "Sales force automation",
+      "Marketing automation",
+      "Workflow automation"
+    ],
+    "answer": "Marketing automation",
+    "explanation": "**Marketing automation** automates repetitive marketing tasks across the customer lifecycle, with lead generation as the aim."
+  },
+  {
+    "question": "A retailer wants its CRM to run advertising campaigns aimed at customers in specific physical areas, using GPS apps. Which CRM technology provides this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Lead management",
+      "Geolocation",
+      "Project management",
+      "Analytics"
+    ],
+    "answer": "Geolocation",
+    "explanation": "**Geolocation** (location-based services) helps create geographically targeted campaigns and can be combined with GPS apps."
+  },
+  {
+    "question": "Why might a firm that wants to include its own social media data linkages choose an open source CRM?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Its data is held on a remote network the firm does not control",
+      "Its public source code can be modified at no additional expense",
+      "A third party installs and maintains it for a subscription",
+      "The firm buys the licences up front and the vendor upgrades them"
+    ],
+    "answer": "Its public source code can be modified at no additional expense",
+    "explanation": "An **open source CRM** makes its source code public, so the business can modify it at no additional expense, including data linkages to social media channels."
+  },
+  {
+    "question": "A company with complicated CRM requirements is willing to take responsibility for database administration, management and security itself. Which CRM deployment suits it?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "On-premises CRM",
+      "Cloud-based CRM",
+      "Software as a service CRM",
+      "On-demand CRM"
+    ],
+    "answer": "On-premises CRM",
+    "explanation": "With **on-premises CRM** the business using the software carries the administration, management and security of the database, and the model is worth considering for complicated requirements."
+  },
+  {
+    "question": "A firm wants to link its electronic business documents to other IT systems so that it can collect data, see document status and analyse trends. Which benefit of EDI is it seeking?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Greater efficiency and productivity",
+      "Increased traceability and reporting",
+      "Fewer errors through stringent standards",
+      "Time and money saved by automation"
+    ],
+    "answer": "Increased traceability and reporting",
+    "explanation": "EDI documents can be connected with a variety of IT systems, which supports data collection, visibility and analysis; this is the **traceability and reporting** benefit."
+  },
+  {
+    "question": "Why have many businesses decided to outsource the management of their EDI systems?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Each partner may need its own document formatting even after agreeing a document",
+      "Outsourcing removes the need for any trading partner agreement",
+      "EDI standards are identical for all trade partners, so formatting never differs between them",
+      "EDI is too simple to justify in-house staff"
+    ],
+    "answer": "Each partner may need its own document formatting even after agreeing a document",
+    "explanation": "EDI is complicated because partners in a B2B network may have **distinct formatting requirements**, and regulations and standards keep changing."
+  },
+  {
+    "question": "In an EDI set-up, once a message has been de-enveloped, the system must sort messages into groups and deliver each to the right recipient. Which required capability does this describe?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Mechanisms for rerouting messages",
+      "Translation or mapping software",
+      "Batch enveloping and de-enveloping",
+      "Trading partner agreements"
+    ],
+    "answer": "Mechanisms for rerouting messages",
+    "explanation": "**Routing mechanisms** are needed after de-encapsulation to sort messages into distinct groups and deliver them to the right recipients."
+  },
+  {
+    "question": "Why did the Zenith project manager choose Rapid Application Development (RAD) methods?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The president demanded a large formal budget",
+      "Customers required a web-based inquiry feature at launch",
+      "The team already knew Java and XML well and wanted to prototype them",
+      "The system had to be built and earning revenue within three months"
+    ],
+    "answer": "The system had to be built and earning revenue within three months",
+    "explanation": "RAD let the team design, build, test, install and begin earning within the **three-month limit** set by the president."
+  },
+  {
+    "question": "In a force field analysis of a change project, rising customer demand is seen as helping the change, while the sales team's reluctance acts as an obstacle. How are these classified?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Both are driving forces of the change",
+      "Both are resistive forces against the change",
+      "Demand is a resistive force while reluctance is a driving force of the change",
+      "Demand is a driving force and reluctance is a resistive force"
+    ],
+    "answer": "Demand is a driving force and reluctance is a resistive force",
+    "explanation": "**Driving forces** aid the change while **resistive factors** act as obstacles to it."
+  },
+  {
+    "question": "In Lewin's model of unfreezing, altering and refreezing, what is the purpose of the refreezing stage?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "To end the current situation and change the customs of the people involved",
+      "To start the shift with driving forces",
+      "To make the desired condition the new equilibrium and status quo",
+      "To cause a loss of balance during the transition"
+    ],
+    "answer": "To make the desired condition the new equilibrium and status quo",
+    "explanation": "**Refreezing** fixes attitudes, actions and perceptions so that the desired condition becomes the new equilibrium for everyone concerned."
+  },
+  {
+    "question": "A project is backed by a vice president but doubted by a reluctant president, and it survives because the vice president protects it. Which lesson from the Zenith case does this illustrate?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The importance of a large formal budget",
+      "The value of a project champion",
+      "The superiority of the waterfall method",
+      "The decisive role of technology choice"
+    ],
+    "answer": "The value of a project champion",
+    "explanation": "The case emphasises the value of a **project champion**; the vice president played a significant role in protecting the project."
   }
 ];
