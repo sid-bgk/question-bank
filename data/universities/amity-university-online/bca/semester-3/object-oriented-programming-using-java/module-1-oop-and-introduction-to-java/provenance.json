@@ -1,0 +1,1578 @@
+{
+  "source": {
+    "pdf": "object-oriented-programming-using-java.pdf",
+    "sha256": "80aba8dd9b7b4bede1d173c7fdf56fd556aa3e94748c906a32614924bcbb663d",
+    "pages": 253
+  },
+  "generatedAt": "2026-12-06T12:47:27.641Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "3455d1d1f9c6": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "almost entirely with producing the instructions necessary to unravel aissue."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7fbded164803": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "In this way, information hiding enables the separation of the what"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c5bc3057ff44": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "A variable whose type is a class have a reference to an object of the class (i.e., the"
+        },
+        {
+          "page": 19,
+          "quote": "Notice that two variables may have a reference to the same object."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Customer {\n    String name;\n    int budget;\n\n    Customer(String name, int budget) {\n        this.name = name;\n        this.budget = budget;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Customer a = new Customer(\"Ashok\", 20000);\n        Customer b = a;\n        Customer c = new Customer(\"Ashok\", 20000);\n        b.budget = 5000;\n        System.out.println(a.budget + \" \" + c.budget + \" \" + (a == b));\n    }\n}\n",
+        "stdin": "",
+        "output": "5000 20000 true"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "209db6d04ba4": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Such value defines that the variable does not represent any object."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c9a68a588dd5": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "signify the building blocks for Java objects as all Java objects are just a complex"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "cc754b083e22": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "abstraction is hiding the needless details from the users. Abstraction is selecting data"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "17239f1d7c9c": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "not allowed to directly access the data of finance section. He/she will first have to contact"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5066cb4905dc": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "Manager or Recruiter class were able to respond to requests for their basicSalary"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Employee {\n    private String name;\n    private float basicSalary;\n\n    Employee(String name, float basicSalary) {\n        this.name = name;\n        this.basicSalary = basicSalary;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public float getBasicSalary() {\n        return basicSalary;\n    }\n}\n\nclass Manager extends Employee {\n    private float allowance;\n\n    Manager(String name, float basicSalary, float allowance) {\n        super(name, basicSalary);\n        this.allowance = allowance;\n    }\n\n    public float getAllowance() {\n        return allowance;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Manager m = new Manager(\"Simon\", 9000.0f, 2200.0f);\n        System.out.println(m.getName() + \" \" + (m.getBasicSalary() + m.getAllowance()));\n    }\n}\n",
+        "stdin": "",
+        "output": "Simon 11200.0"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c7e56e377f76": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "Generalization is the act of capturing similarities between classes and defining"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5872609e85ae": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "Employee is thus a superclass (to Reporting manager and SalesPerson) and a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b459d7e1094b": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "In the Run time polymorphism, the object’s method is invoked at the run time"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Shape {\n    String draw() {\n        return \"Shape\";\n    }\n}\n\nclass Circle extends Shape {\n    @Override\n    String draw() {\n        return \"Circle\";\n    }\n}\n\nclass Square extends Shape {\n    @Override\n    String draw() {\n        return \"Square\";\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape[] list = {new Circle(), new Shape(), new Square()};\n        String out = \"\";\n        for (Shape s : list) {\n            out = out + s.draw() + \" \";\n        }\n        System.out.println(out.trim());\n    }\n}\n",
+        "stdin": "",
+        "output": "Circle Shape Square"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9f7d1ea2d1e3": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "In the static binding polymorphism, the matching type and number of"
+        },
+        {
+          "page": 28,
+          "quote": "As all of this information is out there during the compile time, the compiler"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Calc {\n    String add(int a, int b) {\n        return \"two ints\";\n    }\n\n    String add(int a, int b, int c) {\n        return \"three ints\";\n    }\n\n    String add(double a, double b) {\n        return \"two doubles\";\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Calc c = new Calc();\n        System.out.println(c.add(2, 3) + \", \" + c.add(2, 3, 4) + \", \" + c.add(2.0, 3.0));\n    }\n}\n",
+        "stdin": "",
+        "output": "two ints, three ints, two doubles"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c54a63a435b8": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Object-oriented programming, on the opposite hand, models objects and therefore"
+        },
+        {
+          "page": 9,
+          "quote": "Here, code is modularized supported a system’s processes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7786d2cbc9ea": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "information such as the type of sofa set (a White leather, Double bed set) and the"
+        },
+        {
+          "page": 11,
+          "quote": "date of delivery (next Friday). This information is known as the parameters of the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "42d59d6bd2c0": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "bytecode, a platform-independent code that can be executed on any machine that has"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8b3d2846eb50": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "Java has no virtual keyword. We can override all non-static methods by default. In other words, non-static methods are virtual by default."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "386f7421008a": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "Java supports pointer internally. However, you can’t write the pointer program in java. It means java has restricted pointer support in java."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "60b573d19472": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "Java supports unsigned right shift >>> operator that fills zero at the top for the negative numbers. For positive numbers, it works same like>> operator."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        int x = 20;\n        System.out.println((x >> 2) == (x >>> 2));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ecae7f7dd52d": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "JRE contains pre-defined class libraries, JVM, and other supporting files. It does not include any tool for Java development like a debugger, compiler, etc."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b0afd8f61c73": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "Java application launcher opens a JRE, loads the essential class, and executes its"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8f67c917ef33": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "All the Arrays, Objects and instance variables are saved in a heap. Heap is shared across multiple threads."
+        },
+        {
+          "page": 36,
+          "quote": "All the thread has its own JVM language stack, created concurrently as the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5db1c86e0f70": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "It means variable is only accessible within the method, block or constructor that declared it."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "public class Main {\n    public void setAge() {\n        int age = 0;\n        age = age + 6;\n    }\n\n    public void show() {\n        System.out.println(age);\n    }\n\n    public static void main(String[] args) {\n        new Main().show();\n    }\n}\n",
+        "fixed": "public class Main {\n    public void setAge() {\n        int age = 0;\n        age = age + 6;\n        System.out.println(age);\n    }\n\n    public static void main(String[] args) {\n        new Main().setAge();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8d2dc457525a": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "int m = 3, n, o = 5; // declares three more ints, initializing"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        int m = 3, n, o = 5;\n        n = m + o;\n        System.out.println(n + \" \" + o);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fb8852d0c7c6": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "int 32 -2,147,483,648 to 2,147,483,647 short 16 -32,768 to 32,767 byte 8 -128 to 127"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b027eccc780f": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "Clearly, the output cannot have been held in an int variable so we need an other"
+        },
+        {
+          "page": 42,
+          "quote": "int 32 -2,147,483,648 to 2,147,483,647 short 16 -32,768 to 32,767 byte 8 -128 to 127"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "output": "16070400000000",
+        "program": "public class Main {\n    public static void main(String[] args) {\nint l = 186000;\nlong s = 86400000;\nlong d = l * s;\nSystem.out.println(d);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "15cc36247a7a": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "This is the type returned by all relational operators, as in the case of x < y."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        int x = 7;\n        int y = 9;\n        boolean r = x > y;\n        System.out.println(r + \" \" + (x < y));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1ebf31e097e6": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "2. Floating-point numbers: This group has float and double, which symbolize"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d51037939447": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "BlueJ is a free Java IDE for beginners. It is one of the best editors for"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "e24570fa7b94": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "to represent characters. Unicode defines a totally international list which will represent"
+        },
+        {
+          "page": 44,
+          "quote": "Hangul, and lots of other sets of character. For this purpose, it requires 16 bits. Thus,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "45eb96dc4d87": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "The value of a is obtained before the increment operator is executed, so the"
+        },
+        {
+          "page": 45,
+          "quote": "In this case, b is set to 43 as you would expect, because the increment occurs"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\nint a = 42;\nint b = a++;\nint c = ++a;\nSystem.out.println(a + \" \" + b + \" \" + c);\n    }\n}\n",
+        "stdin": "",
+        "output": "44 42 44"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fbae0e378a91": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "The outcome of using any of these operators is a boolean value. These relational"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "public class Main {\n    public static void main(String[] args) {\nint x = 10;\nint r = x > 5;\nSystem.out.println(r);\n    }\n}\n",
+        "stdin": "",
+        "fixed": "public class Main {\n    public static void main(String[] args) {\nint x = 10;\nboolean r = x > 5;\nSystem.out.println(r);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "06e9f5aeb8e8": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "The logical Boolean operators, &, |, and ^, operate on boolean values in the"
+        },
+        {
+          "page": 49,
+          "quote": "Boolean state: !true == false and !false == true. The following table shows the effect of"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\nboolean p = true;\nboolean q = false;\nSystem.out.println((p ^ q) + \" \" + (p & q) + \" \" + (p | q) + \" \" + (!p | q));\n    }\n}\n",
+        "stdin": "",
+        "output": "true false true false"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f5f473bd16b6": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "final elseis associated with if(y==10). The inner else refers to if(z>100) because it is the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\nint y = 10;\nint x = 15;\nint z = 50;\nString r = \"none\";\nif (y == 10) {\n    if (x < 20) r = \"A\";\n    if (z > 100) r = \"B\";\n    else r = \"C\";\n} else r = \"D\";\nSystem.out.println(r);\n    }\n}\n",
+        "stdin": "",
+        "output": "C"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "194e2f11c162": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "returns true if the scanner has a symbol of that type, otherwise false. For example, in"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\nScanner sc = new Scanner(System.in);\nint sum = 0;\nwhile (sc.hasNextInt()) {\n    sum += sc.nextInt();\n}\nSystem.out.println(sum);\n    }\n}\n",
+        "stdin": "4 8 6 x 9\n",
+        "output": "18"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f04671a4ec0c": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "char gender = sc.next().charAt(0); int age = sc.nextInt(); long mobileNo = sc.nextLong();"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\nScanner sc = new Scanner(System.in);\nchar c = sc.next().charAt(0);\nint age = sc.nextInt();\nSystem.out.println(c + \"-\" + age);\n    }\n}\n",
+        "stdin": "Ravi 21\n",
+        "output": "R-21"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5060bfcf109b": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "code following that case is executed. If none of the cases matches the value of the"
+        },
+        {
+          "page": 55,
+          "quote": "statement, then the default statement is executed."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\nfor (int a = 0; a < 4; a++) {\n    switch (a) {\n        case 0: System.out.print(\"zero \"); break;\n        case 2: System.out.print(\"two \"); break;\n        default: System.out.print(\"other \");\n    }\n}\n    }\n}\n",
+        "stdin": "",
+        "output": "zero other two other"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d0f7033bb5be": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "contains the initialization, condition statement and increment/decrement operator"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\nint sum = 0;\nfor (int a = 1; a < 10; a += 3) {\n    sum = sum + a;\n}\nSystem.out.println(sum);\n    }\n}\n",
+        "stdin": "",
+        "output": "12"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "45035c0eb60d": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "of element of the array hold the reference of another array."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\nint[][] j = { {1, 2, 3}, {4, 5}, {6} };\nSystem.out.println(j.length + \" \" + j[1].length + \" \" + j[0][2]);\n    }\n}\n",
+        "stdin": "",
+        "output": "3 2 3"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d8d3a6cba9a2": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "Scanner is a predefined class inside java.util package used to get the input of the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f8c18a6bb351": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 54,
+          "quote": "value of an expression. As such, it regularly provides a better option than a large series"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5cc332daf837": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Please note that Java does not support multiple inheritances with classes. In java, we can achieve multiple inheritances only through Interfaces."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7750b6f645dd": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "In Hierarchical Inheritance, one class represent as a superclass (base class) for more than one subclass."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4707e784d318": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "class X serves as a base class for the derived class Y, which in turn serves as a base class for the derived class Z."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c4c7e4a73ed1": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "Abc.java:11: error: ABC is abstract; cannot be instantiated"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "16fac7e772fa": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "class. A final class cannot be extended (inherited)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e2c58332b916": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "If subclass (child class) has the similar method as stated in the parent class, it is known as method overriding in Java."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "output": "10 0 13",
+        "program": "class Bank {\n    int getRateOfInterest() { return 0; }\n}\n\nclass SBI extends Bank {\n    int getRateOfInterest() { return 10; }\n}\n\nclass HDFC extends Bank {\n}\n\nclass AXIS extends Bank {\n    int getRateOfInterest() { return 13; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        SBI s = new SBI();\n        HDFC h = new HDFC();\n        AXIS a = new AXIS();\n        System.out.println(s.getRateOfInterest() + \" \" + h.getRateOfInterest() + \" \" + a.getRateOfInterest());\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6d9956d296ba": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "the inner state of the object pointed by that reference variable can be altered i.e. you can add or subtract elements from the final array or"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "output": "Welcome to Java 7",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        final StringBuilder sb = new StringBuilder(\"Welcome\");\n        final int[] arr = {2};\n        sb.append(\" to Java\");\n        arr[0] += 5;\n        System.out.println(sb + \" \" + arr[0]);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "99163d3c6711": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "The increment (++) and decrement (--) operators in Java increase or decrease a variable’s value by one, either before or after the expression depending on whether"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "output": "16 6 11",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        int a = 5;\n        int b = 10;\n        int result = a++ + ++b;\n        System.out.println(result + \" \" + a + \" \" + b);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8b17f0efe7cc": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "In Hierarchical Inheritance, one class represent as a superclass (base class) for more than one subclass."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "output": "X Y X Z",
+        "program": "class X {\n    void showX() { System.out.print(\"X \"); }\n}\n\nclass Y extends X {\n    void showY() { System.out.print(\"Y \"); }\n}\n\nclass Z extends X {\n    void showZ() { System.out.print(\"Z \"); }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Y y = new Y();\n        y.showX();\n        y.showY();\n        Z z = new Z();\n        z.showX();\n        z.showZ();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c151a1ff7253": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Abstract classes can also have final methods // Class 1 // Abstract class"
+        },
+        {
+          "page": 67,
+          "quote": "Similar to the interface we can define static methods in an abstract class"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "output": "Welcome Java",
+        "program": "abstract class Base {\n    final void fun() { System.out.print(\"Welcome \"); }\n    static void tag() { System.out.print(\"Java\"); }\n}\n\nclass Derived extends Base {\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Derived d = new Derived();\n        d.fun();\n        Base.tag();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "75315ad493e1": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "A final method cannot be override by other method. The Object class does this—a"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "class A {\n    final void m1() {\n        System.out.println(\"This is a method.\");\n    }\n}\n\nclass B extends A {\n    void m1() {\n        System.out.println(\"Overridden.\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new B().m1();\n    }\n}\n",
+        "fixed": "class A {\n    void m1() {\n        System.out.println(\"This is a method.\");\n    }\n}\n\nclass B extends A {\n    void m1() {\n        System.out.println(\"Overridden.\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new B().m1();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d69897204810": {
+      "section": "brief",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "Here, code is modularized supported a system’s processes."
+        },
+        {
+          "page": 10,
+          "quote": "Object-oriented programming, on the opposite hand, models objects and therefore"
+        },
+        {
+          "page": 12,
+          "quote": "Program is divided into small parts called Program is divided into parts called"
+        },
+        {
+          "page": 10,
+          "quote": "almost entirely with producing the instructions necessary to unravel aissue."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "87ff92c3148c": {
+      "section": "brief",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "Only downward propagation of properties from superclasses to subclasses is allowable."
+        },
+        {
+          "page": 25,
+          "quote": "The Superclass–Subclass relationship in a class hierarchy is denoted in the code"
+        },
+        {
+          "page": 29,
+          "quote": "In the Dynamic Polymorphism, a call to one overridden method is solved during a"
+        },
+        {
+          "page": 30,
+          "quote": "In the Run time polymorphism, the object’s method is invoked at the run time"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Person {\n    private String name;\n\n    Person(String name) {\n        this.name = name;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public String describe() {\n        return \"Person \" + name;\n    }\n}\n\nclass Employee extends Person {\n    private String employeeNumber;\n    private float basicSalary;\n\n    Employee(String name, String employeeNumber, float basicSalary) {\n        super(name);\n        this.employeeNumber = employeeNumber;\n        this.basicSalary = basicSalary;\n    }\n\n    public String getEmployeeNumber() {\n        return employeeNumber;\n    }\n\n    public float getBasicSalary() {\n        return basicSalary;\n    }\n\n    @Override\n    public String describe() {\n        return \"Employee \" + getName() + \" (\" + employeeNumber + \") salary \" + basicSalary;\n    }\n}\n\nclass Manager extends Employee {\n    private float allowance;\n\n    Manager(String name, String employeeNumber, float basicSalary, float allowance) {\n        super(name, employeeNumber, basicSalary);\n        this.allowance = allowance;\n    }\n\n    @Override\n    public String describe() {\n        return \"Manager \" + getName() + \" (\" + getEmployeeNumber() + \") salary \"\n                + getBasicSalary() + \" allowance \" + allowance;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Person[] staff = {\n            new Employee(\"Selene\", \"98765S\", 2500.0f),\n            new Manager(\"Simon\", \"01234M\", 9000.0f, 2200.0f)\n        };\n        for (Person p : staff) {\n            System.out.println(p.describe());\n        }\n    }\n}\n",
+        "stdin": "",
+        "output": "Employee Selene (98765S) salary 2500.0\nManager Simon (01234M) salary 9000.0 allowance 2200.0"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "bfd9ffa56283": {
+      "section": "brief",
+      "sectionRef": "1.2",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Java has eight different primitive types of data: byte, short, int, long, char, float,"
+        },
+        {
+          "page": 41,
+          "quote": "2. Floating-point numbers: This group has float and double, which symbolize"
+        },
+        {
+          "page": 44,
+          "quote": "true or false. This is the type returned by all relational operators, as in the case of x < y."
+        },
+        {
+          "page": 41,
+          "quote": "All assignments, whether explicit or via parameter passing in method calls, are"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "output": "byte 100, short 30000, int 2000000000\nlong 16070400000000\nfloat 3.5, double 3.14159\nchar J, boolean true",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        byte b = 100;\n        short s = 30000;\n        int i = 2000000000;\n        long l = 16070400000000L;\n        float f = 3.5f;\n        double d = 3.14159;\n        char c = 'J';\n        boolean big = i > b;\n        System.out.println(\"byte \" + b + \", short \" + s + \", int \" + i);\n        System.out.println(\"long \" + l);\n        System.out.println(\"float \" + f + \", double \" + d);\n        System.out.println(\"char \" + c + \", boolean \" + big);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9aa03037ea9d": {
+      "section": "brief",
+      "sectionRef": "1.3",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "Scanner is a predefined class inside java.util package used to get the input of the"
+        },
+        {
+          "page": 58,
+          "quote": "Arrays: An array is a group of like-typed variables or data types that are referred to"
+        },
+        {
+          "page": 57,
+          "quote": "contains the initialization, condition statement and increment/decrement operator"
+        },
+        {
+          "page": 51,
+          "quote": "the remaining of the ladder is bypassed. If not a single conditions is true, then the last"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int[] marks = new int[5];\n        float sum = 0;\n        for (int i = 0; i < marks.length; i++) {\n            marks[i] = sc.nextInt();\n            sum += marks[i];\n        }\n        for (int i = 0; i < marks.length; i++) {\n            String grade;\n            if (marks[i] >= 75) grade = \"A\";\n            else if (marks[i] >= 50) grade = \"B\";\n            else if (marks[i] >= 35) grade = \"C\";\n            else grade = \"F\";\n            System.out.println(\"Student \" + (i + 1) + \": \" + marks[i] + \" \" + grade);\n        }\n        float average = sum / marks.length;\n        System.out.println(\"Average: \" + average);\n    }\n}\n",
+        "stdin": "80 62 35 20 91\n",
+        "output": "Student 1: 80 A\nStudent 2: 62 B\nStudent 3: 35 C\nStudent 4: 20 F\nStudent 5: 91 A\nAverage: 57.6"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "aaaeb774f627": {
+      "section": "brief",
+      "sectionRef": "1.4",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "If subclass (child class) has the similar method as stated in the parent class, it is known as method overriding in Java."
+        },
+        {
+          "page": 65,
+          "quote": "If a subclass provides the specific execution of the method that has been declared by one of its parent class, it is known as method overriding."
+        },
+        {
+          "page": 69,
+          "quote": "A final method cannot be override by other method."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Bank {\n    int getRateOfInterest() { return 0; }\n}\n\nclass SBI extends Bank {\n    int getRateOfInterest() { return 10; }\n}\n\nclass ICICI extends Bank {\n    int getRateOfInterest() { return 9; }\n}\n\nclass AXIS extends Bank {\n    int getRateOfInterest() { return 13; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Bank[] banks = { new SBI(), new ICICI(), new AXIS() };\n        String[] names = { \"SBI\", \"ICICI\", \"AXIS\" };\n        for (int i = 0; i < banks.length; i++) {\n            int rate = banks[i].getRateOfInterest();\n            System.out.println(names[i] + \" Rate of Interest: \" + rate + \" (interest on 1000 = \" + (1000 * rate / 100) + \")\");\n        }\n    }\n}\n",
+        "stdin": "",
+        "output": "SBI Rate of Interest: 10 (interest on 1000 = 100)\nICICI Rate of Interest: 9 (interest on 1000 = 90)\nAXIS Rate of Interest: 13 (interest on 1000 = 130)"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "6be9fc90f435": {
+      "section": "case_study",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Encapsulation is supported by two subsidiary concepts: bundling and information"
+        },
+        {
+          "page": 15,
+          "quote": "attributes and methods. The values of the set of attributes describe the state of the"
+        },
+        {
+          "page": 24,
+          "quote": "There is no uphill propagation of properties in object-oriented programming. Therefore,"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Customer {\n    String name;\n    int budget;\n\n    void buy(int price) {\n        budget = budget - price;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Customer asha = new Customer();\n        asha.name = \"Asha\";\n        asha.budget = 8000;\n        asha.buy(12000);\n        System.out.println(asha.name + \" \" + asha.budget);\n    }\n}\n",
+        "stdin": "",
+        "output": "Asha -4000"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "7ec79ce2114d": {
+      "section": "case_study",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "methods from the users of these data and methods. By using information hiding, data"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a00bc7900cbb": {
+      "section": "case_study",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Bundling is the act of combining a set of methods with a set of data as the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "31b6fbbd3854": {
+      "section": "case_study",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "attributes and methods. The values of the set of attributes describe the state of the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3a8fdc2d7d13": {
+      "section": "case_study",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "There is no uphill propagation of properties in object-oriented programming. Therefore,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7bf30d18da1f": {
+      "section": "case_study",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Bundling is the act of combining a set of methods with a set of data as the"
+        },
+        {
+          "page": 20,
+          "quote": "In this way, information hiding enables the separation of the what"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Customer {\n    private String name;\n    private int budget;\n\n    Customer(String name, int budget) {\n        this.name = name;\n        this.budget = budget < 0 ? 0 : budget;\n    }\n\n    public String getName() {\n        return name;\n    }\n\n    public int getBudget() {\n        return budget;\n    }\n\n    public void setBudget(int newBudget) {\n        if (newBudget >= 0) {\n            budget = newBudget;\n        }\n    }\n\n    public boolean buy(int price) {\n        if (price > budget) {\n            return false;\n        }\n        budget = budget - price;\n        return true;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Customer asha = new Customer(\"Asha\", 8000);\n        System.out.println(asha.buy(12000) + \" \" + asha.getBudget());\n        System.out.println(asha.buy(3000) + \" \" + asha.getBudget());\n        asha.setBudget(-1);\n        System.out.println(asha.getBudget());\n    }\n}\n",
+        "stdin": "",
+        "output": "false 8000\ntrue 5000\n5000"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "fb34ff6c2617": {
+      "section": "case_study",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Bundling is the act of combining a set of methods with a set of data as the"
+        },
+        {
+          "page": 21,
+          "quote": "not allowed to directly access the data of finance section. He/she will first have to contact"
+        },
+        {
+          "page": 20,
+          "quote": "In this way, information hiding enables the separation of the what"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "363521d39ddf": {
+      "section": "case_study",
+      "sectionRef": "1.3",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "of element of the array hold the reference of another array."
+        },
+        {
+          "page": 57,
+          "quote": "the do-while. The do-while loop always executes its body at least once, because"
+        },
+        {
+          "page": 51,
+          "quote": "the remaining of the ladder is bypassed. If not a single conditions is true, then the last"
+        },
+        {
+          "page": 55,
+          "quote": "statement, then the default statement is executed."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Item {\n    String name;\n    int price;\n\n    Item(String name, int price) {\n        this.name = name;\n        this.price = price;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Item[] menu = new Item[3];\n        menu[0] = new Item(\"Tea\", 10);\n        menu[1] = new Item(\"Samosa\", 15);\n        menu[2] = new Item(\"Meal\", 60);\n        int[][] sold = { {20, 10, 5}, {15, 12, 8}, {30, 0, 4} };\n        for (int i = 0; i < menu.length; i++) {\n            int units = 0;\n            for (int d = 0; d < sold.length; d++) {\n                units += sold[d][i];\n            }\n            System.out.println(menu[i].name + \": \" + units + \" units, \" + (units * menu[i].price));\n        }\n    }\n}\n",
+        "stdin": "",
+        "output": "Tea: 65 units, 650\nSamosa: 22 units, 330\nMeal: 17 units, 1020"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "2761ed6e8cdc": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "of element of the array hold the reference of another array."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "5ff85afee21a": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 59,
+          "quote": "primitive data types) references of a class depending on the definition of the array. In"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b3869a87a233": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "the do-while. The do-while loop always executes its body at least once, because"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d304e1280395": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "the remaining of the ladder is bypassed. If not a single conditions is true, then the last"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "28b5a22805b0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "statement, then the default statement is executed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "58897d9297a0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "of element of the array hold the reference of another array."
+        },
+        {
+          "page": 57,
+          "quote": "the do-while. The do-while loop always executes its body at least once, because"
+        },
+        {
+          "page": 51,
+          "quote": "the remaining of the ladder is bypassed. If not a single conditions is true, then the last"
+        },
+        {
+          "page": 55,
+          "quote": "statement, then the default statement is executed."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.util.Scanner;\n\nclass Item {\n    String name;\n    int price;\n\n    Item(String name, int price) {\n        this.name = name;\n        this.price = price;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Item[] menu = new Item[3];\n        menu[0] = new Item(\"Tea\", 10);\n        menu[1] = new Item(\"Samosa\", 15);\n        menu[2] = new Item(\"Meal\", 60);\n        int[][] sold = { {20, 10, 5}, {15, 12, 8}, {30, 0, 4} };\n        int[] revenue = new int[3];\n        for (int d = 0; d < sold.length; d++) {\n            int dayTotal = 0;\n            for (int i = 0; i < menu.length; i++) {\n                int money = sold[d][i] * menu[i].price;\n                revenue[i] += money;\n                dayTotal += money;\n            }\n            String label;\n            if (dayTotal >= 800) label = \"Busy\";\n            else if (dayTotal >= 600) label = \"Normal\";\n            else label = \"Slow\";\n            System.out.println(\"Day \" + (d + 1) + \": \" + dayTotal + \" \" + label);\n        }\n        Scanner sc = new Scanner(System.in);\n        int code;\n        do {\n            code = sc.nextInt();\n            switch (code) {\n                case 1:\n                    System.out.println(menu[0].name + \" revenue \" + revenue[0]);\n                    break;\n                case 2:\n                    System.out.println(menu[1].name + \" revenue \" + revenue[1]);\n                    break;\n                case 3:\n                    System.out.println(menu[2].name + \" revenue \" + revenue[2]);\n                    break;\n                case 0:\n                    System.out.println(\"Done\");\n                    break;\n                default:\n                    System.out.println(\"Invalid code \" + code);\n            }\n        } while (code != 0);\n    }\n}\n",
+        "stdin": "2 3 9 0\n",
+        "output": "Day 1: 650 Normal\nDay 2: 810 Busy\nDay 3: 540 Slow\nSamosa revenue 330\nMeal revenue 1020\nInvalid code 9\nDone"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "6f06a9f1ac04": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 56,
+          "quote": "while loop: The while loop is Java’s most basic loop declaration. It repeats a"
+        },
+        {
+          "page": 57,
+          "quote": "the do-while. The do-while loop always executes its body at least once, because"
+        },
+        {
+          "page": 57,
+          "quote": "contains the initialization, condition statement and increment/decrement operator"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
