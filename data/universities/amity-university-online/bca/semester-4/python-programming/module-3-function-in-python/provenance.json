@@ -1,0 +1,1657 @@
+{
+  "source": {
+    "pdf": "python-programming.pdf",
+    "sha256": "f93899f2ec5c208c05f148cceb730b89ceceda9bc5dcccf5ceb659f308842766",
+    "pages": 256
+  },
+  "generatedAt": "2026-12-06T11:59:28.635Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "3a410326daf0": {
+      "section": "mcq",
+      "sectionRef": "3.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "value and allow us to define parameters that serve as function inputs, which may vary"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "23ec6e73efef": {
+      "section": "mcq",
+      "sectionRef": "3.0",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "When the criterion is not larger than 0, the recursion finishes (i.e. when it is 0)."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def countdown(k):\n    if k > 0:\n        print(k, end=\" \")\n        countdown(k - 1)\n    else:\n        print(\"done\")\n\n\ncountdown(3)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "33c7e27f3a81": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 102,
+          "quote": "be updated later, we only have one copy to update, rather than several."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "96eec9d4f66c": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 102,
+          "quote": "statement, which means your function doesn’t exist until Python gets to it and"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "print(square(4))\n\n\ndef square(n):\n    return n * n\n",
+        "stdin": "",
+        "error": "NameError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "040b5e3cfe3f": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "The function was given a new name and was called using that name."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ce3e40a4226d": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "A function that does not include a return statement returns the None object by"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9701764a3e38": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "declared in Python, we can use times to multiply integers or repeat sequences."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def times(x, y):\n    return x * y\n\n\nprint(times('ab', 3), times(2, 3))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2917a2ea0a16": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "any names assigned to a function are temporary and only exist while the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "x = 1\n\n\ndef f():\n    x = 2\n\n\ndef g():\n    global x\n    x = 3\n\n\nf()\nprint(x, end=\" \")\ng()\nprint(x)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "03dd271665b8": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "This eliminates the need for common global names and allows"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "eff5245d8fc7": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "value and suspend their state so that they can be restarted later to create a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2ff4d43f38f9": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "attribute of the function makes this string available to us."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def area(r):\n    \"\"\"Return circle area.\"\"\"\n    return 3 * r * r\n\n\nprint(area.__doc__)\nprint(area(2))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "7a53fba18099": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "Every function’s code block begins with a colon (:) and is indented."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "def greet(name)\n    print(\"Hi\", name)\n\n\ngreet(\"Sid\")\n",
+        "stdin": "",
+        "fixed": "def greet(name):\n    print(\"Hi\", name)\n\n\ngreet(\"Sid\")\n"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "04d639343d0e": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "The object names given in parenthesis at the moment of call"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7a695b9dcc21": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "You can call (run) the function in your programme after the def has completed by"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f41c2492d780": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "Functions would allow you separate the main “create pizza” work into chunks if"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eed3023044ea": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "Built-in functions: Functions that are built into Python."
+        },
+        {
+          "page": 109,
+          "quote": "returns a sorted list from the given iterable"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(abs(-7), sorted([3, 1, 2]), int(\"12\") + 1)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "196ada3ce9f8": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "The variable defined within the parentheses during function definition is referred to as a parameter."
+        },
+        {
+          "page": 110,
+          "quote": "When a function is called, an argument is a value that is supplied to it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7c2da3e37848": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Positional arguments must be listed in the correct order when the function is called"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ab368dd2d6de": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "When we use the *, the variable we associate with the * becomes an iterable,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c4d139f868d6": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "The kwargs can be thought of as a dictionary that maps each term to the value we pass along with it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "62001d7c8bca": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "be tacked on to your current formal parameters with *args (including zero"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def total(first, *rest):\n    print(first, len(rest), sum(rest))\n\ntotal(10, 1, 2, 3)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "472daafc0072": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "Using *args and **kwargs to call a function"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def show(a, b, c):\n    print(a + b + c, end=\" \")\n\nt = (1, 2, 3)\nd = {\"a\": 4, \"b\": 5, \"c\": 6}\nshow(*t)\nshow(**d)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "ebd0bd07b4af": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "arguments and multiply them all together. *args can be used to accomplish this."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def multiply(*args):\n    result = 1\n    for n in args:\n        # ____\n        result *= n\n    return result\n\nprint(multiply(2, 3, 4))\n",
+        "stdin": "",
+        "output": "24"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "319eaaad4546": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "#logic to Exchange without using third variable x,y=y,x"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def swap_values(x, y):\n    print(\"Before:\", x, y)\n    # ____\n    x, y = y, x\n    print(\"After:\", x, y)\n\nswap_values(7, 9)\n",
+        "stdin": "",
+        "output": "Before: 7 9\nAfter: 9 7"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "34602ffbcb1f": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "Code 4: Without arguments and without return value:"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "93beb4649bec": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "the type of ‘a’ was automatically changed from “integer” to “float”"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = 10\nb = 10.6\nc = a + b\nprint(c, type(c).__name__)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3d7192878ae7": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "In Python’s Explicit Type Conversion, the data type is manually modified by the user to suit their needs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "51a1d506121b": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "If the data type is a string, ‘Base’ defines the base in which string is stored."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "s = \"1101\"\nprint(int(s, 2), float(s))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "8e94efebbeff": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 119,
+          "quote": "After converting 56 to hexadecimal string : 0x38 After converting 56 to octal string : 0o70"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(hex(255), oct(8))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "a7358db7d8c9": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "3. ord(): To convert a character to an integer, use this function."
+        },
+        {
+          "page": 120,
+          "quote": "12. chr(number): This method converts an integer to its ASCII character equivalent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "56372b488aef": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "9. dict() : This function creates a dictionary from a tuple of order (key,value)."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "pairs = ((\"x\", 1), (\"y\", 2), (\"g\", 3))\nd = dict(pairs)\nprint(d[\"g\"], len(d), list(d))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "b2fbae287853": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "must not be a number. A keyword cannot be used as a function name, and a variable"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "8e0548e6dbd3": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "This function does not take any arguments, as indicated by the empty parentheses after its name."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "def print_statement():\n    print(\"Welcome to Python\")\n\nprint_statement()\n",
+        "stdin": "",
+        "output": "Welcome to Python"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1a55ed8a87ec": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "The factorial() function can be used to find the factorial of a number in a single line"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import math\n\nprint(math.factorial(5) // math.factorial(3))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "3e6020563a2d": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "An error message is displayed if the number is not integral."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "error": "TypeError",
+        "program": "import math\n\nprint(math.factorial(4.5))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "64c6357907e1": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "value is of the natural log if the basis is not specified."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7456284965b3": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "The log2(a) function calculates the value of log an in base two."
+        },
+        {
+          "page": 125,
+          "quote": "The log10(a) function returns the result of log an in base ten."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import math\n\nprint(math.log2(32), math.log10(1000))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "bce57a1cc99d": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "one becomes the input of the next, and so on, is known as function composition."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def square(x):\n    return x * x\n\ndef inc(x):\n    return x + 1\n\nprint(inc(square(3)), square(inc(3)))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "e7d977529628": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "Recursive calls consume a lot of memory and time, making it inefficient to use."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ef5dff0d3e10": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "In-order Traversal: The left subtree is visited first, followed by the root, and finally"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Node:\n    def __init__(self, data):\n        self.left = None\n        self.right = None\n        self.data = data\n\n    def insert(self, data):\n        if data < self.data:\n            if self.left is None:\n                self.left = Node(data)\n            else:\n                self.left.insert(data)\n        elif data > self.data:\n            if self.right is None:\n                self.right = Node(data)\n            else:\n                self.right.insert(data)\n\n    def inorder(self, root):\n        res = []\n        if root:\n            res = self.inorder(root.left)\n            res.append(root.data)\n            res = res + self.inorder(root.right)\n        return res\n\nroot = Node(8)\nroot.insert(3)\nroot.insert(10)\nroot.insert(1)\nroot.insert(6)\nprint(root.inorder(root))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "493ee2667982": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "subtree is traversed first, followed by the right subtree, and ultimately the root Demo."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Node:\n    def __init__(self, data):\n        self.left = None\n        self.right = None\n        self.data = data\n\n    def insert(self, data):\n        if data < self.data:\n            if self.left is None:\n                self.left = Node(data)\n            else:\n                self.left.insert(data)\n        elif data > self.data:\n            if self.right is None:\n                self.right = Node(data)\n            else:\n                self.right.insert(data)\n\n    def postorder(self, root):\n        res = []\n        if root:\n            res = self.postorder(root.left)\n            res = res + self.postorder(root.right)\n            res.append(root.data)\n        return res\n\nroot = Node(8)\nroot.insert(3)\nroot.insert(10)\nroot.insert(1)\nroot.insert(6)\nprint(root.postorder(root))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "bdae96f3f77b": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "always begin at the root (head) Demo since all Demos are connected by edges (links)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "04956263fedf": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "compares two items’ values, whereas “is” determines whether two objects are identical"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = [4, 5, 6]\nb = [4, 5, 6]\nc = a\nprint(a == b, a is b, a is c)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "dd191eefd3c0": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "all too easy to write a function that never terminates or consumes excessive quantities of"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "error": "RecursionError",
+        "program": "def countdown(n):\n    print(n)\n    return countdown(n - 1)\n\ncountdown(3)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "868d4232dfac": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "count() method returns an integer that denotes number of times a substring"
+        },
+        {
+          "page": 135,
+          "quote": "end (Optional)-ending index within the string where the search ends."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "s = \"banana bandana\"\nprint(s.count(\"an\"))\nprint(s.count(\"an\", 0, 8))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "188bfa7b5358": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 137,
+          "quote": "Values from 3 to 1 are printed in the output, followed by 1 to 3. The memory stack is"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def show(n):\n    if n < 1:\n        return\n    print(n, end=\" \")\n    show(n - 1)\n    print(n * 10, end=\" \")\n\n\nshow(3)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5b715a8cb7db": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "It checks for sequence membership, such as strings, lists, or tuples."
+        },
+        {
+          "page": 142,
+          "quote": "‘not in’ operator- If it doesn’t discover a variable in the supplied sequence, it"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "nums = [10, 20, 30]\nprint(20 in nums, 25 not in nums, \"py\" in \"python\", 30 not in nums)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "a4f7cbcde043": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "The parameter n has different values in each of the four countdown frames."
+        },
+        {
+          "page": 138,
+          "quote": "Python creates a new function frame each time a function is called, which holds the"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "def countdown(n):\n    if n == 0:\n        print(\"Liftoff\")\n    else:\n        print(n)\n        countdown(n - 1)\n\n\ncountdown(3)\n",
+        "stdin": "",
+        "output": "3\n2\n1\nLiftoff"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e897f5be17ee": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 136,
+          "quote": "Consider the difficulty of a programmer determining the sum of the first n natural"
+        },
+        {
+          "page": 136,
+          "quote": "The difference between approaches (1) and (2) is that in approach (2), the function"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def total(n):\n    if n == 1:\n        return 1\n    # ____\n    return n + total(n - 1)\n\n\nprint(total(4))\n",
+        "stdin": "",
+        "output": "10"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "25d7da03ec8e": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "The docstring, short for documentation string, is the first string after the function"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2b9878f1a4a1": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "The body of the function is the statement block, which is the code Python performs"
+        },
+        {
+          "page": 104,
+          "quote": "The def header line contains a function name for which the function object is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "278cbca5af85": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "The def statement creates a function object and assigns it to a name."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8fcc4b003aa5": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "lower(): All uppercase characters in a string are converted to lowercase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "17f0e4ee8d61": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "one becomes the input of the next, and so on, is known as function composition. Let’s"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3f3212bb8a65": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 122,
+          "quote": "math.e                 Returns Euler’s number (2.7182...)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "322f9069ce77": {
+      "section": "brief",
+      "sectionRef": "3.1.1",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "Every function’s code block begins with a colon (:) and is indented."
+        },
+        {
+          "page": 104,
+          "quote": "The Python def statement is a genuine executable statement in that it generates a"
+        },
+        {
+          "page": 105,
+          "quote": "arguments are supplied by assignment, therefore the value 2 is assigned to the name"
+        },
+        {
+          "page": 107,
+          "quote": "The docstring, short for documentation string, is the first string after the function"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "def even_odd(a):\n    \"\"\"Return 'even' or 'odd' for the integer a.\"\"\"\n    if a % 2 == 0:\n        return \"even\"\n    return \"odd\"\n\n\nprint(even_odd(22))\nprint(even_odd(31))\nprint(even_odd.__doc__)\n",
+        "stdin": "",
+        "output": "even\nodd\nReturn 'even' or 'odd' for the integer a."
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "decbf2c9d740": {
+      "section": "brief",
+      "sectionRef": "3.1.3",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Positional arguments must be listed in the correct order when the function is called"
+        },
+        {
+          "page": 112,
+          "quote": "In Python function definitions, the special syntax *args is used to pass a variable"
+        },
+        {
+          "page": 113,
+          "quote": "The kwargs can be thought of as a dictionary that maps each term to the value we pass along with it."
+        },
+        {
+          "page": 114,
+          "quote": "Using *args and **kwargs to call a function"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "def summary(name, *marks, **details):\n    print(\"Name:\", name)\n    print(\"Count:\", len(marks))\n    print(\"Total:\", sum(marks))\n    for key in sorted(details):\n        print(key, \"=\", details[key])\n\nsummary(\"Tanvi\", 80, 70, 90, course=\"BCA\", sem=4)\n",
+        "stdin": "",
+        "output": "Name: Tanvi\nCount: 3\nTotal: 240\ncourse = BCA\nsem = 4"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "68b23f8aaa88": {
+      "section": "brief",
+      "sectionRef": "3.1.6",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "the argument and the output of the G(x) function becomes the input of the F() function."
+        },
+        {
+          "page": 126,
+          "quote": "On input 5, the add() method is invoked first. The output of add() is 7, which is"
+        },
+        {
+          "page": 123,
+          "quote": "The factorial() function can be used to find the factorial of a number in a single line"
+        },
+        {
+          "page": 125,
+          "quote": "The log2(a) function calculates the value of log an in base two."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "output": "14\n40320\n4.0\n1.0",
+        "program": "import math\n\ndef composite_function(f, g):\n    return lambda x: f(g(x))\n\ndef add(x):\n    return x + 2\n\ndef multiply(x):\n    return x * 2\n\nadd_multiply = composite_function(multiply, add)\nprint(add_multiply(5))\nprint(math.factorial(add_multiply(2)))\nprint(math.log2(16))\nprint(math.exp(0))\n",
+        "stdin": ""
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0fa0b701dd6c": {
+      "section": "brief",
+      "sectionRef": "3.2",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "In-order Traversal: The left subtree is visited first, followed by the root, and finally"
+        },
+        {
+          "page": 129,
+          "quote": "The root Demo is visited first, followed by the left subtree, and ultimately the right"
+        },
+        {
+          "page": 130,
+          "quote": "subtree is traversed first, followed by the right subtree, and ultimately the root Demo."
+        },
+        {
+          "page": 127,
+          "quote": "always begin at the root (head) Demo since all Demos are connected by edges (links)."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "abb739441674": {
+      "section": "brief",
+      "sectionRef": "3.3",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "The count() method in Python is an intrinsic function that returns the number of"
+        },
+        {
+          "page": 141,
+          "quote": "in operator: The ‘in’ operator is used to determine whether a value is present in"
+        },
+        {
+          "page": 136,
+          "quote": "The difference between approaches (1) and (2) is that in approach (2), the function"
+        },
+        {
+          "page": 140,
+          "quote": "lower(): All uppercase characters in a string are converted to lowercase."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "def count_word(text, word):\n    return text.lower().count(word.lower())\n\n\ndef has_word(text, word):\n    return word.lower() in text.lower()\n\n\ndef sum_to(n):\n    if n == 1:\n        return 1\n    return n + sum_to(n - 1)\n\n\nsentence = \"Python to PYTHON and python\"\nprint(count_word(sentence, \"python\"))\nprint(has_word(sentence, \"java\"))\nprint(\"java\" not in sentence.lower())\nprint(sum_to(5))\nprint(sentence)\n",
+        "stdin": "",
+        "output": "3\nFalse\nTrue\n15\nPython to PYTHON and python"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "ecb10f4ab365": {
+      "section": "case_study",
+      "sectionRef": "3.1.4",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "Code 1: With arguments and return value: def exchange(x,y):"
+        },
+        {
+          "page": 110,
+          "quote": "Assigning to argument names inside a function does not affect the caller"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def swap_seats(seat_a, seat_b):\n    seat_a, seat_b = seat_b, seat_a\n    print(\"Inside:\", seat_a, seat_b)\n\na = 14\nb = 22\nswap_seats(a, b)\nprint(\"Outside:\", a, b)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "8b11dd50c0aa": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Assigning to argument names inside a function does not affect the caller"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6a900cb84833": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "Code 1: With arguments and return value: def exchange(x,y):"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "9d60df46f4e6": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Functions, on the other hand, can change passed-in mutable objects in place,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a687bb3159a3": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Because the values are expressly assigned, the order of a keyword argument in relation to another keyword argument is irrelevant."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3e30337483b5": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Assigning to argument names inside a function does not affect the caller"
+        },
+        {
+          "page": 110,
+          "quote": "Functions, on the other hand, can change passed-in mutable objects in place,"
+        },
+        {
+          "page": 114,
+          "quote": "Code 1: With arguments and return value: def exchange(x,y):"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "def swap_seats(seat_a, seat_b):\n    return seat_b, seat_a\n\ndef swap_in_row(seats, i, j):\n    seats[i], seats[j] = seats[j], seats[i]\n\na = 14\nb = 22\na, b = swap_seats(a, b)\nprint(\"Outside:\", a, b)\nrow = [14, 22, 31]\nswap_in_row(row, 0, 2)\nprint(\"Row:\", row)\n",
+        "stdin": "",
+        "output": "Outside: 22 14\nRow: [31, 22, 14]"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "3f072ad5dc88": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "Code 4: Without arguments and without return value:"
+        },
+        {
+          "page": 116,
+          "quote": "Code 3: Without arguments and with return value:"
+        },
+        {
+          "page": 115,
+          "quote": "Code 2: With arguments and without return value:"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "d3d541a483f6": {
+      "section": "case_study",
+      "sectionRef": "3.2",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "In-order Traversal: The left subtree is visited first, followed by the root, and finally"
+        },
+        {
+          "page": 133,
+          "quote": "Using recursion, find the node with the highest value in a Binary Search Tree."
+        },
+        {
+          "page": 125,
+          "quote": "the argument and the output of the G(x) function becomes the input of the F() function."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Node:\n    def __init__(self, data):\n        self.data = data\n        self.left = None\n        self.right = None\n\ndef insert(node, data):\n    if node is None:\n        return Node(data)\n    if data <= node.data:\n        node.left = insert(node.left, data)\n    else:\n        node.right = insert(node.right, data)\n    return node\n\ndef inorder(node):\n    if node is None:\n        return []\n    return inorder(node.left) + [node.data] + inorder(node.right)\n\nroot = None\nfor roll in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, roll)\nprint(inorder(root))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "d7da1dfaedf0": {
+      "section": "case_study",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 129,
+          "quote": "The root Demo is visited first, followed by the left subtree, and ultimately the right"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Node:\n    def __init__(self, data):\n        self.data = data\n        self.left = None\n        self.right = None\n\ndef insert(node, data):\n    if node is None:\n        return Node(data)\n    if data <= node.data:\n        node.left = insert(node.left, data)\n    else:\n        node.right = insert(node.right, data)\n    return node\n\ndef preorder(node):\n    if node is None:\n        return []\n    return [node.data] + preorder(node.left) + preorder(node.right)\n\nroot = None\nfor roll in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, roll)\nprint(preorder(root))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "a6f6b3ba9708": {
+      "section": "case_study",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "The root Demo is visited last in this traversal strategy, hence the name."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f9d2e2fde031": {
+      "section": "case_study",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "Using recursion, find the node with the highest value in a Binary Search Tree."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Node:\n    def __init__(self, data):\n        self.data = data\n        self.left = None\n        self.right = None\n\ndef insert(node, data):\n    if node is None:\n        return Node(data)\n    if data <= node.data:\n        node.left = insert(node.left, data)\n    else:\n        node.right = insert(node.right, data)\n    return node\n\ndef maxValue(node):\n    if node.right is None:\n        return node.data\n    return maxValue(node.right)\n\nroot = None\nfor roll in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, roll)\nroot = insert(root, 95)\nprint(maxValue(root))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3e46a8943d35": {
+      "section": "case_study",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "the argument and the output of the G(x) function becomes the input of the F() function."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def composite_function(f, g):\n    return lambda x: f(g(x))\n\ndef double(x):\n    return x * 2\n\ndef shift(x):\n    return x + 100\n\nbadge = composite_function(shift, double)\nprint(badge(50))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2651c6b782e5": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "In-order Traversal: The left subtree is visited first, followed by the root, and finally"
+        },
+        {
+          "page": 130,
+          "quote": "subtree is traversed first, followed by the right subtree, and ultimately the root Demo."
+        },
+        {
+          "page": 133,
+          "quote": "Using recursion, find the node with the highest value in a Binary Search Tree."
+        },
+        {
+          "page": 125,
+          "quote": "the argument and the output of the G(x) function becomes the input of the F() function."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "output": "[20, 30, 40, 50, 60, 70, 80]\n[50, 30, 20, 40, 70, 60, 80]\n[20, 40, 30, 60, 80, 70, 50]\n80\n260",
+        "program": "class Node:\n    def __init__(self, data):\n        self.data = data\n        self.left = None\n        self.right = None\n\ndef insert(node, data):\n    if node is None:\n        return Node(data)\n    if data <= node.data:\n        node.left = insert(node.left, data)\n    else:\n        node.right = insert(node.right, data)\n    return node\n\ndef inorder(node):\n    if node is None:\n        return []\n    return inorder(node.left) + [node.data] + inorder(node.right)\n\ndef preorder(node):\n    if node is None:\n        return []\n    return [node.data] + preorder(node.left) + preorder(node.right)\n\ndef postorder(node):\n    if node is None:\n        return []\n    return postorder(node.left) + postorder(node.right) + [node.data]\n\ndef maxValue(node):\n    if node.right is None:\n        return node.data\n    return maxValue(node.right)\n\ndef composite_function(f, g):\n    return lambda x: f(g(x))\n\ndef double(x):\n    return x * 2\n\ndef shift(x):\n    return x + 100\n\nroot = None\nfor roll in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, roll)\nprint(inorder(root))\nprint(preorder(root))\nprint(postorder(root))\nprint(maxValue(root))\nbadge = composite_function(shift, double)\nprint(badge(maxValue(root)))\n",
+        "stdin": ""
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "04b1d6ea9c2c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "Recursion can be used to break down a complex function into smaller sub-problems."
+        },
+        {
+          "page": 127,
+          "quote": "Recursive calls consume a lot of memory and time, making it inefficient to use."
+        },
+        {
+          "page": 127,
+          "quote": "The use of recursive functions makes the code appear simple and efficient."
+        },
+        {
+          "page": 127,
+          "quote": "The logic of recursion can be difficult to comprehend at times."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
