@@ -32,7 +32,7 @@ const HELP = `qb - question bank toolkit
                                       --pending: only items that have not passed review yet.
   score <candidates.json> <review.json>
                                       Compare the reviewer's answers with the key -> score.json.
-  write <candidates.json> --score <score.json> [--name "Module 4: ..."] [--force]
+  write <candidates.json> --score <score.json> [--name "Module 4: ..."] [--force | --append]
                                       Write the passing items into data/, shuffle options,
                                       wire index.ts files, save provenance.json.
   report <key>                        Write qb-work/<key>/report.md (coverage, drops, samples).
@@ -510,7 +510,7 @@ function cmdWrite() {
 
   const moduleDir = path.join(DATA_DIR, ...key.split("/"));
   const hasContent = ["mcq.ts", "brief.ts", "case-study.ts"].some((f) => fs.existsSync(path.join(moduleDir, f)) && fs.statSync(path.join(moduleDir, f)).size > 200);
-  if (hasContent && !args.force) fail(`${rel(moduleDir)} already has questions. Pass --force to replace them.`);
+  if (hasContent && !args.force && !args.append) fail(`${rel(moduleDir)} already has questions. Pass --force to replace them, or --append to keep them and add the new passing ones.`);
 
   const rand = seededRandom("write:" + key);
   const mcq = (cand.mcq ?? []).filter(ok).map((q) => cleanMcq(q, rand));
@@ -520,6 +520,20 @@ function cmdWrite() {
     mcq: (cs.mcq ?? []).map((q) => cleanMcq(q, rand)), briefs: (cs.briefs ?? []).map(cleanBrief),
   }));
   if (!mcq.length) fail("no MCQ passed; nothing written");
+
+  // --append: keep every existing question exactly as it is and add only new items that passed.
+  let existingProvenance = {};
+  if (args.append && hasContent) {
+    const have = loadModule(moduleDir);
+    const haveIds = new Set([...have.mcq, ...have.brief, ...have.case_study].map(itemId));
+    const fresh = (arr) => arr.filter((x) => !haveIds.has(itemId(x)));
+    const added = { mcq: fresh(mcq), brief: fresh(brief), case_study: fresh(case_study) };
+    console.log(`append: ${have.mcq.length} existing MCQs kept, +${added.mcq.length} MCQs, +${added.brief.length} briefs, +${added.case_study.length} case studies`);
+    mcq.splice(0, mcq.length, ...have.mcq, ...added.mcq);
+    brief.splice(0, brief.length, ...have.brief, ...added.brief);
+    case_study.splice(0, case_study.length, ...have.case_study, ...added.case_study);
+    existingProvenance = have.provenance?.items ?? {};
+  }
 
   fs.mkdirSync(moduleDir, { recursive: true });
   fs.writeFileSync(path.join(moduleDir, "mcq.ts"), tsFile(moduleDir, "MCQ", "mcq", mcq));
@@ -552,7 +566,7 @@ function cmdWrite() {
 
   // Provenance: where every question came from and how it was checked. Not shown to students.
   const source = readJson(path.join(dir, "source.json"));
-  const items = {};
+  const items = { ...existingProvenance };
   for (const [item, where, section] of walkCodeItems(cand)) {
     const id = itemId(item);
     if (!ok(item) || (where.includes("].") && !ok(cand.case_study[Number(where.match(/\d+/)[0])]))) continue;

@@ -4,7 +4,7 @@
     "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
     "pages": 329
   },
-  "generatedAt": "2026-11-29T18:22:16.578Z",
+  "generatedAt": "2026-12-06T06:57:20.839Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "8277428ecf26": {
@@ -1589,6 +1589,1081 @@
         {
           "page": 308,
           "quote": "Typical topics of discussion during negotiations include the cost of the licence and any yearly maintenance fees, the payment plan (which may include a lease option), support difficulties"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c943bfd14832": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "which may either be placed “on premise” at the user’s location(s) or utilised via the cloud."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "8f1e88e8a084": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "The JCo component is a piece of middleware that makes it possible to construct SAP-compatible applications and components using Java."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5e2f12d111a7": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "If you don't have a factory to run, for example, you don't need the modules that enable the tasks that some software packages offer since those packages are narrowly tailored to specific sorts of manufacturers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a6805ddd98e0": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 282,
+          "quote": "The ERP backbone, which consists of SAP Financials (FI), Logistics (LO), Human Resources Management (HR), and Industry Solutions (IS), as well as the traditional SAP R/3 system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "49da05ef0d39": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 270,
+          "quote": "fundamental modifications in the ways in which they operate as well as how they offer client experiences and benefits. Because of this, it is just as much a cultural revolution as it is a technological one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3ac1f40e9130": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "Super User- The role of the super user is to provide support for the end user. He is able to find a solution to any kind of situation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cda31cd615a0": {
+      "section": "mcq",
+      "sectionRef": "5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 267,
+          "quote": "Consolidate all of your company’s customer data into a single source, and make use of AI to create individual profiles that will assist you in gaining a deeper comprehension of your clients"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "82bfca866285": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 276,
+          "quote": "The capacity to scale linearly with the quantity of business objects is the first facet of scalability."
+        },
+        {
+          "page": 276,
+          "quote": "Concurrency is the second facet of scalability that must be considered (processing with parallel jobs or concurrent users)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5da82828e3dd": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "As a consequence of the demand for individual development systems for each component, there has been an explosion in the number of servers"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1a872e8e6fb1": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "This does not have an adverse effect on the scalability or throughput capabilities of the system."
+        },
+        {
+          "page": 275,
+          "quote": "This has the ability to lower total expenses associated with both the management of hardware and the environment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bae43a55615e": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 277,
+          "quote": "mix horizontal and vertical scaling up, with vertical scaling up being particularly crucial to the issue of sustainability."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "7b0098a56c02": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 277,
+          "quote": "i.e. it is not an intentional process and it is not planned for."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "567394d386c3": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 278,
+          "quote": "Grafting: Incorporating/blending the effort into a programme that has already been institutionalised and is compatible with either the services or methods of service delivery offered by another body, or both."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b6b50b479a08": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "Customers have complete control over whatever modules they put into action, as all of the accessible modules are included on the installation disc."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "556ddf72303c": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "Support for numerous currencies, units, and languages, as well as support for national tax and legal rules (R/3 can handle US-GAAP, German HGB, IAS, and other accounting standards)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "25bd9a8af383": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "the SAP Enterprise Controlling (EC) module, which offers an executive management system (EIS) and financial consolidation for subsidiaries located in countries that have varied legal laws"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c1654d93ae59": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "Significant strain is placed on the system as a result of the batch processing operations for capacity needs planning (CRP) and material requirements planning (MRP) (hot spots)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ba2cc0d441e6": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 285,
+          "quote": "Because the POS upload and replenishment planning are such labor-intensive activities, it is imperative that the hardware-sizing estimate for the SAP system be carried out with extreme caution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ac34fe45cf18": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 281,
+          "quote": "MySAP.com’s Application Hosting feature gives businesses the ability to develop, test, implement, and host solutions online."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d447a1e2ac0e": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 281,
+          "quote": "Now, instead of communicating with business partners who are already well-established and known (through EDI), members of an entire electronic community (manufacturers, distributors, and customers) can conduct business transactions with one another"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6d55cc6f8c22": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 283,
+          "quote": "Middleware components such as Internet Transaction Server and Business Connector utilise a kernel that is not provided by SAP and do not contain a database."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "405a3c54a4d9": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 283,
+          "quote": "It is not necessary for enterprises to adopt every component of mySAP.com."
+        },
+        {
+          "page": 283,
+          "quote": "The mySAP. com Workplace and the SAP R/3 system are essential components of any mySAP.com setup; therefore, they cannot be omitted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c63561c5ca53": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 284,
+          "quote": "All of this information is sent to the browser by means of the mySAP.com Workplace Middleware, where it stays for the length of the session."
+        },
+        {
+          "page": 284,
+          "quote": "Only when a user logs in to the mySAP.com environment and makes updates (for example, to their favourites or Mini-Apps) in the LaunchPad is the mySAP.com Workplace Server accessed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "889648f6fb21": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 284,
+          "quote": "The SAP Business Connector (BC) is responsible for converting the proprietary RFC format into the Extensible Markup Language (XML)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f6e5486962f6": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 287,
+          "quote": "to store data that has been compressed into RAM rather than using relational databases that are stored on hard drives."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "55ff67aa0e1e": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 291,
+          "quote": "SAP S/4HANA can analyse large amounts of data in real time and may be deployed in on-premises, cloud, or hybrid settings."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c8cd111a6a5": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "Open Integration is the name given to the collection of open application programming interfaces (APIs) and pre-packaged integration scenarios that are used to combine corporate applications and non-SAP data and processes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "105ca889a5fe": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "Out of the box integration refers to the collection of immediately available integration components that are used to link a suite of applications."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f67ef67b7d59": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "The SAP Cloud Platform Business Rules component makes it possible to separate the application-based business logic from the rest of the system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d085d9872a2a": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 296,
+          "quote": "By doing so, the overhead of owning one’s own persistence in different apps may be avoided."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6d0cc485809a": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 297,
+          "quote": "Discovering previously unseen patterns in the data is what Smart Discovery does."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "506d9a642d47": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "many businesses opt to employ pre-configured or packaged integration solutions instead since these solutions make the integration process simpler and more efficient."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "9e4a0c094cd4": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 300,
+          "quote": "when a salesman gets a new client on board, it is necessary to receive that information for financials, performance management, and other business operations handled by SAP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4d59d0cd4f0f": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 300,
+          "quote": "the request needs to be sent to every prospective supplier that might fulfil the order. After that, these suppliers will react to the request with their quotations"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6d822f768378": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 303,
+          "quote": "Enhanced user adoption rates as a result of a standardised user experience and layout"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f12c1beb5bdf": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 306,
+          "quote": "These documented interactions cut down on the need for redundant communication and improve the efficiency of the sales process"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ddb147469014": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 307,
+          "quote": "you may examine the amount of overtime that is reported by each department and work with departments who record an unusually high amount to lessen the need for this additional time"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bf3bac823fed": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 307,
+          "quote": "serves as the foundation for the preparation of a request for proposals (RFP), which is where essential technical and commercial"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5a9c6c4b7200": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "by reviewing the product material provided by the vendor, discovering which product is being used by their comparable organisations, and enlisting the assistance of outside advisors."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7e6eb6da6b7c": {
+      "section": "mcq",
+      "sectionRef": "5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "Typical topics of discussion during negotiations include the cost of the licence and any yearly maintenance fees, the payment plan (which may include a lease option), support difficulties"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "53f978858e30": {
+      "section": "brief",
+      "sectionRef": "5.2",
+      "evidence": [
+        {
+          "page": 281,
+          "quote": "In response to this, SAP launched mySAP.com in addition to the four primary SAP Internet Strategy Elements:"
+        },
+        {
+          "page": 281,
+          "quote": "Electronic forums and marketplace portals provided by mySAP.com will make it possible to make the transition from standard ERP to extended ERP"
+        },
+        {
+          "page": 282,
+          "quote": "Solutions for business intelligence, including Business Information Warehouse (BW), Strategic Enterprise Management (SEM), Knowledge Warehouse Management, and Corporate Finance Management (CFM)"
+        },
+        {
+          "page": 283,
+          "quote": "It is not necessary for enterprises to adopt every component of mySAP.com."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b7e8f86b3879": {
+      "section": "brief",
+      "sectionRef": "5.4",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "At the most fundamental level, this apparatus often consists of components such as a general ledger, accounts receivable and accounts payable, reporting, and payroll."
+        },
+        {
+          "page": 305,
+          "quote": "the amount of functionality that an ERP package provides for inventory control may be used as a proxy for determining how powerful the ERP system is."
+        },
+        {
+          "page": 306,
+          "quote": "You may not only be able to monitor the location of your consumers, but you may also be able to target them based on the region in which they are located."
+        },
+        {
+          "page": 307,
+          "quote": "if you link an HR application to your ERP, you will be able to immediately exchange the data from your CRM with that application, which may then automatically administrate any earned incentives."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "d3c46309d715": {
+      "section": "case_study",
+      "sectionRef": "5.2",
+      "evidence": [
+        {
+          "page": 309,
+          "quote": "The manufacturing facility made use of seven different information systems, which were as follows:"
+        },
+        {
+          "page": 310,
+          "quote": "Since this was updated just once a month, it would not be utilising live data while it was being processed."
+        },
+        {
+          "page": 310,
+          "quote": "Therefore, there was a very compelling argument to be made for a single ERP system, which would give several benefits to the organisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 3
+      }
+    },
+    "db90d7c6f71c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 311,
+          "quote": "SAP provided the organisation with real-time data, better visibility, software alignment, and standardised SKU numbers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3e46ecb5e00f": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 310,
+          "quote": "Since this was updated just once a month, it would not be utilising live data while it was being processed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "45fffde12636": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 310,
+          "quote": "give its approval for this. As a consequence of this, the plant’s projected tracking became highly erratic."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "77c427332e27": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 310,
+          "quote": "It is possible for a product line to be out of stock for several months because of the lengthy lead times if there is an error in the master data of the demand forecasting system"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7cb42754c132": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 310,
+          "quote": "Once a month, sales projections that were derived from market orders were input into the system that handled demand forecasting."
+        },
+        {
+          "page": 310,
+          "quote": "The many references to SKUs throughout the network also led to a significant deal of misunderstanding between the plant and the market."
+        },
+        {
+          "page": 309,
+          "quote": "Only thirty markets make use of the make to order software, while the remaining ninety markets rely on a replenishment model for their predictions."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3fbb3563f791": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 310,
+          "quote": "Therefore, there was a very compelling argument to be made for a single ERP system, which would give several benefits to the organisation."
+        },
+        {
+          "page": 311,
+          "quote": "SAP provided the organisation with real-time data, better visibility, software alignment, and standardised SKU numbers."
+        },
+        {
+          "page": 310,
+          "quote": "There was a consistent production of new SKUs at the plant as a result of updated label claims, modifications to trade dress, and market harmonisation."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "37655145d4c8": {
+      "section": "case_study",
+      "sectionRef": "5.2",
+      "evidence": [
+        {
+          "page": 311,
+          "quote": "These super users were tasked with writing job aides prior to go-live for specific functions for their department."
+        },
+        {
+          "page": 313,
+          "quote": "three super users were forced to devote around 70 percent of their efforts, over the course of two months, to manually entering every recipe for the plant."
+        },
+        {
+          "page": 316,
+          "quote": "During the process of migrating to SAP, the manufacturing facility and the warehouse were each configured as a separate site."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "382f9dbf13d5": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 311,
+          "quote": "These super users were tasked with writing job aides prior to go-live for specific functions for their department."
+        },
+        {
+          "page": 311,
+          "quote": "They would also serve as the subject matter experts (SME) for any questions leading up to implementation"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d3b6d585fcd9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 312,
+          "quote": "conducting as much face-to-face training as possible in more intimate settings will lead to better results."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "49d055c2d9f9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 313,
+          "quote": "three super users were forced to devote around 70 percent of their efforts, over the course of two months, to manually entering every recipe for the plant."
+        },
+        {
+          "page": 313,
+          "quote": "nor were they accessible to assist their replacements in doing their regular tasks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "138b89d780cc": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 316,
+          "quote": "There was a failure to properly set up the master data links before the go-live, which prevented the correct requirements and stock transfer orders (STOs) from moving through the system from the warehouse to the factory."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "745e1f3b9cdd": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 316,
+          "quote": "initiating a cycle count would lock down the whole location in order to maintain the reliability of the count."
+        },
+        {
+          "page": 317,
+          "quote": "to lock down an entire site at a factory that operates around the clock since there are hundreds of BINs there."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5c3e697f2d33": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 311,
+          "quote": "The investigation revealed that there were three individuals working in each division who were considered to be “super users.”"
+        },
+        {
+          "page": 312,
+          "quote": "conducting as much face-to-face training as possible in more intimate settings will lead to better results."
+        },
+        {
+          "page": 314,
+          "quote": "Not only did essential bits of knowledge regarding the operation of the system go lost, but also potential trainers and the 40–60 hours per week that they"
+        },
+        {
+          "page": 315,
+          "quote": "Cross-training for super users was never carried out since the project was plagued by unanticipated schedule delays and personnel turnover."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "5f01764962dc": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 313,
+          "quote": "three super users were forced to devote around 70 percent of their efforts, over the course of two months, to manually entering every recipe for the plant."
+        },
+        {
+          "page": 316,
+          "quote": "There was a failure to properly set up the master data links before the go-live, which prevented the correct requirements and stock transfer orders (STOs) from moving through the system from the warehouse to the factory."
+        },
+        {
+          "page": 317,
+          "quote": "In the event that the recipe does not correspond to the master data field of the in-house production, the start and end dates of every planned order will be incorrect."
         }
       ],
       "review": {

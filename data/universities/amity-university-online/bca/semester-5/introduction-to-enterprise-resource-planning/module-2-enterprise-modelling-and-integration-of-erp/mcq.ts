@@ -650,5 +650,577 @@ export const mcq: MCQ[] = [
     ],
     "answer": "Master",
     "explanation": "**Master data** is held once in the vault; users in other departments get duplicate **reference** copies for design, review and approval, so reference data is not what the vault protects."
+  },
+  {
+    "question": "In a system integration project, what is the scope of a systems integrator's job?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Facilitating data integrations among the end user's current systems",
+      "Merging the end user's subsystems into one programme",
+      "Deciding which departments of the end user may use the connected systems",
+      "Replacing the end user's current systems with systems the integrator supplies"
+    ],
+    "answer": "Facilitating data integrations among the end user's current systems",
+    "explanation": "The **systems integrator's** job is limited to facilitating data integrations between the end user's current systems as specified in the project scope."
+  },
+  {
+    "question": "A manufacturer wants one reference that lists, for a finished good, every component, the amount needed and the assembly sequence. Which document provides this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Distribution requirements planning (DRP) record",
+      "Bill of materials (BOM)",
+      "Inventory status file (ISF)",
+      "Master production schedule (MPS)"
+    ],
+    "answer": "Bill of materials (BOM)",
+    "explanation": "The **BOM** lists every component that goes into a finished good, with the amount needed and the assembly sequence."
+  },
+  {
+    "question": "A company wants its CRM and billing programmes to share processes and data in real time, so that insight, visibility and productivity improve across the business. Which form of enterprise integration is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Application integration",
+      "Data integration of several sources",
+      "Device integration of equipment",
+      "Process integration of workflows"
+    ],
+    "answer": "Application integration",
+    "explanation": "**Application integration** streamlines, combines and shares processes and data in real time among software programmes."
+  },
+  {
+    "question": "A plant wants its scanners, machines and handheld terminals to interact and work together to meet corporate goals. Which form of enterprise integration is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Process integration",
+      "Application integration",
+      "Data integration",
+      "Device integration"
+    ],
+    "answer": "Device integration",
+    "explanation": "**Device integration** connects various devices so that they can interact, communicate and work together."
+  },
+  {
+    "question": "Which benefit is attributed to workflow automation, where internal systems such as CRMs and ERPs are automated and connected?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A reduced need for human data entry and mistakes",
+      "Linking of operations, partners and workers across technologies",
+      "Faster connections with partners and customers",
+      "Constant awareness of the status of B2B transactions"
+    ],
+    "answer": "A reduced need for human data entry and mistakes",
+    "explanation": "Automating and connecting internal systems **reduces human data entry and mistakes**, increases transparency and eases administration; the distractors are other named benefits."
+  },
+  {
+    "question": "A company wants to bring a new trade partner online in hours or days instead of weeks or months. Which feature of a contemporary enterprise integration service makes this possible?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Support for flat files and XML only",
+      "One-off bespoke integrations for each partner",
+      "Preconfigured B2B connections",
+      "A point-to-point link with each partner"
+    ],
+    "answer": "Preconfigured B2B connections",
+    "explanation": "A contemporary enterprise integration service comes with **preconfigured B2B connections**, so a trade partner can be set up in hours or days."
+  },
+  {
+    "question": "A documentation page explains how a company's order-processing system works internally and asks the reader to perform no action. Which Information Mapping information type is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Process",
+      "Procedure",
+      "Concept",
+      "Presentation"
+    ],
+    "answer": "Process",
+    "explanation": "A **process** describes how a system works, whereas a procedure explains how to carry out an activity."
+  },
+  {
+    "question": "One chapter of a manual uses numbered steps and bold headings, the next uses plain paragraphs and underlined headings, and a third uses a different table layout. Which Information Mapping principle is being broken?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Relevance",
+      "Consistency",
+      "Integrated graphics",
+      "Chunking"
+    ],
+    "answer": "Consistency",
+    "explanation": "**Consistency** requires documentation to be as uniform as feasible in all areas."
+  },
+  {
+    "question": "A customer service representative enters an order in an ERP system and can see the customer's credit score, the stock levels and the shipping dock's trucking schedule. What makes this possible?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A standalone CRM system holds the data of every department",
+      "The ERP system gives access to data from several departments in one place",
+      "Each department emails its data to the representative whenever a request is made",
+      "The representative keeps a separate inbox for each department"
+    ],
+    "answer": "The ERP system gives access to data from several departments in one place",
+    "explanation": "In an **ERP system** the representative has access to data from the finance, warehouse and logistics modules while entering the order."
+  },
+  {
+    "question": "Two trading partners want to exchange business documents electronically, without paper, as a key business-to-business connection. Which type of system integration covers this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Vertical integration",
+      "Electronic Document Interchange (EDI)",
+      "Data Integration (DI)",
+      "Enterprise Application Integration (EAI)"
+    ],
+    "answer": "Electronic Document Interchange (EDI)",
+    "explanation": "**EDI** is a crucial business-to-business connection that supports the trading of documents without paper."
+  },
+  {
+    "question": "After testing, a team declares its newly integrated system finished and stops running scheduled diagnostics. Which stage of the system integration process has been neglected?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Maintenance",
+      "Implementation",
+      "Building design",
+      "Create the management strategy"
+    ],
+    "answer": "Maintenance",
+    "explanation": "**Maintenance** is the stage of scheduled diagnostics to find new defects, and it is the most frequently skipped one."
+  },
+  {
+    "question": "The architecture has been designed and the management team has set the schedule, backup plans and risks. What happens in the next stage, system integration design?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The integrator investigates whether the future programme is technically possible",
+      "The integrator carries out the actual integration while preventing data loss",
+      "Users run routine diagnostics and report issues to the IT team",
+      "The integrator checks the systems for defects and repeats operational testing"
+    ],
+    "answer": "The integrator carries out the actual integration while preventing data loss",
+    "explanation": "In the **system integration design** stage, which is the most time-consuming and difficult, the integrator does the actual integration based on the architectural design."
+  },
+  {
+    "question": "Why can point-to-point integration be argued not to be system integration in the traditional sense?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It links every subsystem to every other subsystem",
+      "Only two system components are involved",
+      "It requires data to be translated into a common format",
+      "It needs a common interface layer for all subsystems"
+    ],
+    "answer": "Only two system components are involved",
+    "explanation": "A **point-to-point** link connects just two components and usually handles a single function without intricate business logic."
+  },
+  {
+    "question": "A mid-sized company has too few internal staff with integration skills. In what way does a systems integrator contribute most?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "By removing the need to define a project scope",
+      "By replacing the customer's subsystems with new ones",
+      "By filling a gap in the customer's own integration capabilities",
+      "By setting the business objectives and strategy for the customer"
+    ],
+    "answer": "By filling a gap in the customer's own integration capabilities",
+    "explanation": "The systems integrator's contribution is most significant because it **fills a gap** in the customer's internal capabilities or available resources."
+  },
+  {
+    "question": "A firm cannot attract or keep people with system integration skills, so even good integration technology is not succeeding. Which remedy does the module call the most effective?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Making each stakeholder responsible only for its own part of the integration",
+      "Adopting an agile working approach",
+      "Using an external third party that supplies both technology and knowledge",
+      "Completing the integration faster using only the existing project team"
+    ],
+    "answer": "Using an external third party that supplies both technology and knowledge",
+    "explanation": "For a **lack of qualified personnel**, an external third party that supplies integration technology and knowledge is the most effective method."
+  },
+  {
+    "question": "Requirements keep shifting while an integration project is under way. Which approach does the module link to the effectiveness of the integration under such change?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Dividing the work among as many suppliers as possible",
+      "A scope fixed at the start of the project and never revisited",
+      "An agile working approach that adapts to changing needs",
+      "A longer schedule that allows more design time"
+    ],
+    "answer": "An agile working approach that adapts to changing needs",
+    "explanation": "Because the integration landscape keeps changing, effectiveness depends on an **agile working approach**; completing initiatives quickly also raises the chance of success."
+  },
+  {
+    "question": "When reading customer reviews of a systems integration vendor, which recommendations does the module say are the most relevant?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Those from the vendor's own partners",
+      "Those from companies in other industries",
+      "Those from companies with similar products and circumstances",
+      "Those from the largest number of independent reviewers online"
+    ],
+    "answer": "Those from companies with similar products and circumstances",
+    "explanation": "A large number of reviews signals an active user base, but recommendations from **similar companies** give a clearer picture of the vendor's capabilities."
+  },
+  {
+    "question": "Before choosing any tool, a team records first-cut source mappings, business rules and target data sets for its integration. Which kind of model is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A logical data integration model",
+      "A common data format",
+      "A physical systems integration architecture",
+      "An Enterprise Service Bus"
+    ],
+    "answer": "A logical data integration model",
+    "explanation": "A **logical data integration model** captures source mappings, business rules and target data sets, and is seen as independent of technology."
+  },
+  {
+    "question": "Each department of a firm optimises only its own functions. How does an ERP system address this under logical integration?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It stores each department's data in a separate database",
+      "It requires legacy systems to be removed before any process is changed",
+      "It makes the business concentrate on processes rather than only on functions",
+      "It builds an architecture that makes many applications run together without glitches"
+    ],
+    "answer": "It makes the business concentrate on processes rather than only on functions",
+    "explanation": "ERP supports logical integration by making businesses focus on **business processes and methods**; building the supporting architecture is physical integration."
+  },
+  {
+    "question": "A manager spends days exporting data from each department's system and importing it into one report, checking for discrepancies. Which benefit of system integration removes this work?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Access to performance insights through a central dashboard",
+      "Security through isolated systems",
+      "Scalability through shared cloud resources",
+      "Cost-effectiveness through avoiding costly custom software development"
+    ],
+    "answer": "Access to performance insights through a central dashboard",
+    "explanation": "Without integration, several imports and exports are needed; an integrated system offers a **central dashboard** over the core data repository."
+  },
+  {
+    "question": "A board approves system integration but expects full payback within the first quarter. Which listed limitation conflicts with this expectation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Power and inter-departmental conflicts",
+      "Advantages that appear only over an extended period of time",
+      "Greater exposure of data to attacks",
+      "Separate upgrades for each of the connected programmes over time"
+    ],
+    "answer": "Advantages that appear only over an extended period of time",
+    "explanation": "One limitation of system integration is that the **ROI** shows its advantages only over an extended period."
+  },
+  {
+    "question": "A BOM lists every part and assembly needed to create a product in its final, shippable form, including the packing materials for transport to the customer. Which type of BOM is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "BOM explosion display",
+      "Engineering BOM",
+      "Inventory status file",
+      "Manufacturing BOM"
+    ],
+    "answer": "Manufacturing BOM",
+    "explanation": "A **manufacturing BOM** covers everything from the product itself to the packing materials needed for transport."
+  },
+  {
+    "question": "A planner wants components to be available when work orders reach the shop floor or outside suppliers. Which information must be known for each component?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Its lead time",
+      "Its part revision",
+      "Its supplementary remarks",
+      "Its unit of measure"
+    ],
+    "answer": "Its lead time",
+    "explanation": "MRP time-phases component needs from the BOM, and availability can be ensured if the **lead time** is known."
+  },
+  {
+    "question": "A batch of a component will not be finished in time, but on-hand inventory and safety stock cover some of the need. What can the MRP planner do with timely feedback?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Make a lower amount of the parent item to meet the MPS",
+      "Release all remaining shop orders early",
+      "Cancel the master production schedule until the batch arrives",
+      "Add the late component to the bill of materials as a substitute"
+    ],
+    "answer": "Make a lower amount of the parent item to meet the MPS",
+    "explanation": "Timely **feedback** lets planners lessen the impact: on-hand inventory and safety stock can support a lower quantity of the parent item."
+  },
+  {
+    "question": "Which information from an MRP II system does the accounting department use to compute accounts payable?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Long-term planned order release schedules",
+      "Information on material receipts",
+      "Order promising delivery dates",
+      "Shop floor control data"
+    ],
+    "answer": "Information on material receipts",
+    "explanation": "Accounting computes accounts payable from **material receipts**; shop floor control data is used to track hours for payroll."
+  },
+  {
+    "question": "Management wants to see how three alternative master production schedules would affect materials, labour and capital spending. Which MRP II capability supports this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Allocating limited stock to several distribution centres",
+      "Feedback on missed due dates",
+      "Order promising for delivery dates",
+      "Modelling alternative master production schedules"
+    ],
+    "answer": "Modelling alternative master production schedules",
+    "explanation": "With **MRP II** a business can model how various master production schedules affect its use of materials, labour and capital expenditure."
+  },
+  {
+    "question": "How does DRP improve the accuracy of demand predictions for each distribution centre?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "By using one national forecast for all centres",
+      "By replacing predicted requirements with the scheduled receipts",
+      "By removing safety stock requirements",
+      "By tailoring conventional forecasts to local demand patterns"
+    ],
+    "answer": "By tailoring conventional forecasts to local demand patterns",
+    "explanation": "DRP **customises forecasts to local circumstances**, giving higher accuracy and lower inventory cost."
+  },
+  {
+    "question": "A distribution manager wants to cut logistics costs by planning transportation capacity, vehicle loading, dispatching and warehouse receipts better. Which system supports this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Manufacturing resource planning (MRP II)",
+      "Product data management (PDM) system",
+      "Closed-loop MRP with capacity planning",
+      "Distribution requirements planning (DRP)"
+    ],
+    "answer": "Distribution requirements planning (DRP)",
+    "explanation": "Better planning of transport, loading, dispatching and receipts gives **DRP** considerable logistical savings."
+  },
+  {
+    "question": "An engineer does not know a part's name or number but knows its size and weight. Which PDM data-querying method fits?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Searching by attribute or combination of attributes",
+      "Searching for the part by name",
+      "Searching for the part by part number",
+      "Requesting a user packet from a colleague in another department"
+    ],
+    "answer": "Searching by attribute or combination of attributes",
+    "explanation": "PDM data querying allows searching by name or number, or searching for groups of data by **attributes** or combinations of attributes."
+  },
+  {
+    "question": "Why is it an advantage for a PDM system to store manufacturing, financial, maintenance and document structures, not only the physical connections between components?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Only one user can view the master design",
+      "The system can then use the stored structure in place of the bill of materials",
+      "Specialists can examine the product structure from their own perspective",
+      "Components no longer need to be classified"
+    ],
+    "answer": "Specialists can examine the product structure from their own perspective",
+    "explanation": "Storing several kinds of **product structure** lets specialists view the product from their own perspective."
+  },
+  {
+    "question": "An engineer tries a design approach, drops it and returns to an earlier iteration. How does a PDM system support this under work management?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It acts as the engineer's workspace, recording changes and tracking versions",
+      "It classifies the data into a hierarchical network",
+      "It keeps earlier iterations only at the moments when the file changes its state",
+      "It routes the work to the checking group automatically"
+    ],
+    "answer": "It acts as the engineer's workspace, recording changes and tracking versions",
+    "explanation": "In **work management** the PDM system records all new and modified data as it is created and keeps track of which version it is."
+  },
+  {
+    "question": "A project manager wants the system to refuse approval of an assembly's release until each of its components has been issued. Which capability is needed?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Informal re-routing of packets to colleagues for advice on a design",
+      "Specifying task dependencies and organising files into hierarchies",
+      "Redlining files with electronic post-it notes",
+      "A moving-picture history that records every save of a modified file"
+    ],
+    "answer": "Specifying task dependencies and organising files into hierarchies",
+    "explanation": "Systems that allow customisation can organise files into **hierarchies** and let task **dependencies** match the project structure."
+  },
+  {
+    "question": "A quality manager must show that routine process audits are possible, as standards such as ISO9000 require. Which PDM process management task supplies the audit trail data?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Work management of modifications",
+      "Work history management",
+      "Workflow management of information sharing",
+      "Project management of task delegation"
+    ],
+    "answer": "Work history management",
+    "explanation": "**Work history management** records the states a project has been through, giving a source of audit trail data."
+  },
+  {
+    "question": "A released design waits for days in a production engineer's in-tray. Which of the three limits on time-to-market does this illustrate?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Time needed to complete tasks such as engineering design and tooling",
+      "Time wasted redoing tasks",
+      "Time spent training users on the PDM system",
+      "Time lost in between jobs"
+    ],
+    "answer": "Time lost in between jobs",
+    "explanation": "The **time lost between jobs**, such as a design waiting in an in-tray, is one of the three constraints on launching a product quickly."
+  },
+  {
+    "question": "Designers often start a new design because they think it quicker than searching for an existing one. How does a PDM system address this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It deletes older versions of designs",
+      "It prevents designers from modifying any design that has been released",
+      "It makes reusing and modifying comparable designs commonplace",
+      "It assigns the new design to another department"
+    ],
+    "answer": "It makes reusing and modifying comparable designs commonplace",
+    "explanation": "PDM removes the \"re-invented wheel\" by making it routine to **reuse and modify** comparable designs."
+  },
+  {
+    "question": "Why does a PDM system lead to fewer ECOs and fewer design issues that surface only in production or QA?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Only the project manager can view reference copies",
+      "Everyone uses the same up-to-date data, removing inconsistent designs",
+      "Designers work strictly one after another and never simultaneously on a project",
+      "Engineering change orders are no longer allowed"
+    ],
+    "answer": "Everyone uses the same up-to-date data, removing inconsistent designs",
+    "explanation": "Because everyone uses the same **up-to-date data**, overlapping or inconsistent designs are removed even when people work simultaneously."
+  },
+  {
+    "question": "An ERP team compares the system's functionality with the operational procedures needed to run the business, to find where the software does not meet process requirements. What is this examination called?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Gap analysis",
+      "Business process re-engineering",
+      "Information mapping",
+      "Feasibility study"
+    ],
+    "answer": "Gap analysis",
+    "explanation": "**Gap analysis** examines system functionality against operational procedures; the \"gap\" is where the software falls short."
+  },
+  {
+    "question": "A team has analysed a process, improved it and used integration tools, but a crucial task is still not covered by the ERP system. What should it assess next?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Whether to merge the departments involved",
+      "Whether to move all data to a new database",
+      "Whether a bespoke bolt-on application is required",
+      "Whether to abandon the ERP project and return to the old systems"
+    ],
+    "answer": "Whether a bespoke bolt-on application is required",
+    "explanation": "The fourth measure for closing the gap is to assess a **bespoke bolt-on application** for a task the ERP does not cover."
+  },
+  {
+    "question": "Why can a business that takes all modules from a single ERP vendor be at a disadvantage?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It must integrate parts of several ERP packages from different vendors",
+      "It cannot customise any module",
+      "Its modules cannot share a common database",
+      "It depends on one provider who may dictate its costs and technology"
+    ],
+    "answer": "It depends on one provider who may dictate its costs and technology",
+    "explanation": "Avoiding mixed packages prevents integration issues but creates **dependence on a single ERP provider** that may control costs and technology."
+  },
+  {
+    "question": "An integration tool stores a message from one system in a messaging server and forwards it to another system later, so the systems need not be online at the same moment. What type of integration is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Asynchronous integration",
+      "Synchronised integration",
+      "Star integration",
+      "Point-to-point integration"
+    ],
+    "answer": "Asynchronous integration",
+    "explanation": "**Asynchronous** integration does not require the systems to be online when communicating, and is preferred because keeping all systems synchronised is hard."
+  },
+  {
+    "question": "In ERP, which part of a business does the term \"Enterprise\" in practice refer to?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The whole business",
+      "The shop floor only",
+      "The customer-facing front office",
+      "The back office"
+    ],
+    "answer": "The back office",
+    "explanation": "The term \"Enterprise\" in ERP refers only to the **back office**, rarely the entire business."
+  },
+  {
+    "question": "Both SAP R/3 and Oracle applications run on the Oracle database, yet in the S-Tel case they were kept separate and joined through an integration tool. What was the reason?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "To ensure the flexibility of the architecture",
+      "To avoid buying an integration tool",
+      "Because the database cannot support SAP R/3",
+      "Because their data formats cannot be translated"
+    ],
+    "answer": "To ensure the flexibility of the architecture",
+    "explanation": "Keeping the systems separate and connected through an integration tool was deemed the best method for ensuring the **flexibility** of the architecture."
+  },
+  {
+    "question": "An EAI vendor has ready-made adapters for most common applications, but none for a company's own application. What follows for the project?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The integration must be changed from asynchronous to synchronised",
+      "A new adapter must be built, adding to the project length",
+      "The networking and security services must be rebuilt for each integration",
+      "The vendor's protocols and templates can no longer be used"
+    ],
+    "answer": "A new adapter must be built, adding to the project length",
+    "explanation": "If no adapter exists, **one must be created** as part of the integration, which takes time and adds to the project's length."
+  },
+  {
+    "question": "One of S-Tel's critical success factors was to avoid customisation as far as possible. What reason is given?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "To provide real-time access to business information",
+      "To support a fully paperless working environment",
+      "To make future upgrades to new software versions easier",
+      "To let end users manipulate and report all of the information"
+    ],
+    "answer": "To make future upgrades to new software versions easier",
+    "explanation": "The IS goal was to avoid **customisation** to make future upgrades to new software versions easier."
   }
 ];

@@ -4,7 +4,7 @@
     "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
     "pages": 329
   },
-  "generatedAt": "2026-11-29T18:22:14.459Z",
+  "generatedAt": "2026-12-06T06:57:18.830Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "28e9257659e1": {
@@ -914,9 +914,9 @@
       ],
       "review": {
         "grounded": 5,
-        "clarity": 5,
+        "clarity": 4,
         "distractors": 4,
-        "depth": 3
+        "depth": 2
       }
     },
     "796a5ddbb78b": {
@@ -1187,8 +1187,8 @@
         }
       ],
       "review": {
-        "grounded": 5,
-        "clarity": 5,
+        "grounded": 4,
+        "clarity": 4,
         "distractors": 4,
         "depth": 3
       }
@@ -1396,6 +1396,942 @@
         {
           "page": 166,
           "quote": "Implementation of measures to reduce customizations, as companies need to keep customizations to a minimal to make updates less expensive and disruptive."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "4d1be49957c6": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "Risk Management: Continually predict and lower business risks. Additionally, this tool may recommend business continuity plans (BCPs) for crises and unanticipated circumstances."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6bc747eee4b7": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "A supply chain management is a system of facilities that handles the acquisition of raw materials, their transformation into intermediate and finished goods, and their delivery to customers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "e96727fda9d3": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "Extensible markup language, or XML, is a technique to standardise communications sent across systems in an organization’s IT environment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "5f95174b47b5": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "Module Specific POC - One of the modules can also be implemented as needed to meet the needs of the customer to create a POC."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eddd8c2f2808": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "To fulfil future company requirements such business process changes, mergers and acquisitions, conformance with upcoming legislation, etc., it should be extensible and maintainable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7c345954475d": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "because they make it easy to see trends quickly, many people choose visual documents."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dfb2f9121ca1": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "By automating tasks like invoicing, vendor payments, cash management, and account reconciliation, the financial management module allows the accounting department to close the books on time"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d131773bd1c7": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "During production, it may be used to track the inventory of finished items and to help compare actual output to forecasted output."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "4ec87381c723": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "This module integrates with the purchasing platform to show the whole picture of stock on hand and expected to arrive."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c7db19e2220d": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "Better order management software may help determine if a store, warehouse, or third-party fulfilment partner will be the most cost-effective option for fulfilling an order"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2dc0b67bf9e6": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "Human resource management (HRM) and human capital management (HCM) modules typically consist of all the features of a workforce management programme and a few more."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f0929325c4bf": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "and stock levels. This ensures the ledger is updated accurately, goods are removed from the internet as soon as they go out of stock, and orders are processed quickly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f69c2a9fcbaa": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "ordinary interfaces would be incredibly expensive and labor-intensive to design, making communication across the various systems difficult. Hence, the idea to standardise communications was born."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e577d4c50b8f": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "Abstraction: Both service agreements and service description documents define services in great detail. They are secretive about the code that holds their reasoning."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ce34004d7784": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "Services may aggregate information and data obtained from other services or create service processes in order to satisfy a specific request made by a service customer. This approach is known as service orchestration."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ad4ac1dbcece": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "SOA applications are more reliable since it is easier to debug small services than huge scripts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8c6f47374d09": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "Complex service management: Service interactions include two-way communication in order to complete their respective roles."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3337c39255bb": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "It is possible to build these services from the ground up, but more commonly, they are created by exposing the features of legacy systems of record as service interfaces."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "66b398e17b8d": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "it is still unclear whether a reputable institution would be prepared to entrust a third party to store and manage all of its data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7707f6ea89da": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "This crucial query might aid in reducing the number of ERP programmes you consider."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "50b2a3b65d11": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "Is it possible to lower technological expenses with the new ERP? Cost reductions can be attained by cutting back on hardware or support, signing new software licence contracts"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "45429fcd4ff7": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "Risk may be reduced by carefully mapping out the major business processes that are crucial to your company’s operations and utilising that map as a guide during the ERP selection and installation process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "5cc2af14a328": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "The new technology you choose should fit with the strategic direction of your organisation, whether your future plans involve expansion, the exploitation of new markets, or a merger with another organisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fbc6faaa5d0f": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "Suites of modules, including Financials, Distribution, HRMS, CRM, SCM, and others, may be created. This offering is ideal for clients that wish to create a proof- of-concept for a suite."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ab53284c3c2b": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "Therefore, you may utilise a proof-of-concept (PoC) to observe ERP software in action and assess how it responds to the scenario you supplied the editor."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a37a35d16643": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "Additionally, you’ll have a benchmark to compare each solution to, which will make it easier for you to decide which is ideal for you."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "556616312ef4": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "At this point, it’s crucial to get input from end users once again, since any misunderstandings regarding how they interact with or utilise the product may jeopardise its effective deployment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a634786b4e32": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "This guarantees that no information is lost after the development phase and that any adjustments to the ERP system in the future may be made fully aware of the system’s development process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bec684760e2e": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "Organizations should think about how they will retrain and redeploy workers whose workloads will be lowered by a successful ERP installation"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3a715218b3ef": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 161,
+          "quote": "No department is required to wait for another to obtain data before beginning its job. It lessens dependence, fosters collaboration, and increases transparency."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "031aca1acf2e": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "This may lead to a failure to see the wider picture and a mismatch between the objectives of an organisation and the technological solution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "18668d537a33": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 163,
+          "quote": "Alongside technical testing, it’s also important to develop a full UAT (user acceptance testing) plan that allows actual"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d651dc7cf306": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "Understanding the cultural environment, as user resistance and organisational challenges like cultural hurdles are more common obstacles to adopting most ERP solutions than technical ones."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "5b6a37bef8d7": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "There are thousands of configuration tables, which specify how the system should function, the appearance of the data entering screen, the appearance of signals and messages, etc."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "164325c5d70f": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "Do bills of material have to be used when generating production orders to produce goods? If so, be sure the ERP you are evaluating has this capability built in."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0792efa3d0d9": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "What implementation services are available, what maintenance contracts or on-site maintenance options are available, etc., should all be taken into consideration as part of your evaluation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b1c1c946868f": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "Has this vendor worked with your company before on a project? Make sure there are no historical performance difficulties (integration, staff interaction, etc.) that disqualify a potential vendor"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e5a6c70bd03c": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "Manufacturers now have improved insight into completion at all levels and throughout the entire supply chain thanks to the ATP software module."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "48bf3b044184": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "The method does not directly include the decision-makers. They should, however, get regular updates from the project team and offer the assistance and resources required to finish the implementation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "233050dff17c": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "These positions are held by higher management and the business owner in smaller companies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "af14872d045c": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "In certain instances, a super user or personnel of the IT department handle the responsibilities of the report writer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "aa3d2f82baac": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "Members of the functional team help define the requirements for their own core competencies. A team member who represents the finance department, for instance, needs to be familiar with its routine operations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b2854a7dbb6f": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "The requirement for this is highest when a project consists of several components with various expertise."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "99ab09e071b3": {
+      "section": "mcq",
+      "sectionRef": "3.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "From the ERP Software Consultant/Vendor side, there has to be an Account Manager who will handle client relations, a Project Manager who will be responsible for the day to day activities"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c03a5e6ae24d": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "Cisco was given the option of upgrading, but this would only be a temporary fix that increased dependability and redundancy without allowing for maintenance or future expansion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ad6ed4f8593e": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "The fact that each department operated independently from the others meant that this system did not conform to an ERP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "222eb607b128": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "One week after the configuration session and when CRP0 was finished, Cisco identified a new issue. More customisation of the system was going to be needed than originally anticipated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b268048e04db": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 179,
+          "quote": "This is mostly due to the fact that the company’s management was prepared to pay virtually any sum required for implementation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eb01f65be36b": {
+      "section": "brief",
+      "sectionRef": "3.3",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "POC can be created for one of the client’s divisions or departments to save time."
+        },
+        {
+          "page": 155,
+          "quote": "The seller walks you through every feature of the solution during the initial demo. It’s a sneak peek, much like a movie preview."
+        },
+        {
+          "page": 156,
+          "quote": "To get them on board and avoid any issues once the tool is operational, just ask them to participate in the test case."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9392f601cec9": {
+      "section": "case_study",
+      "sectionRef": "3.4",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "Together with other managers, Solvick developed a strategy to replace all problematic legacy applications in a single ERP project that would offer a uniform data architecture across every business unit."
+        },
+        {
+          "page": 150,
+          "quote": "ERP software is implemented using the big bang technique, which calls for its simultaneous rollout across the whole organisation."
+        },
+        {
+          "page": 170,
+          "quote": "the ERP project team is without a doubt the most important success factor, one that can mean the difference between a project that succeeds and one that fails."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "843d1af477d1": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "An executive steering committee, a project management team, and a core implementation group should all be included in some way."
+        },
+        {
+          "page": 173,
+          "quote": "The core implementation team is in charge of organising and implementing the ERP system. This group works directly with specific departments and personnel to enable a seamless transition to the ERP system."
+        },
+        {
+          "page": 174,
+          "quote": "Super users are those who have undergone extensive training to fully comprehend the capabilities and features of the ERP system."
+        },
+        {
+          "page": 174,
+          "quote": "Members of the functional team help define the requirements for their own core competencies."
         }
       ],
       "review": {

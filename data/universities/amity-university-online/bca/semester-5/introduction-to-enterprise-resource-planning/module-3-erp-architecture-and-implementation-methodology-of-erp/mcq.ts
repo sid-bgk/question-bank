@@ -715,5 +715,629 @@ export const mcq: MCQ[] = [
     ],
     "answer": "The implementation team",
     "explanation": "In the **migration phase** the **implementation team** organises moving data from legacy systems, sets rules for missing data and cleans inaccurate data first. The QA team acts later, in testing."
+  },
+  {
+    "question": "A logistics company wants an ERP add-on that continually predicts business risks and recommends business continuity plans for crises. Which secondary component fits this need?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Risk Management",
+      "Advanced Planning System",
+      "Marketing Resource Management",
+      "Event Management"
+    ],
+    "answer": "Risk Management",
+    "explanation": "The **Risk Management** add-on predicts and lowers business risks and may recommend business continuity plans (BCPs) for crises. The Advanced Planning System deals with production costs and allocation of raw materials and capacity."
+  },
+  {
+    "question": "A supply chain management system is a system of facilities that handles the acquisition of raw materials, their transformation into intermediate and finished goods, and their delivery to ______.",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "suppliers",
+      "customers",
+      "vendors",
+      "managers"
+    ],
+    "answer": "customers",
+    "explanation": "**Supply chain management** covers the flow from acquiring raw materials to delivering finished goods to **customers**; suppliers sit at the start of the chain, not the end."
+  },
+  {
+    "question": "In a service-oriented ERP, which technique is used to standardise communications sent across systems in an organisation's IT environment?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Capacity requirements planning (CRP)",
+      "Extensible markup language (XML)",
+      "Point-to-point integration",
+      "Work breakdown structure (WBS)"
+    ],
+    "answer": "Extensible markup language (XML)",
+    "explanation": "**XML** standardises communications across systems in the IT environment, which is why SOA is likely to use it. Point-to-point integration is the costly approach SOA replaced."
+  },
+  {
+    "question": "A client implements only one of the ERP modules, as needed to meet its needs, in order to create a POC. Which POC strategy is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Enterprise Wide POC",
+      "Suite Specific POC",
+      "Module Specific POC",
+      "Division Level POC"
+    ],
+    "answer": "Module Specific POC",
+    "explanation": "In a **Module Specific POC** one module is implemented to meet the customer's needs. A Suite Specific POC covers a suite of modules such as Financials or SCM."
+  },
+  {
+    "question": "A merger and new tax legislation are coming, and the company wants its ERP to absorb both without being rebuilt. Which property of ERP architecture is meant to allow this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It should be extensible and maintainable",
+      "It should rely on batch changes between departments",
+      "It should keep every function in a separate database",
+      "It should be limited to technical capabilities"
+    ],
+    "answer": "It should be extensible and maintainable",
+    "explanation": "To meet future needs such as business process changes, mergers and acquisitions and new legislation, the architecture should be **extensible and maintainable**."
+  },
+  {
+    "question": "Why do many users prefer visual documents to tables when working with the reporting tool in the BI part of an ERP?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Visual reports remove the need to analyse data",
+      "Visual reports are stored outside the ERP database",
+      "Visual reports hold more records than tables",
+      "Visual reports make trends easy to see quickly"
+    ],
+    "answer": "Visual reports make trends easy to see quickly",
+    "explanation": "Some reports are tables and statistics, but many people choose **visual documents** because trends can be seen quickly."
+  },
+  {
+    "question": "An accounting department wants its ERP to automate invoicing, vendor payments, cash management and account reconciliation so that the books close on time. Which module supports this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Finance",
+      "Order Management",
+      "Procurement",
+      "Inventory Management"
+    ],
+    "answer": "Finance",
+    "explanation": "The **finance** (financial management) module automates these tasks so that the accounting department can close the books on time."
+  },
+  {
+    "question": "During production, how does the ERP manufacturing module help managers see whether the plan is being met?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It routes every order to the nearest warehouse",
+      "It tracks approved vendors against particular goods",
+      "It matches bank statements to General Ledger cash accounts",
+      "It helps compare actual output to forecasted output"
+    ],
+    "answer": "It helps compare actual output to forecasted output",
+    "explanation": "The manufacturing module tracks finished-item inventory and helps **compare actual output to forecasted output**."
+  },
+  {
+    "question": "A retailer needs stock records down to the individual stock-keeping unit, and wants to see both stock on hand and stock expected to arrive from purchasing. Which module fits?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Order Management",
+      "Professional Services Automation",
+      "Inventory Management",
+      "Warehouse Management"
+    ],
+    "answer": "Inventory Management",
+    "explanation": "The **inventory management** module records stock at SKU level and integrates with the purchasing platform to show stock on hand and expected to arrive."
+  },
+  {
+    "question": "An online seller wants its ERP to decide whether a store, a warehouse or a third-party fulfilment partner should ship each order, based on stock levels and customer proximity. Which module does this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Inventory Management",
+      "Warehouse Management",
+      "Order Management",
+      "Procurement"
+    ],
+    "answer": "Order Management",
+    "explanation": "Better **order management** software can pick the most cost-effective fulfilment option using stock levels and the customer's proximity."
+  },
+  {
+    "question": "How does a human resource management (HRM) or human capital management (HCM) module relate to a workforce management module?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It covers only payroll and expense reimbursement for staff",
+      "It includes all workforce management features plus a few more",
+      "It replaces workforce tracking with customer relationship records",
+      "It is built only for companies that rely on temporary labour"
+    ],
+    "answer": "It includes all workforce management features plus a few more",
+    "explanation": "HRM/HCM modules typically contain all workforce management features plus extras such as employee documents and leave records."
+  },
+  {
+    "question": "An ERP-linked online shop removes a product from the website the moment it goes out of stock. What makes this possible?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The shop runs separately and is updated by hand each working day",
+      "The e-commerce module feeds stock data to the central database",
+      "The payroll module updates stock levels after each working shift",
+      "The marketing module emails every buyer whenever stock changes"
+    ],
+    "answer": "The e-commerce module feeds stock data to the central database",
+    "explanation": "When integrated with the ERP, the **e-commerce module** passes orders and stock levels to the central database, so the ledger and website stay current."
+  },
+  {
+    "question": "Why was the idea of standardising communications between systems, for example through XML, introduced for service-oriented architecture?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "XML ties each service to a single networking method for good",
+      "XML removes the need for services to be reused in new programmes",
+      "Custom interfaces would be costly and laborious to design",
+      "XML encrypts every message that is sent between two services"
+    ],
+    "answer": "Custom interfaces would be costly and laborious to design",
+    "explanation": "Ordinary interfaces are costly and laborious to build and make cross-system communication difficult, so communications were **standardised**."
+  },
+  {
+    "question": "A bank's service description documents define what its loan service does in great detail but hide the code that holds its logic. Which SOA guiding principle is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Reusability",
+      "Composability",
+      "Findability",
+      "Abstraction"
+    ],
+    "answer": "Abstraction",
+    "explanation": "**Abstraction** means services are described in detail by agreements and description documents but are secretive about the code behind their logic."
+  },
+  {
+    "question": "A mortgage service calls a credit-check service and a payment service, aggregates their results and returns one answer to the consumer's request. What is this approach called?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Service orchestration",
+      "Service choreography of interactions",
+      "Service abstraction of the logic",
+      "Service findability by consumers"
+    ],
+    "answer": "Service orchestration",
+    "explanation": "Aggregating data from other services or creating service processes to satisfy a consumer's request is **service orchestration**; choreography has no central control."
+  },
+  {
+    "question": "Why are SOA applications described as more reliable than applications built as large scripts?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Input parameters are never checked between two services",
+      "Services have to be updated together as one large unit",
+      "It is easier to debug small services than huge scripts",
+      "All services run together on one single shared server"
+    ],
+    "answer": "It is easier to debug small services than huge scripts",
+    "explanation": "SOA applications are made of small, independent services, which are easier to debug than huge scripts."
+  },
+  {
+    "question": "Why can service management become time-consuming and stressful in a large SOA?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Each separate service needs its own dedicated database server",
+      "Two-way interactions can produce millions of messages",
+      "Every service must be rewritten whenever one service changes",
+      "Services can no longer be discovered through any registry"
+    ],
+    "answer": "Two-way interactions can produce millions of messages",
+    "explanation": "Complex service management arises because two-way interactions can produce millions of messages to analyse."
+  },
+  {
+    "question": "In practice, how are most services in a service-oriented architecture created?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "By exposing legacy systems of record as service interfaces",
+      "By building point-to-point integrations for every new project",
+      "By replacing legacy systems with cloud storage services",
+      "By writing each service from scratch for every application"
+    ],
+    "answer": "By exposing legacy systems of record as service interfaces",
+    "explanation": "It is possible to build services from the ground up, but more commonly they come from exposing **legacy systems of record** as service interfaces."
+  },
+  {
+    "question": "What concern makes some reputable institutions hesitant about the cloud computing architecture for ERP?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Whether web-based data is now faster than local storage",
+      "Whether services can be published to a registry by providers",
+      "Whether a third party can be trusted with all their data",
+      "Whether the presentation layer can be divided into two parts"
+    ],
+    "answer": "Whether a third party can be trusted with all their data",
+    "explanation": "The concern is entrusting a **third party** with all of an institution's data, even as the speed gap between local and web-based data shrinks."
+  },
+  {
+    "question": "A distribution company has a long list of ERP products and wants to shorten it quickly. Which question from the selection criteria helps most?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Which product has the longest roadmap?",
+      "Which vendor has the largest customer base?",
+      "Which ERP software is used in our sector?",
+      "Which implementation partner charges per hour?"
+    ],
+    "answer": "Which ERP software is used in our sector?",
+    "explanation": "Asking what ERP software is used in your sector can reduce the number of ERP programmes under consideration."
+  },
+  {
+    "question": "A company asks whether a new ERP would let it cut back on hardware or support, sign new software licence contracts or reduce its software footprint. Which price consideration is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Business timing",
+      "Size of customer base",
+      "Implementation cost",
+      "Return on investment"
+    ],
+    "answer": "Return on investment",
+    "explanation": "Lower technology expenses are one of the ways the **return on investment** of a new ERP can be assessed."
+  },
+  {
+    "question": "How can an organisation reduce the risk of an ERP project during selection and installation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Map major business processes and use the map as a guide",
+      "Avoid mapping the integrations with other existing systems",
+      "Choose the vendor that quotes the lowest overall price",
+      "Leave end-user training until some time after go-live"
+    ],
+    "answer": "Map major business processes and use the map as a guide",
+    "explanation": "Carefully mapping the key business processes, integrations and needed adaptations gives a guide for selection and installation."
+  },
+  {
+    "question": "A firm plans to enter new markets and later merge with another company. Which selection criterion asks how the ERP will support these plans?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Industry Experience",
+      "Scalability",
+      "References",
+      "Post Go Live"
+    ],
+    "answer": "Scalability",
+    "explanation": "**Scalability** asks whether the technology fits the organisation's strategic direction, such as expansion, new markets or a merger."
+  },
+  {
+    "question": "A client wants a proof-of-concept covering Financials, Distribution, HRMS, CRM and SCM together. Which type of POC is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Module Specific POC",
+      "Suite Specific POC",
+      "Enterprise Wide POC",
+      "Division Level POC"
+    ],
+    "answer": "Suite Specific POC",
+    "explanation": "A **suite specific POC** is built for a suite of modules such as Financials, Distribution, HRMS, CRM and SCM."
+  },
+  {
+    "question": "How does a proof-of-concept differ from the vendor's initial demonstration?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It replaces the shortlist of vendors with a single supplier",
+      "It tests performance on the buyer's own scenario",
+      "It shows every feature of the product in one short preview",
+      "It is run by the vendor's sales team without any buyer input"
+    ],
+    "answer": "It tests performance on the buyer's own scenario",
+    "explanation": "The initial demo is a sneak peek, much like a movie preview, while a **PoC** shows how the software responds to the buyer's scenario."
+  },
+  {
+    "question": "Why should every vendor on the shortlist be asked to run the same PoC scenario?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It removes the need for any approval from senior executives",
+      "It gives a benchmark to compare each solution",
+      "It guarantees the lowest possible price from every vendor",
+      "It lets every vendor use its own sales slides as evidence"
+    ],
+    "answer": "It gives a benchmark to compare each solution",
+    "explanation": "The same test case creates an equal playing field and a **benchmark** that makes the final choice easier."
+  },
+  {
+    "question": "Why is end-user input sought again during the design phase of an ERP implementation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "End users must write the technical specifications themselves",
+      "The design phase cannot start until users approve the budget",
+      "Misunderstanding user interaction may jeopardise deployment",
+      "End users take the place of the QA team during testing"
+    ],
+    "answer": "Misunderstanding user interaction may jeopardise deployment",
+    "explanation": "Process maps and wireframes show how users will experience the ERP, so their input avoids misunderstandings that threaten deployment."
+  },
+  {
+    "question": "Why must developers document their work during the development phase of an ERP implementation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "So that the migration team can skip the cleaning of old data",
+      "So the customised software no longer needs any testing at all",
+      "So no information is lost and later changes are informed",
+      "So the vendor can later remove all of the customisation made"
+    ],
+    "answer": "So no information is lost and later changes are informed",
+    "explanation": "Good documentation keeps information after development ends and informs any future adjustments to the ERP."
+  },
+  {
+    "question": "After go-live, an ERP removes much of the manual work in a company's accounts team. What should the organisation consider as part of the training phase?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "How to hand the lowered workload back over to the software vendor",
+      "How to reduce training to peer assistance and nothing else",
+      "How to stop all training once the system looks stable enough",
+      "How to retrain and redeploy workers whose workloads are lowered"
+    ],
+    "answer": "How to retrain and redeploy workers whose workloads are lowered",
+    "explanation": "Because efficiency is a benefit of ERP, organisations should plan to **retrain and redeploy** staff whose workloads fall."
+  },
+  {
+    "question": "How does an ERP promote continuous collaboration between departments?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It removes duplicate data so departments need not wait",
+      "It lets each department set its own report formats and fields",
+      "It asks departments to share data only through batch updates",
+      "It gives each department its own separate database to update"
+    ],
+    "answer": "It removes duplicate data so departments need not wait",
+    "explanation": "ERP delivers consolidated information, which lessens dependence between departments, fosters collaboration and increases transparency."
+  },
+  {
+    "question": "An ERP team chooses its software only on technical features and never asks what business result the company wants. Which risk does the best practice of prioritising business results warn about?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A mismatch between business objectives and the technology",
+      "A reduction in the number of project managers who are needed",
+      "A lack of any contingency in the project budget and timeline",
+      "An excess of end-user training material for the new system"
+    ],
+    "answer": "A mismatch between business objectives and the technology",
+    "explanation": "Deciding only from a technological perspective can cause a mismatch between organisational objectives and the **technology chosen**."
+  },
+  {
+    "question": "Before go-live, a company wants the clerks who will use the ERP every day to test the complete system. Which element of the testing plan provides this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "User acceptance testing (UAT)",
+      "System testing of the complete working system",
+      "Unit testing of each separate component",
+      "Integration testing of the linked components"
+    ],
+    "answer": "User acceptance testing (UAT)",
+    "explanation": "A **UAT plan** lets actual end users test the ERP before it is fully implemented; unit, integration and system tests are technical tests."
+  },
+  {
+    "question": "Which obstacle is described as more common than technical problems when companies adopt most ERP solutions?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Excessive dependence on the original vendor",
+      "User resistance and cultural hurdles",
+      "A shortage of available configuration tables",
+      "Too many modules available to be chosen"
+    ],
+    "answer": "User resistance and cultural hurdles",
+    "explanation": "User resistance and cultural hurdles are more common obstacles than technical ones, so the cultural environment must be understood."
+  },
+  {
+    "question": "In a vanilla implementation, how is the system set to behave as the project requires without altering its code?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "By rewriting the fundamental design of the software code base",
+      "By having each department keep its own separate spreadsheets",
+      "By setting up configuration tables for the chosen modules",
+      "By outsourcing all of the configuration work to end users"
+    ],
+    "answer": "By setting up configuration tables for the chosen modules",
+    "explanation": "Modules must be installed and configured per project requirements, and thousands of **configuration tables** define how the system functions."
+  },
+  {
+    "question": "A factory must generate production orders from bills of material. Which item belongs on its ERP evaluation checklist?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "BOM (Bill of Materials)",
+      "CRP (Capacity Requirements Planning)",
+      "Bank Reconciliation",
+      "Benefits Administration"
+    ],
+    "answer": "BOM (Bill of Materials)",
+    "explanation": "If bills of material are used when generating production orders, the ERP being evaluated must have **BOM** capability built in."
+  },
+  {
+    "question": "A company must choose between an on-premises and a SaaS ERP. Which other items should it include in this Installation Type evaluation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Implementation services and maintenance contract options",
+      "Accounts payable ageing reports and collection effectiveness",
+      "Engineering change management and lean manufacturing tools",
+      "Analyst reports, public opinion and user recommendations"
+    ],
+    "answer": "Implementation services and maintenance contract options",
+    "explanation": "Installation type means weighing on-premises against SaaS, together with implementation services and maintenance options."
+  },
+  {
+    "question": "A vendor on the shortlist worked with the company before, and staff remember integration problems and poor interaction with that vendor. Which evaluation criterion applies?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Flexible Network Design of the product",
+      "Previous Experience with Vendor",
+      "Top Analyst Reports on the product",
+      "Financial Stability of the vendor"
+    ],
+    "answer": "Previous Experience with Vendor",
+    "explanation": "**Previous experience with the vendor** checks for historical performance difficulties, such as integration or staff interaction, that could disqualify it."
+  },
+  {
+    "question": "Which ERP module gives manufacturers improved insight into completion at all levels and throughout the entire supply chain?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Customer Credit Management",
+      "Engineering Change Management",
+      "Available-To-Promise (ATP)",
+      "Bank Reconciliation"
+    ],
+    "answer": "Available-To-Promise (ATP)",
+    "explanation": "The **ATP** software module gives manufacturers improved insight into completion across all levels and the entire supply chain."
+  },
+  {
+    "question": "What should the executives on an ERP oversight committee do, since they are not directly involved in the implementation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Select each super user who will receive extensive training",
+      "Run the daily data migration tasks from the old systems",
+      "Write the functional requirements for the whole project",
+      "Receive regular updates and give assistance and resources"
+    ],
+    "answer": "Receive regular updates and give assistance and resources",
+    "explanation": "Decision-makers are not directly involved but should get regular updates and provide the assistance and resources required."
+  },
+  {
+    "question": "A small company has no formal steering committee for its ERP project. Who carries out the committee's regular duties?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The project manager and the core team",
+      "Higher management and the business owner",
+      "The report writer and the super users",
+      "The functional team members of each department"
+    ],
+    "answer": "Higher management and the business owner",
+    "explanation": "A formal committee may not exist; executives at the top, such as higher management and the owner in a small firm, take on its duties."
+  },
+  {
+    "question": "A company has no dedicated report writer for its new ERP. Who may take on the report writer's responsibilities?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The account manager from the vendor side",
+      "The project owner or project champion",
+      "A super user or IT department personnel",
+      "The oversight committee or steering committee"
+    ],
+    "answer": "A super user or IT department personnel",
+    "explanation": "In some cases a **super user** or IT department staff handle the report writer's responsibilities."
+  },
+  {
+    "question": "The finance representative on an ERP project explains the department's routine operations so the ERP can support those processes. Which team role does this person fill?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Super user with extensive training",
+      "Functional team member",
+      "Report writer for the finance team",
+      "Project owner or project champion"
+    ],
+    "answer": "Functional team member",
+    "explanation": "**Functional team members** help define the requirements for their own core competencies and ensure the ERP supports their processes."
+  },
+  {
+    "question": "When is the need for integration between project components highest?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "When the project organisation chart is shown as a pyramid",
+      "When the project has components with various expertise",
+      "When the project has a fixed time frame and clear goals",
+      "When the project has one highly specialised component only"
+    ],
+    "answer": "When the project has components with various expertise",
+    "explanation": "Integration is needed because of division of labour and task interdependencies, and is highest when components have varied expertise."
+  },
+  {
+    "question": "On the ERP consultant or vendor side of an implementation, who handles client relations?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The Account Manager",
+      "The Technical Expert",
+      "The Project Manager",
+      "The Subject Matter Expert"
+    ],
+    "answer": "The Account Manager",
+    "explanation": "The vendor side has an **Account Manager** for client relations, a Project Manager for day to day activities and Technical and Functional Experts."
+  },
+  {
+    "question": "Why was upgrading its existing UNIX-based software suite not considered a lasting answer for the router manufacturer in the Cisco case?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It would have required replacing every one of the department heads",
+      "It would be a temporary fix with no room for expansion",
+      "It would have made the system less reliable and less redundant",
+      "It would have been rejected by the board as far too cheap"
+    ],
+    "answer": "It would be a temporary fix with no room for expansion",
+    "explanation": "The upgrade would increase dependability and redundancy but not allow maintenance or future expansion."
+  },
+  {
+    "question": "Why did the reactive way of making IT decisions, in which each department chose independently, not suit an ERP?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It required one central IT team to approve every system fix",
+      "Each department operated independently, unlike an ERP",
+      "It made every department share one common database",
+      "It stopped departments from submitting any spending requests"
+    ],
+    "answer": "Each department operated independently, unlike an ERP",
+    "explanation": "ERP integrates the business, whereas independently run departments, each fixing systems only when issues emerged, do not conform to it."
+  },
+  {
+    "question": "In the Cisco case, the configuration session and training were compressed. Which problem appeared soon afterwards?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The capacity of the system was never an issue at all",
+      "The project was completed far ahead of its target schedule",
+      "More customisation was needed than originally anticipated",
+      "The vendor withdrew the software package from the project"
+    ],
+    "answer": "More customisation was needed than originally anticipated",
+    "explanation": "A week after the configuration session and CRP0, the team found that more customisation than expected was needed."
+  },
+  {
+    "question": "What is the main reason it would be hard for an ordinary company to copy the approach taken in the Cisco project?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Its implementation team was limited to IT staff alone",
+      "Its project was run without support from any executives",
+      "Management was ready to pay virtually any sum",
+      "Its vendor refused to share its future software roadmap"
+    ],
+    "answer": "Management was ready to pay virtually any sum",
+    "explanation": "Cisco's strong upper management support and willingness to pay whatever was needed make its approach hard for the average firm to adopt."
   }
 ];
