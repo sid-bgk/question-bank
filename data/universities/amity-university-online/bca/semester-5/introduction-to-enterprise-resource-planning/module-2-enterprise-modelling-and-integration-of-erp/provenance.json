@@ -4,7 +4,7 @@
     "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
     "pages": 329
   },
-  "generatedAt": "2026-11-29T18:22:13.431Z",
+  "generatedAt": "2026-12-06T06:57:17.824Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "208d3586db88": {
@@ -1295,6 +1295,1030 @@
         {
           "page": 117,
           "quote": "Therefore, even when people are working simultaneously, overlapping or inconsistent designs are removed."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "295fefd630b4": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "comes to system integration, the systems integrator’s job is limited to facilitating data"
+        },
+        {
+          "page": 100,
+          "quote": "integrations between the many current systems of the end user as specified in the project"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1289a792e847": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "The BOM lists every component that goes into creating a finished good, along with the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "aed30461f75b": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "may be streamlined, combined, and shared in real-time amongst various software"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f55819a3c9ea": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "may interact, communicate, and work together to meet corporate goals and boost"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "45b255d2c5de": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "for human data entry and mistakes, increases transparency, and is much easier to"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0a6e93397de0": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "enterprise integration service comes preconfigured with B2B connections, allowing you"
+        },
+        {
+          "page": 92,
+          "quote": "to set up your trade partner in hours or days as opposed to weeks or months. Faster"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "43b1a8ab2844": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 93,
+          "quote": "Process - A process describes how a system works."
+        },
+        {
+          "page": 93,
+          "quote": "Procedure – A procedure explains how to carry out an activity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "68b7261d833c": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 94,
+          "quote": "Consistency - The documentation should be as uniform as feasible in all areas."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4873cb0bfdec": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 95,
+          "quote": "representative using an ERP system has access to data from various departments,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9ea39754286c": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "electronic rules and the trading of reports without paper."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0fabfba3a78b": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "●● Maintenance: Possibly the most essential but also the most frequently skipped"
+        },
+        {
+          "page": 99,
+          "quote": "maintenance. Running scheduled diagnostics to find any new defects and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2ed31555dc95": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "the system integrator carries out the actual system integration while preventing"
+        },
+        {
+          "page": 99,
+          "quote": "time-consuming and difficult of all the stages. Based on the architectural design,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "11ddfb4affca": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "Point-to-point integration: Since there are only two system components"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "855fbb131722": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "customer’s internal capabilities for integration (or has a shortage of available internal"
+        },
+        {
+          "page": 100,
+          "quote": "systems integrator’s contribution to the table is most significant since it fills a gap in the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "ee05fe98d580": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "party source who can supply both the integration technology and the necessary"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1e2e722bc155": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "The effectiveness of the systems integration also depends on an agile working approach"
+        },
+        {
+          "page": 101,
+          "quote": "that can adapt to changing needs both during and after the project."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2b3abf2d052b": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 102,
+          "quote": "sizable, active user base, you should look for recommendations that come from"
+        },
+        {
+          "page": 102,
+          "quote": "companies with similar products and circumstances to your own. When learning about"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ea20a81f778a": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "file) are all captured in a logical data integration model, which creates a collection of"
+        },
+        {
+          "page": 103,
+          "quote": "needs. These paradigms are still seen as being independent of technology."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ba73aeb890fc": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "concentrate on business procedures and methods rather than just on functions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "34be70e26bb6": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "there are no discrepancies, you might need to carry out several imports and exports."
+        },
+        {
+          "page": 104,
+          "quote": "and can simply determine the effectiveness of each department using a central"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c70bd197abe1": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "●● ROI with advantages manifesting over an extended period of time"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "20d1fd813a50": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "to create a product in its final, shippable form. Everything from the products itself to the"
+        },
+        {
+          "page": 109,
+          "quote": "packing materials required for transport to the customer is covered. Processing steps"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "513b0da867e2": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "of the necessary components may be ensured if the lead time (the amount of time"
+        },
+        {
+          "page": 109,
+          "quote": "needed to manufacture or acquire components) is known."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "09aefa206bad": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "not be finished in time, but there might be enough components in the on-hand inventory"
+        },
+        {
+          "page": 111,
+          "quote": "and safety stock to let the manufacture of a lower amount of the parent item to fulfil the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fc16437b64da": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Accounting uses data from the MRP II system to compute accounts payable by"
+        },
+        {
+          "page": 111,
+          "quote": "providing information on material receipts. In order to track employees’ hours for payroll"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5c5ef2d3945e": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Using MRP II, a business may model how various master production schedules"
+        },
+        {
+          "page": 111,
+          "quote": "will affect its utilisation of materials, labour force, and capital expenditures. The buying"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3ece7eb672ab": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "using a conventional forecasting approach may be customised to local circumstances,"
+        },
+        {
+          "page": 112,
+          "quote": "leading to increased accuracy and inventory cost reductions. DRP modifies plans as"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c79dcc8184d": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "of the requirements for transportation capacity, vehicle loading, vehicle dispatching,"
+        },
+        {
+          "page": 112,
+          "quote": "and warehouse receipt planning, a DRP system also generates considerable logistical"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "277e8531f3bc": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "up by searching for it by name or part number, or you can search for groups of data"
+        },
+        {
+          "page": 114,
+          "quote": "by specifying an attribute or combination of attributes. You can also navigate through a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4a0c79b69a3c": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "an assembly but also other types of structures, such as manufacturing, financial,"
+        },
+        {
+          "page": 114,
+          "quote": "may therefore examine the product’s structure from their perspective."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4f48daeef361": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "By serving as the engineer’s workspace and methodically recording all new and"
+        },
+        {
+          "page": 115,
+          "quote": "modified data as it is created, keeping track of which version it is, remembering it when"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a8e410a08d6c": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "to not allow an engineer to approve the release of an assembly until each of its"
+        },
+        {
+          "page": 116,
+          "quote": "must be able to specify the dependency of tasks properly in order to match the structure"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7c039a4706f0": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "a possible useful source of audit trail data. An essential requirement for compliance"
+        },
+        {
+          "page": 116,
+          "quote": "with global quality management standards like ISO9000, EN29000, and BS5750 is the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b55bebaa2fd0": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "in between jobs, such as when a released design waits to be handled in a production"
+        },
+        {
+          "page": 117,
+          "quote": "engineer’s in-tray. The third is wasted time due to redoing tasks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ea0deec147df": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "commonplace to identify, reuse, and modify existing comparable designs."
+        },
+        {
+          "page": 117,
+          "quote": "frequently thought to be quicker to start over. However, a PDM system should make it"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b01a336ed526": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "is using the same, up-to-date data, which is a significant advantage of PDM systems."
+        },
+        {
+          "page": 117,
+          "quote": "even when people are working simultaneously, overlapping or inconsistent designs are"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "716d8822c556": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "transfer vital business data to an ERP system. The examination of system functionality"
+        },
+        {
+          "page": 121,
+          "quote": "analysis. The “gap” is the place where software does not meet all of the functional and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "598bd0b337be": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "(4) Assess if the addition of a bespoke bolt-on application is required to complete"
+        },
+        {
+          "page": 121,
+          "quote": "(3) Use integration tools to fill the gap"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fcb03487e8bc": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 119,
+          "quote": "are dependent on a single ERP provider, who may control and dictate its costs and"
+        },
+        {
+          "page": 119,
+          "quote": "to prevent integration issues. The downside of using this approach is that businesses"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "455742ff6578": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "Because MQSeries is an asynchronous integration solution, the integrated systems"
+        },
+        {
+          "page": 126,
+          "quote": "do not have to be online when communicating."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "76d89497ba54": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 119,
+          "quote": "“Enterprise” only refers to the back office, rarely the entire business. However, ERP is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "100a8f4ac6a6": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "an integration tool. This was deemed the best method for ensuring the flexibility of"
+        },
+        {
+          "page": 125,
+          "quote": "EAI technologies with independent databases offer an architecture that makes it"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e2c99a6fd988": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "On the other hand, if there isn’t already an adapter, one will need to be created"
+        },
+        {
+          "page": 126,
+          "quote": "probably going to add a lot to the project’s length."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e2046949d0f4": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 122,
+          "quote": "(6) Avoid customisation: To make future upgrades to new software versions easier, the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "6982c14d22ec": {
+      "section": "brief",
+      "sectionRef": "2.2",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "Vertical integration: When using the vertical integration approach, functional"
+        },
+        {
+          "page": 100,
+          "quote": "Star Integration: A system with star integration is one in which all of the"
+        },
+        {
+          "page": 100,
+          "quote": "Horizontal integration: A different sub-system is utilised as a standard interface"
+        },
+        {
+          "page": 100,
+          "quote": "format strategy, which was developed to address this issue, allows each system to just"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c5baf3f3d5fc": {
+      "section": "brief",
+      "sectionRef": "2.3",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "●● The MPS, or master production schedule The MPS is the quantity of finished items"
+        },
+        {
+          "page": 110,
+          "quote": "MRP system to be effective. Closed-loop MRP employs capacity planning and feedback"
+        },
+        {
+          "page": 111,
+          "quote": "Using MRP II, a business may model how various master production schedules"
+        },
+        {
+          "page": 111,
+          "quote": "Accounting uses data from the MRP II system to compute accounts payable by"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a6dfc020662a": {
+      "section": "brief",
+      "sectionRef": "2.3",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "Process management systems typically perform three major tasks:"
+        },
+        {
+          "page": 115,
+          "quote": "One method uses so-called “user packets,” which are emulations of paper-based"
+        },
+        {
+          "page": 116,
+          "quote": "to not allow an engineer to approve the release of an assembly until each of its"
+        },
+        {
+          "page": 116,
+          "quote": "although they could do so by taking a series of snapshots only when a file changes"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "36ee7f44ad8e": {
+      "section": "brief",
+      "sectionRef": "2.2",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "encounter problems. The majority of failures are caused by problems with project and"
+        },
+        {
+          "page": 101,
+          "quote": "party source who can supply both the integration technology and the necessary"
+        },
+        {
+          "page": 101,
+          "quote": "Be certain of your system requirements: It’s crucial that you be fully aware of the"
+        },
+        {
+          "page": 102,
+          "quote": "companies with similar products and circumstances to your own. When learning about"
         }
       ],
       "review": {
