@@ -1,0 +1,1029 @@
+{
+  "source": {
+    "pdf": "Professional_Ethics_F-PFE301_.pdf",
+    "sha256": "bd9e543485ebcf7fbbfd52bfa65967a9d9637fc541c16720543ea9f4c11677a7",
+    "pages": 76
+  },
+  "generatedAt": "2026-12-06T04:12:49.731Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "b1f8813cce14": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "A genuine philosophical attitude is searching and critical; it is open-minded and tolerant – willing to look at all sides of an issue without prejudice."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ed9b720b03a4": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Set of beliefs about life and the universe, which are often held uncritically: Usually when a person says"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "8e896a4da782": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Philosophers wish to see life, not with the specialised slant of a scientist or businessperson or the artist, but with an overall view of someone cognizant of life as a totality"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5d91fb91e45a": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Philosophers use methods of analysis and have sought to clarify the meaning of terms and the use of language."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ad5d57c9e7ba": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Focus if philosophy is to learn not what to believe, but how to think."
+        },
+        {
+          "page": 7,
+          "quote": "Enables to think carefully and clearly about important issues."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a056dbe899df": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Prompts you to work across disciplinary boundaries and to think flexibly and creatively about problems which do not present immediate solutions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "19ac20506d73": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "It is quite commonly known that Philosophia etymologically means ‘love of wisdom’ (Philia + Sophia)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e098e91f3a57": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Ethics is derived from the Greek word “Ethos” which means customs, character, usages or habits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7e1d0f1b02dd": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "it is ethics in practice that makes sense; just having it carefully drafted and redrafted in books may not serve the purpose."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fa86c9d580e0": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Every employee desire to be such himself and to work for an organization that is fair and ethical in its practices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "97c9110ee80c": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "An organization that is believed to be driven by moral values is respected in the society even by those who may have no information"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "28f021e36b95": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Decisions are driven by values. For example, an organization that does not value competition will be fierce in its operations aiming to wipe out its competitors"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "330f073f203a": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Organizations guided by ethics and values are profitable in the long run, though in the short run they may seem to lose money."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0e1c4db745a9": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "When all the workers do their jobs in a responsible way, then a time comes when they have achieved the target way before the given deadline"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "78e31b690b83": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "an increase in the public image and an increase in the customer base is directly proportional to an increase in brand value."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "66108aeaedc5": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Primarily it is the individual, the consumer, the employee or the human social unit of the society who benefits from ethics."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "221abe268053": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "The theory of knowledge, especially with regard to its methods, validity, and scope and the distinction between justified belief and opinion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "842b392b842e": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "It is usually the study or theory of reality."
+        },
+        {
+          "page": 9,
+          "quote": "It attempts to offer a comprehensive view of all that exists."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0d3c06764a8a": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "philosophers try to work out acceptable judgments regarding what ought to be in choice and value."
+        },
+        {
+          "page": 10,
+          "quote": "focus is on analysis and language used in ethical discourse and the kind of reasoning used to justify ethical statements."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4f055997c148": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "The ability to test arguments for logical consistency, understand the logical consequences of certain assumptions, and distinguish the kind of evidence a philosopher is using"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d107490c6d9f": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Ethics, also called moral philosophy the discipline concerned with what is morally"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f682d4557973": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "c) a standard in conformity to which the action of the subject will be judged and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5fb05e288e4a": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "value as distinguished from a judgement of fact. The judgements of psychology,"
+        },
+        {
+          "page": 11,
+          "quote": "That the sun rises in the east is a factual judgement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ae42d77cc6a2": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "(or wrong) for one person in certain circumstances, it should be right (or wrong) for"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2a941f397e89": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "is not determined by the subjective inclinations and prejudices of the person who"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7a067d7688be": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "The voluntary actions of a rational person which involve deliberation, choice, and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6e240f28a0ce": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Science is either normative or positive. Ethics is a"
+        },
+        {
+          "page": 11,
+          "quote": "upon conduct, the judgement that such and such a conduct is right or wrong. It"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ebefa41b898d": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "place it upon the ethical standard and then we judge its goodness or badness from"
+        },
+        {
+          "page": 11,
+          "quote": "But this does not mean that argument is necessary on every subject."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0335f7ee01d6": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "To a utilitarian, the choice that yields the greatest benefit to the most people are"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ae8f8cab073a": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "Uncertainty can lead to unexpected results making the utilitarian decision maker"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c9bb131ba92c": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "An act utilitarian decision maker is concerned with achieving the maximum good."
+        },
+        {
+          "page": 12,
+          "quote": "Thus, one individual’s rights may be infringed upon in order to benefit a greater"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6a235cac9c12": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "Rule utilitarianism takes into account the law and is concerned with fairness."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "76588449a8fa": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "But, comparing material gains, such as money, against intangible gains, such as"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "44d69e03e85f": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "afternoon. The friend who was given the ability to borrow the laptop now has a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f20642f43c3b": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "The society has to determine what rights it wants to uphold and give to its citizens."
+        },
+        {
+          "page": 12,
+          "quote": "with another ethical theory that will consistently explain the goals of the society."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "df8d0814e809": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "clear-cut cases, called paradigms, to vexing cases. Similar cases are treated similarly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4f5b791fe57b": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "about real-life ethical problems. Casuistry can be particularly useful when values or"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "31ab6893b30b": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "Freedom of exercise is that between contradictory alternatives; it is the freedom"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "695d97eae7ae": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "When reference is made to human freedom in a moral context, it is usually this"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cec9c5a8ba7c": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "to a desired end. The free act as a choice, therefore, is concerned with means properly,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "01550d109d5d": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "which life for the individual is altered and for the society, a total chaos and the general"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5bd8328e949f": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "Systematising, defending, and endorsing conceptions of good and bad behaviour"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ab55a8f94c90": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "moral matter having potential to benefit or damage anybody, including oneself."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e8a5d5f7deb7": {
+      "section": "brief",
+      "sectionRef": "1.1",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "Philosophy is the study of general and fundamental problems, such as those connected with existence, knowledge, values, reason, mind and language."
+        },
+        {
+          "page": 6,
+          "quote": "A genuine philosophical attitude is searching and critical; it is open-minded and tolerant – willing to look at all sides of an issue without prejudice."
+        },
+        {
+          "page": 7,
+          "quote": "Philosophy enables a person to have the clarity of concepts and precision of expressions."
+        },
+        {
+          "page": 7,
+          "quote": "Focus if philosophy is to learn not what to believe, but how to think."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "947090e68ca2": {
+      "section": "brief",
+      "sectionRef": "1.3",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "c) a standard in conformity to which the action of the subject will be judged and"
+        },
+        {
+          "page": 11,
+          "quote": "value as distinguished from a judgement of fact. The judgements of psychology,"
+        },
+        {
+          "page": 11,
+          "quote": "is not determined by the subjective inclinations and prejudices of the person who"
+        },
+        {
+          "page": 11,
+          "quote": "(or wrong) for one person in certain circumstances, it should be right (or wrong) for"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "051951e92d07": {
+      "section": "brief",
+      "sectionRef": "1.4",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "To a utilitarian, the choice that yields the greatest benefit to the most people are"
+        },
+        {
+          "page": 12,
+          "quote": "Rule utilitarianism takes into account the law and is concerned with fairness."
+        },
+        {
+          "page": 12,
+          "quote": "with another ethical theory that will consistently explain the goals of the society."
+        },
+        {
+          "page": 13,
+          "quote": "clear-cut cases, called paradigms, to vexing cases. Similar cases are treated similarly."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "b26f82592501": {
+      "section": "case_study",
+      "sectionRef": "1.2",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Organizations guided by ethics and values are profitable in the long run, though in the short run they may seem to lose money."
+        },
+        {
+          "page": 8,
+          "quote": "Often ethics succeeds law in safeguarding the society. The law machinery is often found acting as a mute spectator, unable to save the society and the environment."
+        },
+        {
+          "page": 8,
+          "quote": "They are the common thread that brings the employees and the decision makers on a common platform."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "e940259b4f2a": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "but when everything is good to go and everyone is concerned about one another then things become systematic and in case if someone gets negative"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "31c5dcc37042": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Often ethics succeeds law in safeguarding the society. The law machinery is often found acting as a mute spectator, unable to save the society and the environment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3bf35cf4e914": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "This goes a long way in aligning behaviors within the organization towards achievement of one common goal or mission."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "10ac7e771e26": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "where there is a friendly, respectful and great workplace or environment between the employees there are fewer chances of the least troubles"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "675d822b1f5b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Organizations guided by ethics and values are profitable in the long run, though in the short run they may seem to lose money."
+        },
+        {
+          "page": 8,
+          "quote": "An organization that is believed to be driven by moral values is respected in the society even by those who may have no information"
+        },
+        {
+          "page": 8,
+          "quote": "Decisions are driven by values. For example, an organization that does not value competition will be fierce in its operations aiming to wipe out its competitors"
+        },
+        {
+          "page": 9,
+          "quote": "an increase in the public image and an increase in the customer base is directly proportional to an increase in brand value."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a1fc6ce7a1e9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Often ethics succeeds law in safeguarding the society. The law machinery is often found acting as a mute spectator, unable to save the society and the environment."
+        },
+        {
+          "page": 8,
+          "quote": "They are the common thread that brings the employees and the decision makers on a common platform."
+        },
+        {
+          "page": 8,
+          "quote": "Whenever there is a need to take a big decision then the best one made is by the advice of the employees of the company"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
