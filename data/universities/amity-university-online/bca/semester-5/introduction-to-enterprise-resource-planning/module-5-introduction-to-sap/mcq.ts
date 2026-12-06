@@ -936,5 +936,525 @@ export const mcq: MCQ[] = [
     ],
     "answer": "IDocs",
     "explanation": "**IDocs (Intermediate Documents)** are SAP's standard data format for exchanging data with non-SAP applications; BAPIs are programming interfaces, JCo is Java middleware and RFC is a remote function call."
+  },
+  {
+    "question": "A company wants to use SAP solutions but has not decided whether to run them in its own data centre. Which deployment options are available to it?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Only via the cloud through an SAP-managed portal",
+      "On premise at the user's location or via the cloud",
+      "Only through a partner's hosted mainframe",
+      "Only on premise on dedicated SAP hardware"
+    ],
+    "answer": "On premise at the user's location or via the cloud",
+    "explanation": "SAP solutions may be placed **on premise** at the user's location(s) or **utilised via the cloud**, so the company can choose either."
+  },
+  {
+    "question": "A development team writes all its applications in Java and needs to build components that interact with SAP. Which SAP integration tool fits this team?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Intermediate Docs (IDocs)",
+      "SAP Java Connector (JCo)",
+      "SAP Business One DI services",
+      "ABSL/BODL"
+    ],
+    "answer": "SAP Java Connector (JCo)",
+    "explanation": "**JCo** is middleware that makes it possible to construct SAP-compatible applications and components using Java, which is why it is essential for Java programmers who need to interact with SAP."
+  },
+  {
+    "question": "A consulting firm with no factory is comparing ERP packages. One package is narrowly tailored to a specific kind of manufacturer. What should the firm conclude about that package's manufacturing modules?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It needs them, because every ERP package requires its manufacturing core",
+      "It needs them, because they replace the financial management module",
+      "It does not need them, because it has no factory to run",
+      "It does not need them, because ERP packages never include inventory functions"
+    ],
+    "answer": "It does not need them, because it has no factory to run",
+    "explanation": "The package should support the operations the company actually performs; **if you don't have a factory to run**, you don't need modules from packages narrowly tailored to specific sorts of manufacturers."
+  },
+  {
+    "question": "Among the mySAP.com business applications, the ERP ______ consists of SAP Financials (FI), Logistics (LO), Human Resources Management (HR), and Industry Solutions (IS), as well as the traditional SAP R/3 system.",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Backbone",
+      "Gateway",
+      "Marketplace",
+      "Workplace"
+    ],
+    "answer": "Backbone",
+    "explanation": "The **ERP backbone** of mySAP.com is made up of FI, LO, HR and IS together with the traditional SAP R/3 system; the Workplace and Marketplace are separate Internet strategy elements."
+  },
+  {
+    "question": "Why is digital transformation described as a cultural revolution as much as a technological one?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It demands fundamental changes in how a business operates and serves clients",
+      "It needs new software only, while the working practices stay as they are",
+      "It concerns only the IT department and the technical staff it employs",
+      "It applies only to firms that are already running on a cloud platform"
+    ],
+    "answer": "It demands fundamental changes in how a business operates and serves clients",
+    "explanation": "Digital transformation requires **fundamental modifications** in how a business operates and how it offers client experiences, so it is a change in culture and not only in technology."
+  },
+  {
+    "question": "In a company's SAP landscape, one employee's role is to support end users and to find a solution to any situation they meet. Which level of the SAP user ladder is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Consultant",
+      "Core User",
+      "Super User",
+      "End User"
+    ],
+    "answer": "Super User",
+    "explanation": "The **Super User** provides support for the end user and can find a solution to any kind of situation."
+  },
+  {
+    "question": "A retailer wants to consolidate all its customer data into a single source and use AI to build individual customer profiles. Which SAP solution area is aimed at this need?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Digital Supply Chain solutions",
+      "SAP Customer Experience (CX) and CRM Solutions",
+      "Network and Spend Management solutions",
+      "Financial management solutions"
+    ],
+    "answer": "SAP Customer Experience (CX) and CRM Solutions",
+    "explanation": "**SAP Customer Experience (CX) and CRM Solutions** consolidate customer data into a single source and use AI to create individual profiles of clients and their preferences."
+  },
+  {
+    "question": "A team tests whether an SAP system stays acceptable as the number of business objects grows and as more users and parallel jobs run at the same time. Which two facets of scalability does this test?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Throughput of the system, and its availability",
+      "Horizontal scaling up, and vertical scaling up",
+      "Expansion of a pilot, and its replication elsewhere",
+      "Linear scaling with business objects, and concurrency"
+    ],
+    "answer": "Linear scaling with business objects, and concurrency",
+    "explanation": "The first facet of scalability is scaling **linearly with the quantity of business objects**, and the second is **concurrency** (parallel jobs or concurrent users)."
+  },
+  {
+    "question": "Why did the number of servers in SAP landscapes grow sharply, raising administration effort and data centre costs?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Every user needed a separate production system of their own",
+      "Web browsers needed SAP installed on every client computer",
+      "Each component needed its own individual development system",
+      "Each module required its own database vendor and licence"
+    ],
+    "answer": "Each component needed its own individual development system",
+    "explanation": "The demand for **individual development systems for each component** caused an explosion in the number of servers, increasing administration effort and data centre infrastructure costs."
+  },
+  {
+    "question": "More powerful servers now make it possible to run several SAP systems and mySAP.com components on a single box. What is the effect of such consolidation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Scalability and throughput are unaffected, and costs may fall",
+      "Administration effort rises because more servers must be managed",
+      "Throughput drops, so only one production system fits per box",
+      "Scalability improves, but only for the presentation layer of SAP"
+    ],
+    "answer": "Scalability and throughput are unaffected, and costs may fall",
+    "explanation": "Consolidation onto one box **does not adversely affect scalability or throughput** and can lower total expenses for managing hardware and the environment. Running one production system per server was advice from the past."
+  },
+  {
+    "question": "Best practice and empirical research recommend mixing horizontal and vertical scaling up. Which reason is given for the importance of the vertical element?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It serves a broader audience across a wider geographic base",
+      "It is particularly crucial to the issue of sustainability",
+      "It removes the need for monitoring and evaluation",
+      "It copies the original initiative without any adaptation"
+    ],
+    "answer": "It is particularly crucial to the issue of sustainability",
+    "explanation": "Mixing both is recommended, with **vertical** scaling up (institutionalisation or policy change) being particularly crucial to sustainability; serving a broader audience is the horizontal form."
+  },
+  {
+    "question": "A tested initiative begins to spread to other locations on its own, with nobody planning or consciously guiding it. Which route of scaling up is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Expansion",
+      "Spontaneous",
+      "Replication",
+      "Grafting"
+    ],
+    "answer": "Spontaneous",
+    "explanation": "**Spontaneous** scaling up happens by the initiative's own accord and without conscious guidance, so it is not intentional and not planned."
+  },
+  {
+    "question": "A pilot project is blended into an existing, already institutionalised programme whose services or delivery methods are compatible, possibly in a different area of activity. Which form of expansion and replication is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Franchise",
+      "Staged",
+      "Policy adoption",
+      "Grafting"
+    ],
+    "answer": "Grafting",
+    "explanation": "**Grafting** incorporates or blends the effort into a programme that is already institutionalised and compatible with the services or delivery methods of another body."
+  },
+  {
+    "question": "SAP R/3 is divided into modules that each serve a business function. Why can a customer decide for itself which modules to put into action?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "All the available modules are included on the installation disc",
+      "Each module is shipped separately on request after purchase",
+      "Only the financial modules come on the installation disc",
+      "SAP selects the modules according to the customer's industry"
+    ],
+    "answer": "All the available modules are included on the installation disc",
+    "explanation": "Because **all of the accessible modules are on the installation disc**, customers have complete control over which ones they implement."
+  },
+  {
+    "question": "Which capability of the SAP R/3 financial modules meets the requirements of globalisation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Direct control over inventory for high-volume purchasing",
+      "Batch planning runs for capacity and material requirements",
+      "A dedicated server for availability-to-promise calculations",
+      "Support for many currencies, units, languages and national tax rules"
+    ],
+    "answer": "Support for many currencies, units, languages and national tax rules",
+    "explanation": "The financial modules support **numerous currencies, units and languages and national tax and legal rules** (such as US-GAAP, German HGB and IAS) to meet the needs of globalisation."
+  },
+  {
+    "question": "A group of companies needs an executive management system and financial consolidation for subsidiaries located in countries with different legal rules. Which SAP module offers this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Plant Maintenance (PM)",
+      "Quality Management (QM)",
+      "Treasury (TR)",
+      "Enterprise Controlling (EC)"
+    ],
+    "answer": "Enterprise Controlling (EC)",
+    "explanation": "The **SAP Enterprise Controlling (EC)** module offers an executive management system and financial consolidation for subsidiaries in countries with varied legal rules."
+  },
+  {
+    "question": "Why do administrators treat the capacity requirements planning and material requirements planning runs in SAP Production Planning as hot spots?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "They generate the highest number of financial documents",
+      "They depend on frequently changing national employment laws",
+      "They cannot be integrated with the SD and MM modules",
+      "These batch operations strain the system significantly"
+    ],
+    "answer": "These batch operations strain the system significantly",
+    "explanation": "The batch processing for capacity requirements planning (CRP) and material requirements planning (MRP) puts **significant strain on the system**, which makes them hot spots. PP is deeply integrated with SD and MM."
+  },
+  {
+    "question": "A retail chain uploads each store's daily sales to its head office, runs a batch replenishment calculation and generates resupply orders. Why must the hardware-sizing estimate for this SAP system be done with extreme caution?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "POS upload and replenishment planning are labor-intensive",
+      "Replenishment planning always needs a dual-host ITS installation",
+      "Industry Solutions cannot share hardware with SAP R/3 systems",
+      "The sales upload is carried out by the Workplace Server itself"
+    ],
+    "answer": "POS upload and replenishment planning are labor-intensive",
+    "explanation": "In mySAP.com for Retail, the **POS upload and replenishment planning** are labor-intensive activities, so hardware sizing needs great care."
+  },
+  {
+    "question": "A company wants to develop, test, implement and host its solutions online. Which mySAP.com Internet strategy element provides this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "mySAP.com Marketplace",
+      "mySAP.com Business Applications",
+      "mySAP.com Application Hosting",
+      "mySAP.com Workplace"
+    ],
+    "answer": "mySAP.com Application Hosting",
+    "explanation": "**Application Hosting** gives businesses the ability to develop, test, implement and host solutions online."
+  },
+  {
+    "question": "How does trading through the mySAP.com Marketplace differ from the earlier approach of using EDI?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Business is conducted only during fixed hours at a single location",
+      "Members of an electronic community can trade with one another in portals",
+      "Trading is limited to distributors, who then resell to customers",
+      "Only well-established and known partners can trade, but they do so faster"
+    ],
+    "answer": "Members of an electronic community can trade with one another in portals",
+    "explanation": "With EDI, communication was with well-established, known partners; marketplace portals let an **entire electronic community** of manufacturers, distributors and customers do business with each other."
+  },
+  {
+    "question": "From a technological perspective, to which category of mySAP.com components do the Internet Transaction Server and the Business Connector belong?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Mixed components",
+      "ERP backbone components",
+      "Spin-offs of the regular SAP R/3 system",
+      "Middleware components"
+    ],
+    "answer": "Middleware components",
+    "explanation": "**Middleware components** such as the Internet Transaction Server and Business Connector use a kernel not provided by SAP and contain no database."
+  },
+  {
+    "question": "A firm asks whether it must adopt every mySAP.com component. Which statement is correct?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "No, any component can be left out, including the Workplace",
+      "Yes, but only the ERP backbone must be installed first of all",
+      "Yes, all components must be installed together to get a working system",
+      "No, but the Workplace and SAP R/3 cannot be omitted"
+    ],
+    "answer": "No, but the Workplace and SAP R/3 cannot be omitted",
+    "explanation": "Enterprises install the components their business operations require first, but the **mySAP.com Workplace and SAP R/3** are essential in any setup."
+  },
+  {
+    "question": "Why is the mySAP.com Workplace Server most heavily loaded when employees first log in, and lightly loaded for the rest of the day?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Data stays in the browser, so the server is hit mainly at login",
+      "It converts every SAPGUI display into an HTML page for each transaction",
+      "It is used only by administrators who run the nightly batch jobs",
+      "It recalculates each user's role again after every single transaction"
+    ],
+    "answer": "Data stays in the browser, so the server is hit mainly at login",
+    "explanation": "The Workplace Middleware sends the information to the browser, where it **stays for the session**; the server is accessed only at login and when users update favourites or Mini-Apps."
+  },
+  {
+    "question": "A landscape must exchange data in XML, the de facto standard for business cooperation online. Which mySAP.com middleware component converts the proprietary RFC format into XML?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "SAP Business Connector",
+      "Internet Transaction Server",
+      "DCOM Connector",
+      "Workplace Server"
+    ],
+    "answer": "SAP Business Connector",
+    "explanation": "The **SAP Business Connector** converts the proprietary RFC format into XML and also converts IDocs to XML."
+  },
+  {
+    "question": "How does SAP HANA store data differently from relational databases kept on hard drives?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It stores uncompressed data on faster hard disks instead",
+      "It spreads one database across several application servers",
+      "It uses in-memory computing, keeping compressed data in RAM",
+      "It archives older data on tape to cut the storage costs"
+    ],
+    "answer": "It uses in-memory computing, keeping compressed data in RAM",
+    "explanation": "**SAP HANA** uses in-memory computing and keeps compressed data in RAM instead of relational databases stored on hard drives."
+  },
+  {
+    "question": "Which statement about SAP S/4HANA is correct?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It analyses large data in real time and runs on-premises, cloud or hybrid",
+      "It can run only in the cloud and is aimed at firms with fewer than a hundred workers",
+      "It keeps its database on hard drives and analyses the data in nightly batches",
+      "It is the earlier ERP system that was replaced by SAP R/3 in most companies"
+    ],
+    "answer": "It analyses large data in real time and runs on-premises, cloud or hybrid",
+    "explanation": "**SAP S/4HANA** is SAP's ERP portfolio for large companies that analyses large data volumes in real time and can be deployed on-premises, in the cloud or in a hybrid mix."
+  },
+  {
+    "question": "A company wants to combine its corporate applications with non-SAP data and processes using open APIs and pre-packaged integration scenarios. Which pillar of SAP's integration strategy is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Holistic Integration",
+      "Out of the box integration",
+      "AI-Driven Integration",
+      "Open Integration"
+    ],
+    "answer": "Open Integration",
+    "explanation": "**Open Integration** is the collection of open APIs and pre-packaged integration scenarios used to combine corporate applications with non-SAP data and processes."
+  },
+  {
+    "question": "A project team wants immediately available integration components, such as SAP Data Hub and Master Data services, to link a suite of applications. Which pillar of SAP's integration strategy fits?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "AI-Driven Integration",
+      "Holistic Integration",
+      "Out of the box integration",
+      "Open Integration"
+    ],
+    "answer": "Out of the box integration",
+    "explanation": "**Out of the box integration** is the collection of immediately available components, for example SAP Data Hub, Master Data services and SAP Cloud Platform connection, used to link a suite of applications."
+  },
+  {
+    "question": "A developer wants application-based business logic separated from the rest of the system and managed on its own, then used inside apps through RESTful APIs. Which SAP component provides this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "SAP Cloud Platform Business Rules",
+      "Process Visibility Dashboards",
+      "Enterprise Messaging framework",
+      "SAP Cloud Platform Workflow"
+    ],
+    "answer": "SAP Cloud Platform Business Rules",
+    "explanation": "**SAP Cloud Platform Business Rules** separates application-based business logic from the rest of the system so it can be managed separately and used in apps through RESTful APIs."
+  },
+  {
+    "question": "What overhead can cloud applications avoid by using the SAP Cloud Platform Master Data Services?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Owning their own persistence in each app",
+      "Paying for every SAP module licence",
+      "Running a separate Workplace Server",
+      "Maintaining their own Event Broker"
+    ],
+    "answer": "Owning their own persistence in each app",
+    "explanation": "Cloud applications can use the master data CRUD, federation and replication capabilities and so avoid the **overhead of owning their own persistence**."
+  },
+  {
+    "question": "Analysts using SAP Analytics Cloud want to uncover patterns in their data that they had not seen before. Which capability does this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Smart Discovery",
+      "Smart Predict",
+      "Master Data Governance",
+      "Smart Insights"
+    ],
+    "answer": "Smart Discovery",
+    "explanation": "**Smart Discovery** finds previously unseen patterns in the data; Smart Insights explains past performance and Smart Predict uses machine learning for predictions."
+  },
+  {
+    "question": "SAP offers a Java-based interface layer called SAP PI, yet many businesses choose pre-configured or packaged integration solutions. What reason is given?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "SAP PI supports only the transfer of IDocs between systems",
+      "SAP PI can no longer retrieve files from source systems",
+      "They make the integration process simpler and more efficient",
+      "Packaged solutions require no integration between systems"
+    ],
+    "answer": "They make the integration process simpler and more efficient",
+    "explanation": "Many businesses prefer pre-configured or packaged solutions because they make integration **simpler and more efficient**, and they are scalable and resilient."
+  },
+  {
+    "question": "A salesman signs a new client, recorded in the CRM system. Why must that information also reach SAP?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "SAP replaces the CRM system as the contact manager of the firm",
+      "The client must re-enter the personal details again in SAP",
+      "The CRM system is unable to store any customer data at all",
+      "SAP runs financials and performance management that need it"
+    ],
+    "answer": "SAP runs financials and performance management that need it",
+    "explanation": "When a salesman brings on a new client, the information is needed for **financials, performance management** and other operations handled by SAP, so the systems must stay in sync."
+  },
+  {
+    "question": "A purchase requisition for a raw material is created in SAP. What does the supplier-integration use case require between SAP and the suppliers' systems?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Suppliers upload their invoices directly into the general ledger of SAP",
+      "SAP forwards the request to the CRM system for the final approval",
+      "Only one chosen supplier receives the request, and no quotation returns",
+      "Requests go to all prospective suppliers; quotations return to SAP"
+    ],
+    "answer": "Requests go to all prospective suppliers; quotations return to SAP",
+    "explanation": "A requisition must be **sent to every prospective supplier**, and their quotations are sent back to SAP for further processing, which is why SAP must be linked to the various supplier systems."
+  },
+  {
+    "question": "A company gives every department the same appearance, layout and user experience in its ERP system. Which business benefit of ERP does this support?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Fewer departments to coordinate",
+      "Enhanced user adoption rates",
+      "Faster hiring of new staff",
+      "Lower hardware purchase costs"
+    ],
+    "answer": "Enhanced user adoption rates",
+    "explanation": "A **standardised user experience and layout** leads to enhanced user adoption rates, as well as higher productivity."
+  },
+  {
+    "question": "Why does recording interaction histories in a CRM contact manager help a sales team?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It automatically sets the prices for every customer",
+      "It removes the need for segmentation of customers by region",
+      "It replaces the need for a general ledger in the company",
+      "It gives context on earlier contact and cuts repeat messages"
+    ],
+    "answer": "It gives context on earlier contact and cuts repeat messages",
+    "explanation": "Recorded interactions give the team context about earlier communication, which **cuts redundant communication** and makes the sales process more efficient by targeting leads more precisely."
+  },
+  {
+    "question": "Management wants to lower overtime costs. How can an HR application linked to the ERP help?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It removes overtime data from the reports to avoid errors",
+      "It automatically converts overtime hours into sales incentives",
+      "It sets overtime limits for every employee without management input",
+      "Managers can compare overtime by department and act on high figures"
+    ],
+    "answer": "Managers can compare overtime by department and act on high figures",
+    "explanation": "A high-level overview of staff lets management **examine overtime by department** and work with departments that record unusually high amounts to reduce it, which could save money."
+  },
+  {
+    "question": "What is the relationship between the requirement analysis and the request for proposals (RFP) in ERP selection?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The RFP is prepared by vendors after their demonstrations",
+      "The RFP is written first and the analysis then checks it",
+      "The analysis is the foundation for preparing the RFP",
+      "The analysis replaces the RFP for small companies"
+    ],
+    "answer": "The analysis is the foundation for preparing the RFP",
+    "explanation": "The analysis of requirements **serves as the foundation** for the RFP, which contains the essential technical and commercial prerequisites."
+  },
+  {
+    "question": "Hundreds of ERP packages exist and analysing all of them is not practicable. How does a firm narrow them to a short list?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "By choosing the package that has the lowest licence cost on offer",
+      "By asking the competing vendors to rank each other's packages",
+      "By inviting every single vendor to demonstrate its software in person",
+      "By reviewing vendor material, peer choices and outside advice"
+    ],
+    "answer": "By reviewing vendor material, peer choices and outside advice",
+    "explanation": "The firm determines a few best-fit packages by **reviewing vendor product material**, finding which product comparable organisations use and enlisting outside advisors, and then invites those vendors to answer the RFP."
+  },
+  {
+    "question": "Which topics are typical in the final negotiation with the chosen ERP vendor?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Licence cost, yearly maintenance, payment plan and support",
+      "Selection of committee members and the weighting of selection points",
+      "Demonstration scripts and walkthroughs of the vanilla software",
+      "Short listing of vendors and the preparation of the RFP document"
+    ],
+    "answer": "Licence cost, yearly maintenance, payment plan and support",
+    "explanation": "Negotiations typically cover the **cost of the licence and yearly maintenance fees, the payment plan** (which may include a lease option), support difficulties and other commercial and legal aspects."
   }
 ];
