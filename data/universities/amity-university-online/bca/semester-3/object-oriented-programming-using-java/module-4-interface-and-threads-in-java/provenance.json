@@ -1,0 +1,1624 @@
+{
+  "source": {
+    "pdf": "object-oriented-programming-using-java.pdf",
+    "sha256": "80aba8dd9b7b4bede1d173c7fdf56fd556aa3e94748c906a32614924bcbb663d",
+    "pages": 253
+  },
+  "generatedAt": "2026-12-06T18:50:59.049Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "4c919ba9fd6d": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "The designers of Java language required to keep the language sensibly simple, and felt that the advantages of multiple inheritance were not worth the cost in amplified difficulty."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4a37c80be653": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "Unlike a class, an interface never executes methods; instead, classes that implement the interface execute the methods declared by the interface."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5e70adf917e1": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "A variable of type Drawable demo can refer to any object of any class that implements the Drawable demo interface."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface Drawable {\n    void draw();\n}\n\nclass Line implements Drawable {\n    public void draw() {\n        System.out.print(\"Line \");\n    }\n}\n\nclass Circle implements Drawable {\n    public void draw() {\n        System.out.print(\"Circle \");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Drawable figure = new Line();\n        figure.draw();\n        figure = new Circle();\n        figure.draw();\n        figure.draw();\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d00aa7a0ffb2": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "even though you can’t createanobject from an interface, developer can define a variable whose type is given by the interface"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "interface Shape {\n    double area();\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape s = new Shape();\n        System.out.println(s.area());\n    }\n}\n",
+        "stdin": "",
+        "fixed": "interface Shape {\n    double area();\n}\n\nclass Square implements Shape {\n    public double area() {\n        return 4.0;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape s = new Square();\n        System.out.println(s.area());\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e2bdf59c8ea2": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "Nevertheless, it can choose not to employ all the methods if the class itself is abstract."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface Vehicle {\n    void start();\n    void stop();\n}\n\nabstract class Base implements Vehicle {\n    public void start() {\n        System.out.print(\"start \");\n    }\n}\n\nclass Car extends Base {\n    public void stop() {\n        System.out.print(\"stop \");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Vehicle v = new Car();\n        v.start();\n        v.stop();\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "01da0915511e": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "To implement an interface, a category must create the entire set of methods defined by the interface. However, each class is liberal to determine the small print of its own implementation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c3dee49c0339": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "At execution time, if the object being invoke does not employ the needed interface, a ClassCastException is thrown."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "interface Swimmer {\n    void swim();\n}\n\nclass Animal {\n}\n\nclass Dog extends Animal {\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal a = new Dog();\n        System.out.println(\"before\");\n        Swimmer s = (Swimmer) a;\n        s.swim();\n    }\n}\n",
+        "stdin": "",
+        "output": "before",
+        "error": "ClassCastException"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "881685635c5a": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "Using interfaces is the optimal way to take away developer’s project’s API to some other projects. In other words, developers can provide interface methods to the third-party vendors for their execution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "65f415a13eb6": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "The Java language compiler does not lets a value to be allocated to a variable defining using an interface type if not the compiler can be sure that the object referenced by the value implements the particular interface."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "interface Playable {\n    void play();\n}\n\nclass Guitar implements Playable {\n    public void play() {\n        System.out.println(\"strum\");\n    }\n}\n\nclass Table {\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Playable a = new Guitar();\n        Playable b = new Table();\n        a.play();\n    }\n}\n",
+        "stdin": "",
+        "fixed": "interface Playable {\n    void play();\n}\n\nclass Guitar implements Playable {\n    public void play() {\n        System.out.println(\"strum\");\n    }\n}\n\nclass Table {\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Playable a = new Guitar();\n        Table b = new Table();\n        a.play();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b1dad00444ae": {
+      "section": "mcq",
+      "sectionRef": "4.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "classes that implement the interface execute the methods declared by the interface. A class can employ several interfaces."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface Source {\n    String read();\n}\n\ninterface Sink {\n    void write(String s);\n}\n\nclass Notebook implements Source, Sink {\n    private String text = \"\";\n\n    public void write(String s) {\n        text = text + s;\n    }\n\n    public String read() {\n        return text;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Notebook n = new Notebook();\n        Sink w = n;\n        w.write(\"ab\");\n        w.write(\"cd\");\n        Source r = n;\n        System.out.println(r.read().length() + r.read());\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "da0a7ca171ae": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "The interface that extends another interface has its own members and all the members declared in its parent interface too."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface XYZ {\n    int x = 10;\n    int y = 20;\n}\n\ninterface Abc extends XYZ {\n    void show();\n}\n\nclass Impl implements Abc {\n    public void show() {\n        System.out.println(x + y + \" \" + Abc.y);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Impl().show();\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "027ce5ef315d": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "A default method has a body. It allows interfaces to provide a default implementation for a method."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface Greeter {\n    void name();\n\n    default void greet() {\n        System.out.print(\"Hello \");\n        name();\n    }\n}\n\nclass Eng implements Greeter {\n    public void name() {\n        System.out.println(\"Ann\");\n    }\n}\n\nclass Fr implements Greeter {\n    public void name() {\n        System.out.println(\"Ben\");\n    }\n\n    public void greet() {\n        System.out.print(\"Bonjour \");\n        name();\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Greeter[] g = { new Eng(), new Fr() };\n        for (Greeter x : g) {\n            x.greet();\n        }\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d2ab4065f4ca": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "the implementing class should clearly identify which default method is to be used or it supposed to override the default method."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface A {\n    default void show() {\n        System.out.print(\"A \");\n    }\n}\n\ninterface B {\n    default void show() {\n        System.out.print(\"B \");\n    }\n}\n\nclass C implements A, B {\n    public void show() {\n        B.super.show();\n        A.super.show();\n        B.super.show();\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new C().show();\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9b4c090c2357": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "Unlike the default method, the static method defines in Interface hello(), cannot be overridden in implementing the class."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "interface Tool {\n    static void info() {\n        System.out.println(\"Tool\");\n    }\n\n    void use();\n}\n\nclass Hammer implements Tool {\n    @Override\n    public void info() {\n        System.out.println(\"Hammer\");\n    }\n\n    public void use() {\n        System.out.println(\"hit\");\n    }\n}\n",
+        "stdin": "",
+        "fixed": "interface Tool {\n    static void info() {\n        System.out.println(\"Tool\");\n    }\n\n    void use();\n}\n\nclass Hammer implements Tool {\n    public void use() {\n        System.out.println(\"hit\");\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8b7ec1f4af2a": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "Once developer include that interface during a class (that is, once developer “implement” the interface), all of these variable names are going to be in scope as constants."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface Level {\n    int LOW = 1;\n    int HIGH = 3;\n}\n\nclass Alarm implements Level {\n    static String label(int v) {\n        switch (v) {\n            case LOW:\n                return \"low\";\n            case HIGH:\n                return \"high\";\n            default:\n                return \"mid\";\n        }\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(Alarm.label(Level.LOW) + \" \" + Alarm.label(2) + \" \" + Alarm.label(Alarm.HIGH));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8ced96a9e7a7": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "If an interface contains no methods, then any class that has such an interface doesn’t actually implement anything."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "84dad361ecf9": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "Abstract Methods (Before Java 8): These are methods that do not have a body."
+        },
+        {
+          "page": 171,
+          "quote": "A default method has a body. It allows interfaces to provide a default implementation for a method."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2f6a36e6a1b0": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "Static Methods in Interface are those methods, which are declared in the interface with the keyword static."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface Util {\n    static int twice(int n) {\n        return n * 2;\n    }\n\n    int apply(int n);\n}\n\nclass Adder implements Util {\n    public int apply(int n) {\n        return Util.twice(n) + 1;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Util u = new Adder();\n        System.out.println(u.apply(5) + Util.twice(3));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2742e56f6e3c": {
+      "section": "mcq",
+      "sectionRef": "4.1b",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "Abstract Methods (Before Java 8): These are methods that do not have a body."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "interface Counter {\n    int next() {\n        return 1;\n    }\n}\n\nclass Basic implements Counter {\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(new Basic().next());\n    }\n}\n",
+        "stdin": "",
+        "fixed": "interface Counter {\n    default int next() {\n        return 1;\n    }\n}\n\nclass Basic implements Counter {\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(new Basic().next());\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "519fb292b2ed": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "common memory area. They don’t assign separate memory region so saves memory,"
+        },
+        {
+          "page": 177,
+          "quote": "and context-switching among the threads takes less time than process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dc59b4e08b4c": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "is the characteristic that lets your computer to run two or more programs alongside."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "5981a57eb9b5": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "Till this event handler returns, system gets into an idle state. This takes too much"
+        },
+        {
+          "page": 178,
+          "quote": "It can also result in one part of a program taking control of the system"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a2831d7dac33": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "single thread that is blocked pauses. All other threads continue to execute."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "4b43227aed88": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 179,
+          "quote": "worthless; a higher-priority thread doesn’t execute any faster as compared to a lower-"
+        },
+        {
+          "page": 179,
+          "quote": "priority thread if it is the only thread executing. In its place, a thread’s priority is used to"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eaea108dbc0b": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 179,
+          "quote": "higher-priority thread wants to executes, it does irrespective of any other"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a29edc6fbca5": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 179,
+          "quote": "of identical priority are time-sliced repeatedly in round-robin fashion. For other types"
+        },
+        {
+          "page": 179,
+          "quote": "peers. If they don’t, the other threads will not execute."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "98ec6837b137": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "1. It is the thread from which other “child” threads will be generated."
+        },
+        {
+          "page": 180,
+          "quote": "Although the main thread is constructed without human intervention when your"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1ff98b227073": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "default, the name of the main thread is main."
+        },
+        {
+          "page": 181,
+          "quote": "invoke setName( ) to modify the internal name of the thread. Information as regards the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        Thread td = Thread.currentThread();\n        System.out.println(td.getName());\n        td.setName(\"My Thread\");\n        System.out.println(td.getName());\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bbfb498b90af": {
+      "section": "mcq",
+      "sectionRef": "4.3a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "Thread class expand Object class and execute Runnable interface."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Task implements Runnable {\n    public void run() {\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Runnable r = new Thread(new Task(), \"worker\");\n        System.out.println(((Thread) r).getName());\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "25e1d632f935": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "1. New Thread: When a new thread is constructed, it is in the new state. The thread"
+        },
+        {
+          "page": 183,
+          "quote": "Because it exists as planned. This take place when the code of thread has"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Task implements Runnable {\n    public void run() {\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Thread t = new Thread(new Task());\n        System.out.println(t.getState());\n        t.start();\n        t.join();\n        System.out.println(t.getState());\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "747cf9d35db3": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "The default priority of a thread is 5."
+        },
+        {
+          "page": 192,
+          "quote": "Thread priorities are symbolized by a number from 1 to 10 that specify the priority"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        Thread t = new Thread();\n        System.out.println(t.getPriority());\n        t.setPriority(Thread.MAX_PRIORITY);\n        System.out.println(t.getPriority());\n        t.setPriority(Thread.MIN_PRIORITY);\n        System.out.println(t.getPriority());\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "804970c6d965": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 190,
+          "quote": "This method stay until the thread on which it is invokes ends."
+        },
+        {
+          "page": 190,
+          "quote": "The isAlive( ) method returns true if the thread upon which it is invoke is still"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Worker implements Runnable {\n    public void run() {\n        System.out.println(\"worker done\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Thread t = new Thread(new Worker());\n        t.start();\n        t.join();\n        System.out.println(t.isAlive());\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a964156b6fc8": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "new thread is specifiedbythreadDemo.After the new thread is constructed, it will not"
+        },
+        {
+          "page": 187,
+          "quote": "Passing this as the first argument shows that developer wish for the new thread to"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Job implements Runnable {\n    public void run() {\n        System.out.println(Thread.currentThread().getName());\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Thread t = new Thread(new Job(), \"Demo Thread\");\n        t.start();\n        t.join();\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1c0f5dc33224": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "recquire only implement a single method known run( ), which is expressed like this:"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "class Task implements Runnable {\n    public void go() {\n        System.out.println(\"running\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Thread(new Task()).start();\n    }\n}\n",
+        "fixed": "class Task implements Runnable {\n    public void run() {\n        System.out.println(\"running\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Thread(new Task()).start();\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0ee30df0c5a6": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "type Thread. Java defines two ways in which this can be completed:"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Hello extends Thread {\n    public void run() {\n        System.out.println(\"Hello from \" + getName());\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Hello h = new Hello();\n        h.setName(\"Alpha\");\n        h.start();\n        h.join();\n        System.out.println(h.getState());\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "78f2cbe7b781": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "Basic  Each thread creates a unique  Multiple threads share the same"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Counter implements Runnable {\n    int count = 0;\n\n    public void run() {\n        count++;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Counter c = new Counter();\n        Thread t1 = new Thread(c);\n        Thread t2 = new Thread(c);\n        t1.start();\n        t1.join();\n        t2.start();\n        t2.join();\n        System.out.println(c.count);\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2a59ea567890": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "interrupted  public static boolean  Checks if current thread is interrupted"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        Thread cur = Thread.currentThread();\n        cur.interrupt();\n        System.out.println(Thread.interrupted());\n        System.out.println(Thread.interrupted());\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "01cb18630c2d": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "is not allowed; once a class  it still has the option to extend"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6ebb2b208bea": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "example of timed waiting is when we calls the sleep() method on a particular"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a01771cf08be": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "This thread will completes when run( ) returns."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d5b25ddf2340": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "call the run( )method on this object. Next, start( ) is invoked, which starts the thread of"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "27ee28b78db1": {
+      "section": "mcq",
+      "sectionRef": "4.3b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "When the main thread calls the join() method then, it is thought that the main"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2d0c7f7dbd96": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "A monitor is an object that is utilized as a reciprocally exclusive lock, or"
+        },
+        {
+          "page": 194,
+          "quote": "mutex. Only one thread can possess a monitor at a particular time. When a thread"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8c0734092fd3": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "that has been customized with the synchronized keyword. While a thread is within a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "523c1d6c06a4": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "method) on the similar instance have to wait. To exit the monitor and hand over control"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "83b548494fcf": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "This is called as a race condition, because the three threads are racing among"
+        },
+        {
+          "page": 198,
+          "quote": "same method, on the same object, at the similar time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f2dd014626d9": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "opening bracket and the m string, it calls Thread .sleep(1200), which pauses the current"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8a66cb61ed6f": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "it requires acquiring and releasing locks, which can be time-consuming, especially"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fc436f6fb6a4": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "Starvation: If one thread consistently acquires the lock before others, other threads"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b05d9e5bc47d": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "The below example exemplify how the wait( ) and notify( ) methods that are"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "65e091a548d9": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 209,
+          "quote": "stop(), but these are deprecated due to potential risks such as inconsistent states."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5dd5bb3dd066": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "Thread Safety: Synchronization ensures that only one thread can access a critical"
+        },
+        {
+          "page": 195,
+          "quote": "allowed at a time instead of simultaneous transaction giving out so that data inconsistency"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Account {\n    int balance = 1000;\n\n    synchronized void deposit(int amount) {\n        balance = balance + amount;\n    }\n\n    synchronized void withdraw(int amount) {\n        balance = balance - amount;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Account acc = new Account();\n        Thread t1 = new Thread(() -> {\n            for (int i = 0; i < 3; i++) {\n                acc.deposit(200);\n            }\n        });\n        Thread t2 = new Thread(() -> {\n            for (int i = 0; i < 4; i++) {\n                acc.withdraw(100);\n            }\n        });\n        t1.start();\n        t2.start();\n        t1.join();\n        t2.join();\n        System.out.println(acc.balance);\n    }\n}\n",
+        "stdin": "",
+        "output": "1200"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0ef8d434c783": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "This is called as a race condition, because the three threads are racing among"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Counter {\n    int count;\n\n    void increment() {\n        count++;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Counter c = new Counter();\n        Runnable task = () -> {\n            for (int i = 0; i < 1000; i++) {\n                c.increment();\n            }\n        };\n        Thread a = new Thread(task);\n        Thread b = new Thread(task);\n        a.start();\n        b.start();\n        a.join();\n        b.join();\n        System.out.println(\"done\");\n    }\n}\n",
+        "stdin": "",
+        "output": "done"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a68ba965d5a5": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "suspend, resume, or stop its own execution. Typically, this is achieved by creating a"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Worker implements Runnable {\n    boolean running;\n    int count;\n\n    public void run() {\n        while (running) {\n            count++;\n            if (count == 3) {\n                running = false;\n            }\n        }\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Worker w = new Worker();\n        w.running = true;\n        Thread t = new Thread(w);\n        t.start();\n        t.join();\n        System.out.println(w.count);\n    }\n}\n",
+        "stdin": "",
+        "output": "3"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e036d56d1545": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "method sets suspendFlag to false and calls notify( ) to wake up the thread. Finally, the"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Worker implements Runnable {\n    boolean suspendFlag = true;\n    Thread t;\n\n    Worker() {\n        t = new Thread(this);\n        t.start();\n    }\n\n    public void run() {\n        synchronized (this) {\n            while (suspendFlag) {\n                try {\n                    wait();\n                } catch (InterruptedException e) {\n                    return;\n                }\n            }\n        }\n        System.out.println(\"Worker resumed\");\n    }\n\n    synchronized void myresume() {\n        suspendFlag = false;\n        notify();\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Worker w = new Worker();\n        w.myresume();\n        w.t.join();\n        System.out.println(\"Main done\");\n    }\n}\n",
+        "stdin": "",
+        "output": "Worker resumed\nMain done"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d2e94d1d3bc0": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "Thread Safety: Synchronization ensures that only one thread can access a critical"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.util.concurrent.atomic.AtomicInteger;\n\npublic class Main {\n    static final Object lock = new Object();\n    static final AtomicInteger inside = new AtomicInteger();\n    static final AtomicInteger clashes = new AtomicInteger();\n\n    public static void main(String[] args) throws InterruptedException {\n        Runnable task = () -> {\n            synchronized (lock) {\n                if (inside.incrementAndGet() > 1) {\n                    clashes.incrementAndGet();\n                }\n                try {\n                    Thread.sleep(50);\n                } catch (InterruptedException e) {\n                    clashes.incrementAndGet();\n                }\n                inside.decrementAndGet();\n            }\n        };\n        Thread a = new Thread(task);\n        Thread b = new Thread(task);\n        a.start();\n        b.start();\n        a.join();\n        b.join();\n        System.out.println(clashes.get() == 0 ? \"ok\" : \"overlap\");\n    }\n}\n",
+        "stdin": "",
+        "output": "ok"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "672be33be9c1": {
+      "section": "brief",
+      "sectionRef": "4.1a",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "To implement an interface, a category must create the entire set of methods defined by the interface. However, each class is liberal to determine the small print of its own implementation."
+        },
+        {
+          "page": 168,
+          "quote": "In other words, developers can provide interface methods to the third-party vendors for their execution."
+        },
+        {
+          "page": 169,
+          "quote": "At execution time, if the object being invoke does not employ the needed interface, a ClassCastException is thrown."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "interface Payment {\n    void pay(double amount);\n}\n\ninterface Receipt {\n    String receipt();\n}\n\nclass CardPayment implements Payment, Receipt {\n    private double paid;\n\n    public void pay(double amount) {\n        paid = paid + amount;\n        System.out.println(\"Card paid \" + amount);\n    }\n\n    public String receipt() {\n        return \"Card total \" + paid;\n    }\n}\n\nclass WalletPayment implements Payment {\n    public void pay(double amount) {\n        System.out.println(\"Wallet paid \" + amount);\n    }\n}\n\nclass Shop {\n    void checkout(Payment p, double amount) {\n        p.pay(amount);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shop shop = new Shop();\n        Payment method = new CardPayment();\n        shop.checkout(method, 250.0);\n        shop.checkout(method, 100.5);\n        System.out.println(((Receipt) method).receipt());\n        method = new WalletPayment();\n        shop.checkout(method, 40.0);\n    }\n}\n",
+        "stdin": "",
+        "output": "Card paid 250.0\nCard paid 100.5\nCard total 350.5\nWallet paid 40.0"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "31a3c577b278": {
+      "section": "brief",
+      "sectionRef": "4.3a",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "program is the smallest unit of code that can be transmitted through the scheduler."
+        },
+        {
+          "page": 177,
+          "quote": "Alternatively, threads are lightweight. They allocate the similar address space"
+        },
+        {
+          "page": 178,
+          "quote": "because it is looking for some resources, the entire code stops executing."
+        },
+        {
+          "page": 178,
+          "quote": "single thread that is blocked pauses. All other threads continue to execute."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1b8c44008e80": {
+      "section": "brief",
+      "sectionRef": "4.4",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "synchronized method, all other threads that try to invoke it (or any other synchronized"
+        },
+        {
+          "page": 198,
+          "quote": "This is called as a race condition, because the three threads are racing among"
+        },
+        {
+          "page": 199,
+          "quote": "Thread Safety: Synchronization ensures that only one thread can access a critical"
+        },
+        {
+          "page": 199,
+          "quote": "Starvation: If one thread consistently acquires the lock before others, other threads"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Counter {\n    private int count;\n\n    synchronized void increment() {\n        count++;\n    }\n\n    int get() {\n        return count;\n    }\n}\n\nclass Incrementer implements Runnable {\n    private final Counter counter;\n\n    Incrementer(Counter counter) {\n        this.counter = counter;\n    }\n\n    public void run() {\n        for (int i = 0; i < 1000; i++) {\n            counter.increment();\n        }\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Counter shared = new Counter();\n        Thread t1 = new Thread(new Incrementer(shared));\n        Thread t2 = new Thread(new Incrementer(shared));\n        t1.start();\n        t2.start();\n        try {\n            t1.join();\n            t2.join();\n        } catch (InterruptedException e) {\n            System.out.println(\"Interrupted\");\n        }\n        System.out.println(\"Final count: \" + shared.get());\n    }\n}\n",
+        "stdin": "",
+        "output": "Final count: 2000"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0b75078e4049": {
+      "section": "case_study",
+      "sectionRef": "4.1b",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "Java 8 has introduced the concept of default methods which permits the interfaces to have methods with execution without disturbing the classes that execute the interface."
+        },
+        {
+          "page": 172,
+          "quote": "If both the implemented interfaces include default methods with same method statement, the implementing class should clearly identify which default method is to be used or it supposed to override the default method."
+        },
+        {
+          "page": 174,
+          "quote": "Unlike the default method, the static method defines in Interface hello(), cannot be overridden in implementing the class."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "interface Borrowable {\n    int GRACE_DAYS = 3;\n\n    double lateFee(int daysLate);\n}\n\nclass Book implements Borrowable {\n    public double lateFee(int daysLate) {\n        int chargeable = daysLate - GRACE_DAYS;\n        if (chargeable < 0) {\n            chargeable = 0;\n        }\n        return chargeable * 2.0;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Borrowable b = new Book();\n        System.out.println(b.lateFee(5));\n    }\n}\n",
+        "stdin": "",
+        "output": "4.0"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "2c46e803057b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "Java 8 has introduced the concept of default methods which permits the interfaces to have methods with execution without disturbing the classes that execute the interface."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "69ce685f83b8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "If both the implemented interfaces include default methods with same method statement, the implementing class should clearly identify which default method is to be used or it supposed to override the default method."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d978cdc4fb0f": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "It is as if that class was calling the constant fields into the category name space as final variables."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "63382fbc7b61": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "Unlike the default method, the static method defines in Interface hello(), cannot be overridden in implementing the class."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ea34965e2d6c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "A reference variable declared using an interface name as its kind can only reference instances of classes that employ that interface."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2733d505ce47": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "Java 8 has introduced the concept of default methods which permits the interfaces to have methods with execution without disturbing the classes that execute the interface."
+        },
+        {
+          "page": 172,
+          "quote": "If both the implemented interfaces include default methods with same method statement, the implementing class should clearly identify which default method is to be used or it supposed to override the default method."
+        },
+        {
+          "page": 174,
+          "quote": "Unlike the default method, the static method defines in Interface hello(), cannot be overridden in implementing the class."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "interface Borrowable {\n    int GRACE_DAYS = 3;\n\n    double lateFee(int daysLate);\n\n    default String describe() {\n        return \"Item\";\n    }\n\n    static String format(double amount) {\n        return \"Rs \" + amount;\n    }\n}\n\ninterface Renewable {\n    default String describe() {\n        return \"Renewable\";\n    }\n}\n\nclass Book implements Borrowable {\n    public double lateFee(int daysLate) {\n        int chargeable = Math.max(daysLate - GRACE_DAYS, 0);\n        return chargeable * 2.0;\n    }\n}\n\nclass Dvd implements Borrowable, Renewable {\n    public double lateFee(int daysLate) {\n        int chargeable = Math.max(daysLate - GRACE_DAYS, 0);\n        return chargeable * 5.0;\n    }\n\n    public String describe() {\n        return Borrowable.super.describe() + \"+\" + Renewable.super.describe();\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Borrowable[] items = { new Book(), new Dvd() };\n        for (Borrowable item : items) {\n            System.out.println(item.describe() + \" \" + Borrowable.format(item.lateFee(5)));\n        }\n    }\n}\n",
+        "stdin": "",
+        "output": "Item Rs 4.0\nItem+Renewable Rs 10.0"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "6ee780840ad8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "Once developer include that interface during a class (that is, once developer “implement” the interface), all of these variable names are going to be in scope as constants."
+        },
+        {
+          "page": 171,
+          "quote": "A default method has a body. It allows interfaces to provide a default implementation for a method."
+        },
+        {
+          "page": 174,
+          "quote": "Unlike the default method, the static method defines in Interface hello(), cannot be overridden in implementing the class."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0a5bf320d537": {
+      "section": "case_study",
+      "sectionRef": "4.3b",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "recquire only implement a single method known run( ), which is expressed like this:"
+        },
+        {
+          "page": 190,
+          "quote": "This method stay until the thread on which it is invokes ends."
+        },
+        {
+          "page": 192,
+          "quote": "The default priority of a thread is 5."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import java.util.Arrays;\n\nclass SalesTask implements Runnable {\n    private final int[] data;\n    private final int[] totals;\n    private final int slot;\n\n    SalesTask(int[] data, int[] totals, int slot) {\n        this.data = data;\n        this.totals = totals;\n        this.slot = slot;\n    }\n\n    public void run() {\n        int sum = 0;\n        for (int v : data) {\n            sum += v;\n        }\n        totals[slot] = sum;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        int[][] branches = {{10, 20, 30}, {5, 5, 5, 5}, {100}};\n        int[] totals = new int[3];\n        Thread[] workers = new Thread[3];\n        for (int i = 0; i < 3; i++) {\n            workers[i] = new Thread(new SalesTask(branches[i], totals, i), \"Branch-\" + i);\n        }\n        System.out.println(workers[0].getState());\n        System.out.println(Arrays.toString(totals));\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "c6a8fa254c87": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "start executing until you call its start( )method,which is definedinside Thread. In core,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "868dfab228a0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 190,
+          "quote": "This method stay until the thread on which it is invokes ends."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ef6dc73bb784": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "Thread priorities are symbolized by a number from 1 to 10 that specify the priority"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "720e3181679d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "shows, in order: the name of the thread, its priority, and the given name of its group."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fec044d4c271": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "recquire only implement a single method known run( ), which is expressed like this:"
+        },
+        {
+          "page": 190,
+          "quote": "The isAlive( ) method returns true if the thread upon which it is invoke is still"
+        },
+        {
+          "page": 190,
+          "quote": "This method stay until the thread on which it is invokes ends."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.util.Arrays;\n\nclass SalesTask implements Runnable {\n    private final int[] data;\n    private final int[] totals;\n    private final int slot;\n\n    SalesTask(int[] data, int[] totals, int slot) {\n        this.data = data;\n        this.totals = totals;\n        this.slot = slot;\n    }\n\n    public void run() {\n        int sum = 0;\n        for (int v : data) {\n            sum += v;\n        }\n        totals[slot] = sum;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        int[][] branches = {{10, 20, 30}, {5, 5, 5, 5}, {100}};\n        int[] totals = new int[3];\n        Thread[] workers = new Thread[3];\n        for (int i = 0; i < 3; i++) {\n            workers[i] = new Thread(new SalesTask(branches[i], totals, i), \"Branch-\" + i);\n            workers[i].setPriority(Thread.NORM_PRIORITY);\n            workers[i].start();\n        }\n        for (int i = 0; i < 3; i++) {\n            workers[i].join();\n        }\n        int grand = 0;\n        for (int i = 0; i < 3; i++) {\n            System.out.println(workers[i].getName() + \" alive: \" + workers[i].isAlive());\n            grand += totals[i];\n        }\n        System.out.println(\"Totals: \" + Arrays.toString(totals));\n        System.out.println(\"Grand total: \" + grand);\n    }\n}\n",
+        "stdin": "",
+        "mainClass": "Main",
+        "output": "Branch-0 alive: false\nBranch-1 alive: false\nBranch-2 alive: false\nTotals: [60, 20, 100]\nGrand total: 180\n"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 3,
+        "clarity": 4
+      }
+    },
+    "6517d9d12c0c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "1. New Thread: When a new thread is constructed, it is in the new state. The thread"
+        },
+        {
+          "page": 182,
+          "quote": "When the main thread calls the join() method then, it is thought that the main"
+        },
+        {
+          "page": 183,
+          "quote": "example of timed waiting is when we calls the sleep() method on a particular"
+        },
+        {
+          "page": 183,
+          "quote": "Because it exists as planned. This take place when the code of thread has"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    }
+  }
+}
