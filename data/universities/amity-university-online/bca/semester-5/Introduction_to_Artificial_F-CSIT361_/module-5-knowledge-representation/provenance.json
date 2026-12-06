@@ -1,0 +1,1160 @@
+{
+  "source": {
+    "pdf": "Introduction_to_Artificial_F-CSIT361_.pdf",
+    "sha256": "ab6e23b76728114023927b57f99a8410f95ff8370b4ea6fa257fe6ebaceef341",
+    "pages": 239
+  },
+  "generatedAt": "2026-12-06T04:01:23.728Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "b2a082ab1c89": {
+      "section": "mcq",
+      "sectionRef": "5.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "All types of knowledge required by the relevant AI-based system should be able to"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2f72d3827555": {
+      "section": "mcq",
+      "sectionRef": "5.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "When necessary, the system should be able to infer everything from the given"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3203aa243a89": {
+      "section": "mcq",
+      "sectionRef": "5.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "When new information is required, it should be able to efficiently and automatically"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f7b4f9bc9193": {
+      "section": "mcq",
+      "sectionRef": "5.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "a set of criteria and moves toward a conclusion. On the other hand, one uses backward"
+        },
+        {
+          "page": 199,
+          "quote": "reasoning when the conclusion is known but the way to get there is not. Backward"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "114fabb21f3c": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "This data format for AI makes use of slots and fillers (i.e., slot values, which"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8e6907d1821d": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "can be challenging to work with since it lacks a natural flow and is occasionally less"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "896fd98888a4": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "represented by nodes and blocks, while the connections between them are represented"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b7b7c7ca8f42": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "Even while it is easy to grasp, it is computationally expensive and lacks the quantifiers"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ade89324ce50": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "This approach has some drawbacks, including the lack of experience gained from"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "730f1b999a4b": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "Lack of uniformity in representation means that statements with the same meaning"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eb78dd993fe6": {
+      "section": "mcq",
+      "sectionRef": "5.1.2-3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "Meta-knowledge is information about other sorts of knowledge."
+        },
+        {
+          "page": 202,
+          "quote": "Meta-knowledge: It is awareness of what we are aware of."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1545e51a9fdd": {
+      "section": "mcq",
+      "sectionRef": "5.1.2-3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "Information representation allows an intelligent computer to learn from knowledge"
+        },
+        {
+          "page": 202,
+          "quote": "representation goes beyond merely storing data in a database."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e60d43c8c867": {
+      "section": "mcq",
+      "sectionRef": "5.1.2-3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "After practising, it’s a precise understanding of how to perform something."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ce324464b215": {
+      "section": "mcq",
+      "sectionRef": "5.1.2-3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "Heuristic knowledge consists of rules of thumb that are based on prior"
+        },
+        {
+          "page": 204,
+          "quote": "experiences, awareness of various ways, and are likely to succeed but not with"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "505a35879c74": {
+      "section": "mcq",
+      "sectionRef": "5.1.2-3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "It explains the connections between numerous notions like sort, component, and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7522c39596cb": {
+      "section": "mcq",
+      "sectionRef": "5.1.4-5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 206,
+          "quote": "The capacity of structural models to represent both superficial (expert experience) and deep (understanding of causal knowledge) information is a key advantage."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fd0d4bd3361f": {
+      "section": "mcq",
+      "sectionRef": "5.1.4-5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "The perception component gathers information or data from the surroundings."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "19096fc542f6": {
+      "section": "mcq",
+      "sectionRef": "5.1.4-5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "The Learning Component is the next step, and it draws knowledge from the data that the Perception Component has collected."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8d0ac2f9a3e7": {
+      "section": "mcq",
+      "sectionRef": "5.1.4-5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "Planning in this context entails providing an initial state, identifying their preconditions and effects, and formulating a series of activities to obtain a state in which a specific goal is realised."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "76eb4ff6b2f2": {
+      "section": "mcq",
+      "sectionRef": "5.1.4-5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "Its aim is to understand and develop intelligent behaviour from the top-down and concentrate on what an agent needs to know in order to behave intelligently"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "85bc8220ba8b": {
+      "section": "mcq",
+      "sectionRef": "5.1.6-7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 208,
+          "quote": "All information must be stored in a hierarchy of classes according to the inheritable knowledge approach."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3b5e6b07e611": {
+      "section": "mcq",
+      "sectionRef": "5.1.6-7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 209,
+          "quote": "The formal logics of the inferential knowledge method represent knowledge."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6535fb873418": {
+      "section": "mcq",
+      "sectionRef": "5.1.6-7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "The knowledge engineer should be able to say most of what they want to say using the KB language."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c526c7698fce": {
+      "section": "mcq",
+      "sectionRef": "5.1.6-7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "A knowledge-based system should ideally be able to explain how/why a given answer was arrived at, rather than only infer replies to queries."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7dbbd4a8e8d3": {
+      "section": "mcq",
+      "sectionRef": "5.1.6-7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "In order to prevent the knowledge engineer from inputting inconsistencies in the first place, limit what they can enter (for example, by using templates)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8d4334e5386f": {
+      "section": "mcq",
+      "sectionRef": "5.1.6-7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "Some mechanism to encapsulate and isolate those various representations is required if the system is to permit alternative, potentially conflicting representations to coexist."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2a0ce25c047e": {
+      "section": "mcq",
+      "sectionRef": "5.1.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "autoassociative networks has each vector associated with itself, i.e., yi = xi for i = 1,..., m."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "474c6e4c90ee": {
+      "section": "mcq",
+      "sectionRef": "5.1.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "The objective of such a network is to determine the input pattern’s “name.”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "42cea37de433": {
+      "section": "mcq",
+      "sectionRef": "5.1.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Each unit’s response is solely based on the data that passes through its own weights."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7af572182735": {
+      "section": "mcq",
+      "sectionRef": "5.1.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "we must inject a nonlinearity into the network units’ activation process in order to make the dynamical system nonlinear."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "39e8c3121762": {
+      "section": "mcq",
+      "sectionRef": "5.1.9",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "The three most crucial characteristics of frames are class (class-subclass)"
+        },
+        {
+          "page": 219,
+          "quote": "hierarchy, inheritance, and a specified representation form. All of the data regarding the object under consideration is collected in the KR frame."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d048fc41e2f8": {
+      "section": "mcq",
+      "sectionRef": "5.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "A key process in frames is inheritance, which enables knowledge sharing between many frames."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "18062a59c587": {
+      "section": "mcq",
+      "sectionRef": "5.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "which are built using the generalization- specialization relations IS-A or A-KIND-OF."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5bd164a0f038": {
+      "section": "mcq",
+      "sectionRef": "5.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "Example: When information for a specific slot is required, IF-NEEDED facts are called."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "063a7ac857af": {
+      "section": "mcq",
+      "sectionRef": "5.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "the slot’s value could also be unknown, which makes it simpler to handle circumstances in which information is unavailable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8bc13fb8a49e": {
+      "section": "mcq",
+      "sectionRef": "5.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "The value for the slot is most usually another frame name in the KR and current frame-based approaches."
+        },
+        {
+          "page": 219,
+          "quote": "For instance, “person” is a slot value for “IS-A,”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6981c88a907b": {
+      "section": "mcq",
+      "sectionRef": "5.1.10",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "Checking whether the dependent concept further explains the governor of the dependent concept and that concept cannot make sense without the governor"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1ad356d1e364": {
+      "section": "mcq",
+      "sectionRef": "5.1.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "It discusses the interaction between a PP and PA in which the PA identifies a PP trait..E.g. Ram is tall"
+        },
+        {
+          "page": 224,
+          "quote": "It defines the interaction between PP and PA, with PA being one of PP’s properties."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "92b4c1182f44": {
+      "section": "mcq",
+      "sectionRef": "5.1.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "Where R=Recipient Here, a PP describes the donner and a different PP represents the beneficiary."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "97532bf80a73": {
+      "section": "mcq",
+      "sectionRef": "5.1.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "e.g. It must be satisfied or true after the occurrence of the script’s events. The customer has less money."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d749b54a6b09": {
+      "section": "mcq",
+      "sectionRef": "check-your-understanding",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "Events: Events are the things that take place in our world."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "375b08d3ed86": {
+      "section": "mcq",
+      "sectionRef": "check-your-understanding",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "Performance: It describes activity that requires understanding of how to perform things."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "97ffd81aa5cb": {
+      "section": "brief",
+      "sectionRef": "5.0",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "The condition or antecedent is referred to as the IF part, and the action or result"
+        },
+        {
+          "page": 199,
+          "quote": "Chaining IF- THEN rules together to build a train of reasoning is one popular but"
+        },
+        {
+          "page": 199,
+          "quote": "So a rule may have a confidence factor or weight connected with the fact or facts it"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "540bd76d8227": {
+      "section": "brief",
+      "sectionRef": "5.1.1",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "The four basic methods for representing knowledge are logical, semantic networks,"
+        },
+        {
+          "page": 200,
+          "quote": "Even while it is easy to grasp, it is computationally expensive and lacks the quantifiers"
+        },
+        {
+          "page": 201,
+          "quote": "This approach has some drawbacks, including the lack of experience gained from"
+        },
+        {
+          "page": 201,
+          "quote": "The main benefit of this type of representation is that it allows similar data to"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "18133cedbbfa": {
+      "section": "brief",
+      "sectionRef": "5.1.4-5",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "The perception component gathers information or data from the surroundings."
+        },
+        {
+          "page": 207,
+          "quote": "The Learning Component is the next step, and it draws knowledge from the data that the Perception Component has collected."
+        },
+        {
+          "page": 207,
+          "quote": "Planning in this context entails providing an initial state, identifying their preconditions and effects, and formulating a series of activities to obtain a state in which a specific goal is realised."
+        },
+        {
+          "page": 208,
+          "quote": "Thus, knowledge representation is crucial for the intelligent operation of AI systems."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3dbac1f76847": {
+      "section": "brief",
+      "sectionRef": "5.1.9",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "A frame is a record-like structure made up of a group of qualities and their values that serve to characterise an object in the real world."
+        },
+        {
+          "page": 218,
+          "quote": "As a result, frames can have collections of slots that describe qualities."
+        },
+        {
+          "page": 220,
+          "quote": "A key process in frames is inheritance, which enables knowledge sharing between many frames."
+        },
+        {
+          "page": 221,
+          "quote": "A frame may have any number of slots, any number of facets, and any number of values for the facets within each slot."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "736a1bd2a568": {
+      "section": "case_study",
+      "sectionRef": "5.1.6-7",
+      "evidence": [
+        {
+          "page": 209,
+          "quote": "One key rule employed in this strategy is the If-Then rule."
+        },
+        {
+          "page": 211,
+          "quote": "It must be able to connect the system to other systems, especially databases and the Internet."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "8ca6224774cc": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "It must be able to connect the system to other systems, especially databases and the Internet."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f7f06f6378c8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "It ought to be simple to move between different platforms."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "182ff77dae01": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "Addition of new features or functionalities ought to be simple."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "04679f7827e6": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "To enter, view, and apply knowledge in a KR system, a user-friendly graphical editor should be provided."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "5162de459989": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 209,
+          "quote": "One key rule employed in this strategy is the If-Then rule."
+        },
+        {
+          "page": 209,
+          "quote": "The formal logics of the inferential knowledge method represent knowledge."
+        },
+        {
+          "page": 208,
+          "quote": "There are few opportunities for inference with this strategy."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0423f7722364": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "It must be able to connect the system to other systems, especially databases and the Internet."
+        },
+        {
+          "page": 211,
+          "quote": "It ought to be simple to move between different platforms."
+        },
+        {
+          "page": 210,
+          "quote": "A knowledge-based system should ideally be able to explain how/why a given answer was arrived at, rather than only infer replies to queries."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "66a631844755": {
+      "section": "case_study",
+      "sectionRef": "5.1.10",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "A script is a formal description of a predetermined course of action in a certain situation."
+        },
+        {
+          "page": 229,
+          "quote": "Scripts are excellent tools for illustrating the particular types of knowledge for which they were intended."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "depth": 4
+      }
+    },
+    "807f75c1cedb": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "Entry condition: Before the occurrence of the script’s events, it must be true."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "36d05bd37aeb": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "Where O: Object, P: Past Tense, R: Recipient, Sima: PP, Book: PP, Niki: PP, ATRANS: give"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "93865a21f402": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "A script has the power to foretell future events that have not yet been explicitly observed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cc61b5e06018": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "Scripts are less universal than frames, hence they cannot be used to represent all types of knowledge."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3e8f9d7fe766": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "The CD theory was an attempt to list the different kinds of nodes and arcs that may be employed in the construction of representations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "927664ec6821": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "A script is made up of a number of slots."
+        },
+        {
+          "page": 229,
+          "quote": "Entry condition: Before the occurrence of the script’s events, it must be true."
+        },
+        {
+          "page": 229,
+          "quote": "e.g. It must be satisfied or true after the occurrence of the script’s events. The customer has less money."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f28a533c14e9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "The CD theory specifies the contents of representations rather than their structure."
+        },
+        {
+          "page": 228,
+          "quote": "The fundamental components of the CD were the primitives and the many kinds (names) of dependencies that might be used to connect the primitives."
+        },
+        {
+          "page": 228,
+          "quote": "Semantic networks would be rendered useless if they were converted into predicate logic."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
