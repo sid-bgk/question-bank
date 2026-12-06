@@ -5,6 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { cleanPages, verifyLossless } from "../clean.mjs";
 import { applyRecallQuota, duplicateTarget, repairPending } from "../rules.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -22,6 +23,26 @@ function expect(name, ok, detail = "") {
 }
 
 try {
+  // Lossless clean-up: only repeated page furniture and whitespace may go, never a word of content.
+  {
+    const topic = ["alpha", "bravo", "charlie", "delta", "echo", "foxtrot", "golf", "hotel", "india", "juliet"];
+    const body = (n) => `    Real teaching sentence number ${n} about ${topic[n]} routing\n\n\n\n        int x = ${n};\n\n    Another line for page ${n}, kept intact`;
+    const raw = Array.from({ length: 10 }, (_, i) =>
+      `Network Basics ${i + 1}\n${body(i)}\n   Amity University Online\n   Some code line ${topic[i]}   Amity University Online`);
+    const { pages, removed, problems } = cleanPages(raw);
+    const joined = pages.join("\n");
+    expect("clean-up proves itself lossless", problems.length === 0, problems.join("; "));
+    expect("clean-up removes running header and watermark", !/Amity University Online|Network Basics \d/.test(joined));
+    expect("clean-up logs every removed string", removed.length >= 20, String(removed.length));
+    expect("clean-up keeps every content word",
+      Array.from({ length: 10 }, (_, i) => `Real teaching sentence number ${i} about ${topic[i]} routing`).every((s) => joined.includes(s)) &&
+      joined.includes("Some code line juliet") && joined.includes("int x = 9;"));
+    const tampered = verifyLossless(raw, pages.map((p) => p.replace("routing", "")), removed);
+    expect("lossless check catches a dropped word", tampered.length > 0);
+    // A short phrase that repeats only a few times is content, not furniture.
+    const few = cleanPages(Array.from({ length: 10 }, (_, i) => (i < 2 ? "Summary of results\nbody text here" : "body text here")));
+    expect("clean-up keeps phrases that are not on many pages", few.pages[0].includes("Summary of results"));
+  }
   const pdf = path.join(tmp, "selftest.pdf");
   spawnSync(process.execPath, [path.join(here, "make-pdf.mjs"), pdf]);
 

@@ -15,6 +15,8 @@ npm run qb:selftest            prove the checks still catch bad questions
 ```
 pdfs/<uni>/<course>/<semester>/<subject>.pdf
   └─ qb extract  → qb-work/<subject>/full.txt + chapters.json (proposed split, checked by the skill)
+       (extract is lossless: only repeated page furniture and whitespace go, verified word for word;
+        raw text in full.raw.txt, every removed string in removed.json; `--raw` skips the clean-up)
   └─ qb split    → qb-work/<subject>/<module>/source.txt (original page numbers kept)
        └─ question-writer agents → parts/*.json → qb merge → candidates.json
        └─ qb check   evidence quotes, format, phrasing, duplicates, compile + run every program
