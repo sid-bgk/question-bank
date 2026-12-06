@@ -1,0 +1,805 @@
+{
+  "source": {
+    "pdf": "Professional_Ethics_F-PFE301_.pdf",
+    "sha256": "bd9e543485ebcf7fbbfd52bfa65967a9d9637fc541c16720543ea9f4c11677a7",
+    "pages": 76
+  },
+  "generatedAt": "2026-12-06T04:52:57.667Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "384c9530d9a1": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "It incorporates principles of sustainability into each of its business decisions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "07e588dd919c": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "The companies themselves are now more aware about the ways in which their factories often affect the ecosystem and have taken a greener path to success."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "416b4a351d11": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "A green business will also engage in forward-thinking policies for environmental concerns and policies affecting human rights."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "127792e52967": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "The use of the term began in the 1990s and is derived from the US military which uses VUCA in its strategic planning and leadership."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6eb3ea622680": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Volatility: The nature, speed, and dynamics of change"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8b31a24c3634": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Uncertainty: How things are unpredictable, how surprise can be factored into decision-making."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "ed0cc846482c": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Ambiguity: The lack of clarity, greater misunderstandings, and misread of meanings"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fc862dcb82b0": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "organizational culture and values will help in developing ethical culture specially the attitude and behaviour of the top management which sets an example for the stakeholders."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "0294a0ef3740": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Ask your team to translate data into information. We all want as many relevant facts as possible when making decisions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "87a0bba390d2": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Buzz words, catch phrases, and one-liners fall flat in a volatile environment. A great role model is Winston Churchill."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "93d0d14962f6": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Finally, the end state describes what success should look like when the dust settles."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "62f94a2a72ed": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "How well did your suppliers meet your needs? Do you have reliable backups in place in the event of another, or a different emergency?"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "226be90424fa": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "In ecology, a sustainable system is a system whose biodiversity and productivity are preserved over time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e24ff3055c4c": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "To provide methods for retrofitting existing developments to make them environmentally friendly facilities and projects."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3e556a120e49": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Sustainable development focuses on sustainable agricultural methods such as effective seeding techniques and crop rotation to promote high yields while maintaining the integrity of the soil"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7d174e6c9145": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Fossil fuel sources of energy are unsustainable since they will deplete in the future and are responsible for the emission of greenhouse gasses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "89f394adf571": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "From the development of renewable energy technologies, these countries can create sustainable jobs as opposed to finite jobs based on fossil fuel technologies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7a078e86e718": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "The life ecosystem is designed in such a way that species depend on one another for survival."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4d307f1c5bb1": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "A business practice that is economically viable, socially responsible and environmentally friendly is usually regarded as being sustainable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "50ecfab00b31": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "Maintain a list of sustainable friendly vendors and make it a priority to only use organizations that embrace sustainable business practices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5df4d4d94cda": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "If you outsource your facility cleaning to a professional cleaning company, insist on the use of green products."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "86fd6f159e1e": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "Shrinking government resources, coupled with a distrust of regulations, has led to the exploration of voluntary and non-regulatory initiatives instead."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "632a000008ba": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "There is evidence that the ethical conduct of companies exerts a growing influence on the purchasing decisions of customers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "969e9424e3c3": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "and are making decisions based on criteria that include ethical concerns."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "95efd67351eb": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "In order to hire and retain skilled employees, companies are being forced to improve working conditions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c7808889ed3d": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "many companies are taking steps to ensure that their partners conduct themselves in a socially responsible manner."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a5ea81b43396": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "Integration of environmental management tools into business plans, including life-cycle assessment and costing, environmental management standards, and eco-labelling."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7a34c54c031e": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 54,
+          "quote": "The purpose of inclusive development is to realize an inclusive society that is capable to adapt to differences and to value diversity"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1c55ea45da5a": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 54,
+          "quote": "Persons with disabilities are recognized as rights-holding equal members of society who must be actively engaged in the development process irrespective of their impairment"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "df9b0a1b63ae": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "Secondary sector includes transformation of raw material or intermediate material into goods. e.g. manufacturing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "cc7242f15245": {
+      "section": "brief",
+      "sectionRef": "4.1",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "business is described as green if it matches the following four criteria"
+        },
+        {
+          "page": 44,
+          "quote": "Green companies adopt principles and practices that protect people AND the planet."
+        },
+        {
+          "page": 45,
+          "quote": "Along with ensuring their facilities aren’t polluting their local communities, many green businesses take steps to make the places that they call home better."
+        },
+        {
+          "page": 45,
+          "quote": "it consumes 40% less energy than conventional LED monitors."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2f964f0377fd": {
+      "section": "brief",
+      "sectionRef": "4.2",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "The term VUCA is an acronym that combines four different elements, volatility,"
+        },
+        {
+          "page": 46,
+          "quote": "Meeting deadlines is more important than how the work is done."
+        },
+        {
+          "page": 46,
+          "quote": "Ask your team to translate data into information."
+        },
+        {
+          "page": 47,
+          "quote": "Appointing a Pandemic Point Person to keep up with COVID developments and disseminate employee communication as you reopen"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "52e5563a66d3": {
+      "section": "brief",
+      "sectionRef": "4.3",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "To create a development that can be maintained and sustained without causing further harm to the environment."
+        },
+        {
+          "page": 49,
+          "quote": "A growing population means agriculture must catch up."
+        },
+        {
+          "page": 49,
+          "quote": "Fossil fuel sources of energy are unsustainable since they will deplete in the future and are responsible for the emission of greenhouse gasses."
+        },
+        {
+          "page": 49,
+          "quote": "The life ecosystem is designed in such a way that species depend on one another for survival."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "df95f65c758b": {
+      "section": "brief",
+      "sectionRef": "4.4",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "Shrinking government resources, coupled with a distrust of regulations, has led to the exploration of voluntary and non-regulatory initiatives instead."
+        },
+        {
+          "page": 52,
+          "quote": "In order to hire and retain skilled employees, companies are being forced to improve working conditions."
+        },
+        {
+          "page": 52,
+          "quote": "Integration of environmental management tools into business plans, including life-cycle assessment and costing, environmental management standards, and eco-labelling."
+        },
+        {
+          "page": 51,
+          "quote": "Key areas of concern are environmental protection and the wellbeing of employees, the community and civil society in general, both now and in the future."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "739925c84c5a": {
+      "section": "case_study",
+      "sectionRef": "4.3",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "Statistics show that customers prefer working with sustainable companies that are environmentally friendly."
+        },
+        {
+          "page": 50,
+          "quote": "Develop an in-house program for recyclable products like:"
+        },
+        {
+          "page": 51,
+          "quote": "Choose computer, electronic, and IT acquisition products that are EPEAT(Electronic Product Environmental Assessment Tool) registered to ensure the highest levels of efficiency."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "7c815d7ce21d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "Choose computer, electronic, and IT acquisition products that are EPEAT(Electronic Product Environmental Assessment Tool) registered to ensure the highest levels of efficiency."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "be1d8ce7854e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "Things like, power down equipment at the end of the day and enable energy savings settings on all computers and desktops, are examples of policies that can support the cause."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "91d27be44d7a": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "As with any other business initiative, you need to make a plan of action and assign accountability. Hold people accountable and measure the results."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a454d595b1a2": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "Solicit additional ideas from employees for resource conservation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3596a9843dc1": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "Use your waste management vendor to help create a process for this."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a4b8f561c790": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "As with any other business initiative, you need to make a plan of action and assign accountability. Hold people accountable and measure the results."
+        },
+        {
+          "page": 50,
+          "quote": "Invest the time in training employees on the importance of sustaining the environment and share what the organization is doing to help conserve resources."
+        },
+        {
+          "page": 51,
+          "quote": "Develop sustainability policies and procedures to reinforce the efforts."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "48209120f2df": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "Maintain a list of sustainable friendly vendors and make it a priority to only use organizations that embrace sustainable business practices."
+        },
+        {
+          "page": 51,
+          "quote": "EPEAT is a worldwide standard, used by global companies, governments"
+        },
+        {
+          "page": 50,
+          "quote": "Use your waste management vendor to help create a process for this."
+        },
+        {
+          "page": 51,
+          "quote": "If you outsource your facility cleaning to a professional cleaning company, insist on the use of green products."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
