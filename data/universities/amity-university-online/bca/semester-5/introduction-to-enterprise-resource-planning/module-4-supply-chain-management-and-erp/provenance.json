@@ -4,7 +4,7 @@
     "sha256": "8c606fc998757ae913f2b5763c50a9fdf04703b0f04e7ad7c72f58692b79f4d4",
     "pages": 329
   },
-  "generatedAt": "2026-11-29T18:22:15.469Z",
+  "generatedAt": "2026-12-06T06:57:19.811Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "c304e9b7588c": {
@@ -1597,6 +1597,998 @@
         {
           "page": 228,
           "quote": "Many SCM platforms have tools that let users evaluate and contrast the services and"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "edb660266868": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "The selection procedure for vendors is crucial since it will protect your company against unreliable or dishonest suppliers. Through competitive bidding, your business obtains better terms and fair pricing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6c2b9e8c5244": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "The continuous flow model assumes that a producer will consistently produce the same item and that consumer demand will be relatively stable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "60c5c6fa91d3": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "Companies that compete in markets with extremely narrow profit margins may try to gain an advantage by optimising their supply chain management"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fc3f226b4e1c": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "A corporation can always choose a bespoke model if any of the aforementioned models don’t work for its requirements."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d685c33736d1": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "a process for predicting, organising, and managing product and service demand. This can deal with both macro-levels, such as those in global economy, and micro-levels inside the business."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2660c36ae5bc": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "Businesses can gain from coordinating their short-term operational planning with their longer-term business planning procedures to update supply and demand projections in real-time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1ac1c4cf8695": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "Therefore, it is possible to lose the value of crucial, time-sensitive data, including information about the weather, unexpected labour shortages, political upheaval, and microbursts in demand."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9c90c9e19b5c": {
+      "section": "mcq",
+      "sectionRef": "4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "Predictive models powered by AI and ML will revolutionise supply planning as well as processes like demand sensing, shaping, and orchestration."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "630491d1564b": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "The conventional strategy for handling these conflicts has been to focus on operational and planning aspects while making up for the imbalance with extra capacity and inventory."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "610008647730": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "if one activity fails, the chain is disturbed, resulting in subpar performance and a destabilised workload in other areas"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b5ead6f2a028": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "The third phase is to choose the order-winning criteria, with the goal being to specify, rank, and ultimately weight the important aspects that influence"
+        },
+        {
+          "page": 204,
+          "quote": "To do this, it is required to combine the identified internal and external aspects and create a single, prioritised list for each product market segment"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c7f4073f182a": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "This list serves as a starting point for identifying approaches that should be taken into account when creating a supply chain strategy and a final implementation plan."
+        },
+        {
+          "page": 204,
+          "quote": "It is not intended to be a strategy or even a proposal of improvement strategies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "86d69a705226": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "Developing an integrated supply chain strategy requires a precise top-down approach, but its effective implementation is more likely to be bottom-up and evolve through a number of stages."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f93aefba0683": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "For planning reasons, the distribution infrastructure is functionally disconnected from production because orders are still being tossed over the wall to manufacture. As a result, genuine client demand is difficult to see"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e4e831932fe7": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "It offers the freedom to adjust tactical decision-making to the organisational needs of the specific enterprise by centralising the strategic and, where possible, decentralising the operational."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bafb82a633e4": {
+      "section": "mcq",
+      "sectionRef": "4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "When supply challenges are ignored, the impact of the competitive threat is exacerbated, exploitable opportunities are lost, and the supply chain is left out of the strategic discussion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3ac9d4d8aaa8": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "As a result, the supply chain and value chain are complementary and supplementary to one another."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3fdf498456e4": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "Credit conditions, payment schedules, and consignment and title ownership agreements make up the financial flow."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1c1375e2a265": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Supply risks - these are risks associated with any disruptions to the product flow within your supply chain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "127993168830": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Risks associated with mitigation and contingency planning, which result from failing to plan ahead."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fd57a7072e9f": {
+      "section": "mcq",
+      "sectionRef": "4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Integration is also essential for each chain’s success in reducing lead times, process execution costs, improving process quality, and controlling inventory."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8b1593f6dfd2": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "Consistency between the capabilities that the supply chain seeks to establish and the priorities of the customers that the competitive strategy is intended to fulfil is necessary for strategic fit."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8c7f1668657e": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "While hiring a quick transportation service might improve responsiveness, efficiency suffers due to the high cost and increased risk of damage."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "49f4ef2e4abe": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "The just-in-time delivery of goods in this situation is advantageous, but it comes at a significant cost to the organisations in terms of holding costs and capital expenditure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "e349e317ab1b": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "This information system automatically delivers information at database regarding the commodities in truck loads and unloads."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "82aa87a88950": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "allowing the supplier to predict customer demand and only supply necessary goods"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c9161749d5d0": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "Setting prices at a low level to increase market share is known as penetration"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "791988cb131b": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "price leaders (setting prices close to or below cost and generating income from other products)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9d8ab9241aa8": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "Professional pricing; set a standard price regardless of the customer’s willingness to pay. Expenses for a consultant or doctor, for instance."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ff4d3d696a9a": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "medium clock-speed businesses are always benefited by outsourcing techniques."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f29b735e4219": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "implementing uniform minimum quality standards helps direct providers to find and collaborate with secondary suppliers that satisfy those standards."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "66223d3c7267": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "Real-time information on raw material availability and production delays enables businesses to put backup plans in place"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b43b531f6abb": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "With more precise demand forecasts, businesses may keep less low-velocity inventory to create way for higher-velocity, revenue-generating inventory"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "93b74dd32c5d": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "Large-scale and detailed supply chain data analysis may identify possible hazards, enabling businesses to set up backup plans to quickly react to unforeseen events."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3a444f05f390": {
+      "section": "mcq",
+      "sectionRef": "4.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "Small plants are less efficient than huge ones. The average cost of each unit produced is greater for small factories."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7f26243b52c7": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "Although analytical tools are appealing, if a business is unable to act on the information they give, they may end up being more trouble than they are worth."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "02ab69ac1852": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "decision-makers are able to quickly see how much of a certain item they are receiving, where it is coming from, and how they intend to use it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c31b50c7bf8": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "Managers may create exact supply plans and reduce the amount of extra inventory they store rather than having to store vast quantities of incoming goods in a warehouse."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ec18aca18ecd": {
+      "section": "mcq",
+      "sectionRef": "4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "adding new partners or suppliers has become almost entirely automated, especially when compared to on-premise systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "778ba91af73d": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "that you can compare apples with apples later on."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "42de23170fce": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "Consider evaluating and choosing vendors based on criteria other than just price."
+        },
+        {
+          "page": 235,
+          "quote": "Examine potential suppliers’ quality assurance, financial stability, technological prowess, and capacity for prompt delivery"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "52bb5e8d03ea": {
+      "section": "mcq",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "Intel needed to find a way to lower the costs associated with the supply chain for the Atom processor, but they only had one area of leverage to work with: their inventory."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d3f79a43d5eb": {
+      "section": "brief",
+      "sectionRef": "4.1",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "Businesses must make plans to balance supply and demand in order to manage inventories and the production process."
+        },
+        {
+          "page": 193,
+          "quote": "This stage entails locating the suppliers who can deliver the products and services you want when you require them."
+        },
+        {
+          "page": 194,
+          "quote": "A corporation can always choose a bespoke model if any of the aforementioned models don’t work for its requirements."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "4bb69a29942c": {
+      "section": "brief",
+      "sectionRef": "4.4",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "Consistency between the capabilities that the supply chain seeks to establish and the priorities of the customers that the competitive strategy is intended to fulfil is necessary for strategic fit."
+        },
+        {
+          "page": 214,
+          "quote": "For instance, a distributor of car parts may have many warehouse facilities close to its clientele in order to provide them easier and quicker access to their items."
+        },
+        {
+          "page": 216,
+          "quote": "While hiring a quick transportation service might improve responsiveness, efficiency suffers due to the high cost and increased risk of damage."
+        },
+        {
+          "page": 217,
+          "quote": "allowing the supplier to predict customer demand and only supply necessary goods"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a8a54ff23b9f": {
+      "section": "brief",
+      "sectionRef": "4.2",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "As shown in the graphic below, the utilisation of resources such as facilities, people, money, and systems must be coordinated and unified at every level."
+        },
+        {
+          "page": 202,
+          "quote": "Inventory, capacity, and service are the levers used to create balance; the functional goals serve as the driving forces behind it."
+        },
+        {
+          "page": 204,
+          "quote": "Creating a cost model is often the first step."
+        },
+        {
+          "page": 204,
+          "quote": "A series of time-phased action plans for implementing the supply chain strategy are the end result of this activity."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "75c0c074ccb1": {
+      "section": "case_study",
+      "sectionRef": "4.6",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "In order to match customer needs for a product or service with a vendor’s skills and price, a vendor selection process is used."
+        },
+        {
+          "page": 234,
+          "quote": "Create an assessment sheet based on the RfP before reading and assessing the vendor replies"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "ce1d5c73489a": {
+      "section": "case_study",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "Generally speaking, it makes sense to distinguish between functional and"
+        },
+        {
+          "page": 233,
+          "quote": "needs if you are searching for a product or to further define a service specification including service levels"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d6fdb6c00b34": {
+      "section": "case_study",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "Requirements for the vendor: Mandatory elements of the proposal you will get are its language, a contact person, and timeframes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "448801f3accc": {
+      "section": "case_study",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "You might also change some of the scores in light of the PoC results."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d73f0b6ae35c": {
+      "section": "case_study",
+      "sectionRef": "4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "The administration of carriers, distribution overview, expanded enterprise management overview, and transportation overview are among the main services provided by Manhattan SCM."
+        },
+        {
+          "page": 240,
+          "quote": "The carrier management tool gives you a great foundation for optimising load distribution, cutting fuel expenses, controlling drivers"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4255d86d366c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 236,
+          "quote": "E2open is an online system for managing supply chains that aims to deliver more adaptable and demand-driven supply chains."
+        },
+        {
+          "page": 237,
+          "quote": "The main services offered by Logility include demand and inventory optimization, integrated business planning, supply and demand optimization, master data management, retail and supply optimization, and transportation management."
+        },
+        {
+          "page": 239,
+          "quote": "A supply management tool called Infor SCM combines comprehensive supply chain planning with finance features to help you address pertinent supply chain issues like sudden interruptions."
+        },
+        {
+          "page": 240,
+          "quote": "Solutions from Epicor SCM are built to meet the specific operating needs of each sector."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0ede0a7a2ed1": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "The market was dominated by SAP, accounting for 26.2% of it, followed by Oracle (13.9%), JDA Software (4.3%), Infor Global Solutions (2.2%), and Manhattan Associates (2%)."
+        },
+        {
+          "page": 231,
+          "quote": "Because they already have such sizable, established client bases that they can continue to service with things like maintenance services and updates, these vendors now control an increasing share of the market."
+        },
+        {
+          "page": 231,
+          "quote": "The big five should continue to lead the market, but they still have work to do to hold onto their positions."
         }
       ],
       "review": {

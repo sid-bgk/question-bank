@@ -923,5 +923,551 @@ export const mcq: MCQ[] = [
     ],
     "answer": "Downsizing",
     "explanation": "**Downsizing** means shutting down manufacturing and other facilities; managers weigh eight factors, such as plant size and capacity, before closing a site."
+  },
+  {
+    "question": "Why is a structured vendor selection procedure valuable to a company?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It removes the need to check a supplier's financial stability",
+      "It allows the company to skip customer references for vendors",
+      "It guards against unreliable suppliers and wins fair prices through bidding",
+      "It ensures that the lowest price alone decides every contract"
+    ],
+    "answer": "It guards against unreliable suppliers and wins fair prices through bidding",
+    "explanation": "The procedure **protects the company against unreliable or dishonest suppliers**, and competitive bidding obtains better terms and fair pricing. Checking references and financial stability is part of it, not removed by it."
+  },
+  {
+    "question": "A producer makes the same item year after year and consumer demand for it is relatively stable. Which supply chain model fits this firm?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Continuous Flow Model",
+      "Agile Model",
+      "Fast Model",
+      "Flexible Supply Chain Model"
+    ],
+    "answer": "Continuous Flow Model",
+    "explanation": "The **Continuous Flow Model** assumes a producer consistently makes the same item and that demand is relatively stable, which is why it suits established sectors."
+  },
+  {
+    "question": "A company competes in a market with extremely narrow profit margins. It tries to gain an advantage by making the most use of equipment and by managing inventories and order processing well. Which model is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Custom Model",
+      "Fast Model",
+      "Efficient Model",
+      "Flexible Supply Chain Model"
+    ],
+    "answer": "Efficient Model",
+    "explanation": "The **Efficient Model** is for companies in narrow-margin markets that optimise their supply chain processes, including equipment use, inventories and order processing."
+  },
+  {
+    "question": "A manufacturer in a highly specialised sector with demanding technical standards finds that none of the standard supply chain models meets its needs. What can it choose?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The Agile Model",
+      "The Efficient Model",
+      "The Custom Model",
+      "The Continuous Flow Model"
+    ],
+    "answer": "The Custom Model",
+    "explanation": "A corporation can always choose a bespoke, **Custom Model** when the other models do not work for its requirements, as is often the case for an automotive factory."
+  },
+  {
+    "question": "A planner's job is predicting, organising and managing the demand for products and services, both in the global economy and inside the business. Which SCM component does this describe?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Manufacturing-Flow Management",
+      "Returns Management",
+      "Demand-Management Style",
+      "Order Fulfilment"
+    ],
+    "answer": "Demand-Management Style",
+    "explanation": "**Demand-Management Style** is the process of predicting, organising and managing product and service demand at both macro and micro levels."
+  },
+  {
+    "question": "Why do businesses gain from real-time S&OP technologies that coordinate short-term operational planning with longer-term business planning?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "They can rely only on the previous year's sales data",
+      "They no longer need to forecast demand or review supplier performance",
+      "They can fix the plan for the whole year in advance",
+      "They can update supply and demand projections in real time"
+    ],
+    "answer": "They can update supply and demand projections in real time",
+    "explanation": "Coordinating short-term operational plans with longer-term business plans lets a business **update supply and demand projections in real time**, so stakeholders can quickly react to an unanticipated event."
+  },
+  {
+    "question": "A typical supply chain accesses far more data than before, yet only about a quarter of it is examined. What is the stated consequence?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Customers stop supplying demand signals",
+      "Demand forecasts become fully accurate within the quarter",
+      "Crucial time-sensitive data can lose its value",
+      "Transport costs are reduced automatically"
+    ],
+    "answer": "Crucial time-sensitive data can lose its value",
+    "explanation": "When most data goes unexamined, the value of **crucial, time-sensitive data** such as weather, labour shortages, political upheaval and microbursts in demand can be lost."
+  },
+  {
+    "question": "Supply chain planning now relies on historical forecasts. Which change are AI and machine learning expected to bring to it?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Predictive models for supply planning and demand sensing",
+      "New privacy protection laws such as GDPR",
+      "Cryptocurrency and distributed-ledger payments that bypass banks",
+      "Sensor-based tracking centred on RFID"
+    ],
+    "answer": "Predictive models for supply planning and demand sensing",
+    "explanation": "**Predictive models** powered by AI and ML are expected to change supply planning and processes such as demand sensing, shaping and orchestration. The other options are different trends: blockchain, track and trace, and regulation."
+  },
+  {
+    "question": "How have businesses conventionally handled the conflicts between functional attitudes and objectives that prevent supply chain integration?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Giving each department its own independent planning system",
+      "Removing the strategic level from supply chain discussions",
+      "Letting each function pursue its own objectives while ignoring the conflicting aims of the other functions",
+      "Focusing on operational and planning aspects and compensating with extra capacity and inventory"
+    ],
+    "answer": "Focusing on operational and planning aspects and compensating with extra capacity and inventory",
+    "explanation": "The conventional strategy focuses on operational and planning aspects and makes up for the imbalance with **extra capacity and inventory**, which has been costly and annoying at best and devastating at worst."
+  },
+  {
+    "question": "In a supply chain, one activity fails. What happens to the rest of the chain?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It is disturbed, with subpar performance and a destabilised workload in other areas",
+      "Customer service is unaffected because it is simply the output of the whole supply system",
+      "Other functions absorb the failure without any change in workload",
+      "Only the failing function is affected"
+    ],
+    "answer": "It is disturbed, with subpar performance and a destabilised workload in other areas",
+    "explanation": "Supply chain activities are interconnected, so a failure disturbs the chain, causing **subpar performance and a destabilised workload** elsewhere."
+  },
+  {
+    "question": "In Phase I of developing a supply chain strategy, a team is specifying, ranking and weighting the aspects that influence customers' purchases. What are they choosing?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Order-winning criteria",
+      "A cost model for dividing overhead",
+      "A list of prospective improvement methods",
+      "Time-phased tactical plans"
+    ],
+    "answer": "Order-winning criteria",
+    "explanation": "Choosing the **order-winning criteria** is the third step of Phase I. The other options belong to Phase II (cost model, improvement list) and Phase III (time-phased plans)."
+  },
+  {
+    "question": "In Phase II, a list of prospective improvement methods is drawn up for each identified opportunity. What is this list for?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It is a starting point for approaches to consider in the strategy",
+      "It is the final implementation plan that management approves after the diagnostic review",
+      "It is a proposal of the improvement strategies to adopt",
+      "It is the ranked list of order-winning criteria"
+    ],
+    "answer": "It is a starting point for approaches to consider in the strategy",
+    "explanation": "The list is a **starting point** for identifying approaches to consider when creating the strategy and final implementation plan; it is not a strategy or a proposal."
+  },
+  {
+    "question": "Which statement describes how an integrated supply chain strategy is developed and then implemented?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Development is bottom-up from the departments, while implementation is imposed top-down by management",
+      "Both development and implementation are top-down",
+      "Both development and implementation are bottom-up",
+      "Development is top-down, while implementation is more likely bottom-up and evolves through stages"
+    ],
+    "answer": "Development is top-down, while implementation is more likely bottom-up and evolves through stages",
+    "explanation": "Strategy development needs a precise **top-down** approach, but effective implementation is more likely **bottom-up** and passes through a number of stages."
+  },
+  {
+    "question": "In a Stage 2 business, why is genuine client demand difficult to see?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Distribution is disconnected from production and orders are tossed over the wall",
+      "DRP is coupled with MRPII for materials management, which hides actual customer demand from planners",
+      "Suppliers and consumers are already included in the external scope of the integration, which hides demand",
+      "Planning is fully integrated across the organisation"
+    ],
+    "answer": "Distribution is disconnected from production and orders are tossed over the wall",
+    "explanation": "At Stage 2 the distribution infrastructure is **functionally disconnected from production** and orders are tossed over the wall, so true demand is hard to see, which makes planning difficult."
+  },
+  {
+    "question": "How does the vertical dimension linking the strategic, tactical and operational viewpoints let a firm adapt tactical decision-making to its own needs?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "By centralising the operational level entirely and decentralising the strategic level where possible",
+      "By centralising the strategic and, where possible, decentralising the operational",
+      "By making supply chain control fully centralised",
+      "By making supply chain control fully decentralised"
+    ],
+    "answer": "By centralising the strategic and, where possible, decentralising the operational",
+    "explanation": "The framework does not force either centralised or decentralised control; it centralises the **strategic** level and, where possible, decentralises the **operational** level."
+  },
+  {
+    "question": "A firm treats supply as an operational matter and leaves the supply chain out of its strategic discussions. What happens when supply challenges are ignored in this way?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Suppliers take over planning of the chain",
+      "Tactical plans replace the strategic goals",
+      "The competitive threat is exacerbated and exploitable opportunities are lost",
+      "Operational costs fall because fewer functions are involved in the strategic discussion and planning"
+    ],
+    "answer": "The competitive threat is exacerbated and exploitable opportunities are lost",
+    "explanation": "Ignoring supply challenges **exacerbates the competitive threat**, loses exploitable opportunities and leaves the supply chain out of the strategic discussion."
+  },
+  {
+    "question": "How are the supply chain and the value chain related?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The value chain replaces the supply chain in modern firms",
+      "They are the same concept under two names",
+      "The value chain covers only money, the supply chain only goods",
+      "They complement and supplement each other"
+    ],
+    "answer": "They complement and supplement each other",
+    "explanation": "The product gains value as it moves along the chain, so the supply chain and the value chain are **complementary and supplementary** to one another."
+  },
+  {
+    "question": "A buyer and a supplier agree on credit conditions, payment schedules and title ownership of consigned goods. Which of the five main flows do these arrangements make up?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Flow of risk",
+      "Flow of information",
+      "Flow of money",
+      "Flow of goods"
+    ],
+    "answer": "Flow of money",
+    "explanation": "Credit conditions, payment schedules and consignment and title ownership agreements make up the **financial (money) flow**."
+  },
+  {
+    "question": "Disruptions interrupt the product flow within a firm's supply chain. Which type of external risk is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Environmental risk",
+      "Physical hazard",
+      "Supply risk",
+      "Demand risk"
+    ],
+    "answer": "Supply risk",
+    "explanation": "**Supply risks** are associated with disruptions to the product flow within the supply chain; demand risks come from erratic demand and environmental risks from outside shocks."
+  },
+  {
+    "question": "A firm's disruption becomes severe because it had not prepared responses in advance. Which internal risk does this describe?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Manufacturing hazards from internal process breakdowns",
+      "Demand risks",
+      "Risks of mitigation and contingency planning",
+      "Business risks"
+    ],
+    "answer": "Risks of mitigation and contingency planning",
+    "explanation": "Risks associated with **mitigation and contingency planning** result from failing to plan ahead. Manufacturing hazards come from internal process breakdowns, and demand risks are external."
+  },
+  {
+    "question": "Which outcomes does integration among the tiers of a supply chain support?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Shorter lead times, lower process costs, better quality and controlled inventory",
+      "Shorter lead times but higher process costs, weaker quality and larger buffer stocks",
+      "Lower process costs but longer lead times and less visibility",
+      "Better quality but a greater need for extra capacity and inventory"
+    ],
+    "answer": "Shorter lead times, lower process costs, better quality and controlled inventory",
+    "explanation": "Integration is essential for **reducing lead times and process execution costs, improving process quality and controlling inventory**."
+  },
+  {
+    "question": "What does strategic fit between a company's supply chain strategy and its competitive strategy require?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The lowest possible cost at every stage of the chain, whatever the customers want from the company",
+      "Consistency between supply chain capabilities and customer priorities",
+      "The same level of investment in every supply chain driver, regardless of what the customers of the company prioritise",
+      "Maximum responsiveness at every link of the chain"
+    ],
+    "answer": "Consistency between supply chain capabilities and customer priorities",
+    "explanation": "**Strategic fit** needs consistency between the capabilities the supply chain wants to establish and the customer priorities that the competitive strategy is meant to fulfil."
+  },
+  {
+    "question": "A firm moves all its shipments with a quick transportation service. What is the trade-off in terms of the transportation driver?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Efficiency improves because costs are lower and the risk of damage is reduced as well",
+      "Responsiveness may improve, but efficiency suffers from high cost and risk of damage",
+      "Responsiveness falls but the risk of damage is removed",
+      "Both responsiveness and efficiency improve together"
+    ],
+    "answer": "Responsiveness may improve, but efficiency suffers from high cost and risk of damage",
+    "explanation": "A quick transportation service might improve **responsiveness**, but **efficiency** suffers from the high cost and increased risk of damage."
+  },
+  {
+    "question": "A manufacturer keeps its own stock of raw materials so that production is never delayed by late deliveries. Which cost does this inventory speculation strategy bring?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Inventory price inflation",
+      "Holding costs and capital expenditure",
+      "Inventory capital investment by the supplier",
+      "Impossibility of timely raw material delivery"
+    ],
+    "answer": "Holding costs and capital expenditure",
+    "explanation": "Inventory speculation gives just-in-time delivery but at a significant cost in **holding costs and capital expenditure**. Price inflation belongs to consignment and untimely delivery to postponement."
+  },
+  {
+    "question": "Vehicles are fitted with management information channels that automatically report to a database the commodities loaded and unloaded. Which part of the smart transportation management model is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Smart infrastructure",
+      "Smart vehicles",
+      "Smart freight",
+      "Joint route planning"
+    ],
+    "answer": "Smart vehicles",
+    "explanation": "In the smart transportation model, **smart vehicles** carry information systems that automatically send data on the commodities loaded and unloaded. Smart freight identifies the whole freight unit instead."
+  },
+  {
+    "question": "Why does sharing information with customers improve a supplier's responsiveness and efficiency?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It removes the need for transportation",
+      "It lets the supplier set its prices without regard to cost or to what customers prefer",
+      "It lets the supplier predict customer demand and supply only necessary goods",
+      "It transfers inventory ownership to customers"
+    ],
+    "answer": "It lets the supplier predict customer demand and supply only necessary goods",
+    "explanation": "Information gives insight into customer preferences, **allowing the supplier to predict demand** and supply only what is needed."
+  },
+  {
+    "question": "A company launching a new product sets a low price to build market share. Which pricing practice is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Professional pricing",
+      "Penetration pricing",
+      "Price skimming",
+      "Psychological pricing"
+    ],
+    "answer": "Penetration pricing",
+    "explanation": "Setting prices low to increase market share is **penetration pricing**; price skimming does the opposite by setting a high price to make quick money."
+  },
+  {
+    "question": "A shop prices a few items close to or below cost and earns its income from other products. Which pricing policy is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Promotional price",
+      "Pioneer price policy",
+      "Psychological pricing",
+      "Professional pricing"
+    ],
+    "answer": "Promotional price",
+    "explanation": "**Promotional pricing** includes price leaders: items priced close to or below cost, with income generated from other products."
+  },
+  {
+    "question": "A consultant charges the same standard fee whatever each client would be willing to pay. Which pricing policy is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Promotional price",
+      "Psychological pricing",
+      "Penetration pricing",
+      "Professional pricing"
+    ],
+    "answer": "Professional pricing",
+    "explanation": "**Professional pricing** sets a standard price regardless of the customer’s willingness to pay, as with a consultant or doctor."
+  },
+  {
+    "question": "Which type of business always benefits from outsourcing techniques because it can build long-term relationships with third parties in a moderately short time?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Very high clock-speed businesses",
+      "Medium clock-speed businesses",
+      "Extremely low clock-speed businesses",
+      "Businesses holding large inventories"
+    ],
+    "answer": "Medium clock-speed businesses",
+    "explanation": "**Medium clock-speed** businesses can establish long-term third-party relationships in a moderately short time; extremely low or very high clock-speed businesses cannot."
+  },
+  {
+    "question": "How can a company gain more control over quality at its suppliers' suppliers?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Accept any supplier that offers the lowest price without checking its own sources of supply",
+      "Rely on the rule of 10 to repair defects later",
+      "Set uniform minimum quality standards for secondary suppliers",
+      "Replace all direct suppliers with a single supplier that management audits once every few years"
+    ],
+    "answer": "Set uniform minimum quality standards for secondary suppliers",
+    "explanation": "Uniform minimum quality standards help **direct providers find and work with secondary suppliers** that satisfy those standards, extending quality control down the chain."
+  },
+  {
+    "question": "A raw material shipment is delayed. Why does real-time information on raw material availability and production delays help the business?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It delays the decision until the shipment arrives",
+      "It increases the cost of each delayed order",
+      "It removes the need for any backup supplier because delays can then no longer occur",
+      "It lets the business put backup plans in place before more delays occur"
+    ],
+    "answer": "It lets the business put backup plans in place before more delays occur",
+    "explanation": "Real-time information lets businesses **put backup plans in place**, such as sourcing from a second supplier, rather than suffering out-of-stock inventory or late shipments."
+  },
+  {
+    "question": "How do more precise demand forecasts reduce overhead costs?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The business removes all warehouse fulfilment",
+      "The business can keep less low-velocity inventory and make room for higher-velocity inventory",
+      "The business stops tracking inventory levels",
+      "The business stores more stock of every product in case its demand forecasts turn out to be wrong"
+    ],
+    "answer": "The business can keep less low-velocity inventory and make room for higher-velocity inventory",
+    "explanation": "With precise forecasts a business holds **less low-velocity inventory** and makes room for revenue-generating, higher-velocity stock, lowering storage overhead."
+  },
+  {
+    "question": "How does large-scale, detailed supply chain data analysis improve risk mitigation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It replaces the need for quality control",
+      "It identifies possible hazards so backup plans can be set up to react quickly",
+      "It removes all hazards from the chain so that no backup plans are needed at any stage",
+      "It lets the firm respond only after disruptions occur"
+    ],
+    "answer": "It identifies possible hazards so backup plans can be set up to react quickly",
+    "explanation": "Data analysis can **identify possible hazards** in advance, so companies are proactive rather than responding after disruptions occur."
+  },
+  {
+    "question": "A company has two facilities with comparable activity and must close one. One is a small plant and the other is a large plant. On plant size alone, which should be closed?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The large plant, because it is harder to manage and has a greater average cost per unit",
+      "Neither, because size is not a factor",
+      "The small plant, because its average cost per unit is greater",
+      "The small plant, because it has more site space"
+    ],
+    "answer": "The small plant, because its average cost per unit is greater",
+    "explanation": "Small plants are less efficient and have a greater **average cost per unit produced**, so management would close the smaller facility rather than the larger one."
+  },
+  {
+    "question": "Why can the analytical tools in SCM software end up being more trouble than they are worth?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "They remove real-time visibility",
+      "A business may be unable to act on the information they give",
+      "They cannot analyse supply chain data from the suppliers or the customers",
+      "They work only for very small supply chains"
+    ],
+    "answer": "A business may be unable to act on the information they give",
+    "explanation": "Analytical tools help only if the business can **act on the information**; data held in a chaotic mass and never used benefits nobody."
+  },
+  {
+    "question": "A large organisation moves goods between many sites and its supply chain is too complex to analyse in a spreadsheet or on paper. What does SCM software let its decision-makers do?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Avoid using inventory data in planning because the software tracks only shipments",
+      "See how much of an item they receive, where it comes from and how it will be used",
+      "Replace all supplier relationships with a single site that supplies every item the organisation needs",
+      "Remove the need for shipments between sites"
+    ],
+    "answer": "See how much of an item they receive, where it comes from and how it will be used",
+    "explanation": "SCM software organises these operations so decision-makers can **quickly see quantities, sources and intended use** of each item."
+  },
+  {
+    "question": "How does an on-demand or lean inventory capability in SCM software change the way managers handle incoming goods?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "They create exact supply plans and store less extra inventory",
+      "They avoid tracking inventory",
+      "They stop planning supply altogether",
+      "They store vast quantities of incoming goods in the warehouse for later use"
+    ],
+    "answer": "They create exact supply plans and store less extra inventory",
+    "explanation": "Managers can build **exact supply plans** and reduce extra stock instead of storing vast quantities of incoming goods in a warehouse."
+  },
+  {
+    "question": "A firm adds new partners and suppliers to its supply chain. How does cloud-based SCM software compare with on-premise systems here?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Adding partners or suppliers is almost entirely automated",
+      "Adding partners requires expensive station-by-station upgrades",
+      "Adding partners is impossible without new hardware",
+      "Adding partners requires downtime for every update"
+    ],
+    "answer": "Adding partners or suppliers is almost entirely automated",
+    "explanation": "Cloud software makes it simple to add components, and adding new partners or suppliers is **almost entirely automated** compared with on-premise systems."
+  },
+  {
+    "question": "Why must an RfP have a clear structure that tells suppliers what and how to reply?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "So that suppliers can skip the criteria from step one and answer in their own format",
+      "So that price becomes the only criterion",
+      "So that responses can be compared like for like later on",
+      "So that the evaluation sheet is not needed"
+    ],
+    "answer": "So that responses can be compared like for like later on",
+    "explanation": "A clear RfP structure ensures the buyer can **compare apples with apples** when evaluating the responses."
+  },
+  {
+    "question": "A buyer is tempted to choose the cheapest vendor. Which additional factors should it examine before deciding?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Only the vendor's website, brand name and the number of products it lists online",
+      "Only the size of the vendor's warehouses",
+      "Quality assurance, financial stability and delivery capacity",
+      "Only the number of vendors on the market and how many are listed by search engines"
+    ],
+    "answer": "Quality assurance, financial stability and delivery capacity",
+    "explanation": "Vendors should be chosen on criteria **other than just price**, including quality assurance, financial stability, technological prowess and capacity for prompt delivery."
+  },
+  {
+    "question": "When the price of Intel's low-cost Atom chip fell to about $20, quality of service could not be compromised and duty and distribution costs could not be cut further. Which lever remained for reducing supply chain costs?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Packaging size",
+      "Inventory levels",
+      "Quality of service",
+      "Duty paid per product"
+    ],
+    "answer": "Inventory levels",
+    "explanation": "Intel had only one area of leverage, its **inventory**, so it shortened the order cycle to lower inventory levels."
   }
 ];
