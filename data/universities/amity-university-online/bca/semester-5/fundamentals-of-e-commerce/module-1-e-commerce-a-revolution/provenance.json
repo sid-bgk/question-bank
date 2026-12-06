@@ -1,0 +1,1129 @@
+{
+  "source": {
+    "pdf": "fundamentals-of-e-commerce.pdf",
+    "sha256": "078289141f00303c2f51438bc1165d2b85f60df7f80d48ccc0d52ac78ff998b1",
+    "pages": 313
+  },
+  "generatedAt": "2026-11-30T05:44:26.662Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "2c5ab5286af1": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "When there was no money available back then, the\n       barter system was used to swap items for other goods. This is the origin of traditional\n       commerce,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "999df205d46d": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "We refer to the internet as the global network of interconnected computers and\n                           routers."
+        },
+        {
+          "page": 11,
+          "quote": "The pages and material you view when using a device make up the web, on the\n                           other hand."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "6dd265852218": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "developed a prototype that sent the first\n                           message from a computer at UCLA to one at Stanford University in 1969"
+        },
+        {
+          "page": 11,
+          "quote": "Transmission Control Protocol and Internet Protocol (TCP and IP), which may\n                           sound familiar, were invented in the 1970s."
+        },
+        {
+          "page": 11,
+          "quote": "Tim Berners-Lee first introduced the idea of the Web, a system for gaining access\n                           to data via websites, in 1989."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "25719b9ad916": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "copy of a new book or CD is the same as all other copies, making branded products like\n       books or CDs simple to sell online."
+        },
+        {
+          "page": 16,
+          "quote": "It is inappropriate for perishable Perishables and “touch and feel”\n                                            commodities and expensive stuff like products are appropriate\n                                            jewellery and antiquities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1b72f39a0d35": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "recognise customer demands\n       and locate goods and services that satisfy those needs. As a result, using an electronic\n       medium to practise the skill of personal selling and merchandising is challenging."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b3443837ddf5": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "and gain the immediate feedback of the a new product and gauging\n\n                                            buyers. The products can be redesigned consumer reaction is time- and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "1065f4a75daf": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "asynchronously. Electronic systems      is used. Each communication\n                                                  automatically decide when to carry out  or transaction requires manual\n                                                  transactions or convey communications   intervention."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "41f8b86791c3": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Business conducted without the exchange of paper-based documents using\n                           computers, telephones, fax machines, barcode readers, credit cards, automated\n                           teller machines (ATM), or other electronic devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "4804fd80f37f": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "organisations that have persisted have modified their\n                           revenue sources, merged their online and offline activities, and evolved their business\n                           strategies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "4f28a9585c34": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Internal integration refers to the networking of business activities and\n                                       procedures within a company as well as the electronic communication\n                                       between distinct divisions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "84bfca0c1679": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "businesses for marketing and product promotion in order to reach global markets."
+        },
+        {
+          "page": 21,
+          "quote": "businesses can use the Internet to give their target customers\n                                 more in-depth product and service information."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "bbcb9d22ceb1": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "Instead than just charging for local and long distance phone calls, the revenue from\n                           establishing landlines may be more alluring if it also includes cable TV and internet\n                           fees."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "98075742f11c": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 23,
+          "quote": "The technical challenges of EDI have been handled by the Internet and the Web, but the issue of the delayed development of e-commerce standards has not been resolved."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "0cbba95060ba": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "With “pull” supply management, a business procedure begins when a client request is received and just-in-time manufacturing is used."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "dd2294c30628": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "India has a large number of first-time internet buyers. This indicates that people are still unsure about what to anticipate from e-business websites."
+        },
+        {
+          "page": 29,
+          "quote": "Buyers consequently occasionally become victims of hard selling. However, when the item is really delivered, they change their minds and return the purchase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "adbdaa561b3f": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "Cash on delivery is the favoured method of payment in India because there is limited access to credit cards and little trust in online transactions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "3cc67e2d17ce": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "Overfunded competitors are driving up cost of customer acquisition: Some investors are prepared to spend excessively enormous sums of money"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "6a09e08b3654": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "The number of bank accounts (and therefore the number of debit cards) will undoubtedly increase as a result of the RBI’s initiative to promote financial inclusion."
+        },
+        {
+          "page": 30,
+          "quote": "Online sales will inevitably increase as a result of this and increased disposable income."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "944db1209c16": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "E-Company, on the other hand, is the idea where ICT is used to improve the important business processes through the resources on the Internet."
+        },
+        {
+          "page": 31,
+          "quote": "You should conceive of e-commerce as a division of e-business in order to fully comprehend the relationship between the two."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "b140d95c64a1": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "Information, communication, and transaction are the three main pillars of e-business."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2c53ea2391e7": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "Online companies: electronic business collaboration to link distinct firm services and create a virtual company with a single transaction offer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3a71b86d4150": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "There are nine different combinations for e-business partnerships because all three categories might act as either buyers or service providers in the market."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "37cc9de757cb": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "administration-to-business (A2B) and administration-to-administration (A2A) are components of the so-called e-government sector"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b0b29ab35190": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "Matching value: An online offer enables more effective blending of supplier and buyer queries."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1059e25038c8": {
+      "section": "mcq",
+      "sectionRef": "1.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "It achieves this by separating the fax image from an analogue signal and sending it across the packet network as digital data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "faa5876f1bea": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "e-commerce is distinguished by its availability at all times and virtually everywhere. By utilising mobile e-commerce, it frees the market from being constrained to a physical location"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bd9d325912e6": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "dynamic pricing to the market—changing prices in real time—was unheard of because it was so expensive to modify national or regional prices (what are known as menu costs)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e28352459aa8": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "These same technologies also enable merchants to learn more about other merchants than was previously feasible, which further complicates the situation."
+        },
+        {
+          "page": 39,
+          "quote": "This raises the prospect of price collusion between businesses rather than price competition, which would raise average prices across the board."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "32b5033e597f": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "The prices that merchants must spend just to get their products on the market are significantly reduced by the common technical standards of e-commerce. At the same time, consumers’ search costs"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6014e035ddb3": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Users gain access to network externalities—benefits that result from everyone using the same technology—both corporations and people."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "23bde37784c9": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "forms that alert the user of a problem as it is being filled out, and search boxes that automatically fill as the user types, are some of the somewhat less obvious examples of interactivity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fc30d2482600": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "cost transparency relates to how easily consumers can learn about the actual costs that retailers incur when purchasing goods."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8bb7a8d9058a": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "engage in price discrimination—selling the same or nearly identical products to various target demographics at various prices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3086e7e937f7": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "The technology also enables customization, which modifies the product or service offered in accordance with a user’s preferences or previous actions."
+        },
+        {
+          "page": 42,
+          "quote": "The Wall Street Journal’s online edition, in contrast, gives you the option to choose the categories of news stories you wish to see first"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dbee987a146e": {
+      "section": "mcq",
+      "sectionRef": "1.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "All previous mass media in modern history, including the printing press, used a broadcast model (one-to-many) where audiences are gathered in sizable aggregates"
+        },
+        {
+          "page": 43,
+          "quote": "Technologies for e-commerce offer a distinctive, many-to- many model of mass communication."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "ad6b8bdc7bdd": {
+      "section": "mcq",
+      "sectionRef": "1.2.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "of the market relationship—who is buying from whom. Subsets of these sorts of e-commerce include mobile, social, and local e-commerce."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "ad2c49b084be": {
+      "section": "mcq",
+      "sectionRef": "1.2.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "Online sales growth will probably eventually slow down as they make up a higher proportion of total sales."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "cc405928d0fe": {
+      "section": "mcq",
+      "sectionRef": "1.2.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "In order to finalise the transaction, the website then establishes a connection between the buyer and seller. Typically, the website provider levies a transaction fee. Actually, this website ought to be called C2B2C."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e884bbffd3c6": {
+      "section": "mcq",
+      "sectionRef": "1.2.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "Through C2G collaborations, consumers can communicate with administrations, organisations, or governments in a less typical e-commerce manner."
+        },
+        {
+          "page": 47,
+          "quote": "You can also send your county assessor your property tax payments or pay your university’s tuition online."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0be5e0c9fb9b": {
+      "section": "mcq",
+      "sectionRef": "1.2.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "Conversational commerce is the practise of businesses engaging with customers through the use of mobile messaging applications like Facebook Messenger, WhatsApp, Snapchat, Slack, and others."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "a1ff29710f38": {
+      "section": "mcq",
+      "sectionRef": "1.2.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "local e-commerce is a type of online shopping that focuses on interacting with customers based on where they are right now."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "779f64ec9355": {
+      "section": "mcq",
+      "sectionRef": "case",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 58,
+          "quote": "Amazon has never declared or paid cash dividends on its common stock, even when it was profitable. Instead, the company chose to keep all future earnings in order to fund future expansion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "df1d0d70befe": {
+      "section": "mcq",
+      "sectionRef": "case",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Businesses that engage in e-commerce must integrate two different types of activities: those that are incorporated into virtual value chains through information and those that are embedded in physical value chains."
+        },
+        {
+          "page": 64,
+          "quote": "The relative importance of these two types of chains varies depending on the features of the goods and services, but their integration is nevertheless vital to the success of e-commerce."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "3984fd9fce77": {
+      "section": "mcq",
+      "sectionRef": "1.2.7",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Retail sales of goods or services from companies to consumers are included in EC. This describes the typical Amazon.com customer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b5dca2be8586": {
+      "section": "brief",
+      "sectionRef": "1.1.2",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "We refer to the internet as the global network of interconnected computers and\n                           routers."
+        },
+        {
+          "page": 11,
+          "quote": "developed a prototype that sent the first\n                           message from a computer at UCLA to one at Stanford University in 1969"
+        },
+        {
+          "page": 11,
+          "quote": "Tim Berners-Lee first introduced the idea of the Web, a system for gaining access\n                           to data via websites, in 1989."
+        },
+        {
+          "page": 12,
+          "quote": "The World Wide Web today has more\nthan 850 million websites and serves the extraordinary range of requirements of over 3\nbillion people"
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "c94b124c0620": {
+      "section": "brief",
+      "sectionRef": "1.2.1",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Economic causes, marketing and consumer contact factors, and technical factors,\n                           notably multimedia convergence, are the three main driving forces behind e-commerce."
+        },
+        {
+          "page": 21,
+          "quote": "External integration is the electronic communication that takes place in a\n                                       virtual networking environment using the Internet as the medium between"
+        },
+        {
+          "page": 22,
+          "quote": "Submarino has improved its customer service by providing other\n                           merchants with logistical and technological infrastructure as well as knowledge and\n                           skills"
+        },
+        {
+          "page": 22,
+          "quote": "The development of ICT is the primary driver of e-commerce\n                                 expansion."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "21dc69059cd4": {
+      "section": "brief",
+      "sectionRef": "1.2.3",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "For e-business organisations, returns are expensive since reverse logistics poses special difficulties."
+        },
+        {
+          "page": 29,
+          "quote": "Cash on delivery is the favoured method of payment in India because there is limited access to credit cards and little trust in online transactions."
+        },
+        {
+          "page": 29,
+          "quote": "By international standards, the failure rate of Indian payment gateways is exceptionally high."
+        },
+        {
+          "page": 30,
+          "quote": "There are hundreds of communities that are difficult to reach due to the immensity of the country."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "991dc4db3c87": {
+      "section": "brief",
+      "sectionRef": "1.2.4",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "E-commerce is the idea of using ICT in business-to-business (B2B) and business-to-consumer (B2C) transactions to acquire and sell goods or services."
+        },
+        {
+          "page": 31,
+          "quote": "It includes every procedure a company does to conduct business over a computer network."
+        },
+        {
+          "page": 32,
+          "quote": "Information, communication, and transaction are the three main pillars of e-business."
+        },
+        {
+          "page": 32,
+          "quote": "E-procurement: the electronic sourcing of goods and services by businesses with the goal of saving money and time."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "26389aca7358": {
+      "section": "brief",
+      "sectionRef": "1.2.6",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Information density—the overall amount and quality of information available to all market participants, consumers and merchants alike—is significantly increased by"
+        },
+        {
+          "page": 42,
+          "quote": "Price transparency refers to how easily customers can learn about the range of prices in a market; cost transparency relates to how easily consumers can learn about the actual costs"
+        },
+        {
+          "page": 42,
+          "quote": "Online retailers can learn a lot more information about their customers, which gives them the ability to segment the market into groups of customers who are willing to pay a range of prices"
+        },
+        {
+          "page": 39,
+          "quote": "This raises the prospect of price collusion between businesses rather than price competition, which would raise average prices across the board."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "fe8f3f70b01d": {
+      "section": "case_study",
+      "sectionRef": "case",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "of the market relationship—who is buying from whom. Subsets of these sorts of e-commerce include mobile, social, and local e-commerce."
+        },
+        {
+          "page": 62,
+          "quote": "Another major issue with e-commerce is trust and fraud. In the realm of online commerce, paying with cash or accepting payment upon delivery is not really an option."
+        },
+        {
+          "page": 64,
+          "quote": "Businesses that engage in e-commerce must integrate two different types of activities: those that are incorporated into virtual value chains through information and those that are embedded in physical value chains."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "c9ea2d4c5191": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "customers can sell to one another through consumer-to-consumer (C2C) e-commerce."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4954ad6e690e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "depends on the market maker to offer a catalogue, search engine, and transaction-clearing capabilities so that products can be conveniently displayed, found, and purchased."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "3b9411a793af": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "E-commerce technology makes it possible for business transactions to traverse regional, national, and cultural boundaries far more easily and affordably than is possible with traditional commerce."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7c9934834fed": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "As an alternative, people use C2B to place bids on goods or services."
+        },
+        {
+          "page": 47,
+          "quote": "B2G e-commerce businesses frequently have to comply with government request for proposals specifications, request bids for projects, and meet extremely strict product or service standards."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "eb1cfadf7930": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "When attempting to determine which nation’s legal system should be cited, especially when conflicts develop, it might have an influence on e-commerce. Another major issue with e-commerce is trust and fraud."
+        },
+        {
+          "page": 63,
+          "quote": "merchants in other EU nations are required to create privacy policies outlining how they intend to utilise consumer data following the enactment of the Data Protection Act"
+        },
+        {
+          "page": 63,
+          "quote": "Regulations governing distance selling apply to every online shop selling to customers in the EU"
+        },
+        {
+          "page": 62,
+          "quote": "questions about privacy and security must still be addressed in order to prevent public reaction against the unjustified use of this technology."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "3c1371f1f28d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "The relative importance of these two types of chains varies depending on the features of the goods and services, but their integration is nevertheless vital to the success of e-commerce."
+        },
+        {
+          "page": 64,
+          "quote": "If owners are unfamiliar with the e-commerce industry’s trends and operational principles, it may be challenging to build a successful online firm."
+        },
+        {
+          "page": 41,
+          "quote": "E-commerce technologies allow for interactivity, which means they offer two-way contact between a merchant and a customer as well as among customers"
+        },
+        {
+          "page": 42,
+          "quote": "The technology also enables customization, which modifies the product or service offered in accordance with a user’s preferences or previous actions."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    }
+  }
+}

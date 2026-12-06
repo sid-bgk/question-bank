@@ -11,8 +11,6 @@ import {
 import { checkModule, checkAcrossModules, checkCandidates, checkEvidence, loadSource, fingerprint, evidenceList, LANGUAGES } from "./checks.mjs";
 import { applyRecallQuota, duplicateTarget, isRepairable, repairPending } from "./rules.mjs";
 import { verifyItem, auditLegacyBlock, toolchain, execute } from "./code.mjs";
-
-const BASELINE = path.join(ROOT, "scripts", "qb", "baseline.json");
 const args = parseArgs(process.argv.slice(2));
 const cmd = args._[0];
 
@@ -38,10 +36,9 @@ const HELP = `qb - question bank toolkit
   report <key>                        Write qb-work/<key>/report.md (coverage, drops, samples).
   audit <module or subject key>       Re-check every rejected item's quote against the PDF and group
                                       by reason -> rejected.md. Exit 1 if a quote is not found.
-  validate [--ci] [--code] [--update-baseline] [--module <key>]
-                                      Check everything in data/. --ci fails only on errors that are
-                                      not in scripts/qb/baseline.json. --code also compiles legacy
-                                      programs that contain main().
+  validate [--ci] [--code] [--module <key>]
+                                      Check everything in data/. --ci exits 1 on any error.
+                                      --code also compiles programs that contain main().
   run <prog.c> [--stdin <file>]       Compile and run one program like check does (gcc -O0/-O2,
                                       clang + sanitizer) and print its output.
   toolchain                           Show which compilers qb found.
@@ -730,35 +727,21 @@ function cmdValidate() {
   }
   for (const x of findings) x.fingerprint = fingerprint(x);
 
-  if (args["update-baseline"]) {
-    const errors = findings.filter((x) => x.severity === "error");
-    writeJson(BASELINE, {
-      note: "Known errors in existing data, accepted so CI can pass. Fix them and run `npm run qb -- validate --update-baseline` to shrink this list. New errors are never accepted automatically.",
-      updatedAt: new Date().toISOString().slice(0, 10),
-      errors: Object.fromEntries(errors.map((x) => [x.fingerprint, `${x.check} ${x.where}`]).sort()),
-    });
-    console.log(`Baseline: ${errors.length} known errors saved to ${rel(BASELINE)}`);
-    return;
-  }
-  const baseline = fs.existsSync(BASELINE) ? readJson(BASELINE).errors : {};
-  const newErrors = findings.filter((x) => x.severity === "error" && !(x.fingerprint in baseline));
-  const known = findings.filter((x) => x.severity === "error" && x.fingerprint in baseline).length;
-  const fixed = Object.keys(baseline).filter((fp) => !findings.some((x) => x.fingerprint === fp)).length;
+  const errors = findings.filter((x) => x.severity === "error");
   const qCount = mods.reduce((s, m) => s + m.mcq.length, 0);
 
   console.log(`Checked ${mods.length} modules, ${qCount} MCQs.\n\nSummary:`);
   for (const [k, n] of summarize(findings)) console.log(`  ${String(n).padStart(5)}  ${k}`);
   if (args.ci) {
-    console.log(`\n${known} known errors (baseline), ${fixed} baseline errors now fixed, ${newErrors.length} NEW errors.`);
-    if (newErrors.length) {
-      console.log("\nNew errors:");
-      printFindings(newErrors, { limit: 200 });
+    console.log(`\n${errors.length} errors.`);
+    if (errors.length) {
+      console.log("");
+      printFindings(errors, { limit: 200 });
       process.exit(1);
     }
-    if (fixed) console.log("Run `npm run qb -- validate --update-baseline` to drop the fixed ones from the baseline.");
   } else {
     console.log("");
-    printFindings(findings.filter((x) => x.severity === "error"), { limit: Number(args.limit ?? 60) });
+    printFindings(errors, { limit: Number(args.limit ?? 60) });
   }
   if (args.json) writeJson(args.json, findings);
 }

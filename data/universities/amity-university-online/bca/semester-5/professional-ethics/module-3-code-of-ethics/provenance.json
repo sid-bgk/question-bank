@@ -1,0 +1,928 @@
+{
+  "source": {
+    "pdf": "professional-ethics.pdf",
+    "sha256": "bd9e543485ebcf7fbbfd52bfa65967a9d9637fc541c16720543ea9f4c11677a7",
+    "pages": 76
+  },
+  "generatedAt": "2026-12-06T04:30:33.703Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "9c91d3253505": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "least harm deals with situations in which no choice appears beneficial. In such cases, decision makers seek to choose to do the least harm possible and to do harm to the fewest people."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4cabd848ce34": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "This principle is also related to the principle of utility, which states that we should attempt to generate the largest ratio of good over evil possible in the world."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4fdcc5a926f3": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "people should have control over their lives as much as possible because they are the only people who completely understand their chosen type of lifestyle."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d1d20c5abd4a": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "This also means that cases with extenuating circumstances must contain a significant and vital difference from similar cases that justify the inconsistent decision."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "28733915cd4d": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "Three key elements include the prevention, detection and punishment for noncompliance behaviour."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "13c415548334": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "Compliance based ethics do not foster independent thought and autonomy."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "af9d1b9e41e1": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "Value based ethical codes may require a greater degree of self-regulation than compliance-based codes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b45706b192f2": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "The company attempts to encourage good ethical behaviour rather than focusing on monitoring and punishing errors or bad actions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "cb9830f47aea": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "In some industries, specific laws govern business conduct. These industries formulate compliance-based code of ethics to enforce laws and regulations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f15e680b7b0c": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Lawfulness – Know and follow the law, always."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7c57493e4f31": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Respect for others – treat people as you want to be treated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ac83cc6ce53f": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "When an advisor enters into a contract, it includes a duty to act with diligence, due care and skill and also implies obligations such as confidentiality and honesty."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "04a7f62d98cb": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "which can be overcome by having clear terms in a written agreement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5c21ac48dd6a": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "A professional person who fails to meet the duties required of that profession, may be judged incompetent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d91b822b1815": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Regulatory authority is the power that the legislature gives an agency to enforce statutes, to develop regulations that have the force of law"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "88e7d1b7a6ff": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "It is the general duty of a regulatory body of all times to serve and protect the public interest."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6bf93bec0686": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "To establish and maintain a continuing competence program."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "86ed813eff6c": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "Privacy is the right to be alone or freedom from interference or intrusion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b69020e9b259": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "Privacy helps us establish boundaries to limit who has access to our information."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8de35f7eaf85": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "The most significant challenge to privacy is that the right can be compromised without the individual being aware."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "43e840f33b90": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "Privacy is a qualified, fundamental human right. The right to privacy is articulated in all of the major international and regional human rights instruments"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d99eb98040f8": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Confidentiality is the obligation and right not to disclose information to unauthorized individuals, entities or processes if it would harm the organization, its business relationships or an individual."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8b8ec05c714b": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Breach of confidentiality is a common law tort, which means it can be brought as a civil lawsuit against the individual who breached the agreement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9e9fd51f5630": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Confidentiality is the obligation and right not to disclose information to unauthorized individuals, entities or processes if it would harm the organization, its business relationships or an individual."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ba1525bd7e9d": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Informed consent, usually is in the form of document signed by the users, relays all pertinent and relevant information, such as risks and benefits, to the users,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5627639e09b1": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "The user is given the opportunity to not avail or withdraw from the service at any time and for any reason."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c9bc78635983": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "What are the advantageous alternatives to using the service?"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "209af74abac3": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Participants in developing countries are often non literate and cannot give informed consent through signing forms."
+        },
+        {
+          "page": 38,
+          "quote": "Both the information communicated to the participant and the participants’ verbal consent may be recorded on audio tape."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f0414236a9e6": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "The mechanisms of obtaining informed consent in developed countries evolved in communities that are literate and generally."
+        },
+        {
+          "page": 39,
+          "quote": "Stakeholders can engage the subjects on the basis of preexisting knowledge and concepts with one size fit all approach."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "7eed4450f863": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "The requirement of informed consent in writing does not go down very well in these societies."
+        },
+        {
+          "page": 39,
+          "quote": "They should adapt their methodologies to fit the cultural context."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f6b7468097e1": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "There has been a growing appreciation of the importance of community leaders and family in decision making."
+        },
+        {
+          "page": 39,
+          "quote": "It may be time and labor intensive to secure multiple levels, it is important for practitioners to address these levels appropriately."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "990d021de599": {
+      "section": "mcq",
+      "sectionRef": "3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Practitioners should pay attention to ethical issues arising from the imbalance of power between practitioners and participants."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3e510ba0e854": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "A debriefing statement is given (or read) to the research participants at the conclusion of their participation in the study. Counterpart to the informed consent stage that occurs when participants are recruited"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8e86865205c5": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Central consent component of study designs involving the deception of human participants."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3b9aae146849": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "To receive information from a pilot or soldier after a mission, and to instruct the individual as to what information can be released to the public and what information is restricted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b660df882646": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "A set of proceduers including counselling and the giving of information aimed at preventing psychological morbidity and aiding recovery after traumatic event."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f42aa46efbe7": {
+      "section": "mcq",
+      "sectionRef": "3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "Used by many qualitative researchers for multiple reasons. For example, words like outside reader, auditor, and peer reviewer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "15bbaa5328ee": {
+      "section": "brief",
+      "sectionRef": "3.1",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "A compliance-based code of ethics is developed to ensure that the business and its employees comply with all laws and regulations."
+        },
+        {
+          "page": 35,
+          "quote": "Value based ethical codes may require a greater degree of self-regulation than compliance-based codes."
+        },
+        {
+          "page": 36,
+          "quote": "The company attempts to encourage good ethical behaviour rather than focusing on monitoring and punishing errors or bad actions."
+        },
+        {
+          "page": 36,
+          "quote": "Conflict of interest – Align your actions with organizational objectives."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "541c1bf6cc34": {
+      "section": "brief",
+      "sectionRef": "3.3",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "Privacy is a fundamental right, essential to autonomy and the protection of human dignity."
+        },
+        {
+          "page": 37,
+          "quote": "The most significant challenge to privacy is that the right can be compromised without the individual being aware."
+        },
+        {
+          "page": 38,
+          "quote": "Confidentiality is the keeping of another person or entity’s information private."
+        },
+        {
+          "page": 38,
+          "quote": "If a breach of confidentiality occurs in an organization, the breaching individual may be subject to penalties by his employer."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "845afa6c6bd7": {
+      "section": "brief",
+      "sectionRef": "3.4",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "This process is a basic legal and ethical standard by which all organization must abide."
+        },
+        {
+          "page": 38,
+          "quote": "The user is given the opportunity to not avail or withdraw from the service at any time and for any reason."
+        },
+        {
+          "page": 38,
+          "quote": "What are the advantageous alternatives to using the service?"
+        },
+        {
+          "page": 38,
+          "quote": "Who should the user contact if they have any concerns or questions?"
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c6f611c2bb1d": {
+      "section": "case_study",
+      "sectionRef": "3.4",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Participants in developing countries are often non literate and cannot give informed consent through signing forms."
+        },
+        {
+          "page": 39,
+          "quote": "Practitioners should provide opportunities to seek advice or permission from a third person such as head of household."
+        },
+        {
+          "page": 38,
+          "quote": "Breach of confidentiality is a common law tort, which means it can be brought as a civil lawsuit against the individual who breached the agreement."
+        },
+        {
+          "page": 39,
+          "quote": "Central consent component of study designs involving the deception of human participants."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 5
+      }
+    },
+    "2c9e6905c380": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Practitioners should provide opportunities to seek advice or permission from a third person such as head of household."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1ecd414de2ea": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "If a breach of confidentiality occurs in an organization, the breaching individual may be subject to penalties by his employer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "316b990241af": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Deviation from the standards is easily documented, preventing lengthy legal challenges."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "7a5b9adc705a": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Who should the user contact if they have any concerns or questions?"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "eb986c1333f0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Practitioners should design strategies to ensure adequate comprehension of goals, procedures, risks and benefits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4952390ed1bb": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Participants in developing countries are often non literate and cannot give informed consent through signing forms."
+        },
+        {
+          "page": 39,
+          "quote": "Practitioners must be cognizant of the community structure in which they are planning the work."
+        },
+        {
+          "page": 39,
+          "quote": "Practitioners may need to consult local community leaders."
+        },
+        {
+          "page": 39,
+          "quote": "Practitioners should design strategies to ensure adequate comprehension of goals, procedures, risks and benefits."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0c6d3ed8d2a9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "When an advisor enters into a contract, it includes a duty to act with diligence, due care and skill and also implies obligations such as confidentiality and honesty."
+        },
+        {
+          "page": 38,
+          "quote": "Breach of confidentiality is a common law tort, which means it can be brought as a civil lawsuit against the individual who breached the agreement."
+        },
+        {
+          "page": 37,
+          "quote": "To establish, monitor, and enforce standards of professional ethics."
+        },
+        {
+          "page": 39,
+          "quote": "Central consent component of study designs involving the deception of human participants."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

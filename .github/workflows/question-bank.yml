@@ -26,5 +26,5 @@ jobs:
         run: node scripts/qb/cli.mjs toolchain
       - name: Self-test (the checks still catch planted bad questions)
         run: node scripts/qb/selftest/run.mjs
-      - name: Validate question data (fails on errors not in scripts/qb/baseline.json)
+      - name: Validate question data (fails on any error)
         run: node scripts/qb/cli.mjs validate --ci

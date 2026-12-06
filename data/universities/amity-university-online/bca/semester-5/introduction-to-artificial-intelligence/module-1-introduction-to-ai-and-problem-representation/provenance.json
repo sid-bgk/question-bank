@@ -1,0 +1,1395 @@
+{
+  "source": {
+    "pdf": "introduction-to-artificial-intelligence.pdf",
+    "sha256": "ab6e23b76728114023927b57f99a8410f95ff8370b4ea6fa257fe6ebaceef341",
+    "pages": 239
+  },
+  "generatedAt": "2026-12-05T11:52:08.796Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "82abd5797d12": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Create formal, algorithmic models of knowledge representation, reasoning, learning, memory, and problem solving. Systems that are provably correct and ensure the discovery of an optimal solution are frequently emphasised."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b84445bd1594": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "The objective was to create a series of steps in the reasoning process that were comparable to the processes taken by a person in addressing the same task, not only humanlike behaviour (like ELIZA)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "25c38b7d9b3f": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Aristotle is the logical beginning point for the history of AI. With painstaking consideration, he codified his observations, wonderment, and anxieties about nature into a structured concept. He believed that the foundation of all knowledge was the study of thought itself."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f118e583e1a3": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "The definitions at the top deal with thinking and thought processes, whereas the definitions at the bottom deal with behaviour. While the definitions on the right compare performance against an ideal performance standard known as rationality"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "0a5fd5c427ea": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "knowledge representationto save what it hears or learns; automated reasoningto make new deductions and provide answers by utilising the previously collected data"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "234c3e6daada": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "The Turing Test, however, has received little attention from AI researchers, who consider it more vital to understand the basic concepts of intelligence than to accurately reproduce an exemplar."
+        },
+        {
+          "page": 12,
+          "quote": "brothers and others stopped copying birds and began utilising wind tunnels and studying about aerodynamics, the search for \"artificial flight\" was successful."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f742f002b3bc": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "His syllogisms offered models for argument structures that, when given sound premises, always resulted in the right conclusions. For instance, \"Socrates is a man; all men are mortal; thus, Socrates is mortal.\""
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d9060b29de06": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "Second, there is a significant distinction between fixing an issue \"in principle\" and actually doing it. Any computer's computing capabilities can be depleted by issues with just a few hundred facts unless it is given instructions on which reasoning processes to undertake first."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4b8b4c0a664c": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "Additionally, some logical behaviour cannot be claimed to include inference. A instinctive response, like turning away from a hot stove, is typically more effective than a slower one that is followed by careful thought."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "335fb6ebb840": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "First off, it is more inclusive than the \"rules of thought\" approach because rationality can be attained by a variety of techniques, one of which is logical inference."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "626765170b4b": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Year 1980: AI returned with \"Expert System\" after its winter hiatus. Expert systems that can make decisions like a human expert have been programmed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1286fc505b34": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "An element contains the value 0, if the corresponding square is blank; 1, if it is filled with “O” and 2, if it is filled with “X”."
+        },
+        {
+          "page": 17,
+          "quote": "The winner is the first player to create marks in a straight line that is either horizontal, vertical, or diagonal."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "181fcc232f56": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "Simply inserting a “1” or a “2” in any element position that contains a “0” constitutes a valid transition for this problem."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ae10328256d7": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "There should never be more cannibals than missionaries working at that bank at any given moment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dd3e2ad7ce57": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 23,
+          "quote": "A block can only be moved if it is the top block in a group, according to the rules of block movement. It may be positioned on a table or atop another block."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4e70085c123f": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 23,
+          "quote": "the problem can be broken down into smaller subproblems, and the solution of the main problem is obtained by joining the solutions of the smaller subproblems."
+        },
+        {
+          "page": 24,
+          "quote": "As a result, the previous issue is divided into four issues."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "81445a4e168c": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "The procedures can be disregarded in other types of situations, such as “theorem proving.” These are referred to as ignorable issues."
+        },
+        {
+          "page": 24,
+          "quote": "These kinds of issues are referred to as “irrecoverable” issues. Another unrecoverable issue in chess is that once you make a move, you cannot go back."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "d946e3a75327": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "Because each choice must be definitive once it is made, the control structure for irrecoverable situations requires a system that expends a lot of effort to explore all possible options."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "84317854872d": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "in card games like bridge or games where some of the cards are hidden, it is impossible to predict in advance the outcome of a given move because your next move totally depends on the actions of the other players"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "09a653d30703": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "When a query is replied in a query application, the other potential answers are not verified."
+        },
+        {
+          "page": 25,
+          "quote": "after a route from the source to the destination is established, further options must be reviewed to see whether it is the shortest way or not"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dd636135310c": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "While there are more legal moves in chess, and to choose a particular move, one must consider both the opponent’s and their own moves in a “look ahead manner” (officially known as “ply”)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0ba84de0c6df": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "A collection of ordered pairings of two variables (x, y) that represent the water in the 4-liter and 3-liter jugs, respectively"
+        },
+        {
+          "page": 18,
+          "quote": "Rule 7 (x, y) (4, y - (4-x)) (fill the 4-liter jug by pouring some water from 3liter jug)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "ce63495e4667": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "To solve the issue, the proper rules must be applied in the right order to change the start state into the goal state. Applying the 2, 9, 2, 7, 5, 9 rule sequence is one option."
+        },
+        {
+          "page": 18,
+          "quote": "Rule 9 (x. y) (x+ y, 0) (empty 3-liter jug by pouring all its water in to 4-liter jug)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "659a724c32f6": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Finding the series of production laws that change the beginning state into the final state will be the object of the search."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0297510820d0": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Rule 1 : (x, y) (4, y) (fill the 4-liter jug, applicable if x<4)"
+        },
+        {
+          "page": 18,
+          "quote": "Rule 2 (x, y) (x. 3) (fill the 3-liter jug. applicable if y< 3)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "de7a826ad00c": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "commonly used in use cases like anti-money laundering, where questionable financial transactions are tracked and reported to regulators."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "593be2ec5ab9": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "Since deep learning models learn directly from the data, it would be beneficial to have a large amount of data when training them. They are more accurate the more data there is."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "87b34b4dddf4": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "in the absence of strong tools (heuristics) to direct their search, automated theorem provers proved a large number of irrelevant theorems before stumbling upon the correct one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d71bf2c6bc33": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "DENDRAL was created to deduce the structure of organic compounds from their chemical formulas and information from mass spectroscopy about the chemical bonds that the molecules contain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "b441c25a6f2a": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "Expert system explanations are typically limited to a summary of the procedures they took to obtain a solution because expert systems lack deep topic expertise. For instance, they frequently cannot explain “why” a particular strategy was chosen."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6deef7cefb50": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "as well as considerable prior knowledge of the discourse domain and the idioms employed in that domain, are necessary for real understanding."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cf9c8513cb32": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Because they store information in a large number of fine-grained units dispersed throughout a network, neural networks appear to have a greater chance of partially matching noisy and incomplete input."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fe3aa761b853": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "A is the collection of links or arcs between nodes. The steps in a problem-solving process are represented by these."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "60f3bb356b7a": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Therefore, not all four moves are always valid; for instance, just two moves are available when the blank is in one of the corners."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b98c340e22f4": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "Due to this, it is impossible to reach half of the potential states in the search space from any given start state."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f648405e1a85": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "A measurable characteristic of the path discovered by the search, such as the path’s total transition costs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "6325afc34d44": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "An AND OR Graph/Tree is the representational structure utilised for such issues."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1b94a3f92fca": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "if we pursue the AND branch, we must take into account both of the successor nodes as a combined solution for the parent node."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "30be8afbddc5": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "In order to be effective, a control method must first cause motion."
+        },
+        {
+          "page": 42,
+          "quote": "if we select the operator for filling and then emptying the 4 gallon jug. If we use the same order of operators again the next time, a cycle will be created and no solution will ever be found."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "64ce69ac5597": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "A production system that is monotonic is one in which the implementation of one rule never inhibits the subsequent implementation of another rule."
+        },
+        {
+          "page": 42,
+          "quote": "This indicates that the application of one rule does not exclude the application of another rule concurrently."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "5f808ec6487f": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "Commutative system: When the order of action is not a crucial factor to take into account, this system is used. It is the best method for solving issues when modifications can be undone."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "19427b32fc1a": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "Instead, it continually seeks for new solutions to the same specific issues and shows no sign of being able to learn."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0893b8fc3e72": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "A procedural section: that outlines the access processes necessary to write descriptions, edit them, and use them as the basis for queries."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "3b0ed54b9bc8": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "The legal actions are described in the structural component. The legal maneuvers offer a route from an initial state to a desired state."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "d0339eefedf7": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "It is significant to remember that the rule’s left side may contain numerous elements. In this case, the rule should be applied with the satisfaction of all left-side constituents."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "aa9fa9aec836": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "The control system chooses which rule needs to be applied when a pre- condition is approved by the global database. The control system ends the production system when the desired output is produced."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "5d2640a9da39": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "This instructs you to execute the rule with the greatest number of matching constraints. Its benefit is that a rigorous condition has a stronger ability to discriminate than a more general condition."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "093ed77e18e1": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "If two expert systems are similar and include a lot of production rules, the basic production rules can be borrowed or cloned and customised to fit a different application."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "177816878a77": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "The set of all potential states in which a problem can be expressed and addressed is known as the state space of a problem."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "742d54e17447": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Other neurons send impulses to dendrites. The neuron fires and an impulse, or spike, travels down the axon when the sum of these impulses exceeds a predetermined threshold."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "2c13b4d37f95": {
+      "section": "brief",
+      "sectionRef": "1.1.2",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "The definitions at the top deal with thinking and thought processes, whereas the definitions at the bottom deal with behaviour."
+        },
+        {
+          "page": 11,
+          "quote": "If a human interrogator can't identify whether the written responses are from a person or a machine after asking some written questions, the computer has passed the test."
+        },
+        {
+          "page": 12,
+          "quote": "This can be accomplished in three different ways: through introspection, where we try to capture our own thoughts as they pass; through psychological experiments, where we watch a person in activity; and through brain imaging"
+        },
+        {
+          "page": 13,
+          "quote": "When acting, a rational agent seeks the optimal result or, in the case of uncertainty, the best expected result."
+        },
+        {
+          "page": 13,
+          "quote": "Second, it lends itself to scientific advancement more readily than methods dependent on human conduct or intellect."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3920f36a8513": {
+      "section": "brief",
+      "sectionRef": "1.1.3",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "From the initial database, choose information about the start state, goal state, and production rules."
+        },
+        {
+          "page": 17,
+          "quote": "An element contains the value 0, if the corresponding square is blank; 1, if it is filled with “O” and 2, if it is filled with “X”."
+        },
+        {
+          "page": 20,
+          "quote": "There should never be more cannibals than missionaries working at that bank at any given moment. Additionally, it is well known that the boat can only hold two people at once."
+        },
+        {
+          "page": 21,
+          "quote": "A single disc can only be taken out at once. Additionally, every disc other than the one being removed should be on one of the posts at any one time during the procedure."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2fddad7afdca": {
+      "section": "brief",
+      "sectionRef": "1.1.5",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "Expert systems are created by taking this information from human experts and codifying it so that computers can use it to solve situations that are similar."
+        },
+        {
+          "page": 30,
+          "quote": "MYCIN employs specialised medical knowledge to identify spinal meningitis and bacterial blood infections and to recommend appropriate treatment."
+        },
+        {
+          "page": 31,
+          "quote": "XCON was created in 1981, and at one point it was used to configure every VAX that Digital Equipment Corporation sold."
+        },
+        {
+          "page": 31,
+          "quote": "Lack of flexibility and robustness. When faced with an issue that they cannot quickly solve, people may typically go back and reevaluate first principles in order to come up with a plan of attack."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1fc81d04b0fd": {
+      "section": "brief",
+      "sectionRef": "1.2.1",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "The nodes of a graph indicate partial problem solution states and the arcs reflect steps in a problem-solving process in the state space representation of a problem."
+        },
+        {
+          "page": 38,
+          "quote": "A four-tuple [N,A,S,GD] is used to describe a state space, where N represents the set of nodes or states in the graph."
+        },
+        {
+          "page": 40,
+          "quote": "A straightforward 3×3 array could be used to represent states. A “state” predicate with nine parameters could be used in a predicate calculus representation"
+        },
+        {
+          "page": 40,
+          "quote": "Examining every conceivable state for a given problem is essentially impossible."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "030ae82f32db": {
+      "section": "brief",
+      "sectionRef": "1.2.4",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "A lexical component: that establishes which symbols are acceptable in problem representations."
+        },
+        {
+          "page": 43,
+          "quote": "A structural component: that outlines limitations on symbol placement."
+        },
+        {
+          "page": 44,
+          "quote": "The board position is contained in the lexical component. It may take the form of an 8 × 8 array, with each position containing a symbol designating the proper chess piece"
+        },
+        {
+          "page": 44,
+          "quote": "In the “chess game,” there is no hidden meaning linked with any piece, and all of the move meanings are clear, so the semantic component is not necessary."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "95ae0f06e708": {
+      "section": "case_study",
+      "sectionRef": "1.1.4",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "In this problem both jugs are empty at the beginning, and the 4-liter jug has exactly 2 litres of water at the end."
+        },
+        {
+          "page": 22,
+          "quote": "Each city must be visited exactly once by a salesperson. We must determine the salesperson’s itinerary so that he can visit all the cities while travelling a minimum amount of distance and return to the starting location."
+        },
+        {
+          "page": 25,
+          "quote": "The solution to these kinds of AI issues is reporting a state rather than a journey. Applications for natural language understanding are an example of this kind of issue."
+        },
+        {
+          "page": 24,
+          "quote": "However, some issues, such as those involving medical diagnosis, cannot be corrected after an operator has been applied."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "925180618b35": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Rule 8 (x, y) (x -(3 - y), 3) the 3-liter jug by pouring some water from 4-liter jug)"
+        },
+        {
+          "page": 18,
+          "quote": "Rule 10: (x, y) (0, x+y) (empty 4-liter jug by pouring all its water in to 3-liter jug)"
+        },
+        {
+          "page": 18,
+          "quote": "Rule 6 (x. y) —) (x. 0) (empty the 3-liter jug)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "b8bc92241232": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "The travelling salesperson problem is a well-known illustration of combinatorial explosion since there are no workable solutions for a reasonable number of cities as the number of routes grows so quickly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "76a654990dc5": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "The processes taken to arrive at the solution can be disregarded as long as the interpretation of the input language is accurate."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d6c6d573fca6": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "In order to satisfy him, both the solution (i.e., the state) and the method of arriving at the solution (i.e., the path) must be stored."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f00b99f14a32": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Finding the series of production laws that change the beginning state into the final state will be the object of the search."
+        },
+        {
+          "page": 18,
+          "quote": "A collection of ordered pairings of two variables (x, y) that represent the water in the 4-liter and 3-liter jugs, respectively"
+        },
+        {
+          "page": 19,
+          "quote": "To solve the issue, the proper rules must be applied in the right order to change the start state into the goal state. Applying the 2, 9, 2, 7, 5, 9 rule sequence is one option."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "04125e73a6da": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 23,
+          "quote": "The solution to these issues entails reporting of course (or sequence of steps used to obtain the solution). One example of this type of issue is the above-discussed travelling salesperson issue."
+        },
+        {
+          "page": 24,
+          "quote": "The choice of operator in these types of problems is crucial because if the incorrect operator is used, it’s likely that no solution will ever be found, even if one exists."
+        },
+        {
+          "page": 25,
+          "quote": "As a result, issues that include human belief fall under the heading of issues that require reporting of both state and path."
+        },
+        {
+          "page": 26,
+          "quote": "understanding programme, extensive knowledge of syntactic, semantic, and pragmatic information is needed."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "41d69a9784c2": {
+      "section": "case_study",
+      "sectionRef": "1.2.4",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "Production Rules: A group of production laws with the shape P→Q. Each rule is made up of a component on the right side, which represents the result or created output state"
+        },
+        {
+          "page": 45,
+          "quote": "Global databases come in two flavours: temporary and permanent. The short-term, situation-based actions are what make up the temporary global database."
+        },
+        {
+          "page": 45,
+          "quote": "Conflicts in the production system are resolved with the aid of this system. For instance, the control system will indicate the sequence to resolve a conflict if numerous circumstances are present at the same time."
+        },
+        {
+          "page": 46,
+          "quote": "Al applications quite frequently describe and code rules in IF-THEN type of structures, and practically all sorts of expert systems and rule-based systems do the same."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "0c5f08bc390e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "There are fixed activities in a permanent global database that cannot be changed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "27fbc8dc3e9e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "Select the most recent firing rule. It has the advantage of being a depth first search, which goes in the direction with the most activity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ceff0f19cf71": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "The total functioning and results of the control programme may be opaque, even though the individual production rules may be textbook examples of clarity. Less prioritising of the rules causes the opacity to be produced."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "641b86b442c4": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "For each cycle of the control programme, a thorough search of all of the production rules is necessary because they are numerous and seldom ever written in a hierarchical fashion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6481dc337d02": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "The ideal production system’s rules should not contradict in any way. When a new rule is added to the database, care must be taken to ensure that it does not clash with any already in place."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "a24cee1e4e43": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "Each rule is made up of a component on the right side, which represents the result or created output state, and a constituent on the left side, which describes the current problem state."
+        },
+        {
+          "page": 45,
+          "quote": "Global database: This serves as the main data structure and contains the production system’s architecture."
+        },
+        {
+          "page": 45,
+          "quote": "A rule applier:which verifies if a rule is applicable by comparing the current state with the left side of the rule and selects the relevant rule from the rule databases."
+        },
+        {
+          "page": 45,
+          "quote": "The control system ends the production system when the desired output is produced."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3a31c2fc06d6": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "Utilize the longest matching method. This instructs you to execute the rule with the greatest number of matching constraints."
+        },
+        {
+          "page": 43,
+          "quote": "The lack of prioritising of rules is what causes opaqueness to arise. When two or more production rules are combined or merged, it is applied. The likelihood of opaqueness is lower if the priority of the rule is predetermined."
+        },
+        {
+          "page": 46,
+          "quote": "Inefficiency: Sometimes during execution, many rules become active. This issue is mitigated by a carefully designed control method."
+        },
+        {
+          "page": 46,
+          "quote": "Information can be thought of as a group of independent facts that can be added to or removed from the system practically without having any negative side effects."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

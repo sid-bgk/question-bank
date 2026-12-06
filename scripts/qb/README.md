@@ -39,10 +39,8 @@ pdfs/<uni>/<course>/<semester>/<subject>.pdf
 
 ## Existing data
 
-`scripts/qb/baseline.json` lists the errors already in `data/` (671 on 2026-11-29: leftover
-`[cite]` tags, `"C"` instead of `"c"` as language, duplicates, and 3 modules that are copies of
-another module). CI accepts those and fails only on new errors. After fixing some, run
-`npm run qb -- validate --update-baseline`.
+CI runs `npm run qb -- validate --ci` and fails on any error in `data/`. There is no list of
+accepted errors.
 
 ## Compilers
 

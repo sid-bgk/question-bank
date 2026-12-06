@@ -1,0 +1,1652 @@
+{
+  "source": {
+    "pdf": "data-warehousing-and-mining.pdf",
+    "sha256": "779f66af2d89bbe2dc869f54aacf5f4cd8351aeb0b74f64333a7213df623d561",
+    "pages": 289
+  },
+  "generatedAt": "2026-12-05T06:29:01.912Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "d325f31a1061": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "But no one can utilise analysis and query tools to find valuable trends because of the sheer amount of data."
+        },
+        {
+          "page": 127,
+          "quote": "Instead of a user-driven strategy, you want a data-driven strategy. At this point, data mining intervenes and replaces the users."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0c3a56d6b6ff": {
+      "section": "mcq",
+      "sectionRef": "3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "some user search query patterns can reveal priceless information that cannot be learned from examining individual data items alone."
+        },
+        {
+          "page": 126,
+          "quote": "When all of the flu-related search searches are combined, a pattern becomes apparent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1ceca57f7156": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 128,
+          "quote": "Data consolidation, data integration, and data cleaning are all components of data warehousing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "237c6eb01e7c": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "The corporation must examine these specific transactions in order to market the right goods and services. The company’s data warehouse must keep data at the most basic degree of detail."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fbc2f901b9b3": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "Unstructured data in the form of pictures is also present in marketing data."
+        },
+        {
+          "page": 130,
+          "quote": "Companies are learning that their data warehouses need to integrate both structured and unstructured data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d80503f3dafd": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 131,
+          "quote": "A server that can send several streams of video at a set rate and synchronise them with the audio component, for instance, is needed for a video clip."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0b2e5da5ae24": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 131,
+          "quote": "Preindexing photographs based on forms, colours, and textures is possible with this product. The chosen images are shown one after the other when more than one image matches the search criteria."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "71280e20437b": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "How far did those people drive to get to the store on average? These queries can only be addressed if spatial data is included in your data warehouse."
+        },
+        {
+          "page": 132,
+          "quote": "Examples of spatial data include an address, a street block, a city quarter, a county, a state, and a zone."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "32f412430adf": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "These tools considered the fact that the DM process necessitates several kinds of data analysis, with the bulk of the work occurring during the data cleaning and preprocessing stages."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1e75f8f7f69f": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 134,
+          "quote": "Distributed DM must offer local data analysis solutions as well as global methods for recombining local results from each computing unit without requiring a significant amount of data to be transferred to a central server."
+        },
+        {
+          "page": 134,
+          "quote": "Data sets are distributed to high performance multi-computer machines for analysis in Parallel DM."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7d262355dec4": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 134,
+          "quote": "when two neurons in the brain are engaged simultaneously, their connection develops stronger and the physical properties of their synapse are altered."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "df8cbfd104ce": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "The analysis of cyclical and seasonal trends is the main application of this kind of data mining."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c5ba30f5bb5f": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "With this technique, data from mobile devices is mined to obtain personal information about people."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "578e6adb12c5": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "Afterwards, the extracted data is transformed into a numerical representation in a variety of formats. Using this technique, you may create categories and clusters, run similarity tests, and find relationships."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bbc5772d5aef": {
+      "section": "mcq",
+      "sectionRef": "3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 136,
+          "quote": "The ideal source of data for knowledge discovery is the aggregation of enterprise data in a data warehouse that has been adequately vetted, cleaned, and integrated."
+        },
+        {
+          "page": 136,
+          "quote": "a lot of data mining relies on using one set of data for training a process that can then be evaluated on another set of data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1ba4d9dddde9": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 137,
+          "quote": "To avoid incorrect or erroneous data entry in this case, the errors should be eliminated at the point of entry."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2e40c461d21c": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "OCR conversion for scanning, recognition, and translation of data"
+        },
+        {
+          "page": 138,
+          "quote": "Sometimes, PDFs or data in many formats are available. It is essential to digitise them."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2e5d9474f97d": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "The data scientist creates a few predictive models (or projections) to evaluate whether they can deliver the desired outcomes."
+        },
+        {
+          "page": 138,
+          "quote": "Finding each model’s interestingness score or rating is a step in this approach."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e5aef0cc5219": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "The distinction between classification and clustering is that, in the clustering task, the classes are not predefined."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "df3166652323": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "this may lead to the culling out of variables that do not carry meaning or may not be relevant, in which case the clustering can be repeated in the absence of the culled variables."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "52dc229ca2a0": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "Estimation is the process of giving an object a continuously varying numerical value."
+        },
+        {
+          "page": 140,
+          "quote": "determining a person’s credit risk is not always a yes-or-no decision; it is more likely to involve some form of scoring"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "157be225dd31": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "Because a value is being given to a continuous variable, one benefit of estimate is that the resulting assignments can be sorted according to score."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bc5ecbc067f8": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "affinity grouping could be used to assess whether customers of one product are likely to be open to trying another. When doing marketing campaigns to cross-sell or up-sell"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1935614125cb": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "The programme is given the class definitions and a training set of previously classified objects during a classification process"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5da5e35e4f33": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 142,
+          "quote": "The result of the extraction process in Data Mining, however, is not data!! Instead, the patterns and insights we get at the end of the extraction process are what we call data mining outcomes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3b3b6c4cb61c": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "Before being applied to the entire set of data in machine learning applications, the algorithms are often trained on sample data sets to look for the desired information."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2d7f37bbb680": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "association rules would look up a business’s sales data to see which products were most frequently bought together"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7d6f608c2f76": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "A cascading series of questions that rank the dataset based on responses are asked for input using a decision tree."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8d84a25d3c6c": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "KNN is based on the idea that data points near to one another have a higher degree of similarity than other types of data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b11fd014f8f6": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "Data mining can therefore be used by a business to find anomalies or relationships that shouldn’t exist."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "75009a3dd975": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "model results should always be verified by business specialists with regard to their relevance prior to the actual deployment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "09201d2bccf9": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "a reliance solely on retrospective analysis and post-manufacturing inspection work toward the prediction and early identification of problem areas and maintenance requirements."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6232572ded04": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "The business process, not the data mining method, determines how data mining affects a business."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2f6dd1457e12": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "using the appropriate channel allows for a range of consumer interactions (direct mail, email, telemarketing, etc.). Here, it’s crucial to pick the media that will facilitate a certain interaction the best."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a4633109bc75": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "Customer churn is another application of data mining that aids in determining the kinds of customers that are likely to stop using a product or service and go to a rival."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b084f42a2ca7": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "Direct marketing is one strategy for attracting customers. Direct marketing is a form of advertising that encourages consumers to make purchases through multiple channels."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1cf990360ca5": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "Customer Development: Customer lifetime value analysis, up- and cross-selling, and market basket analysis are all components of customer development."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e5eb62c7fa25": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "A low-profit, high-value, and low-risk customer category is likewise desirable, and raising profitability for this group would seem to be the natural objective."
+        },
+        {
+          "page": 154,
+          "quote": "marketing strategies for this market category include cross-selling new products and up-selling more of what customers already purchase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "616fe322bf11": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "based solely on the customer’s current purchasing behaviour and comparing it with the purchasing behaviour of similar customers (who bought similar products), even when no information about the customer is available."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1211ceef97bc": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "By automating contacts and interactions with the customers, these systems, also known as operational CRM systems, often support front-line procedures in sales, marketing, and customer care."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bb67c0efa62d": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "the outcomes of the analytical CRM operations should be imported and incorporated into the operational CRM front-line systems"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "01c65e5e988e": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "CRM has two main objectives: a) Customer retention through customer satisfaction, b) Customer development through customer insight."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "370fedc03a2e": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 157,
+          "quote": "Its objectivity is in doubt because it is reliant on the subjective opinions of a business expert, and it can only handle a limited number of segmentation fields effectively."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eb7281db7437": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "It indicates how much more effectively a classification data mining model outperforms a random selection."
+        },
+        {
+          "page": 159,
+          "quote": "mining algorithm is far more productive because it comprises around 60% of real churners. Data mining outperformed randomness in terms of prediction six times over."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4c0bc044afbb": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Acquisition models: These can be used to identify potentially profitable potential clients by locating “clones” of valuable present clients in external contact lists."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a97e9b88466b": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "placing use limits and limitations on clients with problematic payment histories and credit risk scores."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bdd823511036": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 161,
+          "quote": "To encourage customers to browse the store to locate what they’re searching for and possibly raise the likelihood of additional impulse purchases, it is also possible to physically separate items that are frequently bought together in a store."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6b067d2d98d2": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "The second option is the combination function, which combines the outcomes from the neighbours’ set to make a choice."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2cb068656b21": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 163,
+          "quote": "However, each iteration’s history is documented, allowing the data analyst to select the level of clustering that is most suitable for the specific business need at hand."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3d6de49ca380": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 163,
+          "quote": "The process of finding and forming relationships between items in a data set, as well as quantifying the weight attached to every such link, is known as link analysis."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e44b50213cdc": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "The “thinking process” employed by decision tree models is transparent, and it is obvious to the analyst how the model arrived at a specific conclusion."
+        },
+        {
+          "page": 165,
+          "quote": "The neural network model is excellent at making predictions, but it is unable to explain how it arrived at a particular conclusion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "62bbb86a01e6": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "The set of records that correspond to the responses along the way gets less at each stage of the journey from the tree’s root to its leaves."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9528eb8e1de4": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "The probability that the association rule will apply is its confidence level."
+        },
+        {
+          "page": 165,
+          "quote": "The percentage of all records where the left- and right-side attributes have the prescribed values is the support of a rule."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ad2b1b5d8fef": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "continuous value values may need to be rounded to 0 or 1, and historical data supplied as dates may need to be converted into elapsed days."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "46ea70f2760a": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "While the user interface of rattling is well-designed, it also contains an incorporated log code tab that generates duplicate code for all GUI operations."
+        },
+        {
+          "page": 167,
+          "quote": "Ratte is a data mining tool with a graphical user interface. R, a statistical programming language, was used to create it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1cebd05f9a48": {
+      "section": "mcq",
+      "sectionRef": "CS",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "If-then rules are produced via rule induction algorithms, which are simple to comprehend."
+        },
+        {
+          "page": 171,
+          "quote": "We believed that a rule induction method would produce the best model, in terms of technical correctness and usability, given the need that the IW researchers wanted to be able to continue analysing their data on their own."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "329ae240bbe2": {
+      "section": "mcq",
+      "sectionRef": "CS",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "most prediction techniques struggle when used to make predictions based on data that has already been predicted or predictions made several intervals in advance."
+        },
+        {
+          "page": 170,
+          "quote": "We ignored the missing values since there was still enough data to accurately describe the underlying processes that the data set measures even if the missing data only made up around 10% of the overall data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "022e45e35619": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "Regression is learning a function that maps a data item to a real-valued prediction variable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9a846f34343e": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "Classification is learning a function that maps a data item into one of several predefined classes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "887f99fc175c": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "Orange’s components are referred to as “widgets” because it is a component-based software."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bab911d3c5d4": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "For non- technical users, it provides a graphical user interface (GUI)."
+        },
+        {
+          "page": 166,
+          "quote": "SAS has a distributed memory processing architecture that is very scalable. It can be used for text mining, data mining, and optimization."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "23c163826d46": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "A rapid miner uses template-based frameworks to deliver data quickly and with little errors (which are commonly expected in the manual coding writing process)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "122834b6ac74": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "The final duty is description, which is attempting to characterise what has been found or to provide an explanation for the outcomes of the data mining process."
+        },
+        {
+          "page": 141,
+          "quote": "In fact, we may claim that the metadata linked to that data collection can include the description of newly acquired knowledge."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4e560797d207": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "Sequence models can recognise sequences of occurrences by accounting for the order of activities and purchases."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b896556a7924": {
+      "section": "brief",
+      "sectionRef": "3.1.1",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "Companies are learning that their data warehouses need to integrate both structured and unstructured data."
+        },
+        {
+          "page": 131,
+          "quote": "These are classified as relational data and are kept as binary large objects (BLOBs) with a maximum size of 2 GB."
+        },
+        {
+          "page": 131,
+          "quote": "Retrieval engines preindex the textual documents for free-form text data in order to support word, character, phrase, wild card, proximity, and Boolean searches."
+        },
+        {
+          "page": 132,
+          "quote": "In order to combine spatial and business data, some database providers offer spatial extenders to their products via SQL extensions."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0b65124dff15": {
+      "section": "brief",
+      "sectionRef": "3.2.1",
+      "evidence": [
+        {
+          "page": 137,
+          "quote": "To avoid incorrect or erroneous data entry in this case, the errors should be eliminated at the point of entry."
+        },
+        {
+          "page": 137,
+          "quote": "This procedure mainly entails extracting, loading, and changing datasets. Additionally known as the ETL procedure."
+        },
+        {
+          "page": 138,
+          "quote": "In this process, data is transformed into a format and structure that will be exactly the same for further data mining."
+        },
+        {
+          "page": 138,
+          "quote": "This KDD process stage, also known as evaluation, includes validating found patterns."
+        },
+        {
+          "page": 139,
+          "quote": "If done correctly, it can be used to automate operations using artificial intelligence (AI)."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9b9d214e1f3d": {
+      "section": "brief",
+      "sectionRef": "3.3.1",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "The data mining process can be broken down into these four primary stages:"
+        },
+        {
+          "page": 144,
+          "quote": "Data exploration, profiling, and pre-processing come first, then work to clean up mistakes and other problems with data quality."
+        },
+        {
+          "page": 144,
+          "quote": "the data scientist or another member of the data science team must convey the results to users and business executives, frequently by using data storytelling approaches and data visualisation."
+        },
+        {
+          "page": 147,
+          "quote": "Data mining models are not “dangerous” since they cannot take the place of domain experts and their valuable business expertise."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "74743e8b0141": {
+      "section": "brief",
+      "sectionRef": "3.3.4",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Marketing campaigns that are specifically aimed at a target audience can be developed with the use of data mining and classification (propensity) models."
+        },
+        {
+          "page": 158,
+          "quote": "The lift in predictive modelling refers to the metric that contrasts a model’s propensity to forecast with chance."
+        },
+        {
+          "page": 159,
+          "quote": "mining algorithm is far more productive because it comprises around 60% of real churners. Data mining outperformed randomness in terms of prediction six times over."
+        },
+        {
+          "page": 159,
+          "quote": "Execution of the campaign by selecting the ideal channel, ideal moment, and ideal offer for every campaign."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "539ea4eaa610": {
+      "section": "brief",
+      "sectionRef": "3.3.5",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "A decision tree is a decision-support model that organises the questions and potential answers, directs the analyst to the right solution, and can be applied to both operational and classification procedures."
+        },
+        {
+          "page": 164,
+          "quote": "A relationship between sets of values that happens frequently enough to indicate an intriguing pattern is described by an association rule."
+        },
+        {
+          "page": 165,
+          "quote": "The percentage of all records where the left- and right-side attributes have the prescribed values is the support of a rule."
+        },
+        {
+          "page": 165,
+          "quote": "In this scenario, 6% of all records must have the values “item1: Buys network hub” and “item2: Buys NIC” set in order for the rule to be supported."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "42543be39dc5": {
+      "section": "case_study",
+      "sectionRef": "CS",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "Domain knowledge, data understanding, data preparation, modelling, results evaluation, and results deployment are its six high-level phases."
+        },
+        {
+          "page": 169,
+          "quote": "Data selection, data cleaning, data creation, data integration, and data formatting are the smaller phases that make up the data preparation phase."
+        },
+        {
+          "page": 168,
+          "quote": "Decision rules are generated using the remaining attributes. The analyst is then given these generalised principles in the form of conjunctive if-then rules."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "c523d045998f": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "Because the environmental data were quite continuous, averaging them over intervals of thirty minutes produced results that did not materially deviate from the original data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ca541ed40f11": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "Rough sets analysis functions better with nominal than with numerical attributes because it is a classification technique."
+        },
+        {
+          "page": 170,
+          "quote": "To select ranges that would “make sense” to the IW researchers, we applied our domain knowledge."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "4dd1e80d4a28": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "Out-of-range values were crucial since we were trying to characterise the data rather than make predictions, therefore it was crucial to know what variables were related to ineffective control tactics or anomalous energy use."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fe1d8275b845": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "indicates how reliable the predictor qualities are. Calculating coverage involves determining how much variation in the output attribute the rule accounts for."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "427a7d6ae807": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "Data selection, data cleaning, data creation, data integration, and data formatting are the smaller phases that make up the data preparation phase."
+        },
+        {
+          "page": 170,
+          "quote": "We ignored the missing values since there was still enough data to accurately describe the underlying processes that the data set measures even if the missing data only made up around 10% of the overall data."
+        },
+        {
+          "page": 170,
+          "quote": "Rough sets analysis functions better with nominal than with numerical attributes because it is a classification technique."
+        },
+        {
+          "page": 171,
+          "quote": "This stage is one of the most iterative ones in the KDD process, and the data will probably need to be reorganised almost every time a new algorithm or tool (even one from the same set of techniques) is used."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "92879d84ec58": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "However, the majority of conceptual clustering algorithms frequently provide data that is challenging for inexperienced analysts to interpret. If-then rules are produced via rule induction algorithms, which are simple to comprehend."
+        },
+        {
+          "page": 168,
+          "quote": "The analysis excludes any attributes that cannot be used to differentiate between several objects. Decision rules are generated using the remaining attributes."
+        },
+        {
+          "page": 172,
+          "quote": "The modelling outputs are assessed for utility, innovation, and understandability in the final two stages of the KDD process, after which the outputs are put to use."
+        },
+        {
+          "page": 172,
+          "quote": "Teaching the IW researchers how to use the data preparation and modelling tools was part of the case study’s deployment phase."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "6eaf1b8dda68": {
+      "section": "case_study",
+      "sectionRef": "CS",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "Multiple repetitions of this phase may be necessary, either by choosing a different modelling technique completely or by changing model parameters within the same modelling technique."
+        },
+        {
+          "page": 171,
+          "quote": "Choosing a modelling technique is the first step in the KDD process’ data modelling phase."
+        },
+        {
+          "page": 172,
+          "quote": "The rough sets technique was unable to do so due to the volume of noise in this data set; as a result, the analyst should carefully review the resultant rules to ensure that they make sense."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "d415fedd518b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "Further investigation found a strong correlation between the heat exchanger’s activity and the time of day."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "42dfe2c8b940": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "The rough sets technique was unable to do so due to the volume of noise in this data set; as a result, the analyst should carefully review the resultant rules to ensure that they make sense."
+        },
+        {
+          "page": 172,
+          "quote": "To categorise energy usage, a new model was created using simply the outside air temperature"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0c803b57ebc0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "it is typically incorrect to infer a causal relationship between the left and right hand sides of a rule created through rough sets analysis. In this instance, we did presume a causal relationship based on the topic expertise"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "2720c3c5335e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "given our primary objective was to validate current domain knowledge rather than uncover unique patterns, it made logical to consult the IW’s domain experts to determine which elements each model needed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c8ffc789170d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "Multiple repetitions of this phase may be necessary, either by choosing a different modelling technique completely or by changing model parameters within the same modelling technique."
+        },
+        {
+          "page": 172,
+          "quote": "The new model demonstrated that from early in the morning to mid-afternoon, it was most likely that the heat exchanger would run outside of the control rules."
+        },
+        {
+          "page": 172,
+          "quote": "Five of the eight rules we produced had an accuracy value over 77%, and all of the rules had an accuracy value over 55%, making the new model considerably clearer."
+        },
+        {
+          "page": 172,
+          "quote": "it is typically incorrect to infer a causal relationship between the left and right hand sides of a rule created through rough sets analysis."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3d14f8ec6e21": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "A hierarchical representation of the KDD process is provided by the CRoss- Industry Standard Process Model for Data Mining (CRISP-DM)."
+        },
+        {
+          "page": 171,
+          "quote": "The IW case study unmistakably belongs to the category of data mining tasks called “concept description,” which “aims at a comprehensible description of ideas or classes.”"
+        },
+        {
+          "page": 169,
+          "quote": "To identify the broad characteristics of each attribute, a series of summary statistical tests were performed on the data for each of the sensor attributes."
+        },
+        {
+          "page": 172,
+          "quote": "They will continue to utilise these tools to comprehend the patterns in their data, enhance their control techniques, keep track of how well those tactics are working, and keep an eye on how well their sensors are working."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

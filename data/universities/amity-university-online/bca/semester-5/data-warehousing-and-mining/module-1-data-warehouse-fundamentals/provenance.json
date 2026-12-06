@@ -1,0 +1,1588 @@
+{
+  "source": {
+    "pdf": "data-warehousing-and-mining.pdf",
+    "sha256": "779f66af2d89bbe2dc869f54aacf5f4cd8351aeb0b74f64333a7213df623d561",
+    "pages": 289
+  },
+  "generatedAt": "2026-12-05T06:09:46.827Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "6717ce7cb8a7": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Cloud computing provides enterprise firms with the opportunity to outsource computing infrastructure so that they may concentrate on their core skills with more efficiency"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "1c25c907fd7b": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "the Internet is frequently depicted as a cloud in network diagrams. This highlights the Internet's enormous reach while also reducing its complexity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cd75ea8fa90d": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "There is no requirement to purchase servers, lease a data centre, or manage any physical computing infrastructure. As a result, IT costs for businesses that utilise the cloud are frequently lower, simpler to estimate, and more predictable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7c8f8f9a74bf": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "Business can dynamically scale their resource consumption up or down as needed using enterprise cloud computing. As a result, obstacles to innovation are reduced and the upfront capital costs of introducing a new product or testing a new service are reduced."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9ccbc0bd1dd3": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "When database services are merely invoked by application developers and the database is taken care of, true database as a service (DBaaS) has been attained."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3b037504708a": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "The DBaaS may automatically add a new database instance to share the load if this requirement is surpassed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a6dc218424f7": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "The developer is in charge of the database's logical administration, which includes table tuning and query optimization."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "40f3af6e0c8c": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "Though the costs of technology, software, and networks are anticipated to decrease over time, the costs of people do not. People costs will most likely dominate computing solution costs in the future."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "ef850596e84c": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "A single huge corporation with several individual databases that can be transferred to the organization's private cloud."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "081e86c376a6": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Elasticity is essential to meet user SLAs (Service Level Agreements) while lowering infrastructure, power, and administration costs for the cloud provider."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c1d9a7608544": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Private clouds, on the other hand, give IT departments entire control over the performance and availability service levels they provide, as well as the capacity to efficiently implement data governance standards and auditing policies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8b85f377be04": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "The three major difficulties that DBaaS providers must handle are efficient multi-tenancy, elastic scalability, and database privacy."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "064ff3453b53": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "MaaS enables enterprises to fully leverage the benefits of their converged network by recognising and resolving problems faster, more precisely, less expensively, and with greater visibility than silos alone."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "9ddb05eb373f": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "It is extremely tough and expensive to administer that environment because each client or customer requirement is unique."
+        },
+        {
+          "page": 16,
+          "quote": "it is very simple and cost effective to contract the services of a third party who has the necessary tools, hardware, simulators, or devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "090aafdffa8c": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "TaaS is best suited for specific testing efforts that do not necessitate extensive understanding of the architecture or system."
+        },
+        {
+          "page": 20,
+          "quote": "TaaS may not be the best option for enterprises that want in-depth knowledge of their infrastructure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2bc680c64964": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "They revolve around the fact that the company paying for the service is not required to host or maintain the testing processes and technology."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "443a1bf21903": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Less-biased testers: The test is being carried out by a third party with little understanding of the product or firm. The test is not influenced by internal personnel."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "594b7aad492a": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Instead of maintaining a huge tape library and arranging for tape vaulting (storage) elsewhere, a network administrator who utilisesSTaaS for backups could designate what data on the network should be backed up"
+        },
+        {
+          "page": 21,
+          "quote": "If the company’s data becomes corrupted or lost, the network administrator can contact the STaaS supplier and seek a copy."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5c41ecccf3af": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "Customers can use block storage to provision block storage volumes for lower-"
+        },
+        {
+          "page": 22,
+          "quote": "Object storage systems, which have a high latency, are utilised in data analytics, disaster recovery, and cloud applications."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f82d799b66a4": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "Because security measures vary by provider, security can be both an advantage and a negative. Data is often encrypted both during transmission and at rest."
+        },
+        {
+          "page": 22,
+          "quote": "Users may wind up sending business-sensitive or mission-critical data to the cloud, making it crucial to select a dependable service provider."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "7f0092209a96": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "Limited customization: The cloud infrastructure is less adaptable because it is owned and managed by the service provider."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "246d8250b2ed": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "John McCarthy, a computer scientist, developed a time-sharing idea that enables the company to use a pricey mainframe concurrently."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "34923cf96c40": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "Xen, commonly known as the Virtual Machine Monitor (VMM) as a hypervisor, is a software system that enables many virtual guest operating systems to be run concurrently on a single machine."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "160ac0f77782": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "In distributed computing, a single task is divided into several parts, with separate machines handling each part. Because the computers are connected, they may speak to one another to address the issue."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a66b20eda52b": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "Grid computing allows network computers to collaborate on a job and act as a single supercomputer."
+        },
+        {
+          "page": 28,
+          "quote": "It is designed to handle multiple little problems while solving problems that are too big for a supercomputer to handle."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4d8b85df3799": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "Through the use of software, virtualization may divide the hardware components of a single computer, such as processors, memory, storage, and more, into several virtual computers, commonly referred to as VMs."
+        },
+        {
+          "page": 29,
+          "quote": "virtualization enables a considerably more efficient use of physical computer hardware, enabling an organisation to get a higher return on its hardware investment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ffd65e084f6a": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "clients are dependant (i.e. locked in) on the deployment of a single Cloud provider and cannot migrate to another vendor in the future without incurring large costs, regulatory constraints, or technological incompatibilities"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "55825eefe5e9": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "Downtime is the most common cloud computing difficulty, as no cloud provider guarantees a platform free of downtime."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "373622082b47": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "Securities are also the customer’s liability since they must have a good password, not share the password with others, and regularly update the password."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "263c767de59f": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "Cloud computing is inexpensive, but changing the cloud to meet customer demand can be costly at times."
+        },
+        {
+          "page": 31,
+          "quote": "Furthermore, data transport from the Cloud to the premises can be pricey at times."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "23318b434278": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "the European Union’s Data Privacy Directive clearly stipulates that “data can only leave the EU if it goes to a ‘higher degree of security’ country.”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5afeffd72e12": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "Infrastructure as a service, or cloud computing, is the very first and most fundamental layer (Iaas)."
+        },
+        {
+          "page": 33,
+          "quote": "The Platform as a Service (PaaS) layer is the central layer"
+        },
+        {
+          "page": 34,
+          "quote": "The SaaS, or actual software, is the third cloud tier (Software as a service)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "47e1fbc3b8bd": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "The SaaS vendor is responsible for sending and managing the IT framework (servers, working framework programming, databases, server farm space,"
+        },
+        {
+          "page": 34,
+          "quote": "An app is rented out by organisations, and consumers connect to it online, typically through a web browser."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "428735e51c1f": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "the customer does not have to deal with the concealed equipment in the cloud foundation, but he does have control over the working frameworks, stockpiling, and conveyed applications."
+        },
+        {
+          "page": 35,
+          "quote": "companies and organisations can utilise their own platforms and applications inside the infrastructure that a service provider provides."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7bb7f2a623c3": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "it involves reducing the amount of coding required because the platform already has pre-coded application components."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7b30182d1eae": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "This allows companies to invest in high-end enterprise apps without having to set them up or manage them."
+        },
+        {
+          "page": 34,
+          "quote": "All businesses can now afford it because they just have to pay for the services they actually utilise."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4d1847ef19d6": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "private cloud usage can be significantly more secure than public cloud usage. Only the organisation and its designated partners may approach work on a specific Private cloud."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3904b8a4b69b": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "A hybrid cloud is a private cloud that is linked to at least one outside cloud administration, is centrally managed, provisioned as a solitary unit, and is protected by a secure system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ef8ed3c2a189": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "Framework shared by a few organisations for a common purpose that may be directed by them or an outsider expert co-op"
+        },
+        {
+          "page": 37,
+          "quote": "These organisations are typically based on an agreement between similar business associations, for example, money keeping or instructional associations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "09ad295207d5": {
+      "section": "mcq",
+      "sectionRef": "1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "A comparable architecture is a virtual-private cloud, in which an open cloud is used privately and is linked to the client’s server farm’s internal resources."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9a7af5e216f3": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "constrained IT and dedicated information security resources, which causes them to give this sector little attention. For these companies, a public cloud service provider’s (CSP) level of security may be higher."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "206760d3b00c": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "Because browsers can’t generate XML-based security tokens on their own, the current browser-based authentication protocols for the cloud are insecure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f39b9a8ae21d": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "The Virtual Network Framework, which consists of three layers (routing layer, firewall, and shared network) and tries to regulate intercommunication among VMs installed in physical computers with improved security"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7b0533ea9275": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "cloud community watch services, which constantly analyse data from millions of CSUs to find newly inserted malware threats. Community services receive greater web traffic than individual CSPs"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b635c2399657": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "Implementing a proxy-based firewall/NAT traversal solution that maintains the security of on-premise applications while enabling SaaS applications to interface with them without requiring firewall reconfiguration can solve these problems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a806ff1edac0": {
+      "section": "mcq",
+      "sectionRef": "1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "This subarea contains rules for preventing one of the parties to a cloud interaction from rejecting the interaction."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "60093dc6b9e4": {
+      "section": "mcq",
+      "sectionRef": "1.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "A cloud-based application’s updates often happen immediately and are accessible after logging in. The most recent version of a web-based application is typically immediately accessible without the requirement for an upgrade."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "80098870dbaf": {
+      "section": "mcq",
+      "sectionRef": "1.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "Applications that run on the cloud do not require a powerful machine to run them. While running on the cloud, apps don’t require the computing power, hard disc space, or even a DVD drive"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f12a76f6ad70": {
+      "section": "mcq",
+      "sectionRef": "1.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "Any other user that accesses the web-based programme has access to all documents created by it. When all users share documents and apps in the same cloud, there are fewer format mismatches."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a69fad94f42b": {
+      "section": "mcq",
+      "sectionRef": "1.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "We are unable to fully take use of the benefits of the clouds due to insufficient internet connectivity. Again, high latency can cause poor performance even with a high capacity satellite connection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "49c151c1ad77": {
+      "section": "mcq",
+      "sectionRef": "1.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "On a distant server, the application and services are running. Because of this, businesses employing cloud computing have little control over how the hardware and software work."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "197753110e77": {
+      "section": "mcq",
+      "sectionRef": "1.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Since all of the data is automatically backed up on the cloud, cloud computing allows for quick data recovery. In personal business servers, data recovery is very expensive or not possible"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "917bb080a8c3": {
+      "section": "mcq",
+      "sectionRef": "CS",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Value-added services only provide a small portion of the revenue in almost all IDCs, while basic collocation services account for the majority of it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "12254f8cac6a": {
+      "section": "mcq",
+      "sectionRef": "CS",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "The resources of IDC centres, including servers, storage, and networks, are combined into a vast resource pool through cloud computing, thanks to virtualization technologies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "557c56e64ce0": {
+      "section": "mcq",
+      "sectionRef": "CS",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "offers plug-and-play technological infrastructure with marginal management expenses that are almost nil in the market tail."
+        },
+        {
+          "page": 51,
+          "quote": "operators can considerably expand their product lines within a given investment scope and provide a variety of services by automatically allocating resources."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "07407c35923c": {
+      "section": "mcq",
+      "sectionRef": "1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Applications and services made available through the Internet are referred to as cloud computing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "12aa40377211": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "Database-as-a-Service (DBaaS) is a service that supports applications and is administered by a cloud operator (public or private), freeing the application team from having to handle routine database management tasks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b07418f003e6": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "TaaS, or Testing as a Service, is an outsourcing model in which software testing is performed by a third-party service provider rather than by organisation employees."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ab68d3b702f1": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "A mainframe is a robust computer that frequently acts as the primary data store for an organization’s IT infrastructure. It communicates with users through less capable hardware, such as workstations or terminals."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ac241871ffad": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "In contrast to a mainframe computer, a cluster can be expanded by adding new nodes or upgraded to a higher standard."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fa4eae047cf5": {
+      "section": "mcq",
+      "sectionRef": "1.3",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "The client does not deal with the foundation (including the operating system, servers, working frameworks, and capacity), but he does control sent apps and, maybe, their configurations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9649460d0697": {
+      "section": "mcq",
+      "sectionRef": "1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "goal was to connect everyone on the planet and enable universal access to data and applications."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c7df7e9d3216": {
+      "section": "brief",
+      "sectionRef": "1.1.1",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "Database-as-a-Service (DBaaS) is a service that supports applications and is administered by a cloud operator (public or private), freeing the application team from having to handle routine database management tasks."
+        },
+        {
+          "page": 15,
+          "quote": "Relieving the end developer/user of database administration, tuning, and maintenance tasks, while providing high performance, availability, and fault tolerance"
+        },
+        {
+          "page": 14,
+          "quote": "All physical database administration chores, such as backup, recovery, managing the logs, etc., are managed by the cloud provider."
+        },
+        {
+          "page": 15,
+          "quote": "The three major difficulties that DBaaS providers must handle are efficient multi-tenancy, elastic scalability, and database privacy."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "ac11f268a0f2": {
+      "section": "brief",
+      "sectionRef": "1.1.3",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "TaaS, or Testing as a Service, is an outsourcing model in which software testing is performed by a third-party service provider rather than by organisation employees."
+        },
+        {
+          "page": 19,
+          "quote": "A corporation lacks the necessary skills and resources to conduct internal testing."
+        },
+        {
+          "page": 20,
+          "quote": "To conduct the test, a scenario and environment are built. In software testing, this is known as a user scenario."
+        },
+        {
+          "page": 21,
+          "quote": "Less-biased testers: The test is being carried out by a third party with little understanding of the product or firm."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "8a843f722dc5": {
+      "section": "brief",
+      "sectionRef": "1.2.2",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "Clients are completely reliant on the cloud provider. In other words, the cloud provider must implement the appropriate security procedures to protect customer data."
+        },
+        {
+          "page": 31,
+          "quote": "Downtime is the most common cloud computing difficulty, as no cloud provider guarantees a platform free of downtime."
+        },
+        {
+          "page": 32,
+          "quote": "While it is straightforward to launch a new cloud app, it is more difficult to migrate an existing programme to a cloud computing environment."
+        },
+        {
+          "page": 32,
+          "quote": "Because of the heterogeneity of cloud semantics and APIs, technological incompatibility arises, posing a challenge to interoperability and portability."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1a5a2766b20f": {
+      "section": "brief",
+      "sectionRef": "1.3",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "Infrastructure as a Service (IaaS) refers to the sharing of hardware assets for the execution of administrations employing Virtualization technology."
+        },
+        {
+          "page": 34,
+          "quote": "The client does not deal with the foundation (including the operating system, servers, working frameworks, and capacity), but he does control sent apps and, maybe, their configurations."
+        },
+        {
+          "page": 34,
+          "quote": "The SaaS, or actual software, is the third cloud tier (Software as a service). This layer offers a comprehensive software solution."
+        },
+        {
+          "page": 35,
+          "quote": "The customer is frequently charged on a per-use basis. Amazon Elastic Cloud Computing (EC2), Amazon S3, and GoGrid are examples of IaaS."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "db1a1e25f813": {
+      "section": "brief",
+      "sectionRef": "1.5.2",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "they should undoubtedly assess their current IT infrastructure, consider any workload or application restrictions, and assess whether their current issues and limitations will be resolved or eliminated by the cloud."
+        },
+        {
+          "page": 46,
+          "quote": "Since all of the data is automatically backed up on the cloud, cloud computing allows for quick data recovery. In personal business servers, data recovery is very expensive or not possible"
+        },
+        {
+          "page": 47,
+          "quote": "Software that is accessible from the cloud may incur additional fees that do not apply when it is installed on-site or used at home."
+        },
+        {
+          "page": 48,
+          "quote": "On a distant server, the application and services are running. Because of this, businesses employing cloud computing have little control over how the hardware and software work."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "7678a8f57b87": {
+      "section": "case_study",
+      "sectionRef": "CS",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "The demands of customers for load balancing, disaster recovery, data flow analysis, resource utilisation analysis, and other services cannot be met as a result."
+        },
+        {
+          "page": 50,
+          "quote": "Administrators may dynamically monitor, schedule, and deploy all of the resources in the pool using a cloud computing management platform, then make them available to users via the network."
+        },
+        {
+          "page": 51,
+          "quote": "The cloud computing technology would temporarily deploy more idle resources to support the demand on resources during peak hours to solve this problem."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "3820fb162594": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "The cloud computing technology would temporarily deploy more idle resources to support the demand on resources during peak hours to solve this problem."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "369f8feae0a4": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "IDC service providers bill clients depending on the terms of resource rental, and clients only have to pay for what they really utilise. This increases payment charge transparency"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ff15bacddc3d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "The existing cloud computing management platform can be expanded to accommodate additional resources when an IDC operator requires them, allowing them to be managed and deployed consistently."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a24bffab69e4": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "The timely release of new services is ensured by the automatic resource deployment and software installation, which can also shorten the time-to-market."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "04fc188753db": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Value-added services only provide a small portion of the revenue in almost all IDCs, while basic collocation services account for the majority of it."
+        },
+        {
+          "page": 50,
+          "quote": "A single resource management platform can result in improved IDC operation, scheduling effectiveness, resource utilisation in the centre, and decreased management complexity."
+        },
+        {
+          "page": 51,
+          "quote": "Cloud computing technology can lower the price of computing resources, electricity consumption, and human resource expenses by increasing the usage and management efficiency of resources."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f19c8949881e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "IDC customers are not required to purchase pricey software licences or expensive hardware up front. Instead, users only need to rent the hardware and software resources they actually need"
+        },
+        {
+          "page": 52,
+          "quote": "These businesses can achieve digital transformation with the aid of cloud computing with relatively little expenditure and fewer IT staff."
+        },
+        {
+          "page": 52,
+          "quote": "The IDC cloud computing unified service delivery platform enables users to submit customised requests and take advantage of numerous value-added services."
+        },
+        {
+          "page": 50,
+          "quote": "companies are permitted to timely modify the resources that they rent and pay fees based on resource utilisation as needed by business development needs."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1be93c5f6581": {
+      "section": "case_study",
+      "sectionRef": "1.5",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Three factors need to be considered while establishing the access control requirements:"
+        },
+        {
+          "page": 42,
+          "quote": "Virtual machine (VM) instance interconnection is one of the greatest problems with the cloud’s architecture."
+        },
+        {
+          "page": 43,
+          "quote": "By examining security-related events, security staff will be able to assess the status and application of security systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "4601fc87f37c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "In order to prevent potential issues caused by role name conflicts, cross-level management, and the makeup of tenants’ access control, needs should be aligned to the specific context of the multi-tenant environments."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "78cc24b654d9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "this method evaluates the vulnerabilities of each virtual machine (VM) in an infrastructure and then combines these results into a general evaluation of the multitier infrastructure’s vulnerabilities using attack graphs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "bbe27542bb36": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "This could involve the usage of authenticate code and digital signatures, which are very effective and resistant to Byzantine failure, malicious data alteration assaults, and even server collusion attacks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "31dc4116a003": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "A service portfolio provides a commercial value assessment of the cloud service provider’s offerings."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9c78b552f9ea": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "The CSUs typically access cloud environments through a web application, which is frequently thought of as CC’s weakest link."
+        },
+        {
+          "page": 42,
+          "quote": "Isolation, which ensures that one VM cannot harm another VM running on the same host, is a major issue in virtualization."
+        },
+        {
+          "page": 42,
+          "quote": "The SaaS Role Based Access Control (S-RBAC) model, the reference architecture outlined in, and the reference architecture including the idea of “interoperable security” are solutions that satisfy these needs."
+        },
+        {
+          "page": 41,
+          "quote": "IAM are strategies that impose rules and policies on CSUs using a variety of tactics, such as enforcing login passwords, giving CSUs access, and provisioning CSU accounts"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "194063aafdbc": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "This relates to how well various components are guarded against unauthorised and purposeful corruption."
+        },
+        {
+          "page": 43,
+          "quote": "a malicious user in control of one VM may attempt to take over the resources of other VMs, exhaust all system resources"
+        },
+        {
+          "page": 44,
+          "quote": "In order to protect sensitive information from being obtained by unauthorised parties. It incorporates anonymity and secrecy, two features of privacy."
+        },
+        {
+          "page": 44,
+          "quote": "It makes it possible to capture visitor information and makes it exceedingly difficult for CSUs to misrepresent visitors’ identity information."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    }
+  }
+}

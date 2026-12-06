@@ -1,0 +1,1823 @@
+{
+  "source": {
+    "pdf": "data-warehousing-and-mining.pdf",
+    "sha256": "779f66af2d89bbe2dc869f54aacf5f4cd8351aeb0b74f64333a7213df623d561",
+    "pages": 289
+  },
+  "generatedAt": "2026-12-05T11:38:58.281Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "cadc56248a88": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "The study of text analysis is older than the study of internet search. It has been a part of efforts to teach computers to understand natural languages"
+        },
+        {
+          "page": 241,
+          "quote": "Search engines work by indexing a certain Web site’s content and letting users search these indices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5c00801cb89f": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "it can be used to extract important textual information, classify documents, and produce summaries when manual analysis is impossible due to a large number of documents."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b8720de42d2a": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "White-space delimiters in English are used as simple syntactic rules for tokenization, and tokens are changed to their canonical forms (e.g., “reading” becomes “read,” “is,” “was,” and “are” becomes “be”)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "9515087fb5a0": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "A Euclidean axis is represented by each canonical token. Vectors in this n-dimensional space are documents. The tth coordinate of a document d is just n if a token t called term appears n times in it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0177f84f6c79": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "These illustrations fail to convey the reality that some keywords, such as “algorithm,” are more significant in determining document content than others, such as “the” and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4a29dd4e51e9": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "all of these textual models treat documents as collections of terms rather than paying attention to the order in which the terms are used. As a result, they are referred to as bag-of-words models"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "415d1c8141a0": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "can be represented visually inside a semantic landscape wherein dissimilar documents are positioned farther away and similar documents are grouped together in the semantic space."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "334618e17731": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "Indirect evidence, for instance, frequently enables us to draw semantic links between works that might not even use the same terms."
+        },
+        {
+          "page": 242,
+          "quote": "the co- occurrence of the phrases “vehicle” and “auto” in a group of papers may suggest that these terms are connected."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "81ac515acbbc": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "Text mining can be defined as the process of analysing text to extract interesting, nontrivial information that is valuable for specific objectives. Text mining is about looking for semantic patterns in text."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9453fc7df832": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "Finding patterns and connections between papers via document-based IF mining."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d5f8e5ccc2fa": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "Finding patterns and connections between things and concepts through mining a concept-based IF."
+        },
+        {
+          "page": 244,
+          "quote": "This group includes text-mining activities including association discovery and predictive modelling."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2854300ea78b": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "The general strategy is to combine or cluster papers together based on their similarity and then display the groups or clusters as 2D or 3D graphics."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "963bf63fa9e3": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "Synonym, polysemy, and antonym usage in the document text causes problems for text mining methods that use both in the same context. It is challenging to classify these texts and words."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "518bc18405d2": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "Spatial queries are those that are made on these spatial data and use spatial parameters as predicates for selection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2ded08c6951e": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "Since conventional indexes are unable to organise multidimensional coordinate data, this query cannot be processed using a conventional B+-tree index based on customer zip codes or other nonspatial properties."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4ce67cabeace": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "Geographical Information Systems (GIS) are the systems that control geographic data and related applications; they are utilised in fields including environmental applications, transportation systems, emergency response systems, and combat management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cbd08086a22a": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "The shortest path between two points and the connectivity between nodes or regions in a graph can both be found with the use of flow analysis methods."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "036c857cd318": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "To find spatial correlations within and among mapped data layers, spatial analysis operations— often utilising statistical methods—are performed. A prediction map, for instance, may be made to show where clients for specific goods are most likely to be found"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9341b5be60b6": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "A DTM’s x, y, and z dimensions stand in for the horizontal plane and the corresponding x, y coordinates’ spot heights, respectively."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1b30f00b38ed": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "The descriptive information that GIS systems attach to map features is known as attribute data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d56af72fa6e7": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "A series of connected lines can approximate the spatial features of things with length, such as highways or rivers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "3e89eb5f396c": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "field models are frequently used to model continuous spatial data, such as terrain elevation, temperature data, and soil variation characteristics."
+        },
+        {
+          "page": 248,
+          "quote": "object models have historically been used for applications such as transportation networks, land parcels, buildings, and other objects"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d591bf52aa2a": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "When topological transformations are used, topological features remain unchanged. After transformations like rotation, translation, or scaling, their attributes remain unchanged."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "772b170ac6a1": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "To express predicates regarding the concavity/convexity of objects as well as other spatial relations, projective operators such as convex hull are utilised"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a3ad83a34526": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "they are also used to measure several global features of single objects (such as the area, relative size of an object’s sections, compactness, and symmetry)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f0c2740257ca": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "are static in the sense that their application has no impact on the operands. For instance, the curve itself is unaffected by the length of the curve."
+        },
+        {
+          "page": 249,
+          "quote": "The objects on which dynamic operations act are changed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f0e070cf0e24": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "Nearest neighbor query: locates the closest instance of a specific type of object at a specified location."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "55a666d8c952": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "Spatial joins or overlays: usually connects objects of two different types depending on some spatial condition, such as the objects’ spatial intersection, overlap, or proximity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "73d17b47d76c": {
+      "section": "mcq",
+      "sectionRef": "5.1.2c",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "For data that is evenly dispersed, like satellite imagery, this structure is helpful. The fixed-grid structure, however, is rigid, and its directory may be both sparse and extensive."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c3f65d4b0980": {
+      "section": "mcq",
+      "sectionRef": "5.1.2c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "Except for the root node, every node must be at least halfway full. Since M/2 <= m <= M, a leaf node that is not the root should have m entries (I, object-identifier)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "604b20fc3917": {
+      "section": "mcq",
+      "sectionRef": "5.1.2c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "An index structure for a spatial join precomputes a spatial join operation and stores the pointers to the related objects. The performance of recurrent join queries over tables with slow update rates is enhanced by join indexes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f812d22dc7fd": {
+      "section": "mcq",
+      "sectionRef": "5.1.2c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 251,
+          "quote": "Identifying the locations of nests in a wetland based on the importance of other qualities (such as vegetation durability and water depth) is an example of the spatial classification problem, also known as the location prediction problem."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "09774320d8da": {
+      "section": "mcq",
+      "sectionRef": "5.1.2c",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 251,
+          "quote": "In contrast to items, spatial predicates are used to establish spatial association rules. If at least one of the Pis or Qjs is a spatial predicate"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "137e9e87c63e": {
+      "section": "mcq",
+      "sectionRef": "5.1.2c",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 251,
+          "quote": "Given that data is embedded in continuous space, the concept of a transaction is absent in spatial contexts. Partitioning space into transactions would cause interest metrics, such support or confidence, to be overestimated or underestimated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "3a7758a0ef6c": {
+      "section": "mcq",
+      "sectionRef": "5.1.2c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 252,
+          "quote": "A spatially referred object is considered an outlier if its nonspatial attribute values considerably deviate from those of other spatially referenced objects in its immediate vicinity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5a9c26740b85": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 255,
+          "quote": "Web usage mining is the process of obtaining valuable information from log data about how users interact with websites."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6aeff2c800be": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 253,
+          "quote": "When content mining, we completely disregard how users interact with a particular web page or how other web pages link to it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8988a8770882": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 253,
+          "quote": "The issue of abundance arises when search queries produce an excessive amount of results."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9a2a13155b96": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 253,
+          "quote": "Suffix Tree Clustering (STC): STC uses phrase clustering rather than keyword frequency clustering."
+        },
+        {
+          "page": 253,
+          "quote": "STC tries to cluster the document in a more relevant way by taking the material’s phrase order into account."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bdc5079e8fa8": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 254,
+          "quote": "R(X, Y) = {S(X) ∩ S(Y)} / {S(X) ∪ S(Y)}"
+        },
+        {
+          "page": 254,
+          "quote": "Resemblance is defined as the total number of shingles that are shared by two documents X and Y, divided by the total number of shingles in both documents"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "33211b7ae262": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 254,
+          "quote": "The text is separated into sets using a continuous L-word sequence. These patterns are referred to as shingles."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "36a881c79e51": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 255,
+          "quote": "However, difficulties arise because it is common for users to return to a node while web traversing, whereas in market basket, no equivalent structure is possible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "37d22f852df2": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "A good authority is a page that is linked by many distinct hubs, and a good hub is a page that points to many other pages."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e021b9d3d1b5": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 258,
+          "quote": "Assuming the original hub weight vector is 1, the authority weight vector is created by multiplying the initial hub weight vector by the transposed matrix A"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "55f53c9db66b": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 259,
+          "quote": "Media Format Data: Data concerning the format of the media after it has undergone the acquisition, processing, and encoding stages, including sampling rate, resolution, encoding method, etc."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b626a18d1d37": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 259,
+          "quote": "Media keyword data: Keywords that describe how data is produced. It also goes by the name of “content descriptive data.”"
+        },
+        {
+          "page": 260,
+          "quote": "Media Feature Data: Information that is depending on the content, such as the distribution of colours, types of textures, and shapes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "280e467d4627": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 260,
+          "quote": "No matter how big they were originally, each image is given an 8 X 8 grid."
+        },
+        {
+          "page": 260,
+          "quote": "whereas the colour layout vector stores the most prevalent colour for each of the 64 cells."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "d0ee4f66e3f0": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 261,
+          "quote": "In the case of multimedia data cubes, this dimensionality plague is very severe. Color, orientation, texture, keywords, and other characteristics may be represented as several dimensions"
+        },
+        {
+          "page": 261,
+          "quote": "Many of these traits, however, are set-oriented rather than single-valued."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "02ca387a2de8": {
+      "section": "mcq",
+      "sectionRef": "5.2.2-5.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 262,
+          "quote": "A consumer can be identified as a member of a commercial firm if they place more calls during daytime business hours."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "587c39cea960": {
+      "section": "mcq",
+      "sectionRef": "5.2.2-5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 261,
+          "quote": "But rather than separating data by isolated phone call levels, we should do so by client level. Thus, the consumer calling pattern can be discovered by effective data extraction."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "499083578aee": {
+      "section": "mcq",
+      "sectionRef": "5.2.2-5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "The report of the suspected call behaviour can also be compared to the generic fraud characteristics to accomplish this. They can be identified if the call pattern resembles that of generic frauds."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "60cecc3ce813": {
+      "section": "mcq",
+      "sectionRef": "5.2.2-5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "When frauds are incorrectly classified, the company may suffer losses. They must therefore be aware of the relative cost of dropping a phoney call and blocking a person suspected of engaging in fraud"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8f06d7d50226": {
+      "section": "mcq",
+      "sectionRef": "5.2.2-5.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "Recency simply refers to the most recent or nearby time the consumer made a transaction. Frequency is the frequency of the purchase, and monetary value is the sum of the consumers’ purchases."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "93edf2e3ea39": {
+      "section": "mcq",
+      "sectionRef": "5.2.2-5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "However, if we look at this loyalty card from the retailer’s perspective, market-based analysis programmes will be layered within to gather information about the transaction."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3275782af019": {
+      "section": "mcq",
+      "sectionRef": "5.2.2-5.2.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 265,
+          "quote": "Lead generation is the process by which a business obtains prospective clients’ contact information. Following lead generation, sales and marketing collaborate to turn leads into clients."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c01d905f1fb3": {
+      "section": "mcq",
+      "sectionRef": "5.3-5.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 266,
+          "quote": "Banks examine all of this data and look for patterns that can help them forecast that specific consumers could be interested in personal loans, etc."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "ebf870fe6cde": {
+      "section": "mcq",
+      "sectionRef": "5.3-5.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 267,
+          "quote": "The subscription scam involves gathering client information, such as name, address, and ID proof information, primarily via KYC (Know Your Customer) documentation. While there is no purpose to pay for the service by utilising the account"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "cbc6ebd82bf3": {
+      "section": "mcq",
+      "sectionRef": "5.3-5.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 267,
+          "quote": "Superimposed frauds begin with a legitimate account and lawful activity, but they later result in overlapped or imposed behaviour by someone else who is utilising the services illegally rather than the account holder."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "eab0dc9ea02c": {
+      "section": "mcq",
+      "sectionRef": "5.3-5.3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 268,
+          "quote": "To choose and create discriminating qualities, association and correlation analysis, and aggregation are used."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "5f949642fded": {
+      "section": "mcq",
+      "sectionRef": "5.3-5.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 268,
+          "quote": "The analysis of a sizable amount of time-stamped data will provide clinicians with knowledge on the course of the disease. Therefore, systems capable of temporal abstraction and reasoning are crucial in this scenario."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "66693b490122": {
+      "section": "mcq",
+      "sectionRef": "5.3-5.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 270,
+          "quote": "it sometimes takes a while for these advancements to be used in actual clinical settings. Organizations can swiftly implement the newest medical standards thanks to a robust content system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "135421261d98": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 272,
+          "quote": "is frequently used interchangeably with the word “data mining,” but it actually refers to a broader process of which mining is a part."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0b15e1ad6486": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 273,
+          "quote": "Scientific equipment, such as satellites and microscopes, may quickly and efficiently collect terabytes of data and collect millions of data points. The observations can be made simpler with a methodical, automated approach without compromising the accuracy of the data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d57058219cb1": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 273,
+          "quote": "Opinion mining is a subfield of text mining, information retrieval, and natural language processing that involves taking human thoughts and perceptions out of unstructured texts in order to assess the feelings of social media users."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b6ea2b694d94": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "may have hundreds of attributes for each relation, the DM algorithms applied to this dataset may fail if the data was generated manually and erroneously and had the improper default values specified."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dbd8af7cde65": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 276,
+          "quote": "collaborative filtering can be used to personalise content by matching people based on shared interests and, in a similar vein, using these users’ preferences to generate suggestions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "30847cc7d019": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 276,
+          "quote": "The true issue in retail is tracking less obvious product affinities and capitalising on them."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "69530b4ab05b": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 278,
+          "quote": "Unusual occurrences, like customer churn, bank credit card fraud, and mobile free default, have considerable economic value in several company sectors."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1468abe335e2": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "robo-advisors are sophisticated algorithms created by firms like Betterment and Wealthfront to tailor a financial portfolio to the objectives and risk tolerance of each individual customer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2b0930e4da8a": {
+      "section": "mcq",
+      "sectionRef": "5.3.3-5.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "A majority of the users in the system agree to verify each transaction in the public database. Information cannot be deleted once it has been entered."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0b53ab5a0c9b": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 284,
+          "quote": "Text Categorization: To classify the text into one of the user-defined categories."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2ccfba71e6e1": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 284,
+          "quote": "Text Clustering: To divide texts into various clusters based on their significant relevance."
+        },
+        {
+          "page": 284,
+          "quote": "Clustering:It is an unsupervised learning method that groups texts together based on their shared traits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2b0c20555497": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 284,
+          "quote": "Information extraction: The technique of information extraction involves sifting through materials to find meaningful terms."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "87711b4233dc": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 285,
+          "quote": "Network intrusion: Any unapproved operation on a digital network is referred to as a network intrusion."
+        },
+        {
+          "page": 267,
+          "quote": "Any unapproved operation on a digital network is referred to as a network intrusion. Theft of priceless network resources is a common aspect of network invasions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9483c6de9b43": {
+      "section": "brief",
+      "sectionRef": "5.1.1",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "White-space delimiters in English are used as simple syntactic rules for tokenization, and tokens are changed to their canonical forms"
+        },
+        {
+          "page": 241,
+          "quote": "A Euclidean axis is represented by each canonical token. Vectors in this n-dimensional space are documents. The tth coordinate of a document d is just n if a token t called term appears n times in it."
+        },
+        {
+          "page": 242,
+          "quote": "Despite being incredibly basic and unable to capture any part of language or semantics, this model frequently works effectively for the task in hand."
+        },
+        {
+          "page": 242,
+          "quote": "all of these textual models treat documents as collections of terms rather than paying attention to the order in which the terms are used. As a result, they are referred to as bag-of-words models"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "62cb05ace7ce": {
+      "section": "brief",
+      "sectionRef": "5.1.1",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "Text refinement is the process of taking free-form text documents and turning them into a selected intermediate form (IF), and knowledge distillation is the process of extracting patterns or knowledge from an intermediate form"
+        },
+        {
+          "page": 244,
+          "quote": "As a result, a concept-based representation is typically domain-dependent while a document-based IF is typically domain independent."
+        },
+        {
+          "page": 244,
+          "quote": "This group includes text-mining activities including association discovery and predictive modelling."
+        },
+        {
+          "page": 244,
+          "quote": "domain expertise can be applied as early as the text-refining step to boost parsing effectiveness and provide a shorter intermediate form."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9f2b737bced6": {
+      "section": "brief",
+      "sectionRef": "5.1.2b",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "spatial operators are used to record all the pertinent geometric details of the objects that are physically embedded in the space as well as the relationships between them."
+        },
+        {
+          "page": 249,
+          "quote": "Metric operators give a more detailed account of the geometry of the object."
+        },
+        {
+          "page": 249,
+          "quote": "Create, destroy, and update are the three basic dynamic operations."
+        },
+        {
+          "page": 249,
+          "quote": "Range query: identifies the objects of a specific type that are present within a specified spatial region or at a specified distance from a specified place."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1aab9e26228b": {
+      "section": "brief",
+      "sectionRef": "5.1.3",
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "Web structure is used to find hubs, or the websites that link to multiple authority websites, in addition to locating authority sites."
+        },
+        {
+          "page": 256,
+          "quote": "A good authority is a page that is linked by many distinct hubs, and a good hub is a page that points to many other pages."
+        },
+        {
+          "page": 258,
+          "quote": "Step 4: Multiply the authority weight matrix produced in step 3 by the adjacency matrix A to determine the updated hub weight vector."
+        },
+        {
+          "page": 258,
+          "quote": "page N4 has the highest authority for a certain term because it is related to the majority of highly ranked hub pages."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "55a0152f9515": {
+      "section": "brief",
+      "sectionRef": "5.2.2-5.2.4",
+      "evidence": [
+        {
+          "page": 261,
+          "quote": "But rather than separating data by isolated phone call levels, we should do so by client level. Thus, the consumer calling pattern can be discovered by effective data extraction."
+        },
+        {
+          "page": 262,
+          "quote": "In the event that the system isolates a network issue, this data must be divided, sorted, and stored in the correct sequence."
+        },
+        {
+          "page": 263,
+          "quote": "By profiling the data, the customer churn can be accurately predicted by their actions, such as their history of subscriptions, the plan they choose, and so on."
+        },
+        {
+          "page": 263,
+          "quote": "This fraud detection procedure can be improved by gathering data from the customer level rather than data at the individual user level."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "4b890c4a8dea": {
+      "section": "brief",
+      "sectionRef": "5.3-5.3.2",
+      "evidence": [
+        {
+          "page": 269,
+          "quote": "The threesystem approach is the finest method for expanding data mining beyond the bounds of academic study."
+        },
+        {
+          "page": 270,
+          "quote": "The system’s core is built upon the aggregation of clinical, patient satisfaction, financial, and other data into an enterprise data warehouse"
+        },
+        {
+          "page": 270,
+          "quote": "Driving change management over new hierarchical structures is part of the deployment system."
+        },
+        {
+          "page": 272,
+          "quote": "Data mining success is significantly hampered by missing, erroneous, and inconsistent data, such as information stored in multiple formats from several data sources."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a4de4fb5fed5": {
+      "section": "case_study",
+      "sectionRef": "CS",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "Recency, Frequency, and Monetary Value is referred to as RFM."
+        },
+        {
+          "page": 264,
+          "quote": "The market-based analysis is a method for examining and analysing a customer’s shopping behaviour in order to boost income and sales."
+        },
+        {
+          "page": 265,
+          "quote": "Lead generation is the process by which a business obtains prospective clients’ contact information."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "26f96c378840": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "Additionally, it can aid in bringing back trailing clients who frequently make smaller purchases."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f40155678f99": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "divide the customer base into groups of high-paid orders, medium-paid orders, and low-paid orders based on the amount of money spent on the order. According to pricing, this will either help introduce personalised packages"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5ffbcdd81302": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "Even without technological know-how, this is possible. To assess consumer purchases, commonly purchased or grouped items, Microsoft Excel platform is"
+        },
+        {
+          "page": 265,
+          "quote": "The IDs assigned to various transactions can be used to arrange the spreadsheets. This analysis aids in recommending to the customer goods that would go well with their present purchase"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "81ab6caf1323": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 265,
+          "quote": "It necessitates routine study of the sales and related data that occur on a specific platform at a specific period. The popularity of the promoted product will be determined by the traffic on social or network platforms."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2add37ce307b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "By identifying the source via which the buyer learns about that retailing platform, retailers can improve their advertising and draw in an entirely other demographic."
+        },
+        {
+          "page": 264,
+          "quote": "By retaining current and new clients by providing them with outcomes they are delighted with, RFM may increase its revenue."
+        },
+        {
+          "page": 264,
+          "quote": "RFM also helps to apply new marketing strategies to low-ordering clients and avoids requests from being sent to customers who are already engaged."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "ecc79602e59f": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "The market-based analysis is a method for examining and analysing a customer’s shopping behaviour in order to boost income and sales."
+        },
+        {
+          "page": 265,
+          "quote": "If the marketing campaigns are not launched with the proper planning, excessive spending on untargeted advertisements could result in a company’s demise."
+        },
+        {
+          "page": 265,
+          "quote": "In order to develop fresh campaigns for their current clients, businesses must first conduct a thorough customer analysis. Businesses can cluster or group specific clients who share characteristics."
+        },
+        {
+          "page": 265,
+          "quote": "Lead generation is the process by which a business obtains prospective clients’ contact information. Following lead generation, sales and marketing collaborate to turn leads into clients."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "bce2c97c7b67": {
+      "section": "case_study",
+      "sectionRef": "CS",
+      "evidence": [
+        {
+          "page": 276,
+          "quote": "It is commonly known that when customers visit an online site to make purchases, they typically leave behind some information that businesses can store in their database."
+        },
+        {
+          "page": 275,
+          "quote": "The following elements contribute significantly to a DM exercise’s success:"
+        },
+        {
+          "page": 277,
+          "quote": "The secret to corporate profitability is cost cutting. By analysing historical financial data, inventory data, and transaction data, you can quickly, thoroughly, and accurately grasp enterprise resource information"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "8e22de8ace18": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 276,
+          "quote": "Businesses can utilise user surfing information to determine whether a person is shopping on purpose, just browsing, purchasing something they are accustomed to or something new."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d7fc66f75794": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 277,
+          "quote": "By analysing historical financial data, inventory data, and transaction data, you can quickly, thoroughly, and accurately grasp enterprise resource information based on data mining technology."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "489099eb6d47": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 278,
+          "quote": "mining the transaction history data based on the data mining credit evaluation model to identify the customer’s transaction data characteristics, establish customer credibility level"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b0a7318259a0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "Ease of interface with legacy systems: Large businesses frequently use a number of legacy systems that produce enormous amounts of data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "967e25a98be3": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 276,
+          "quote": "The act of providing content and services that are tailored to individuals based on knowledge of their needs and behaviour is known as personalization."
+        },
+        {
+          "page": 276,
+          "quote": "Three categories can be used to categorise these systems: collaborative filtering, social data mining, and content-based systems."
+        },
+        {
+          "page": 277,
+          "quote": "Cross-sell and up-sell marketing highlight related items so that customers who buy printers may be convinced to purchase premium paper or cartridges."
+        },
+        {
+          "page": 277,
+          "quote": "Shopper profiles are created by using data mining to analyse market baskets over time in order to acquire a better understanding of who your customers truly are."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "56a9643c57cd": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "Rich data descriptions are available, therefore it is impossible to extract hidden patterns and links between different attributes unless the relations stored in the database are of a high degree."
+        },
+        {
+          "page": 275,
+          "quote": "The use of the rules produced by the transactional database will presumably decrease in the absence of, say, at least 100,000 transactions."
+        },
+        {
+          "page": 275,
+          "quote": "investments in the following DM activities would not be feasible unless a solid business case can be developed with ease."
+        },
+        {
+          "page": 275,
+          "quote": "System integration shouldn’t be burdened by additional overheads from a DM activity that is typically preceded by other exercises like extract, transformation, and loading (ETL), data filtering, etc."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,1745 @@
+{
+  "source": {
+    "pdf": "introduction-to-artificial-intelligence.pdf",
+    "sha256": "ab6e23b76728114023927b57f99a8410f95ff8370b4ea6fa257fe6ebaceef341",
+    "pages": 239
+  },
+  "generatedAt": "2026-12-05T12:02:16.384Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "7600b82aa6ba": {
+      "section": "mcq",
+      "sectionRef": "2.0",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "They are compromises between two demands: the necessity to keep such criteria straightforward and the requirement that they appropriately distinguish between excellent and bad options."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "04a09fde20d2": {
+      "section": "mcq",
+      "sectionRef": "2.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "The grand master finds it much easier to use the criterion of “looking” stronger than, instance, precisely deciding which move or moves results in a checkmate."
+        },
+        {
+          "page": 60,
+          "quote": "The fact that grand masters occasionally lose shows that their heuristics do not always guarantee making the best choice."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7a849336bad7": {
+      "section": "mcq",
+      "sectionRef": "2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "To find suitable game solutions, these strategies restrict the search to specific subspaces within the overall state space."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f55c599a405d": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "A subset of artificial intelligence called machine learning (ML) is the concept that computer programmes may automatically learn from and adapt to new data without human intervention."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "33285bc7f359": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "since we now consider these capabilities to be a component of any computer, machines that perform simple calculations or optical character recognition on text are no longer seen as containing artificial intelligence."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "02ad95993b9c": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "Goal test: It is a function that monitors the current state and reports whether or not the desired state has been attained."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "c9c54e027578": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "Path Cost: It is a function that gives each path a numerical cost."
+        },
+        {
+          "page": 63,
+          "quote": "Optimal Solution: if one solution is the least expensive one available."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b8d5b6d62fd4": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "PARENT = parent, ACTION = action, PATH-COST = parent.PATH-COST + problem.STEP-COST(parent.STATE, action)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "72a683b22aa9": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "When a goal node is located, these pointers also make it possible to extract the solution path; we then use the SOLUTION function to return the series of operations achieved by following parent pointers back to the root."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "190e14864869": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "nodes are. Furthermore, if the same world state is created using two different search methods, two distinct nodes may both contain it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b89473e778ec": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Completeness: Is it promised that the method will locate a solution when one exists?"
+        },
+        {
+          "page": 64,
+          "quote": "Optimality: Does the plan lead to the best resolution?"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "86dd45109aac": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "d, the depth of the shallowest goal node (i.e., the number of steps down the path from the root); and m, the maximum length of any path in the state space."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "6e1bd7690148": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "This is useful when the search algorithm receives the graph as an explicit data structure."
+        },
+        {
+          "page": 65,
+          "quote": "The graph in AI is usually endless and is frequently implicitly represented by the initial state, actions, and transition model."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "1b1837e04468": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "We can use the total cost, which combines the search cost and the path cost of the solution identified, to evaluate the success of a search algorithm,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "76747f52a348": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "As it simply contains instructions on how to traverse the tree and how to recognise leaf and goal nodes, it operates by brute force."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2d3f5b3d2665": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Follow these steps up until a satisfactory answer is found or no further answers can be thought of."
+        },
+        {
+          "page": 66,
+          "quote": "3. If a solution has been found, quit. otherwise return to step 1"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d71a4ad8c2ca": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Because we would need to produce a complete solution to the problem before it could be tested, the generate-and-test approach can be compared to the depth-first search technique."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "db7370298069": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "Take the middle road. In other words, do your search methodically while ignoring any intermediate routes that are unlikely to lead to the answer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "69eb208d79e7": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "The root node is expanded first, followed by all of its successors, and finally, all of the nodes’ successors are expanded in order to find the solution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8fae2957e266": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "It creates the root node’s leftmost successor and grows it until a dead end is encountered."
+        },
+        {
+          "page": 68,
+          "quote": "The process will be repeated until the goal state is attained, starting a new search on a different branch of the tree."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8cccc60a18a3": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "First In First Out is the data structure utilised for breadth first search (FIFO)."
+        },
+        {
+          "page": 69,
+          "quote": "The Last-In-First-Out data structure is utilised for DFS (LIFO)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9d97579e334f": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "This is due to the fact that in breadth first search, the longer paths are never investigated prior to having looked into the shorter ones."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "46d04c8e67c3": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "Because it only has to store one path from root to leaf node at a time, the DFS requires less space than other file systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "91a5393e7e08": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "the DFS cannot ensure that it will identify the best solution because it will cease searching as soon as a solution is found, even though this solution might not be the best one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "815ce764880a": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "The breadth first search does not lead to a dead end. This means that before the path truly comes to an end in a condition where there are no successors, it won’t continue down a single unproductive path for very long or forever."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e723963c0ffe": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 72,
+          "quote": "Because programming language, operating system, and processor power are all taken into account, time complexity is not a measurement of how long it takes to execute a certain method."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0ff598540965": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "complexity is different from auxiliary space, which is only additional or transient space. Another way to state it is Auxiliary space + space use by input values = Space Complexity"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b4f920c2c7b7": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "If a function is O(n), it is also O(n2) and O(n3)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9246b9f58752": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "From the definition : f(n) is Θ(g(n)) if there exists positive numbers c1, c2 and N such that c1g(n) <= f(n) <= c2g(n) for all n >= N."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "07ce95cec2e5": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "Average Case: For each potential input combination, you combine the running times and calculate the average in the average scenario."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "70a42975d00b": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "For recurrent solutions that make use of recursive trees or substitutions, for instance, the recursive process is a great technique to determine time complexity."
+        },
+        {
+          "page": 76,
+          "quote": "The iterative method derives its name from the fact that it parses an iterative algorithm line by line before adding the complexity"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7f5fb0e5f497": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 77,
+          "quote": "Even though an issue has a precise solution, getting there would be too expensive."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eaf3a830759d": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "Therefore, even if a solution exists, it may not be found if incorrect heuristic information is provided (or if the heuristic itself becomes incorrect)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b05bfa6085ec": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 80,
+          "quote": "Heuristic information is incorporated into the rules themselves, for example, the rules for a chess playing system may not only list the allowed moves but also a list of the writer’s deemed “reasonable and useful” moves."
+        },
+        {
+          "page": 80,
+          "quote": "the heuristic information is included into and used as a heuristic function to assess each particular problem condition and rank their desirability."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8c52143ff532": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 80,
+          "quote": "Combinatorial explosion problem is the name given to this circumstance. The number of states in this puzzle increases exponentially as the number of fundamental components increases."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f52287444d25": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "The lengths between any tilt in any board position and the matching tile in the usual goal position are added up to provide the heuristic function for this puzzle."
+        },
+        {
+          "page": 82,
+          "quote": "The move that reduces the value of the heuristic function should always be selected whenever a move (to relocate the tile) is being evaluated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "b4976cd52d43": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "The cost of opening a faulty node becomes infinite in issues where backtracking is impossible, which means that the search may go in the wrong direction and arrive at the incorrect solution to the problem."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "275cad34cc11": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "Another class of issues just require the reporting of the final state and do not require path reporting."
+        },
+        {
+          "page": 82,
+          "quote": "Applications in this category include vehicle routing, automatic programming, circuit design, job-shop scheduling, and portfolio management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "85fff7e67c6f": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "The present node data structure just requires the recording of a node’s state and the value of its objective function. It does not maintain a search tree."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4bed2f7617b1": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "This method looks at every node that borders the current state and chooses the one that is most near the goal state. This algorithm takes longer since it looks for more neighbours."
+        },
+        {
+          "page": 85,
+          "quote": "Only one neighbour node state is evaluated at a time, and the first one that minimises current cost is chosen and set as the current state."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "0e91d3638e58": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "Plateau: It is a flat region in the state space (like point E) where moving forward will not produce a better outcome than the current situation."
+        },
+        {
+          "page": 89,
+          "quote": "The problem of plateau is when there is a clear lack of any promising movement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ebaa2b0a07f5": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "once point C is reached, point C will be reported as the solution because the next objective function calculation will proceed towards moving down the slope. This is not the global maximum"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cc593b3a0c3e": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "Simulated annealing employs the same procedure, only the algorithm chooses a random move as opposed to the optimum move."
+        },
+        {
+          "page": 89,
+          "quote": "If not, the algorithm proceeds downward and picks a different path, or it chooses a path with a probability of less than 1."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "204451d07748": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "If we want to explore a graph rather than a tree, these nodes are retained in memory because new nodes are created all the time. We must determine if it has already been generated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d408b0269f23": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "The depth-first approach is advantageous since it makes it possible to find a solution without having to grow all competing branches. A benefit of breadth-first search is that it avoids becoming stuck on dead ends of pathways."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "5d6af15618bd": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "Change the parent if the new path is superior to the existing one and it has already been generated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "11e66db2d1f5": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "children generated so far on the basis of their utility value. Select the node of minimum heuristic value for further expansion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0de996d0ed2d": {
+      "section": "mcq",
+      "sectionRef": "2.1.8",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "f(n) = evaluation function g(n) = cost (or distance) of current node from start node h(n) = cost of current node from goal node"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "e5a3237abb54": {
+      "section": "mcq",
+      "sectionRef": "2.1.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "The node with the lowest value of f(n) is often chosen for expansion."
+        },
+        {
+          "page": 91,
+          "quote": "The heuristic estimating function for A* has the following definition: f(n) = g(n) + h(n)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "acdee30ef2b5": {
+      "section": "mcq",
+      "sectionRef": "2.1.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "If the heuristic function h(n) of an algorithm never overestimates the effort required to"
+        },
+        {
+          "page": 92,
+          "quote": "achieve a goal, then the heuristics are considered admissible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "547e47fce952": {
+      "section": "mcq",
+      "sectionRef": "2.1.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "Based on the current node’s distance from the starting node and its distance from the goal node, the heuristic function is calculated."
+        },
+        {
+          "page": 91,
+          "quote": "Only the distance to the target is used to determine the node expansion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "530860278a59": {
+      "section": "mcq",
+      "sectionRef": "2.1.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "It is a straightforward recursive method that combines recursive depth-first search and conventional best-first search. It differs from conventional algorithms in that it only utilises linear space."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d7d1b71420c4": {
+      "section": "mcq",
+      "sectionRef": "2.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "There will always be W × B nodes under evaluation at every level if B is the branching factor, but only W will be selected."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "062c834d14cd": {
+      "section": "mcq",
+      "sectionRef": "2.1.9",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "When W = 1, the search transforms into a hill-climbing search in which the best successor node is always picked."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8d9b397b89fa": {
+      "section": "mcq",
+      "sectionRef": "2.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "completeness and efficiency suffer as a result of the beamwidth’s restriction on the amount of memory required (possibly that it will not find the best solution). This risk arises from the possibility that the desirable state may have been trimmed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "07cd92ea0703": {
+      "section": "mcq",
+      "sectionRef": "2.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 94,
+          "quote": "Each search process operates independently of the others in a random-restart search."
+        },
+        {
+          "page": 94,
+          "quote": "The parallel search threads in a local beam search exchange helpful information."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d568926133e7": {
+      "section": "mcq",
+      "sectionRef": "2.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 94,
+          "quote": "This issue is addressed by a form known as stochastic beam search, which is comparable to stochastic hill climbing."
+        },
+        {
+          "page": 94,
+          "quote": "Stochastic beam search selects k successors at random, with the probability of selecting a particular successor growing as its value, rather than selecting the best k"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "58a2ef375823": {
+      "section": "mcq",
+      "sectionRef": "2.1.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 95,
+          "quote": "Any number of successor nodes that one arc can point to must all be solved in order to obtain the whole solution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "81fcf836d365": {
+      "section": "mcq",
+      "sectionRef": "2.1.10",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 95,
+          "quote": "the issue can be divided into smaller issues, with each issue’s resolution serving as the issue’s overall resolution. Such a problem is represented using an OR graph."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "131fcb27936d": {
+      "section": "mcq",
+      "sectionRef": "2.1.10",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 96,
+          "quote": "because the AO* algorithm only functions on AND—OR graphs, it identifies each node in the tree that has been explored as either solved or unsolved."
+        },
+        {
+          "page": 96,
+          "quote": "necessitates solutions to all successor nodes. When the start nude is marked as solved, the issue has been resolved."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "21ec091f84a6": {
+      "section": "mcq",
+      "sectionRef": "2.1.11",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 96,
+          "quote": "In a complete assignment, each variable is given a particular value. Finding the values of all the variables that meet every constraint is the definition of a CSP solution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "53b01660caac": {
+      "section": "mcq",
+      "sectionRef": "2.1.11",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 97,
+          "quote": "the CSP should be represented as a constraint graph, where each node represents a variable and each arc represents a set of constraints."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5f7cf29c5afd": {
+      "section": "mcq",
+      "sectionRef": "2.1.11",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 97,
+          "quote": "Instead of being discrete, the domain can be continuous, as is the case when organising the schedule of experiments for a satellite telescope."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cc9bc535d70a": {
+      "section": "mcq",
+      "sectionRef": "2.1.11",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "Higher order constraints, which include three or more variables, such as the cryptyarithmetic problems covered in the section below."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c2466700efa0": {
+      "section": "mcq",
+      "sectionRef": "2.1.11",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "We start by looking for the MSB in the final word, which is the letter “M” in “money” in this case. It is the letter that results from carrying. So there can only be one carry generated. M is equal to 1, thus."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9b27e5cb1719": {
+      "section": "mcq",
+      "sectionRef": "2.1.11",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "These variables can have a value of 0 or 1, in accordance with standard mathematical principles, as the carry produced by the addition of two digits in the decimal number system cannot be greater than 1."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "455e084dcfbf": {
+      "section": "mcq",
+      "sectionRef": "Check Your Understanding",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "the last-in, first- out, or LIFO queue (also referred to as a stack), which pops the newest element of the queue"
+        },
+        {
+          "page": 69,
+          "quote": "The Last-In-First-Out data structure is utilised for DFS (LIFO)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2b5cb7ccd3c9": {
+      "section": "brief",
+      "sectionRef": "2.1.2",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "To maintain track of the search tree that is being built, search algorithms need a data structure. We have a structure with four parts for each node n of the tree:"
+        },
+        {
+          "page": 64,
+          "quote": "A world configuration and a state are the same. As a result, while states are not on specific pathways as described by PARENT pointers, nodes are."
+        },
+        {
+          "page": 64,
+          "quote": "or LIFO queue (also referred to as a stack), which pops the newest element of the queue, and the priority queue, which pops the element of the queue with the highest priority"
+        },
+        {
+          "page": 64,
+          "quote": "Hash tables can be used to implement the explored set and enable quick detection of recurring states."
+        },
+        {
+          "page": 64,
+          "quote": "or FIFO queue, which pops the oldest element of the queue, the last-in,"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "7086ba4a69e7": {
+      "section": "brief",
+      "sectionRef": "2.1.6",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "The Hill-climbing is a generate-and-test version in which the search’s direction is determined by feedback from the test procedure."
+        },
+        {
+          "page": 85,
+          "quote": "Only one neighbour node state is evaluated at a time, and the first one that minimises current cost is chosen and set as the current state."
+        },
+        {
+          "page": 87,
+          "quote": "Ridge: It is a particular type of local maxima with an extremely steep slope that is challenging to trace in a single calculation of the objective function"
+        },
+        {
+          "page": 89,
+          "quote": "A hill-climbing algorithm that never descends is certain to be unfinished since it may become trapped at a local maximum."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c8c0e5420ada": {
+      "section": "brief",
+      "sectionRef": "2.1.8",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "The successor with the lowest anticipated distance is then selected for expansion. Based on the current node’s distance from the starting node and its distance from the goal node, the heuristic function is calculated."
+        },
+        {
+          "page": 91,
+          "quote": "This algorithm keeps two lists. One maintains the list of enlarged nodes, while the other saves the list of open nodes. An illustration of an ideal search algorithm is the A* algorithm."
+        },
+        {
+          "page": 91,
+          "quote": "If a search algorithm uses allowable heuristics, it is considered optimum. If the heuristic function h(n) of an algorithm never overestimates the effort required to"
+        },
+        {
+          "page": 91,
+          "quote": "This method has the drawback of not being complete and not being ideal because it can begin on an infinite path and never return to other alternatives."
+        },
+        {
+          "page": 92,
+          "quote": "It differs from conventional algorithms in that it only utilises linear space."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "01607dd6b5a3": {
+      "section": "brief",
+      "sectionRef": "2.1.11",
+      "evidence": [
+        {
+          "page": 96,
+          "quote": "A constraint satisfaction problem (CSP) is formally defined as a set of variables (X I, X 2, X 3, etc.) and constraints (C I, C2, etc.). There is a possible value Vi for each variable Xi."
+        },
+        {
+          "page": 96,
+          "quote": "The challenge is to colour the various areas of a map so that no two adjacent areas have the same hue."
+        },
+        {
+          "page": 97,
+          "quote": "Each of its seven variables has a red, green, or blue domain. The restriction mandates that adjacent sections have distinct hues."
+        },
+        {
+          "page": 97,
+          "quote": "The simplest sort of problem with discrete variables and finite domains is the map- coloring problem."
+        },
+        {
+          "page": 97,
+          "quote": "Unary constraint, this only applies to one variable, such as the fact that Indians detest the colour red."
+        },
+        {
+          "page": 98,
+          "quote": "Higher order constraints, which include three or more variables, such as the cryptyarithmetic problems covered in the section below."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "41cd8f6cadda": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "In addition, the BFS chooses the simplest solution when there are numerous ones available. A minimal solution is one that involves the fewest steps possible."
+        },
+        {
+          "page": 69,
+          "quote": "Because it only has to store one path from root to leaf node at a time, the DFS requires less space than other file systems."
+        },
+        {
+          "page": 71,
+          "quote": "Iterative deepening is the preferable search approach when the search space is larger and the depth of the answer is not known in advance."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "f45d81f003dc": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "This is due to the fact that in breadth first search, the longer paths are never investigated prior to having looked into the shorter ones."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "80e598db1a22": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "It creates the root node’s leftmost successor and grows it until a dead end is encountered."
+        },
+        {
+          "page": 70,
+          "quote": "the DFS cannot ensure that it will identify the best solution because it will cease searching as soon as a solution is found, even though this solution might not be the best one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f2711467728c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "In this, a node at a specific level, let’s say I, is regarded as lacking a successor."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3effede191ad": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "DFS may become trapped in the loop in the problems where the production rules create one."
+        },
+        {
+          "page": 70,
+          "quote": "We will keep going through the same steps without ever finding a solution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9fd8ade2ba22": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "Iterative deepening is the preferable search approach when the search space is larger and the depth of the answer is not known in advance."
+        },
+        {
+          "page": 67,
+          "quote": "Space complexity is more important than time complexity in breadth-first search."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7475e83b3550": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "When a solution is available, it will always be found using the breadth first search method."
+        },
+        {
+          "page": 68,
+          "quote": "This is due to the fact that in breadth first search, the longer paths are never investigated prior to having looked into the shorter ones."
+        },
+        {
+          "page": 70,
+          "quote": "the DFS cannot ensure that it will identify the best solution because it will cease searching as soon as a solution is found, even though this solution might not be the best one."
+        },
+        {
+          "page": 68,
+          "quote": "This tactic, however, only works well when there are fewer cities."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "5fbf8a6a9dff": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "To get the best depth limit, the depth of the examined search tree in depth-limited search is occasionally dynamically modified. Iterative deeper search is the term for it."
+        },
+        {
+          "page": 71,
+          "quote": "A common Depth-Limited Search method with a depth of infinity is the Depth-First Search method."
+        },
+        {
+          "page": 71,
+          "quote": "Iterative deepening is the preferable search approach when the search space is larger and the depth of the answer is not known in advance."
+        },
+        {
+          "page": 69,
+          "quote": "Because it only has to store one path from root to leaf node at a time, the DFS requires less space than other file systems."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "005abd2c2e04": {
+      "section": "case_study",
+      "sectionRef": "2.1.11",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "Such problems are first solved by defining the variables and restrictions. Variables in this situation are 0, N, E, T, W, and I. A separate numeral is represented by each letter."
+        },
+        {
+          "page": 99,
+          "quote": "The procedure of satisfying constraints involves two steps. Constraints are identified and propagated in one stage, and if a solution is not found in the second, search is conducted."
+        },
+        {
+          "page": 101,
+          "quote": "As a result, we receive the following values for the various variables: T = 7, W = 6, O = 5, U = 3, R = 0, and F = 1."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "1754452620b2": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "Hence, for O = 3, R=6 and C1=0 (no carry is generated) But, R cannot be 6, as T=6, hence, T=6 can’t generate a solution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "cb7b9a98c86c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "Step 7: Assume W=5, means U=1 (because, for W =5, W+W+C1=11) But U can’t be 1 as F =1. Hence, W cannot be 5."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9b4f66b4f7ba": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "As a result, we receive the following values for the various variables: T = 7, W = 6, O = 5, U = 3, R = 0, and F = 1."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4722a1fddf3e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "As a result, the following is the answer to the provided Crypt-Arithmetic problem: S=9; E=5; N=6; D=7; M=1; O=0; R=8; Y=2"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "76e301dfebc2": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "However, if no carry is generated from the previous column, i.e., W+W=O, C2 can also be 0."
+        },
+        {
+          "page": 101,
+          "quote": "Nevertheless, this does not always occur, and the majority of the puzzles have a singular solution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "efd2124d715d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "Here, the variables C1, C2, and C3 are auxiliary variables, or variables that are extra or intermediately created. They correlate to carries of various states in this instance."
+        },
+        {
+          "page": 99,
+          "quote": "These variables can have a value of 0 or 1, in accordance with standard mathematical principles, as the carry produced by the addition of two digits in the decimal number system cannot be greater than 1."
+        },
+        {
+          "page": 100,
+          "quote": "Step 2: T + T + C2 > 9 (to generate a carry and C2 can be 0 or I, depending upon if the previous column is generating a carry or not)"
+        },
+        {
+          "page": 98,
+          "quote": "Higher order constraints, which include three or more variables, such as the cryptyarithmetic problems covered in the section below."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b4294d05de0b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "The procedure of satisfying constraints involves two steps. Constraints are identified and propagated in one stage, and if a solution is not found in the second, search is conducted."
+        },
+        {
+          "page": 100,
+          "quote": "If T = 6,O=3 (T+T+C2=13) From right most column of the puzzle, O+O=R Hence, for O = 3, R=6 and C1=0 (no carry is generated)"
+        },
+        {
+          "page": 100,
+          "quote": "Step 5: Assume T=7, hence 0=5. (from T+T+C2=15) For O=5, R=0 and C1=1. (fromO+O=R)"
+        },
+        {
+          "page": 101,
+          "quote": "Step 8: Assume W=6, means U=3 (from W+W+C1=13) As a result, we receive the following values for the various variables: T = 7, W = 6,"
+        },
+        {
+          "page": 101,
+          "quote": "However, if no carry is generated from the previous column, i.e., W+W=O, C2 can also be 0."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,1384 @@
+{
+  "source": {
+    "pdf": "introduction-to-artificial-intelligence.pdf",
+    "sha256": "ab6e23b76728114023927b57f99a8410f95ff8370b4ea6fa257fe6ebaceef341",
+    "pages": 239
+  },
+  "generatedAt": "2026-12-06T03:46:13.606Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "1dd997312314": {
+      "section": "mcq",
+      "sectionRef": "4.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "finally the semantics, which gives sentences in our formal language “meaning.”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "74db6a8a3526": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "propositional logic does not apply to statements or propositions of this kind when there are two or more conceivable outcomes."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5d84639edf9c": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "there are logical constants that serve more as punctuation within the language than they do as references to specific concepts (e.g. parentheses)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3665ff6be2da": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 157,
+          "quote": "Such a language can be described without taking into account the meanings of any of its phrases; it can even exist before any interpretation, or meaning, is given to it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0223dbc40442": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 157,
+          "quote": "A formal system is made up of a formal language and a deductive apparatus, often known as a logical calculus or a logical system"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d54d84393cea": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "P is satisfiable iff ¬P is not valid. P is valid iif ¬P is unsatisfiable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "84951781952e": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "If the sentence (P ^ ¬ Q) cannot be satisfied, then P |= Q. is referred to as logical entailment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "333c83cd239a": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Logically equivalent assertions always have the same truth values."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "214c8bbaade5": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "we’ll use a string of alphanumeric letters, starting with a lower case character, to refer to a logical constant."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "6ce3535c21d2": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "Instead, they merely represent the propositions or statements in a symbolic form."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ab390a1a38df": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "If p, q are formulas, then p ∧ q, p ∨ q, ¬p, p → q, (p), are also formulas"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "0f9c79e7f3a3": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 161,
+          "quote": "beginning with a non-terminal and repeatedly using the BNF notation’s substitution rules until the terminals are reached."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "05f61a0be971": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 161,
+          "quote": "The antecedent is the proposition to the left of the arrow, and the consequent is the proposition to the right."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cbd948fb6a8b": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "exception of row 3, which is the only instance in which p is true but q is false."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 2
+      }
+    },
+    "e270f6ceee9d": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "the material conditional simply connects two propositions based on their truth values, which is not a cause-and-effect connection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "28db6eba43ee": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "If some interpretation of a propositional formula φ (A) = True, then the formula is satisfied. Model for φ is a satisfying interpretation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5d1a080a321c": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "A set of literals is obviously satisfied if and only if it does not contain a complementary pair of literals."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a3fe1913ce8f": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "Unsatisfiable formula: If a formula A’s finished tableau T is closed, the formula cannot be satisfied."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "47b94b165c95": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "In other words, Q is true in every interpretation where KB is true. Simply said, whenever KB is true, Q is true as well."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6c676bd0c910": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "Formally speaking, an interpretation for propositional logic is a mapping that gives each of the language’s simple sentences a truth value."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "45a06ef325cd": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "As a result, the computation time increases exponentially as the number of variables increases."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "46384c5d8123": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "Syntactic derivation and semantic entailment are two equal relations in a sound and complete calculus."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "84eb7174dc38": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "Calculus accuracy guarantees that all derived formulas are genuine semantic outcomes of the knowledge base."
+        },
+        {
+          "page": 167,
+          "quote": "On the other hand, a calculus’ completeness guarantees that it does not leave anything out."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "6cdbce2e2233": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "The resolution rule merges the remaining literals into a new clause and eliminates a pair of complementing literals from the two clauses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "d6e8e900c70e": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "This issue is solved by factorization, which enables the erasure of literal copies from clauses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0a5d5e7d3d4e": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "Otherwise, KB can be used to deduce anything. This is true for many more calculi in addition to resolution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "be8547d940dc": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "Thus, it is evident that there is unlikely to be a polynomial algorithm for 3-SAT, let alone a generic one (modulo the P/NP problem)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "32d2d8f9bf52": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "First-order logic uses quantified variables, which sets it apart from propositional logic."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1ffd442d869e": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "Although the logical consequence relation is only partially decidable"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4f48aa6b5767": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "¬p(a) ∨ q(a), where a represents a specific instance of the variable x."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "42a8eb8c5b32": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "The above can be restructured as follows: If x is a person, then y is x’s mother. For all x, there exists a y."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "90580a9ac3dc": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "Think about the adage, “Anything with feathers is a bird.” It has the following predicate formula: ∀x[hasfeathers(x) ⇒isbird(x)]."
+        },
+        {
+          "page": 172,
+          "quote": "For instance, the statement ∃x[bird(x)], when True, denotes the existence of at least one feasible item that, when replaced for x in the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f4cee40f2704": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "The final part of the rule states that if objects x and y exist with tops that are both clear and x is not a cone, then y may be attached to object x."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "526bef95a2c0": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "Atomic formulas are literals with a positive sign, while their negations are literals with"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1276eaad0a2f": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "Ground Literals: Ground Literal refers to a literal with no variables."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "0682d0436316": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "and constants are 0-ary function symbols, is a term. A term is a string of symbols"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5828b6b1aa10": {
+      "section": "mcq",
+      "sectionRef": "4.2.3-4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "the use of any variables that are quantified in φ in the period t. Variables in certain"
+        },
+        {
+          "page": 176,
+          "quote": "circumstances need to be renamed to guarantee this."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9192bb77079b": {
+      "section": "mcq",
+      "sectionRef": "4.2.3-4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "5. Skolem functions should be used in place of existentially quantified variables, and"
+        },
+        {
+          "page": 177,
+          "quote": "∨q(f (x)) for ∀x∃y[¬p(x) ∨q(y)]. Skolemization is the process by which these freshly"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4593bb80b77b": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "Inference is the process of drawing conclusions based on facts and evidence."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e5a06d90ae77": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 179,
+          "quote": "asserts that if P and P→ Q are true, we can infer that Q will also be true. It is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0aa653adf115": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "Statement-2: “I do not go to the bed.”==> ~Q"
+        },
+        {
+          "page": 180,
+          "quote": "Statement-3: Which infers that “I am not sleepy” => ~P"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0ecee2b4e0d9": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "Conclusion:You can have my money if you have my house key. P→R"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "191b73b7dab1": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "According to the disjunctive syllogism rule, if P∨Q and ¬P are both true, then"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c078d2f1df1e": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "One of the common inference rules is the addition rule, which asserts that if P"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4b38be9f2117": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "Finding a replacement allows us to unify two separate logical atomic expressions,"
+        },
+        {
+          "page": 182,
+          "quote": "It uses substitution to transform two literal inputs into identical ones."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "610662992b08": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "Atoms or expressions with various predicate symbols cannot ever be unified; the"
+        },
+        {
+          "page": 183,
+          "quote": "There must be the same number of arguments in both formulations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "25383e057cc6": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "In the first expression, replace x with a and y with f(z), respectively, to get a/x and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "eaab01313176": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "a. then return FAILURE if Ψ1 happens in Ψ2."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2fae12d1f54c": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "unification eradicated the cause of the combinatorial explosion in 1965. Through the"
+        },
+        {
+          "page": 185,
+          "quote": "instantiation of the formula during the proof “in demand,” exactly as per the necessity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1c1ccaea3c96": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "Since every clause in the collection is compared, the proof, if it exists at all, is certain to"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "56579bef21de": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "ideas in pure logic. Utilizing clauses with the least amount of literals is one strategy."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "630d2ecc59c7": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "Every strategy for finding a solution to a problem is vulnerable to some form of"
+        },
+        {
+          "page": 188,
+          "quote": "halting problem since no search is guaranteed to end until a proof has been found. In"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2290d5c34b74": {
+      "section": "brief",
+      "sectionRef": "4.1.2",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "A tautology or valid propositional formula is one that holds true under all scenarios."
+        },
+        {
+          "page": 158,
+          "quote": "We demonstrate that supposing a sentence to be incorrect results in a contradiction with established axioms. Resolution makes use of this idea."
+        },
+        {
+          "page": 158,
+          "quote": "The variables must all be discrete, have a small number of values, and cannot be related to one another in any way."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0d0b10a5af62": {
+      "section": "brief",
+      "sectionRef": "4.1.3",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "If p, q are formulas, then p ∧ q, p ∨ q, ¬p, p → q, (p), are also formulas"
+        },
+        {
+          "page": 161,
+          "quote": "beginning with a non-terminal and repeatedly using the BNF notation’s substitution rules until the terminals are reached."
+        },
+        {
+          "page": 161,
+          "quote": "The antecedent is the proposition to the left of the arrow, and the consequent is the proposition to the right."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "771107ce5297": {
+      "section": "brief",
+      "sectionRef": "4.1.4",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "A relatively effective method for determining the propositional calculus formula’s satisfiability is semantic tableau."
+        },
+        {
+          "page": 164,
+          "quote": "A set of literals is obviously satisfied if and only if it does not contain a complementary pair of literals."
+        },
+        {
+          "page": 165,
+          "quote": "The satisfied leaf is denoted as open by Θ, while the leaf that contains complimentary pairs of literals is denoted as closed by ×."
+        },
+        {
+          "page": 165,
+          "quote": "Unsatisfiable formula: If a formula A’s finished tableau T is closed, the formula cannot be satisfied."
+        },
+        {
+          "page": 169,
+          "quote": "an optimization, such as the semantic tree technique, reduces calculation time by avoiding looking at variables that do not appear in clauses, but in the worst case, it is also exponential."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "4c7f4283bbc5": {
+      "section": "brief",
+      "sectionRef": "4.2.3-4",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "3. Existentially quantified variables that fall outside the purview of universal"
+        },
+        {
+          "page": 177,
+          "quote": "5. Skolem functions should be used in place of existentially quantified variables, and"
+        },
+        {
+          "page": 177,
+          "quote": "10. Put each term on its own line and omit all the universal quantifiers."
+        },
+        {
+          "page": 177,
+          "quote": "The outcome is a CNF that can be used for resolution-based inference."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "714e5e563c67": {
+      "section": "brief",
+      "sectionRef": "4.2.6",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "A resolution DAG with a single root that has the empty clause as its"
+        },
+        {
+          "page": 187,
+          "quote": "1. Find two statements that both use the same literal, but in opposite directions,"
+        },
+        {
+          "page": 188,
+          "quote": "Since every clause in the collection is compared, the proof, if it exists at all, is certain to"
+        },
+        {
+          "page": 188,
+          "quote": "halting problem since no search is guaranteed to end until a proof has been found. In"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "4a57469908bd": {
+      "section": "case_study",
+      "sectionRef": "4.1.4",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "The truth table approach can be used to establish that KB) Q is a tautology in order to prove that KB implies Q."
+        },
+        {
+          "page": 168,
+          "quote": "The resolution calculus for the proof of unsatisfiability of formulas in conjunctive normal form is sound and complete."
+        },
+        {
+          "page": 169,
+          "quote": "But there is a technique for Horn clauses, where the computation time for checking satisfiability grows only linearly with the amount of literals in the formula."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "edde9cc41578": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "We can also add the negated query ¬Q to the knowledge base and derive a contradiction to demonstrate that the query Q follows from the knowledge base"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9b6b1a7fc7b2": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "the truth table method is preferred when there are many clauses and few variables, and that resolution will likely be quicker when there are few clauses and many variables."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f3d73e73a6a6": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "The resolution calculus for the proof of unsatisfiability of formulas in conjunctive normal form is sound and complete."
+        },
+        {
+          "page": 166,
+          "quote": "We can also add the negated query ¬Q to the knowledge base and derive a contradiction to demonstrate that the query Q follows from the knowledge base"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7ad8feba45b5": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "But there is a technique for Horn clauses, where the computation time for checking satisfiability grows only linearly with the amount of literals in the formula."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f54eb02c08d1": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "Because the truth table has 2n rows, in the worst scenario, the computation time for satisfiability using the truth table technique climbs exponentially."
+        },
+        {
+          "page": 169,
+          "quote": "the truth table method is preferred when there are many clauses and few variables, and that resolution will likely be quicker when there are few clauses and many variables."
+        },
+        {
+          "page": 169,
+          "quote": "But there is a technique for Horn clauses, where the computation time for checking satisfiability grows only linearly with the amount of literals in the formula."
+        },
+        {
+          "page": 168,
+          "quote": "Resolution uses formulas in conjunctive normal form and includes only two inference rules, in contrast to other calculi."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "7d0ec9612138": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "We can also add the negated query ¬Q to the knowledge base and derive a contradiction to demonstrate that the query Q follows from the knowledge base"
+        },
+        {
+          "page": 167,
+          "quote": "The resolution rule merges the remaining literals into a new clause and eliminates a pair of complementing literals from the two clauses."
+        },
+        {
+          "page": 168,
+          "quote": "Otherwise, KB can be used to deduce anything. This is true for many more calculi in addition to resolution."
+        },
+        {
+          "page": 168,
+          "quote": "This issue is solved by factorization, which enables the erasure of literal copies from clauses."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "864465cca32b": {
+      "section": "case_study",
+      "sectionRef": "4.2.1",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "father(rajan, bharat). ∀x∀y∀z[father(y, x) ∧ mother(z, x) ⇒ spouse(y,z)]."
+        },
+        {
+          "page": 171,
+          "quote": "variables such as x, y, operators such as{⇒, ∧, ∨, ¬} and quantifiers such as{∃, ∀}."
+        },
+        {
+          "page": 173,
+          "quote": "A software cannot learn a fact if it cannot be revealed to it. ∀x[(program(x) ∧ ¬told(x, fact)) → ¬learn(x, fact)]"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "depth": 4
+      }
+    },
+    "c081fab6c877": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "father(rajan, bharat). ∀x∀y∀z[father(y, x) ∧ mother(z, x) ⇒ spouse(y,z)]."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "913f58290a53": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "∀x∀y∀z[mother(z, x) ∧ mother(z, y) ⇒ sibling(x, y)]."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9147c57762c2": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "mother(namrata, priti).(That is, Namrata is mother of Preeti.)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9584d999f4c8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "variables such as x, y, operators such as{⇒, ∧, ∨, ¬} and quantifiers such as{∃, ∀}."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2887cb0d612a": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "variables such as x, y, operators such as{⇒, ∧, ∨, ¬} and quantifiers such as{∃, ∀}."
+        },
+        {
+          "page": 172,
+          "quote": "otherwise specified, and the letters at the end, i.e., u, v, w, etc., shall be used as"
+        },
+        {
+          "page": 172,
+          "quote": "∀x∀y∀z[mother(z, x) ∧ mother(z, y) ⇒ sibling(x, y)]."
+        },
+        {
+          "page": 173,
+          "quote": "A software cannot learn a fact if it cannot be revealed to it. ∀x[(program(x) ∧ ¬told(x, fact)) → ¬learn(x, fact)]"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a4f0c303ef27": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "The above can be restructured as follows: If x is a person, then y is x’s mother. For all x, there exists a y."
+        },
+        {
+          "page": 172,
+          "quote": "Think about the adage, “Anything with feathers is a bird.” It has the following predicate formula: ∀x[hasfeathers(x) ⇒isbird(x)]."
+        },
+        {
+          "page": 172,
+          "quote": "For instance, the statement ∃x[bird(x)], when True, denotes the existence of at least one feasible item that, when replaced for x in the"
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 4
+      }
+    }
+  }
+}
