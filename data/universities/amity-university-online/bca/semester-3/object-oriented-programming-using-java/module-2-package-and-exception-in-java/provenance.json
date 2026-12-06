@@ -1,0 +1,1262 @@
+{
+  "source": {
+    "pdf": "object-oriented-programming-using-java.pdf",
+    "sha256": "80aba8dd9b7b4bede1d173c7fdf56fd556aa3e94748c906a32614924bcbb663d",
+    "pages": 253
+  },
+  "generatedAt": "2026-12-06T12:59:36.919Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "3a30090637bf": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "permits members ( fields and methods ) defined in a class as public static to be incorporate in Java code without specifying the class in which the field is defined."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import static java.lang.System.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        out.print(\"Java\");\n        out.println(\" \" + 5 + 3);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5dae9b7ef6e0": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "// Note static keyword after import. import static java.lang.System.*;"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "import java.lang.System.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        out.println(\"Welcome to Java\");\n    }\n}\n",
+        "fixed": "import static java.lang.System.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        out.println(\"Welcome to Java\");\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0036a603b8fc": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "The private access specifier is available only within the class."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "class A {\n    private void display() {\n        System.out.println(\"Welcome to Java\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        A obj = new A();\n        obj.display();\n    }\n}\n",
+        "fixed": "class A {\n    void display() {\n        System.out.println(\"Welcome to Java\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        A obj = new A();\n        obj.display();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9c26382359ae": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "The private access specifier is available only within the class."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Account {\n    private double balance;\n\n    Account(double balance) {\n        this.balance = balance;\n    }\n\n    boolean richerThan(Account other) {\n        return balance > other.balance;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Account a = new Account(50.5);\n        Account b = new Account(20);\n        System.out.println(a.richerThan(b) + \" \" + b.richerThan(a));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f5d61fb6684f": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "// Note static keyword after import. import static java.lang.System.*;"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import static java.lang.Math.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(sqrt(16.0) + max(2, 5));\n    }\n}\n",
+        "output": "9.0",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5a0648e20674": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "When a member does not have an explicit access requirement, it is noticeable to subclasses as well as to other classes in the same package."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Base {\n    private int a = 1;\n    protected int b = 2;\n    int c = 3;\n    public int d = 4;\n}\n\nclass Sub extends Base {\n    int total() {\n        return b + c + d;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(new Sub().total());\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "93703371669e": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 73,
+          "quote": "For example there can be two classes with name Employee in two packages"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b87d3b07befc": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 73,
+          "quote": "If you erase the package statement, the class names will automatically be put into the default package, which has no name."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5a17e850b19e": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "if a package name is Hospital.staff.cse, then there are three directories, Hospital, staff and cse such that cse is present in staff"
+        },
+        {
+          "page": 74,
+          "quote": "path of parent directory of hospital present in CLASSPATH"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f38459e7aca7": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "AccountStatement is now part of the package MyPackdemo. This means that it cannot be executed by itself."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b7d27224fe06": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "CLASSPATH is an environment variable which is used by Application ClassLoader to find and load the .class files."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "26c89944b10d": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 77,
+          "quote": "The CLASSPATH environment variable can be overridden by using the command line option -cp"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4b7e7ba0c7db": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 80,
+          "quote": "all the classes and interfaces of this package are going to be accessible but the classes and interface inside the sub-packages won’t be available"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2fc883de5c9b": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "It provides more convenience than private. But, it is further restrictive than protected, and public."
+        },
+        {
+          "page": 83,
+          "quote": "The public access specifier has the widest scope among all other access specifier."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1feb1faa160d": {
+      "section": "mcq",
+      "sectionRef": "2.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "The protected access specifier can be applied on the data member, method and constructor protected access specifier cannot be applied on the class."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7edffe05619f": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "using interface, you’ll specify what a category must do, but not"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "830477a2df6b": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 84,
+          "quote": "and static, meaning they can’t be changed by the implementing class."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "interface Limits {\n    int MAX = 10;\n}\n\nclass Gate implements Limits {\n    void change() {\n        MAX = 20;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Gate().change();\n    }\n}\n",
+        "fixed": "interface Limits {\n    int MAX = 10;\n}\n\nclass Gate implements Limits {\n    void change() {\n        System.out.println(MAX);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Gate().change();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3dc71f010bc9": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "interface must bedeclared public. Also, the type signature of the implementing method"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3188755b2a78": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "variable only has information of the methods declared by its interface declaration."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "interface Printer {\n    void print();\n}\n\nclass Laser implements Printer {\n    public void print() {\n        System.out.println(\"printing\");\n    }\n\n    public void clean() {\n        System.out.println(\"cleaning\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Laser l = new Laser();\n        Printer p = l;\n        p.print();\n        p.clean();\n        l.clean();\n    }\n}\n",
+        "fixed": "interface Printer {\n    void print();\n}\n\nclass Laser implements Printer {\n    public void print() {\n        System.out.println(\"printing\");\n    }\n\n    public void clean() {\n        System.out.println(\"cleaning\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Laser l = new Laser();\n        Printer p = l;\n        p.print();\n        l.clean();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "58cb7461ee16": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "determined by the type of object that d refers to at run time."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface Callback {\n    void call(int p);\n}\n\nclass Client implements Callback {\n    public void call(int p) {\n        System.out.println(\"Client \" + p);\n    }\n}\n\nclass Squarer implements Callback {\n    public void call(int p) {\n        System.out.println(\"Squared \" + (p * p));\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Callback[] arr = { new Client(), new Squarer(), new Client() };\n        for (int i = 0; i < arr.length; i++) {\n            arr[i].call(i + 2);\n        }\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7a9e63a07d64": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "implements an interface must implement all methods declared by that interface,"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "interface A {\n    void x();\n}\n\ninterface B extends A {\n    void y();\n}\n\nclass C implements B {\n    public void y() {\n        System.out.println(\"y\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new C().y();\n    }\n}\n",
+        "fixed": "interface A {\n    void x();\n}\n\ninterface B extends A {\n    void y();\n}\n\nclass C implements B {\n    public void x() {\n        System.out.println(\"x\");\n    }\n\n    public void y() {\n        System.out.println(\"y\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new C().y();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1ad6bfa7e6bc": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "One interface can inherit the characteristics another interface by use of the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "901b9d496996": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "Interface can have only abstract An abstract class can have"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "aaf42cccc130": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "The tactic to be executed is searched dynamically at run time, allowing classes to be"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a96c8b7a9346": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 84,
+          "quote": "that are unrelated in terms of the category hierarchy to implement an equivalent"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3f247af19dc0": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "Also, one class can implement any number of interfaces"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "interface Flyer {\n    String fly();\n}\n\ninterface Swimmer {\n    String swim();\n}\n\nclass Duck implements Flyer, Swimmer {\n    public String fly() {\n        return \"flying\";\n    }\n\n    public String swim() {\n        return \"swimming\";\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Duck d = new Duck();\n        Flyer f = d;\n        Swimmer s = d;\n        System.out.println(f.fly() + \" \" + s.swim());\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9a9f241c7ef3": {
+      "section": "mcq",
+      "sectionRef": "2.1b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 84,
+          "quote": "When no access specifier is included, then default access results, and therefore"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d233937afa2f": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "An Error indicates towards the serious issue that a reasonable application should not try to catch."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4aecab7135ba": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "All exception and errors types are sub classes of class Throwable, which is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "50ba8d245347": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "● The run-time system starts looking from the method during which exception"
+        },
+        {
+          "page": 90,
+          "quote": "occurred proceeds through call stack in the opposite order during which"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d170633408db": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "exception handler prints the exception details within the following format and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "6c8069be2875": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 93,
+          "quote": "executed. Once an exception is thrown, program control put it out of the try block to the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "413870292b78": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "Once declared, a final variable becomes finally block runs important code even if"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "63750a11a94e": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "2. User-Defined Exception: There are situation where the built-in exceptions in"
+        },
+        {
+          "page": 98,
+          "quote": "Java are not able to describe a certain issues. In those cases, developer needs"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b192534c1a95": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 95,
+          "quote": "each catching a type of exception which is raised. When an exception is thrown, each"
+        },
+        {
+          "page": 95,
+          "quote": "catch statement is inspected in order, and whichever the first one whose type matches"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        try {\n            int[] z = {1};\n            z[2] = 5;\n            System.out.print(\"A\");\n        } catch (ArithmeticException e) {\n            System.out.print(\"B\");\n        } catch (ArrayIndexOutOfBoundsException e) {\n            System.out.print(\"C\");\n        }\n        System.out.print(\"D\");\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "181e13093191": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "● The run-time system starts looking from the method during which exception"
+        },
+        {
+          "page": 90,
+          "quote": "occurred proceeds through call stack in the opposite order during which"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    static int divide(int x, int y) {\n        System.out.print(\"1 \");\n        int r = x / y;\n        System.out.print(\"2 \");\n        return r;\n    }\n\n    static int compute(int x, int y) {\n        int a = 0;\n        try {\n            a = divide(x, y);\n            System.out.print(\"3 \");\n        } catch (NumberFormatException e) {\n            System.out.print(\"4 \");\n        }\n        return a;\n    }\n\n    public static void main(String[] args) {\n        try {\n            compute(5, 0);\n            System.out.print(\"5 \");\n        } catch (ArithmeticException e) {\n            System.out.print(\"6 \");\n        }\n        System.out.print(\"7\");\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4dc10e7e4ae0": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "Any code that completely must be executed or run after a try block completes is"
+        },
+        {
+          "page": 93,
+          "quote": "executed. Once an exception is thrown, program control put it out of the try block to the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        try {\n            String s = null;\n            System.out.print(\"T \");\n            System.out.print(s.length());\n            System.out.print(\"U \");\n        } catch (NullPointerException e) {\n            System.out.print(\"C \");\n        } finally {\n            System.out.print(\"F \");\n        }\n        System.out.print(\"E\");\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "29ff8fd949cd": {
+      "section": "mcq",
+      "sectionRef": "2.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "If a developer wants to manually throw an exception, then he/she must use the"
+        },
+        {
+          "page": 98,
+          "quote": "2. User-Defined Exception: There are situation where the built-in exceptions in"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class LowBalanceException extends Exception {\n    private static final long serialVersionUID = 1L;\n\n    LowBalanceException(String msg) {\n        super(msg);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        double[] bal = {5000.0, 888.0, 4600.0};\n        try {\n            for (int i = 0; i < bal.length; i++) {\n                System.out.print(i + \" \");\n                if (bal[i] < 1000) {\n                    throw new LowBalanceException(\"Low\");\n                }\n            }\n        } catch (LowBalanceException e) {\n            System.out.print(e.getMessage());\n        }\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1e2f2609a667": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "The finally block ensures that resources are cleaned"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "program": "public class Main {\n    static int run(int d) {\n        try {\n            System.out.println(\"try\");\n            return 10 / d;\n        } catch (ArithmeticException e) {\n            System.out.println(\"catch\");\n            return -1;\n        } finally {\n            System.out.println(\"finally\");\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(run(0));\n        System.out.println(\"end\");\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fd3b857d675d": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "This program will get 2 chances to deal with the same issue."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "program": "public class Main {\n    static void inner() {\n        try {\n            throw new IllegalStateException(\"bad\");\n        } catch (IllegalStateException e) {\n            System.out.println(\"inner caught\");\n            throw e;\n        }\n    }\n\n    public static void main(String[] args) {\n        try {\n            inner();\n        } catch (IllegalStateException e) {\n            System.out.println(\"outer caught: \" + e);\n        }\n        System.out.println(\"done\");\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2c9aa5c1bc66": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "of the exception. This method is called by println()"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "program": "class LowBalance extends Exception {\n    private static final long serialVersionUID = 1L;\n    private int amount;\n\n    LowBalance(int amount) {\n        this.amount = amount;\n    }\n\n    public String toString() {\n        return \"LowBalance[\" + amount + \"]\";\n    }\n}\n\npublic class Main {\n    static void check(int a) throws LowBalance {\n        System.out.println(\"Checked \" + a);\n        if (a > 10) {\n            throw new LowBalance(a);\n        }\n    }\n\n    public static void main(String[] args) {\n        try {\n            check(5);\n            check(50);\n            check(7);\n        } catch (LowBalance e) {\n            System.out.println(\"Caught \" + e);\n        }\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "05a9d8926159": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "If there is no within exception, null is returned."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "stdin": "",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        RuntimeException top = new RuntimeException(\"top\");\n        top.initCause(new ArithmeticException(\"root\"));\n        Exception plain = new Exception(\"plain\");\n        System.out.println(top.getMessage());\n        System.out.println(top.getCause());\n        System.out.println(plain.getCause());\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "06c7b97adefe": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "or any of their subclasses. All other exceptions that a method can"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "fixed": "public class Main {\n    static void load() throws ClassNotFoundException {\n        throw new ClassNotFoundException(\"Helper\");\n    }\n\n    public static void main(String[] args) {\n        try {\n            load();\n        } catch (ClassNotFoundException e) {\n            System.out.println(\"Caught \" + e);\n        }\n    }\n}\n",
+        "stdin": "",
+        "program": "public class Main {\n    static void load() {\n        throw new ClassNotFoundException(\"Helper\");\n    }\n\n    public static void main(String[] args) {\n        load();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "004349022a15": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "statement is checked, and so on. If no similar catch is found, then the default exception"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "error": "ArithmeticException",
+        "output": "start\ncleanup",
+        "stdin": "",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        try {\n            System.out.println(\"start\");\n            int zero = 0;\n            int data = 35 / zero;\n            System.out.println(data);\n        } catch (NullPointerException e) {\n            System.out.println(\"null\");\n        } finally {\n            System.out.println(\"cleanup\");\n        }\n        System.out.println(\"after\");\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "702581038d14": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "NullPointerException             Invalid use of a null reference."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9aadcdacf29b": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "or any of their subclasses. All other exceptions that a method can"
+        },
+        {
+          "page": 108,
+          "quote": "ArithmeticException              Arithmetic error, such as divide-by-zero."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "94eb5d556172": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "is the child class ofIOException, so this exception will cover by IOException."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8c4c46209126": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "overriding toString( ), developer can stop prevent the exception name and colon from"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "51ceb14a5834": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "been shaped. However, it can be set only once. Thus, developer can call initCause( )"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "181bd5f340e9": {
+      "section": "mcq",
+      "sectionRef": "2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "define it, the code will not give a compilation error. Typically, it occurs when the user"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b9aa6726ca85": {
+      "section": "brief",
+      "sectionRef": "2.1a",
+      "evidence": [
+        {
+          "page": 73,
+          "quote": "The package statement defines a name space in which classes are saved."
+        },
+        {
+          "page": 74,
+          "quote": "Also, the directory Hospital is accessible through CLASSPATH variable"
+        },
+        {
+          "page": 80,
+          "quote": "all the classes and interfaces of this package are going to be accessible but the classes and interface inside the sub-packages won’t be available"
+        },
+        {
+          "page": 79,
+          "quote": "// Note static keyword after import. import static java.lang.System.*;"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "fe3cfbc13b68": {
+      "section": "brief",
+      "sectionRef": "2.1b",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "using interface, you’ll specify what a category must do, but not"
+        },
+        {
+          "page": 88,
+          "quote": "Interface can have only abstract An abstract class can have"
+        },
+        {
+          "page": 84,
+          "quote": "that are unrelated in terms of the category hierarchy to implement an equivalent"
+        },
+        {
+          "page": 85,
+          "quote": "The tactic to be executed is searched dynamically at run time, allowing classes to be"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "dae3166d5c23": {
+      "section": "case_study",
+      "sectionRef": "2.1a",
+      "evidence": [
+        {
+          "page": 73,
+          "quote": "In Java, a package is a mechanism for organizing Java classes into namespaces,"
+        },
+        {
+          "page": 76,
+          "quote": "The default value of CLASSPATH is a dot (.). It states that the only current directory searched."
+        },
+        {
+          "page": 82,
+          "quote": "The protected access specifier is available within package and outside the package but with the help inheritance only."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import static java.lang.System.*;\n\nclass Patient {\n    private String diagnosis = \"flu\";\n    String ward = \"B2\";\n    protected double fee = 500.0;\n    public String name = \"Ravi\";\n\n    String summary() {\n        return name + \" \" + ward + \" \" + diagnosis;\n    }\n}\n\nclass Billing extends Patient {\n    double total() {\n        return fee + 50;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        out.println(new Patient().summary());\n        out.println(new Billing().total());\n    }\n}\n",
+        "output": "Ravi B2 flu\n550.0",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "depth": 4
+      }
+    },
+    "66971f590ac2": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "This is often generally used when two packages have classes with same names."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "cce13246bc51": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "The default value of CLASSPATH is a dot (.). It states that the only current directory searched."
+        },
+        {
+          "page": 74,
+          "quote": "path of parent directory of hospital present in CLASSPATH"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c54348dc6289": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "The private access specifier is available only within the class."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e408ef159cca": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "The protected access specifier is available within package and outside the package but with the help inheritance only."
+        },
+        {
+          "page": 82,
+          "quote": "The default specifier is reachable only within package. It cannot be used from outside the package."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "cbe807fbf4ea": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "The private access specifier is available only within the class."
+        },
+        {
+          "page": 82,
+          "quote": "The default specifier is reachable only within package. It cannot be used from outside the package."
+        },
+        {
+          "page": 82,
+          "quote": "The protected access specifier is available within package and outside the package but with the help inheritance only."
+        },
+        {
+          "page": 83,
+          "quote": "Classes, methods, or data members that are declared as public are reachable from everywhere in the program."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c2ad72db90ca": {
+      "section": "case_study",
+      "sectionRef": "2.1a",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "// Note static keyword after import. import static java.lang.System.*;"
+        },
+        {
+          "page": 81,
+          "quote": "The private access specifier is available only within the class."
+        },
+        {
+          "page": 82,
+          "quote": "The protected access specifier is available within package and outside the package but with the help inheritance only."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import static java.lang.System.*;\n\nclass Patient {\n    private String diagnosis = \"flu\";\n    protected double fee = 500.0;\n    public String name = \"Ravi\";\n\n    String summary() {\n        return name + \" \" + diagnosis;\n    }\n}\n\nclass Billing extends Patient {\n    double total(double tax) {\n        return fee + tax;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Billing bill = new Billing();\n        out.println(bill.name);\n        out.println(bill.total(25.0));\n        out.println(bill.summary());\n    }\n}\n",
+        "output": "Ravi\n525.0\nRavi flu",
+        "stdin": ""
+      },
+      "review": {
+        "accuracy": 4,
+        "completeness": 3,
+        "clarity": 4
+      }
+    }
+  }
+}
