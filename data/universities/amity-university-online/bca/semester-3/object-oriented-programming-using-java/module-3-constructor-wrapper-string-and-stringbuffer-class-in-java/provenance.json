@@ -1,0 +1,1503 @@
+{
+  "source": {
+    "pdf": "object-oriented-programming-using-java.pdf",
+    "sha256": "80aba8dd9b7b4bede1d173c7fdf56fd556aa3e94748c906a32614924bcbb663d",
+    "pages": 253
+  },
+  "generatedAt": "2026-12-06T13:12:51.006Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "73e54d3b0606": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "Because the specification for initialization is so regular, Java language permits objects to initialize themselves when they are created."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "04d280cc86e2": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "Constructors look a little different because they don’t have any return type, not even the void because the inherent return type of a class’ constructor is always the class type itself."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Box {\n    int side;\n\n    void Box() {\n        side = 5;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Box b = new Box();\n        System.out.println(b.side);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "26d04a070ab7": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "constructor is automatically called immediately after the object is created, before the new operator completes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bf7ad5f304c7": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "default constructor which have an empty body which is automatically been called, if there were no constructor is written"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "dfad5be0f2a2": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 119,
+          "quote": "As you can see, both myTable1 and myTable2 were initialized by the Table( ) constructor when they were created."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Crate {\n    double w;\n    double h;\n    double d;\n\n    Crate() {\n        System.out.println(\"Building Crate\");\n        w = 2;\n        h = 3;\n        d = 4;\n    }\n\n    double volume() {\n        return w * h * d;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Crate c1 = new Crate();\n        Crate c2 = new Crate();\n        System.out.println(c1.volume() + c2.volume());\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "02d09b274e0d": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 119,
+          "quote": "This variable not able to declare an object. in its place, it is only a variable that can be used to refer to an object."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8a0f37f2541b": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "So, any changes made to the object through a2 will automatically affect the object to"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Box {\n    int size = 1;\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Box a1 = new Box();\n        Box a2 = a1;\n        a2.size = 9;\n        System.out.println(a1.size);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "08924ea70f3a": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "Here, a1 has been set to null, but a2 still shows to the original object."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Box {\n    int size = 1;\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Box a1 = new Box();\n        Box a2 = a1;\n        a1 = null;\n        System.out.println(a2.size + \" \" + (a1 == null));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c16a79d7ce9f": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "can carry out the primitive types of data more efficiently."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d61842485a0e": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "It is significant to recognize that new allocates memory for an object during execution"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "67c30d4d599d": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "Any attempt to use myTable at this point will result in a compile-time error."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "class Box {\n    int side = 4;\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Box b;\n        b.side = 5;\n        System.out.println(b.side);\n    }\n}\n",
+        "fixed": "class Box {\n    int side = 4;\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Box b = new Box();\n        b.side = 5;\n        System.out.println(b.side);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "629dfb819075": {
+      "section": "mcq",
+      "sectionRef": "3.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "The class name followed by parentheses defines the constructor for the class."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "25f34058a879": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 122,
+          "quote": "it will be not very useful if all Tables have the different dimensions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8a1239e3da5e": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 124,
+          "quote": "always a reference to the object on which the method was called."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Table {\n    double width;\n\n    Table(double w) {\n        this.width = w;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Table t1 = new Table(1);\n        Table t2 = new Table(4);\n        System.out.println(t1.width + \" \" + t2.width);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0ed1ea900ae3": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "Default constructor gives the default values to the object which are 0, null, etc. based on their type."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Item {\n    int num;\n    String name;\n    double price;\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Item it = new Item();\n        System.out.println(it.num + \" \" + it.name + \" \" + it.price);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "77b49d5610ab": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "Further, since super( ) must be the first expression to get executed in a"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "class Base {\n    Base() {\n        System.out.println(\"Base\");\n    }\n}\n\nclass Derived extends Base {\n    Derived() {\n        System.out.println(\"Derived\");\n        super();\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Derived();\n    }\n}\n",
+        "fixed": "class Base {\n    Base() {\n        System.out.println(\"Base\");\n    }\n}\n\nclass Derived extends Base {\n    Derived() {\n        super();\n        System.out.println(\"Derived\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Derived();\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5f6c77b4ed66": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "3. Calling same class constructor using this keyword public class OrderofExecution3 { /* Default constructor */ OrderofExecution3() { this(“CallParam”);"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Box {\n    Box() {\n        this(2);\n        System.out.println(\"no-arg\");\n    }\n\n    Box(int s) {\n        this(s, s);\n        System.out.println(\"one-arg \" + s);\n    }\n\n    Box(int w, int h) {\n        System.out.println(\"two-arg \" + w + \" \" + h);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Box();\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "6d1157115d69": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "The values 5, 20, and 15 are passed to the Table( ) constructor when new creates"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Pack {\n    Pack() {\n        System.out.println(\"no-arg\");\n    }\n\n    Pack(int n) {\n        System.out.println(\"size \" + n);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Pack();\n        new Pack(4);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b11b79f824ae": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "that in a class hierarchy, constructors are invoked in order of derivation, from superclass"
+        },
+        {
+          "page": 127,
+          "quote": "3. Calling same class constructor using this keyword public class OrderofExecution3 { /* Default constructor */ OrderofExecution3() { this(“CallParam”);"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class P {\n    P() {\n        System.out.println(\"P\");\n    }\n}\n\nclass Q extends P {\n    Q() {\n        this(1);\n        System.out.println(\"Q()\");\n    }\n\n    Q(int x) {\n        System.out.println(\"Q(int)\");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new Q();\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "c6e897ffb900": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "A constructor that has no parameter in it is known as the default constructor or No-"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7721eb4c8cf9": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 128,
+          "quote": "Because a superclass has no information about any subclass, any"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0a2e527934f1": {
+      "section": "mcq",
+      "sectionRef": "3.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "This version of Table( ) operates exactly like the earlier version."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "5e6adfb63161": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "This causes the value in x to be incremented. It works like this: x is unboxed, the"
+        }
+      ],
+      "verify": {
+        "program": "public class A1 {\n    public static void main(String[] args) {\n        Integer x = 100;\n        ++x;\n        Integer b = x + (x / 3);\n        int i = x - 1;\n        System.out.println(x + \" \" + b + \" \" + i);\n    }\n}\n",
+        "stdin": "",
+        "expect": "output",
+        "output": "101 134 100"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6a5dc02c5e56": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 135,
+          "quote": "conversion is finished with the help of default character encoding of the platform. The"
+        }
+      ],
+      "verify": {
+        "program": "public class A2 {\n    public static void main(String[] args) {\n        byte[] ascii = {65, 66, 67, 68, 69, 70};\n        String s = new String(ascii, 2, 3);\n        System.out.println(s);\n    }\n}\n",
+        "stdin": "",
+        "expect": "output",
+        "output": "CDE"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cb41dae912c7": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "Returns true if ch is an uppercase letter."
+        },
+        {
+          "page": 137,
+          "quote": "Characters also contain several static methods that categorize characters and"
+        }
+      ],
+      "verify": {
+        "program": "public class A3 {\n    public static void main(String[] args) {\n        char[] x = {'m', '7', 'M', ' ', 'k', '4'};\n        int count = 0;\n        for (int y = 0; y < x.length; y++) {\n            if (Character.isDigit(x[y]) || Character.isUpperCase(x[y])) {\n                count++;\n            }\n        }\n        System.out.println(count);\n    }\n}\n",
+        "stdin": "",
+        "expect": "output",
+        "output": "3"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c8c4c941c5ba": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 136,
+          "quote": "bit values that can be transformed into integers and used with the integer operators, such"
+        }
+      ],
+      "verify": {
+        "program": "public class A4 {\n    public static void main(String[] args) {\n        char a = 88;\n        a++;\n        System.out.println(a + \" \" + (a + 1));\n    }\n}\n",
+        "stdin": "",
+        "expect": "output",
+        "output": "Y 90"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a4528539eacc": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 134,
+          "quote": "of a while, for, ordo/while, it is automatically unboxed into its boolean correspondent."
+        }
+      ],
+      "verify": {
+        "program": "public class A5 {\n    public static void main(String[] args) {\n        Boolean flag = true;\n        int n = 0;\n        while (flag) {\n            n++;\n            if (n == 3) {\n                flag = false;\n            }\n        }\n        System.out.println(n);\n    }\n}\n",
+        "stdin": "",
+        "expect": "output",
+        "output": "3"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "431b878ee89b": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 128,
+          "quote": "Wrapper classes allow primitives to be treated as objects, which is useful when working with collections, as collections in Java can only store objects and not primitive types."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fe95498de0fc": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "Number defines methods that return the value of anobject in each of the different number types."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c7f5600d51ad": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 131,
+          "quote": "With autoboxing it is no longer essential to manually construct an object to wrap"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "488182d1ba07": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "Integer, this value is automatically boxed. Then, a( ) returns the int corresponding of"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d01742c9452c": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 134,
+          "quote": "object is produced that contains the changes. The original string is left unaltered. This"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "28d2212960fd": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 136,
+          "quote": "Java language needs 16 bits. Thus, in Java language char is a 16-bit type. The array"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ca9411830c98": {
+      "section": "mcq",
+      "sectionRef": "3.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 137,
+          "quote": "are quite a few escape sequences that permit developer to enter the character developer"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6fa7f2506005": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 142,
+          "quote": "You might be thinking of output 4that you probably expected. Operator priority"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String a = \"four: \" + 2 + 2;\n        String b = 2 + 2 + \" four\";\n        System.out.println(a + \" | \" + b);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "76078153bd38": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "characters insidea String object. The == operator evaluates two object references to"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String a = \"Welcome\";\n        String b = new String(a);\n        System.out.println((a == b) + \" \" + a.equals(b) + \" \" + b.equals(\"Welcome\"));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fef81af91006": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "As you can see from the output of this code, compareTo( ) takes into description"
+        },
+        {
+          "page": 146,
+          "quote": "This method returns the same output as compareTo( ), except that case dissimilarly"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String a = \"Now\";\n        String b = \"aid\";\n        System.out.println((a.compareTo(b) < 0) + \" \" + (a.compareToIgnoreCase(b) < 0));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "63fde08bd457": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "indexOf( ) look for the first incidence of a character or substring."
+        },
+        {
+          "page": 147,
+          "quote": "For indexOf( ), thesearch runs from startIndexdemo to the end of the string. For"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String s = \"banana\";\n        System.out.println(s.indexOf('a') + \" \" + s.lastIndexOf('a') + \" \" + s.indexOf(\"nan\") + \" \" + s.indexOf('a', 2));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a2a68582eb49": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "unchallengeable; once a String object is created, its contents cannot be changed or"
+        },
+        {
+          "page": 148,
+          "quote": "need use one of the following String methods, which will create a new replica of the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String s = \"Java\";\n        s.concat(\" SE\");\n        s.replace('a', 'o');\n        String t = s.replace('a', 'o');\n        System.out.println(s + \" \" + t);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f0708b3321c0": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "The second statement of replace( ) change one character sequence with another. It"
+        },
+        {
+          "page": 149,
+          "quote": "occurrences of a particular character in the calling string with another character. It has"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String s = \"Hello\";\n        String t = s.replace(\"l\", 'w');\n        System.out.println(t);\n    }\n}\n",
+        "stdin": "",
+        "fixed": "class Main {\n    public static void main(String[] args) {\n        String s = \"Hello\";\n        String t = s.replace('l', 'w');\n        System.out.println(t);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b354eca08aef": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "The valueOf( ) method change data from its interior format into a human-readable"
+        },
+        {
+          "page": 142,
+          "quote": "The compilerwill convert an operand to its string equivalent whenever the other operand"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String a = String.valueOf(12) + 3;\n        String b = \"\" + (12 + 3);\n        System.out.println(a + \" \" + b);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0abfc79e166e": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "representation. Any object that developer pass to valueOf( ) will return the outcome of"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f017ba2cba58": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "The regionMatches( ) method evaluate a definite region inside a string with another"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8f59b14d563a": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "A string is fewer than another if it comes previous to the"
+        },
+        {
+          "page": 145,
+          "quote": "other in dictionary order. A string is larger than another if it comes subsequent to the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a98191464f73": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "Decomposes the invoking string into parts and returns an"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "17e8b0ea6dc6": {
+      "section": "mcq",
+      "sectionRef": "3.2b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "Returns a string in which all substrings that match"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5bc3c8cd610a": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "StringBuffer assign room for 16 additional characters when no explicit buffer"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        StringBuffer a = new StringBuffer();\n        StringBuffer b = new StringBuffer(\"Welcome\");\n        System.out.println(a.capacity() + \" \" + b.length() + \" \" + b.capacity());\n    }\n}\n",
+        "output": "16 7 23"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8a3ddaf88ac5": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "The substring being replaced is specified by the indexes Start and End. Thus, the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        StringBuffer sb = new StringBuffer(\"abcdef\");\n        sb.replace(1, 3, \"XYZ\");\n        System.out.println(sb);\n    }\n}\n",
+        "output": "aXYZdef"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e7d4da1a1f63": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "to the end of the current buffer. If developer call setLength( ) with a value which is less"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        StringBuffer sb = new StringBuffer(\"Hello\");\n        sb.setLength(2);\n        sb.append(\"!\");\n        System.out.println(sb + \" \" + sb.length());\n    }\n}\n",
+        "output": "He! 3"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fcbb8fc2bfbc": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 157,
+          "quote": "output is appended to the current StringBuffer object. The buffer itself is returned by"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        StringBuffer a = new StringBuffer(\"x\");\n        StringBuffer b = a.append(\"y\");\n        b.append(\"z\");\n        System.out.println(a + \" \" + (a == b));\n    }\n}\n",
+        "output": "xyz true"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "be42064cb6da": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "specifies an index one past the last character that has to be remove. Therefore, the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        StringBuffer sb = new StringBuffer(\"abcdef\");\n        sb.insert(2, \"XY\");\n        sb.delete(0, 1);\n        sb.reverse();\n        System.out.println(sb);\n    }\n}\n",
+        "output": "fedcYXb"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "55fb5bd5a7ea": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "Unlike the String class, which is immutable (i.e., any operation on"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        String s = \"abc\";\n        s.append(\"d\");\n        System.out.println(s);\n    }\n}\n",
+        "fixed": "public class Main {\n    public static void main(String[] args) {\n        StringBuffer s = new StringBuffer(\"abc\");\n        s.append(\"d\");\n        System.out.println(s);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e7ac774eb4de": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "StringBuffer objects are mutable and can be modified without generating new"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        String s = \"Java\";\n        int h1 = s.hashCode();\n        s = s + \"tpoint\";\n        StringBuffer b = new StringBuffer(\"Java\");\n        int h2 = b.hashCode();\n        b.append(\"tpoint\");\n        System.out.println((h1 == s.hashCode()) + \" \" + (h2 == b.hashCode()));\n    }\n}\n",
+        "output": "false true"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "eced4322a8a4": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "If you want to pre assign a room for a certain number of characters after a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c1c6538ea719": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "invoking object to exactly fit the current contents."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "70d15c3b8543": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Java language automatically changes it to a String instance into"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d9934423488b": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "Length: The number of characters stored in the buffer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3495ead23fe3": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "StringBuffer assign room for 16 additional characters when no explicit buffer"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e770515365e5": {
+      "section": "mcq",
+      "sectionRef": "3.3",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "The valueOf() method in Java converts different types of data, such as primitives"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fe175f08a82c": {
+      "section": "brief",
+      "sectionRef": "3.2a",
+      "evidence": [
+        {
+          "page": 128,
+          "quote": "Wrapper classes allow primitives to be treated as objects, which is useful when working with collections, as collections in Java can only store objects and not primitive types."
+        },
+        {
+          "page": 131,
+          "quote": "With autoboxing it is no longer essential to manually construct an object to wrap"
+        },
+        {
+          "page": 133,
+          "quote": "the if conditional statement. The conditional statement that controlsan if must estimate"
+        },
+        {
+          "page": 132,
+          "quote": "Integer, this value is automatically boxed. Then, a( ) returns the int corresponding of"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "output": "explicit: 30 30\nauto: 30 30\nmethod: 36\nexpression: 48\nBoolean in if\nchar: x",
+        "program": "public class B1 {\n    static int square(Integer n) {\n        return n * n;\n    }\n\n    public static void main(String[] args) {\n        Integer a = 30;\n        int x = a.intValue();\n        System.out.println(\"explicit: \" + x + \" \" + a);\n\n        Integer b = 30;\n        int y = b;\n        System.out.println(\"auto: \" + y + \" \" + b);\n\n        Integer c = square(6);\n        System.out.println(\"method: \" + c);\n\n        Integer d = c + (c / 3);\n        System.out.println(\"expression: \" + d);\n\n        Boolean ok = true;\n        if (ok) {\n            System.out.println(\"Boolean in if\");\n        }\n        Character ch = 'x';\n        char ch2 = ch;\n        System.out.println(\"char: \" + ch2);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "ba098869658f": {
+      "section": "brief",
+      "sectionRef": "3.2b",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "Because String objects are incontrovertible, at any time developer want to modify"
+        },
+        {
+          "page": 147,
+          "quote": "For indexOf( ), thesearch runs from startIndexdemo to the end of the string. For"
+        },
+        {
+          "page": 148,
+          "quote": "stopping point. The string returned includes all the characters from the start index, up"
+        },
+        {
+          "page": 149,
+          "quote": "This method creates a new object that includes the calling string with the contents"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String text = \"This is a Java test. This is, too.\";\n        String target = \"is\";\n        String replacement = \"was\";\n        String result = \"\";\n        int pos = 0;\n        int x = text.indexOf(target, pos);\n        while (x != -1) {\n            result = result + text.substring(pos, x) + replacement;\n            pos = x + target.length();\n            x = text.indexOf(target, pos);\n        }\n        result = result + text.substring(pos);\n        System.out.println(result);\n    }\n}\n",
+        "stdin": "",
+        "output": "Thwas was a Java test. Thwas was, too."
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "76577007e10b": {
+      "section": "brief",
+      "sectionRef": "3.3",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "Unlike the String class, which is immutable (i.e., any operation on"
+        },
+        {
+          "page": 158,
+          "quote": "Java language automatically changes it to a String instance into"
+        },
+        {
+          "page": 162,
+          "quote": "StringBuffer objects are mutable and can be modified without generating new"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        String s1 = \"Java\";\n        String s2 = s1;\n        s1 = s1 + \"tpoint\";\n        System.out.println(s1 + \" \" + s2);\n\n        StringBuffer b1 = new StringBuffer(\"Java\");\n        StringBuffer b2 = b1;\n        b1.append(\"tpoint\");\n        System.out.println(b1 + \" \" + b2);\n        System.out.println(b1 == b2);\n\n        String t1 = \"Java\";\n        String t2 = \"Java\";\n        StringBuffer c1 = new StringBuffer(\"Java\");\n        StringBuffer c2 = new StringBuffer(\"Java\");\n        System.out.println(t1.equals(t2));\n        System.out.println(c1.equals(c2));\n        System.out.println(c1.toString().equals(c2.toString()));\n    }\n}\n",
+        "output": "Javatpoint Java\nJavatpoint Javatpoint\ntrue\ntrue\nfalse\ntrue"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "b96cf3d44520": {
+      "section": "case_study",
+      "sectionRef": "3.2b",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "The trim( ) method returns a replica of the calling string from which any leading and"
+        },
+        {
+          "page": 143,
+          "quote": "To carry out a evaluation that ignores case differences, call equalsIgnoreCase("
+        },
+        {
+          "page": 146,
+          "quote": "indexOf( ) look for the first incidence of a character or substring."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String[] raw = {\" asha.r@campus.edu \", \"ravi@campus.edu\", \"ASHA.R@campus.edu\", \"no-at-sign.edu\", \" meena@campus.org\"};\n        String[] accepted = new String[raw.length];\n        int count = 0;\n        // clean, validate and print each entry here\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "0b95b06fe95c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "The trim( ) method returns a replica of the calling string from which any leading and"
+        },
+        {
+          "page": 140,
+          "quote": "unchallengeable; once a String object is created, its contents cannot be changed or"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "91566c2b6724": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "To carry out a evaluation that ignores case differences, call equalsIgnoreCase("
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "15356adab815": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "cases, the methods return the value at which the character or substring was found, and �1 if the value is not found."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "69a111c18bc3": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "stopping point. The string returned includes all the characters from the start index, up"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "da8e1e97620a": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "The trim( ) method returns a replica of the calling string from which any leading and"
+        },
+        {
+          "page": 146,
+          "quote": "indexOf( ) look for the first incidence of a character or substring."
+        },
+        {
+          "page": 143,
+          "quote": "To carry out a evaluation that ignores case differences, call equalsIgnoreCase("
+        },
+        {
+          "page": 148,
+          "quote": "stopping point. The string returned includes all the characters from the start index, up"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class Main {\n    public static void main(String[] args) {\n        String[] raw = {\" asha.r@campus.edu \", \"ravi@campus.edu\", \"ASHA.R@campus.edu\", \"no-at-sign.edu\", \" meena@campus.org\"};\n        String[] accepted = new String[raw.length];\n        int count = 0;\n        for (int i = 0; i < raw.length; i++) {\n            String email = raw[i].trim();\n            int at = email.indexOf('@');\n            if (at <= 0 || !email.endsWith(\".edu\")) {\n                System.out.println(\"rejected: \" + email);\n                continue;\n            }\n            boolean duplicate = false;\n            for (int j = 0; j < count; j++) {\n                if (accepted[j].equalsIgnoreCase(email)) {\n                    duplicate = true;\n                }\n            }\n            if (duplicate) {\n                System.out.println(\"duplicate: \" + email);\n            } else {\n                accepted[count] = email;\n                count++;\n                System.out.println(email.substring(0, at).replace('.', '_') + \" accepted\");\n            }\n        }\n    }\n}\n",
+        "stdin": "",
+        "output": "asha_r accepted\nravi accepted\nduplicate: ASHA.R@campus.edu\nrejected: no-at-sign.edu\nrejected: meena@campus.org"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "657b9b2c624f": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "characters insidea String object. The == operator evaluates two object references to"
+        },
+        {
+          "page": 143,
+          "quote": "To carry out a evaluation that ignores case differences, call equalsIgnoreCase("
+        },
+        {
+          "page": 150,
+          "quote": "The trim( ) method returns a replica of the calling string from which any leading and"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
