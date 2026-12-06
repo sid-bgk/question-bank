@@ -29,7 +29,7 @@ pdfs/<uni>/<course>/<semester>/<subject>.pdf
 |---|---|
 | Comes from the PDF | Each item has a page and an exact quote; the quote must be on that page of the extracted text. |
 | Answer is correct | A blind reviewer answers without the key; any disagreement or ambiguity fails the item. |
-| Code works | Every code block's program is compiled with gcc -O0, gcc -O2 and clang + undefined-behaviour sanitizer. Output answers must equal the real output; the builds must agree. |
+| Code works | Every code block's program is run: C/C++ with gcc -O0, gcc -O2 and clang + undefined-behaviour sanitizer; Python 3 with `py -3 -I` under two hash seeds; Java with javac + java twice. Output answers must equal the real output; the runs must agree. Python/Java may expect a `runtime_error` (named exception). |
 | Limited recall | At most 30% of a module's MCQs may be plain recall; the weakest extras are dropped. |
 | No repeated facts | The reviewer marks questions that test the same fact; the weaker one is dropped. |
 | Repairs happen | `qb write` refuses until fixable items have had a second review round. |
@@ -46,3 +46,7 @@ accepted errors.
 
 Windows: `winget install BrechtSanders.WinLibs.POSIX.UCRT.LLVM` (gcc + clang). qb finds it even
 before the shell's PATH is refreshed. `npm run qb -- toolchain` shows what it found.
+
+Python: Python 3 via the `py -3` launcher (or `python3`/`python`; the Windows Store stub is skipped).
+Java: a JDK 17+ from `JAVA_HOME` or PATH, e.g. `winget install EclipseAdoptium.Temurin.17.JDK`.
+`npm run qb -- run file.py|file.java [--stdin in.txt] [--main-class Name]` runs one program.

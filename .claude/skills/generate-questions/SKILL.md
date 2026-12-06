@@ -64,8 +64,10 @@ questions are not on `main` yet, so merging both later may conflict in the semes
 ```
 npm run qb -- toolchain
 ```
-gcc and clang must be found for coding subjects. If not, stop and tell the user to install WinLibs
-(`winget install BrechtSanders.WinLibs.POSIX.UCRT.LLVM`).
+The coding subject's language must be found: gcc and clang for C/C++ (else stop and tell the user to
+install WinLibs: `winget install BrechtSanders.WinLibs.POSIX.UCRT.LLVM`), `python` for Python
+(Python 3 via `py -3`/`python3`), `javac` and `java` for Java (a JDK 17+, e.g.
+`winget install EclipseAdoptium.Temurin.17.JDK`).
 
 ## 1. Extract and split chapter-wise
 
@@ -118,7 +120,7 @@ Read `qb-work/<key>/source.txt` completely. Write `qb-work/<key>/plan.json`:
 ```
 
 - `coding: true` when the module teaches programming (code listings, syntax, algorithms in code);
-  `language` is `c` or `cpp`.
+  `language` is `c`, `cpp`, `python` or `java` (all four are compiled/run by `check`).
 - Budget by content, not a fixed number: about 1 MCQ per 120-150 words of real teaching text, at
   least 2 per section, usually 40-100 per module. Thin sections get fewer, never filler.
 - Level mix across the module: about 25% recall, 50% understand, 25% apply. More than 30% recall is
@@ -166,13 +168,15 @@ npm run qb -- check qb-work/<key>/candidates.json
 It checks: evidence quotes really appear on the cited PDF pages, 4 distinct options with the answer
 among them, give-away answers, AI phrasing, "according to the document", duplicates (also against the
 rest of the subject), and **compiles and runs every code block** with gcc -O0/-O2 and clang with
-the undefined-behaviour sanitizer. Output answers must equal what the program actually prints.
+the undefined-behaviour sanitizer (Python: `py -3` under two hash seeds; Java: javac + java twice).
+Output answers must equal what the program actually prints.
 
 If it fails, fix each failing item in `candidates.json` using `check.json`:
 - `wrong-answer`: use the real output it reports, and make sure no distractor equals it;
 - `evidence-not-found`: copy the quote exactly from `source.txt` (one page, 8-40 words), or drop the
   item if the PDF does not support it;
-- undefined behaviour / compile errors: rewrite the code so it is valid standard C, or drop it;
+- undefined behaviour / compile errors / inconsistent output: rewrite the code so it is valid and
+  deterministic (standard C, Python 3, Java 17), or drop it;
 - give-away / phrasing: rewrite options or wording.
 Re-run `check`. After 2 rounds, leave remaining failures: `write` drops them.
 

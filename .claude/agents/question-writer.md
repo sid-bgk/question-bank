@@ -22,13 +22,15 @@ Do not read `candidates.json`, `review*.json` or `score.json` of any module.
 - For every item, copy the evidence quote character for character from `source.txt`, from one
   page, 8-40 words. Use the page number of the `=== page N ===` marker above it. Search with Grep
   to make sure the quote is really there before you use it.
-- For every code block, write the `verify` program to `qb-work/<key>/tmp/<name>.c` and run it
-  before you finish:
+- For every code block, write the `verify` program to `qb-work/<key>/tmp/<name>.<c|cpp|py|java>`
+  and run it before you finish:
   ```
   npm run -s qb -- run qb-work/<key>/tmp/<name>.c
   ```
-  It compiles with gcc -O0/-O2 and clang + undefined-behaviour sanitizer, like the checker. It must
-  report the same output in all builds and exit 0. Use its real output for the answer, and build
+  It runs the code like the checker: C/C++ with gcc -O0/-O2 and clang + undefined-behaviour
+  sanitizer, Python with `py -3` under two hash seeds, Java with javac + java twice. Pass
+  `--stdin <file>` for input and `--main-class <Name>` for Java if needed. It must report the same
+  output in all runs and exit 0 (unless the item expects `compile_error` or `runtime_error`). Use its real output for the answer, and build
   distractors from typical mistakes.
 - Self-check every item against the template rules (one correct option, no give-away length, no
   filler phrases, no "according to the document").

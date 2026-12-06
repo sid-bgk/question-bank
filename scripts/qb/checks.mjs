@@ -3,7 +3,7 @@ import fs from "node:fs";
 import { collapse, looseText, tokens, jaccard, itemId, wordCount, sha } from "./lib.mjs";
 
 export const LANGUAGES = ["c", "cpp", "java", "python", "javascript", "typescript", "sql", "html", "css", "bash", "plaintext"];
-export const CODE_LANGUAGES = ["c", "cpp"]; // languages qb can compile and run
+export const CODE_LANGUAGES = ["c", "cpp", "python", "java"]; // languages qb can compile and run
 
 // Phrases that mark generic AI filler rather than exam writing.
 const SLOP = [

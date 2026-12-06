@@ -78,18 +78,31 @@ Any item with a `codeBlock` must have a `verify` block, or it is rejected:
 
 - `codeBlock` is what students see, without ``` fences. It must appear inside `verify.program`
   unchanged (the program adds `#include`s and `main` around a fragment).
-- `language`: lowercase `c` or `cpp`.
+- `language`: lowercase `c`, `cpp`, `python` or `java` (the languages the checker can run).
 - `verify.expect`:
-  - `output`: program must compile and run cleanly; `answer` must equal its exact stdout
+  - `output`: program must compile (Python: parse) and run cleanly; `answer` must equal its exact stdout
     (whitespace aside). Write options in the exact output format, e.g. `"2 4"` not `"2 and 4"`.
   - `runs`: program must compile and run cleanly (questions about behaviour, not output).
     Add `"output": "..."` if you rely on what it prints.
-  - `compile_error`: for find-the-error questions; the code must fail to compile. Add `"fixed": "..."`
-    with the corrected full program, which must compile.
-  - `ub`: only for questions whose answer is "undefined behaviour"; the sanitizer must detect it.
-- `stdin`: input for programs that call `scanf`.
-- Standard C11 only: `int main(void)`, `return 0;`, no `conio.h`, `clrscr()`, `getch()`, `void main`.
+  - `compile_error`: for find-the-error questions; the code must fail to compile (Python: a
+    `SyntaxError`/`IndentationError`, found without running). Add `"fixed": "..."` with the corrected
+    full program, which must compile.
+  - `runtime_error` (Python and Java only): the program must exit with an error, e.g. a Python
+    `ZeroDivisionError` or a Java `ArrayIndexOutOfBoundsException`. Set `"error": "ZeroDivisionError"`
+    to require that name in the traceback, and `"output"` for anything it prints before failing.
+  - `ub`: C/C++ only, for questions whose answer is "undefined behaviour"; the sanitizer must detect it.
+- `stdin`: input for programs that read input (`scanf`, Python `input()`, Java `Scanner`).
+- `mainClass` (Java, optional): the class to run when it is not the public class or the class
+  whose body declares `main`.
+- C: standard C11 only: `int main(void)`, `return 0;`, no `conio.h`, `clrscr()`, `getch()`, `void main`.
   If the PDF uses Turbo C style, teach the same concept in standard C.
 - Never base an answer on undefined or implementation-defined behaviour (`i++ + ++i`, uninitialised
   variables, signed overflow, `sizeof(int)` assumptions, order of argument evaluation). The checker
   compiles with gcc -O0, gcc -O2 and clang + sanitizer and rejects any difference.
+- Python: Python 3 (3.12 on this machine), run with `py -3 -I` twice under different hash seeds; any
+  difference is rejected, so never print a `set` of strings or rely on its order. No `print` of
+  object addresses (`<__main__.A object at 0x...>`), `id()`, `random` without `random.seed`, or time.
+  The PDF may use Python 2 syntax (`print x`): teach the same idea in Python 3.
+- Java: Java 17 (`javac -Xlint:all`, then `java`), run twice; output must match. Name the file's
+  class `Main` or make the class with `main` public. Never print default `toString()` hashes
+  (`Obj@1b6d3586`) or iterate a `HashSet`/`HashMap` for printed output.

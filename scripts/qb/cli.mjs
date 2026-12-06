@@ -41,7 +41,7 @@ const HELP = `qb - question bank toolkit
                                       --code also compiles programs that contain main().
   run <prog.c> [--stdin <file>]       Compile and run one program like check does (gcc -O0/-O2,
                                       clang + sanitizer) and print its output.
-  toolchain                           Show which compilers qb found.
+  toolchain                           Show which compilers/interpreters qb found.
 
 <key> is the module path under data/universities, e.g.
   amity-university-online/bca/semester-3/network-basics/module-4-network-layer-ip-addressing-and-subnetting`;
@@ -748,10 +748,10 @@ function cmdValidate() {
 
 // Compile and run one program the way `check` does, for writers testing their code.
 function cmdRun() {
-  const file = args._[1] ?? fail("give a .c or .cpp file");
-  const lang = file.endsWith(".cpp") ? "cpp" : "c";
+  const file = args._[1] ?? fail("give a .c, .cpp, .py or .java file");
+  const lang = file.endsWith(".cpp") ? "cpp" : file.endsWith(".py") ? "python" : file.endsWith(".java") ? "java" : "c";
   const stdin = args.stdin ? fs.readFileSync(args.stdin, "utf8") : "";
-  const r = execute(fs.readFileSync(file, "utf8"), lang, stdin);
+  const r = execute(fs.readFileSync(file, "utf8"), lang, stdin, { mainClass: args["main-class"] });
   if (r.unavailable) fail(r.unavailable);
   if (!r.compiled) {
     console.log("COMPILE FAILED\n" + r.compileLog);
@@ -759,6 +759,8 @@ function cmdRun() {
   }
   if (r.warnings) console.log("WARNINGS\n" + r.warnings + "\n");
   for (const x of r.runs) console.log(`[${x.variant}] ${x.compileFailed ? "compile failed" : `exit ${x.status}${x.timedOut ? " (timeout)" : ""}`}`);
+  if (!r.clean) for (const x of r.runs) if (x.stderr?.trim()) { console.log(`----- stderr [${x.variant}] -----
+${x.stderr.trim()}`); break; }
   console.log(r.ubsanTripped ? "UNDEFINED BEHAVIOUR detected by sanitizer" : r.consistent ? "same output in all builds" : "OUTPUT DIFFERS between builds (undefined/unspecified behaviour)");
   console.log("----- stdout -----\n" + r.output);
   process.exit(r.clean && r.consistent && !r.ubsanTripped ? 0 : 1);
@@ -766,7 +768,7 @@ function cmdRun() {
 
 function cmdToolchain() {
   const t = toolchain();
-  for (const [k, v] of Object.entries(t)) console.log(`${k.padEnd(8)} ${v ?? "NOT FOUND"}`);
+  for (const [k, v] of Object.entries(t)) if (!k.startsWith("_")) console.log(`${k.padEnd(8)} ${v ?? "NOT FOUND"}`);
   const pdftotext = spawnSync("pdftotext", ["-v"], { encoding: "utf8" });
   console.log(`pdftotext ${pdftotext.error ? "NOT FOUND" : (pdftotext.stderr || pdftotext.stdout).split("\n")[0]}`);
   console.log(`languages ${LANGUAGES.join(", ")}`);
