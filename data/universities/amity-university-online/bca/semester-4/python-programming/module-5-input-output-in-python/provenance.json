@@ -1,0 +1,1800 @@
+{
+  "source": {
+    "pdf": "python-programming.pdf",
+    "sha256": "f93899f2ec5c208c05f148cceb730b89ceceda9bc5dcccf5ceb659f308842766",
+    "pages": 256
+  },
+  "generatedAt": "2026-12-06T12:30:24.510Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "39ad756a314d": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "handled by marshal, and attempting to marshal them will cause your Python interpreter"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "137d12580c45": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "The extensions of any file can be renamed, but this will not convert the file to another"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5773aed6e5ef": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 211,
+          "quote": "in text files represent characters, whereas the bits in binary files represent special data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bc64f1f054af": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "programme may refuse to open a file if the header information is incorrect, or it may"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "273972fe8190": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "fault in a binary file may render it unreadable, yet a small error in a text file may just"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "0b323811a521": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "be utilised, as given in the table below. If the mode argument is missing, r will be used"
+        },
+        {
+          "page": 214,
+          "quote": "reading, it will crash with a “no such file or directory” error. For reading and writing, the"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a file that does not exist yet\nhandler = open(path)\nprint(handler.read())\n",
+        "stdin": "",
+        "error": "FileNotFoundError"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "aed6882e7460": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "The r indicates that the absolute path string should be handled as a raw string,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(len(\"a\\nb\"), len(r\"a\\nb\"))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "9a4072ae53e5": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "object named myObject to write data at the end of the file and read data from it at the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b41e30150172": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "automatically closed once the control leaves the with clause. The file is automatically"
+        },
+        {
+          "page": 217,
+          "quote": "<file.closed> returns true if the file is closed and false otherwise."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nwith open(path, \"w\") as handler:\n    handler.write(\"data\")\nprint(handler.closed)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e0fe17a5412f": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "<file.mode> returns the access mode in which the file was opened."
+        },
+        {
+          "page": 217,
+          "quote": "<file.closed> returns true if the file is closed and false otherwise."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nhandler = open(path, \"w\")\nhandler.write(\"hi\")\nprint(handler.mode, handler.closed, end=\" \")\nhandler.close()\nprint(handler.closed)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "250994d6c31b": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "The byte position from the beginning of the file to the present position of the file object"
+        },
+        {
+          "page": 219,
+          "quote": "The value of reference point is 0 by default, which means the offset is calculated"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nwith open(path, \"w\") as handler:\n    handler.write(\"abcdefghij\")\nhandler = open(path, \"r\")\nhandler.seek(5)\nprint(handler.read(2), handler.tell())\nhandler.close()\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "2fd57a77cd5b": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "or write to the file after the file handler object is closed. If you"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nhandler = open(path, \"w\")\nhandler.write(\"abc\")\nhandler.close()\nhandler.write(\"def\")\n",
+        "stdin": "",
+        "error": "ValueError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f372741b14c3": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "will destroy the object and close the open file for you, but the file may have been open"
+        },
+        {
+          "page": 215,
+          "quote": "for a long time. Another danger is that cleanup will occur at various times in different"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b517d7bb3b3b": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "Any output generated during the execution of the programme is lost when the"
+        },
+        {
+          "page": 213,
+          "quote": "endure after your programme has completed running, just like programmes do. Open a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "847f4791d8f6": {
+      "section": "mcq",
+      "sectionRef": "5.1.2a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "which allows you to read and write strings. Non-text files are opened in binary mode,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nwith open(path, \"wb\") as handler:\n    handler.write(b\"AB\")\nwith open(path, \"rb\") as handler:\n    data = handler.read()\nprint(type(data).__name__, len(data))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ceb41f7debbf": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "contents of the file will be erased, and a new file with the same name will be created."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nwith open(path, \"w\") as handler:\n    handler.write(\"first\")\nwith open(path, \"w\") as handler:\n    handler.write(\"second\")\nwith open(path, \"r\") as handler:\n    print(handler.read())\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a53f4b820d48": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "The new data will be written after the current data if the file is created in append mode"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nwith open(path, \"w\") as handler:\n    handler.write(\"abc\")\nwith open(path, \"a\") as handler:\n    handler.write(\"def\")\nwith open(path, \"r\") as handler:\n    print(handler.read())\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ba02925f3cd2": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "reaches the end of the file, it returns an empty string. Finally, using the close command,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nwith open(path, \"w\") as handler:\n    handler.write(\"one\\n\")\n    handler.write(\"two\\n\")\nlines = []\nwith open(path, \"r\") as handler:\n    line = handler.readline()\n    while line:\n        lines.append(line.strip())\n        line = handler.readline()\nprint(lines, repr(line))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "651e6c5be43a": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "(a). If the file does not exist in either case, a new empty file will be created. In Program"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bccdeda6e94d": {
+      "section": "mcq",
+      "sectionRef": "5.1.2b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "I am interested to learn about Computer SciencePython is easy to learn"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nfolder = tempfile.mkdtemp()\natexit.register(shutil.rmtree, folder, True)\npath = os.path.join(folder, \"data.txt\")\n\n# path names a new file in a temporary folder\nwith open(path, \"w\") as handler:\n    handler.write(\"Python is\")\n    handler.write(\"easy\")\nwith open(path) as handler:\n    print(handler.readline())\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "77c608f39b0f": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "module but accessing file system functionality (such as handling directories) must."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d591b778cb9d": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "to getcwd(), but instead returns the path as a binary string."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import os\n\nprint(type(os.getcwd()).__name__, type(os.getcwdb()).__name__)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "230439af72e1": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 222,
+          "quote": "Keep in mind that the mkdir() method can only construct one level of subdirectories"
+        },
+        {
+          "page": 222,
+          "quote": "path. Make use of the makedirs() method instead if you wish to create numerous"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nbase = tempfile.mkdtemp()\natexit.register(shutil.rmtree, base, True)\n\nimport os\n\n# base is an existing empty temporary folder\ntarget = os.path.join(base, \"a\", \"b\")\ntry:\n    os.mkdir(target)\nexcept OSError:\n    print(\"failed\", end=\" \")\nos.makedirs(target)\nprint(os.path.isdir(target))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "482279e3818e": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "setting, such as 755, (visible and accessible by all users, but only the owner has write"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4f8edc2c696a": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "case) are supplied with the octal prefix (0o), which eliminates the need to convert the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "access_rights = 0o755\nprint(access_rights, access_rights == 493)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "58d314db813b": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "after the with line, the temporary directory no longer exists."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import os\nimport tempfile\n\nwith tempfile.TemporaryDirectory() as directory:\n    inside = os.path.isdir(directory)\nprint(inside, os.path.exists(directory))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "3b3dd01f44eb": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "directory is completely empty. An OSError is raised if it is not empty."
+        },
+        {
+          "page": 224,
+          "quote": "to remove an entire directory tree the rmtree() method from the shutil module will"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import atexit\nimport os\nimport shutil\nimport tempfile\n\nbase = tempfile.mkdtemp()\natexit.register(shutil.rmtree, base, True)\n\nimport os\nimport shutil\n\n# base is an existing empty temporary folder\ntarget = os.path.join(base, \"year\")\nos.mkdir(target)\nwith open(os.path.join(target, \"notes.txt\"), \"w\") as handler:\n    handler.write(\"x\")\ntry:\n    os.rmdir(target)\nexcept OSError:\n    shutil.rmtree(target)\nprint(os.path.exists(target))\n",
+        "stdin": "",
+        "output": "False"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dda178ff4497": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "including the quotation marks. It’s important to remember that an f-string is a run-time"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "price = 40\nlabel = f\"Total: {price * 3}\"\nprice = 50\nprint(label, f\"{price * 3}\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "4e98e0eea389": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "Strings are left-justified by default, while numbers are"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "name = \"ab\"\nnumber = 42\nprint(f\"[{name:6}][{number:6}]\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "3ee33d7759db": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "The total number of digits that will be presented in a number is referred to"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "value = 3.14159\nprint(f\"[{value:8.3}]\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "403dbdf57d6d": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "When using f-strings, backslashes are not supported within the curly brackets."
+        },
+        {
+          "page": 225,
+          "quote": "parts of f-strings. Backslash escapes can appear inside an f-string string’s segments. To"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3dc7b8e237e6": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "the arguments, including the file name, but not the python command. Len(sys.argv) 4"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "92891c81589a": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "arguments in Python can be output as a list of strings."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "argv = [\"add.py\", \"4\", \"5\"]\nprint(argv[1] + argv[2], len(argv))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "35deb7f28af3": {
+      "section": "mcq",
+      "sectionRef": "5.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "example, on Windows, the directory names ORANGE, Orange, and orange are the same, but under Linux, they are different."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ebad05a1641e": {
+      "section": "mcq",
+      "sectionRef": "5.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "(backslash), | (vertical bar or pipe),? (question mark), and * are reserved"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8ce90a9d4ac2": {
+      "section": "mcq",
+      "sectionRef": "5.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "components in a path, it is said to be a relative path. The directory above the current"
+        },
+        {
+          "page": 229,
+          "quote": "periods. To denote the current directory, use a single period as a directory component in"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "fb60bf8d6e3d": {
+      "section": "mcq",
+      "sectionRef": "5.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "contains the root and the complete directory list, it is said to be a fully qualified path."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "10b7736c098f": {
+      "section": "mcq",
+      "sectionRef": "5.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "directory is simply a file with a special property indicating that it is a directory, but it"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "81703df70b7d": {
+      "section": "mcq",
+      "sectionRef": "5.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "primary partition is C:, while on a Linux system, the root directory is /. (forward slash)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "a09693eb48c4": {
+      "section": "mcq",
+      "sectionRef": "5.2.1",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "these errors. When a syntax error occurs, the interpreter refuses to run the programme until"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "amount = 10000\nif amount > 2999\n    print(\"eligible\")\n",
+        "stdin": "",
+        "fixed": "amount = 10000\nif amount > 2999:\n    print(\"eligible\")\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "297134d260ba": {
+      "section": "mcq",
+      "sectionRef": "5.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "It occurs when the key of the dictionary is not found."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "d = {\"a\": 1}\ntry:\n    print(d[\"a\"], d[\"b\"])\nexcept KeyError:\n    print(\"missing\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "8ac05b276afc": {
+      "section": "mcq",
+      "sectionRef": "5.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "exception classes inherited from that class (but not exception classes from which"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class AppError(Exception):\n    pass\n\n\nclass FileProblem(AppError):\n    pass\n\n\ntry:\n    try:\n        raise AppError(\"x\")\n    except FileProblem:\n        print(\"inner\")\nexcept AppError:\n    print(\"outer\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "570d2e12e122": {
+      "section": "mcq",
+      "sectionRef": "5.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "Built-in exceptions can be triggered by user code. This can be used to test an"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d6fffbb68c69": {
+      "section": "mcq",
+      "sectionRef": "5.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "The error message’s last line explains what went wrong. The types of exceptions"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3cf48bb7fb05": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "Occasionally, programmes become so cluttered with decisions to check for"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "be4802c6911b": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "User-triggered exceptions are propagated up to the toplevel default exception handler"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "def check(n):\n    if n < 0:\n        raise ValueError(\"negative\")\n    return n\n\n\nprint(check(2))\nprint(check(-1))\nprint(\"done\")\n",
+        "stdin": "",
+        "error": "ValueError",
+        "output": "2"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "eaf0baed99b1": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "created using classes that inherit from a built-in exception class, commonly the Exception:"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class LowBalance(Exception):\n    pass\n\n\ndef withdraw(balance, amount):\n    if amount > balance:\n        raise LowBalance(\"need \" + str(amount - balance) + \" more\")\n    return balance - amount\n\n\ntry:\n    withdraw(50, 80)\nexcept LowBalance as err:\n    print(err)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "a561369e314a": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "statements run without errors. Python looks for an except clause with a matching error"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def ratio(a, b):\n    try:\n        r = a / b\n        print(\"computed\", end=\" \")\n    except ZeroDivisionError:\n        print(\"zero\", end=\" \")\n    print(\"end\", end=\" \")\n\n\nratio(6, 0)\nratio(6, 3)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "3c9a0b26ad58": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 236,
+          "quote": "Exceptions are objects in their own right. If you use an as in an except clause after"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "try:\n    raise ValueError(\"math domain error\")\nexcept ValueError as exc:\n    if str(exc) == \"math domain error\":\n        print(\"Bad coefficient\")\n    else:\n        print(\"Other value error\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5e5c9c049761": {
+      "section": "mcq",
+      "sectionRef": "5.2.3",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "and the order of its elements must be as follows:"
+        },
+        {
+          "page": 239,
+          "quote": "described later, to reraise the current exception). Python will throw a syntax error"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "try:\n    value = int(\"7\")\nfinally:\n    print(\"done\")\nexcept ValueError:\n    print(\"bad\")\n",
+        "stdin": "",
+        "fixed": "try:\n    value = int(\"7\")\nexcept ValueError:\n    print(\"bad\")\nfinally:\n    print(\"done\")\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0a75dd8a5f85": {
+      "section": "mcq",
+      "sectionRef": "5.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "When you want to be absolutely certain that an action will happen after some code"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dacfa55dcb9c": {
+      "section": "mcq",
+      "sectionRef": "5.2.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 238,
+          "quote": "executed; if it is Exception2, the handler2 block is invoked, and so on. The else-block is"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def trial(text):\n    log = []\n    try:\n        number = int(text)\n    except ValueError:\n        log.append(\"except\")\n    else:\n        log.append(\"else\")\n    finally:\n        log.append(\"finally\")\n    return log\n\n\nprint(trial(\"5\"), trial(\"x\"))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "9ab7dde0c0da": {
+      "section": "mcq",
+      "sectionRef": "5.2.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "In one of the handlers, a new exception was thrown."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "log = []\ntry:\n    try:\n        raise ValueError(\"bad\")\n    except ValueError:\n        log.append(\"handler\")\n        raise RuntimeError(\"again\")\n    finally:\n        log.append(\"finally\")\nexcept RuntimeError:\n    log.append(\"outer\")\nprint(log)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "447b35b6c4fa": {
+      "section": "mcq",
+      "sectionRef": "5.2.3",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "Because of these restrictions, the else can only exist if there is at least one except,"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "try:\n    value = int(\"7\")\nelse:\n    print(\"no error\")\nfinally:\n    print(\"done\")\n",
+        "stdin": "",
+        "fixed": "try:\n    value = int(\"7\")\nexcept ValueError:\n    print(\"bad\")\nelse:\n    print(\"no error\")\nfinally:\n    print(\"done\")\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1ef946cd9b97": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "The __exit__() method is called as soon as the code inside the with block is executed."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Guard:\n    def __enter__(self):\n        print(\"enter\", end=\" \")\n        return \"res\"\n\n    def __exit__(self, exc_type, exc_value, tb):\n        print(\"exit\", end=\" \")\n\nwith Guard() as r:\n    print(\"body\", r, end=\" \")\nprint(\"after\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "e859ef48531e": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "The code after the yield statement is executed by the open file() method, which resumes its execution."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "from contextlib import contextmanager\n\n@contextmanager\ndef tag(name):\n    print(\"open\", name, end=\" \")\n    try:\n        yield name.upper()\n    finally:\n        print(\"close\", name, end=\" \")\n\nwith tag(\"a\") as t:\n    print(\"use\", t, end=\" \")\nprint(\"done\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "26aa9135175f": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "You only need to add the methods __enter__() and __exit__() to the object"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "edf3a82dc70c": {
+      "section": "mcq",
+      "sectionRef": "5.2.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "Control continues after the full try that caught the exception, not after the statement that launched it off"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def fetcher(data, i):\n    print(\"in\", i, end=\" \")\n    value = data[i]\n    print(\"got\", value, end=\" \")\n    return value\n\ntry:\n    fetcher([10, 20], 5)\n    print(\"next\", end=\" \")\nexcept IndexError:\n    print(\"caught\", end=\" \")\nprint(\"continuing\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5f8c4806166b": {
+      "section": "mcq",
+      "sectionRef": "5.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "Server applications for example, must often remain operational despite internal problems. Wrap the call in a try statement to catch exceptions manually"
+        },
+        {
+          "page": 243,
+          "quote": "there’s no way to return to the function that caused the error"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2e05af39ee03": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "Although Python has a more basic serialisation package known as marshal, pickle should always be used to serialise Python objects."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "996baff06fae": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "User-defined classes and their instances cannot be serialised using marshal."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "002917660d38": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "Pickle only keeps a single copy of such items and makes sure that all other references go to it."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import pickle\n\nshared = [1, 2]\ndata = {\"a\": shared, \"b\": shared}\ncopy = pickle.loads(pickle.dumps(data))\ncopy[\"a\"].append(3)\nprint(copy[\"b\"], copy[\"a\"] is copy[\"b\"], shared)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5a471ab7f356": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 210,
+          "quote": "It is not assured that the marshal serialisation format will work across Python versions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7956dda36af0": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "If you change the value of an existing key, dbm overwrites the old value:"
+        },
+        {
+          "page": 244,
+          "quote": "Because the result is a bytes object, it starts with b."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import dbm\nimport os\nimport tempfile\n\nwith tempfile.TemporaryDirectory() as folder:\n    path = os.path.join(folder, \"captions\")\n    db = dbm.open(path, \"c\")\n    db[\"a.png\"] = \"First photo\"\n    db[\"a.png\"] = \"Second photo\"\n    db.close()\n    db = dbm.open(path, \"c\")\n    print(db[\"a.png\"], len(db))\n    db.close()\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "27bfdfac10e9": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "The most significant distinction between a database and a dictionary is that the database is stored on disc (or other permanent storage) and so survives the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5d3574ddb204": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 244,
+          "quote": "Certain dictionary methods, such as keys and items, are incompatible with database objects. Iteration with a for loop, on the other hand, works:"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "74c5049fc29a": {
+      "section": "mcq",
+      "sectionRef": "5.3",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "Because binary files provide byte stream, pickling and unpickling should be done with them."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "import os\nimport pickle\nimport tempfile\n\nwith tempfile.TemporaryDirectory() as folder:\n    path = os.path.join(folder, \"data.pkl\")\n    with open(path, \"w\") as f:\n        pickle.dump({\"a\": 1}, f)\n",
+        "stdin": "",
+        "error": "TypeError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6025e63f4eeb": {
+      "section": "mcq",
+      "sectionRef": "5.2.3",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 238,
+          "quote": "we may now blend finally, except, and else clauses in the same expression."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "try:\n    value = int(\"5\")\nexcept ValueError:\n    print(\"bad\", end=\" \")\nfinally:\n    print(\"cleanup\")\n",
+        "stdin": "",
+        "output": "cleanup"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1b5c1dac1d8e": {
+      "section": "mcq",
+      "sectionRef": "5.2.3",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "The finally block, by its very nature, cannot be skipped"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def foo():\n    try:\n        return 1\n    finally:\n        return 2\n\nk = foo()\nprint(k)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "daf65669aefb": {
+      "section": "brief",
+      "sectionRef": "5.1.2a",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "automatically closed once the control leaves the with clause. The file is automatically"
+        },
+        {
+          "page": 220,
+          "quote": "contents of the file will be erased, and a new file with the same name will be created."
+        },
+        {
+          "page": 221,
+          "quote": "reaches the end of the file, it returns an empty string. Finally, using the close command,"
+        },
+        {
+          "page": 219,
+          "quote": "The value of reference point is 0 by default, which means the offset is calculated"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import os\nimport tempfile\n\nwith tempfile.TemporaryDirectory() as folder:\n    path = os.path.join(folder, \"practice.txt\")\n\n    with open(path, \"w\") as handler:\n        handler.write(\"first line\\n\")\n        handler.write(\"second line\\n\")\n\n    with open(path, \"a\") as handler:\n        handler.write(\"third line\\n\")\n\n    with open(path, \"r\") as handler:\n        line = handler.readline()\n        while line:\n            print(line.strip())\n            line = handler.readline()\n        handler.seek(0)\n        print(\"Position after seek(0):\", handler.tell())\n        print(handler.read(5))\n        print(\"Position after read(5):\", handler.tell())\n    print(\"Closed after with:\", handler.closed)\n",
+        "stdin": "",
+        "output": "first line\nsecond line\nthird line\nPosition after seek(0): 0\nfirst\nPosition after read(5): 5\nClosed after with: True"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "755785a434d9": {
+      "section": "brief",
+      "sectionRef": "5.2.2",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "by Python or by your programme, and they can be caught or not. Simply run a raise"
+        },
+        {
+          "page": 232,
+          "quote": "created using classes that inherit from a built-in exception class, commonly the Exception:"
+        },
+        {
+          "page": 235,
+          "quote": "statements run without errors. Python looks for an except clause with a matching error"
+        },
+        {
+          "page": 236,
+          "quote": "Exceptions are objects in their own right. If you use an as in an except clause after"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "class NegativeValue(Exception):\n    pass\n\n\ndef to_number(text):\n    value = float(text)\n    if value < 0:\n        raise NegativeValue(\"negative value: \" + text)\n    return value\n\n\nfor item in [\"4\", \"x\", \"-2\", \"9\"]:\n    try:\n        print(\"ok\", to_number(item))\n    except ValueError:\n        print(\"not a number:\", item)\n    except NegativeValue as exc:\n        print(\"rejected:\", exc)\n",
+        "stdin": "",
+        "output": "ok 4.0\nnot a number: x\nrejected: negative value: -2\nok 9.0"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "7cd4b315e987": {
+      "section": "brief",
+      "sectionRef": "5.2.3",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "where else and finally are optional, and there can be zero or more excepts, but if"
+        },
+        {
+          "page": 237,
+          "quote": "When you want to be absolutely certain that an action will happen after some code"
+        },
+        {
+          "page": 239,
+          "quote": "The finally clause, as always, does not end the exception—if an exception is active"
+        },
+        {
+          "page": 238,
+          "quote": "of whether an exception happens or not, it ensures that the file is closed on block exit."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "def safe_divide(a, b):\n    steps = []\n    try:\n        steps.append(\"try\")\n        result = a / b\n    except ZeroDivisionError:\n        steps.append(\"except\")\n        result = None\n    else:\n        steps.append(\"else\")\n    finally:\n        steps.append(\"finally\")\n    return result, steps\n\n\nfor pair in [(8, 2), (5, 0)]:\n    print(pair, safe_divide(*pair))\n",
+        "stdin": "",
+        "output": "(8, 2) (4.0, ['try', 'else', 'finally'])\n(5, 0) (None, ['try', 'except', 'finally'])"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "488ebd4ae7c9": {
+      "section": "brief",
+      "sectionRef": "5.3",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "The simplest way to pickle an object x and a file object f that has been opened for writing is to do the following:"
+        },
+        {
+          "page": 246,
+          "quote": "Because binary files provide byte stream, pickling and unpickling should be done with them."
+        },
+        {
+          "page": 246,
+          "quote": "Pickle can save and restore class instances transparently, but Marshal doesn’t support them at all."
+        },
+        {
+          "page": 210,
+          "quote": "Recursive objects are not handled by marshal, and attempting to marshal them will cause your Python interpreter to fail."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import os\nimport pickle\nimport tempfile\n\nclass Employee:\n    def __init__(self, name, salary, address):\n        self.name = name\n        self.salary = salary\n        self.address = address\n\n    def disp(self):\n        print(f\"Name: {self.name} Salary: {self.salary} Address: {self.address}\")\n\nwith tempfile.TemporaryDirectory() as folder:\n    path = os.path.join(folder, \"employee.dat\")\n    with open(path, \"wb\") as f:\n        pickle.dump(Employee(\"Dipak\", 50000, \"Sutrapada\"), f)\n    print(\"Pickling Done!\")\n    with open(path, \"rb\") as f:\n        obj = pickle.load(f)\n    print(\"Unpickling Done!\")\n    obj.disp()\n    raw = pickle.dumps({\"cooper\": \"sheldon\"})\n    print(type(raw).__name__, pickle.loads(raw))\n",
+        "stdin": "",
+        "output": "Pickling Done!\nUnpickling Done!\nName: Dipak Salary: 50000 Address: Sutrapada\nbytes {'cooper': 'sheldon'}"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "6d8193ce698f": {
+      "section": "case_study",
+      "sectionRef": "5.2.4",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "In the original implementation, an exception during the file.write() function can prevent the file from closing properly, resulting in various faults in the code,"
+        },
+        {
+          "page": 242,
+          "quote": "The code after the yield statement is executed by the open file() method, which resumes its execution."
+        },
+        {
+          "page": 239,
+          "quote": "Control continues after the full try statement if no exception is active when the finally is run."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import os\nimport tempfile\n\ndef save_entry(path, text, fail):\n    f = open(path, \"w\")\n    f.write(text)\n    if fail:\n        raise ValueError(\"bad entry\")\n    f.close()\n\nwith tempfile.TemporaryDirectory() as folder:\n    try:\n        save_entry(os.path.join(folder, \"audit.log\"), \"issue\", True)\n    except ValueError:\n        print(\"entry failed\")\n",
+        "stdin": "",
+        "output": "entry failed"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "b4d969080df8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "many modifications to files do not take effect until the file is properly closed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "103f7270c1b9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 240,
+          "quote": "The with statement guarantees that resources are acquired and released correctly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "39dd827c8e25": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "This section of code, which follows following the yield statement, releases the resources that have been acquired."
+        },
+        {
+          "page": 239,
+          "quote": "As a result, the finally is always executed, regardless of whether or not:"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "440aa50ccba0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "if an exception is active when the finally-block is executed, it will continue to propagate after the finallyblock is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "348769312066": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "Because of the yield statement in its definition, the function"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2966b89dbf49": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "The contextlib module extends the fundamental context manager interface with a few extra abstractions."
+        },
+        {
+          "page": 242,
+          "quote": "The code after the yield statement is executed by the open file() method, which resumes its execution."
+        },
+        {
+          "page": 239,
+          "quote": "if an exception is active when the finally-block is executed, it will continue to propagate after the finallyblock is"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import os\nimport tempfile\nfrom contextlib import contextmanager\n\n@contextmanager\ndef open_log(path):\n    log = open(path, \"w\")\n    try:\n        yield log\n    finally:\n        log.close()\n\ndef save_entries(path, entries):\n    with open_log(path) as log:\n        for entry in entries:\n            if entry == \"\":\n                raise ValueError(\"empty entry\")\n            log.write(entry + \"\\n\")\n\nwith tempfile.TemporaryDirectory() as folder:\n    path = os.path.join(folder, \"audit.log\")\n    try:\n        save_entries(path, [\"issue\", \"return\", \"\", \"renew\"])\n    except ValueError as err:\n        print(\"error:\", err)\n    with open(path) as f:\n        print(f.read().split())\n",
+        "stdin": "",
+        "output": "error: empty entry\n['issue', 'return']"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 3,
+        "clarity": 5
+      }
+    },
+    "b33a11db650c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "Regardless matter what happens, the finally block is always executed."
+        },
+        {
+          "page": 240,
+          "quote": "The with statement guarantees that resources are acquired and released correctly."
+        },
+        {
+          "page": 239,
+          "quote": "if an exception is active when the finally-block is executed, it will continue to propagate after the finallyblock is"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

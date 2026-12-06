@@ -1,0 +1,2475 @@
+{
+  "source": {
+    "pdf": "python-programming.pdf",
+    "sha256": "f93899f2ec5c208c05f148cceb730b89ceceda9bc5dcccf5ceb659f308842766",
+    "pages": 256
+  },
+  "generatedAt": "2026-12-06T12:14:45.720Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "da54129b379c": {
+      "section": "mcq",
+      "sectionRef": "4.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "In a dictionary, values can be of any data type and can be replicated, but keys cannot be copied and must be immutable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "949bc4310a4e": {
+      "section": "mcq",
+      "sectionRef": "4.0",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "# Creating a Multi-Dimensional List (By Nesting a list inside a List)"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "grid = [[\"Welcome\", \"To\"], [\"Python\"]]\nprint(grid[0][1], len(grid))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4f029edf7c17": {
+      "section": "mcq",
+      "sectionRef": "4.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "separate spot in the list, allowing duplication of elements in the list while maintaining the"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a810e156aba1": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "On the list, you can use the multiplication operator."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = [1, 2]\nb = a + [3]\nc = b * 2\nprint(len(c), c[-1], c[3])\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4a3aaccc936d": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "in an error. Lists are mutable, but not strings."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "nums = [3, 9, 15, 7]\nnums[2] = 0\nword = \"list\"\ntry:\n    word[0] = \"L\"\nexcept TypeError:\n    word = \"L\" + word[1:]\nprint(nums, word)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fade77e7a96f": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "exception. That is, a list cannot be concatenated with a string value."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "friends = [\"j\", \"o\", \"e\", \"y\"]\nquote = \"How\"\n# ____\ncombined = friends + list(quote)\nprint(combined)\n",
+        "stdin": "",
+        "output": "['j', 'o', 'e', 'y', 'H', 'o', 'w']"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "44c470bf1e0f": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "membership operators can be used to check for the presence of an item in the list. It"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "marks = [40, 55, 70]\nprint(55 in marks, 60 not in marks, [40] in marks)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "85995403f008": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "sequences of arbitrary things, but strings are always sequences of characters. A list of"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "955f7b5ffc80": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "this computation in a separate step because it’s so simple; the term months [n-1] is"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "months = [\"Jan\", \"Feb\", \"Mar\", \"Apr\"]\nn = 3\nprint(months[n - 1], months[-1])\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b1858065a71c": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "complete month’s name for example. All we need is a fresh lookup list definition."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3492279a875b": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "To get the index value of each item in the list, provide the list name as an argument"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "nums = [4, 7, 1]\ntotal = 0\nfor i in range(len(nums)):\n    total += i * nums[i]\nprint(total)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b5fca01b099d": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "included in brackets, where the loop generates list items and the condition filters out"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print([y * y for y in range(1, 8) if y % 2 == 1])\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "e55c687d3466": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "It is feasible to layer list comprehensions because list comprehensions yield lists,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print([s + d for s in \"ab\" for d in \"12\"])\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "edbf9de8852e": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "including the start index value but excluding the stop index value. Step is an optional"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "letters = [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\"]\nprint(letters[1:5:2], letters[-3:-1])\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1c0c37a80e34": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "including the start index value but excluding the stop index value. Step is an optional"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "nums = [10, 20, 30, 40, 50, 60, 70]\n# ____\npart = nums[2:5]\nprint(part)\n",
+        "stdin": "",
+        "output": "[30, 40, 50]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "43c8a454d61e": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 157,
+          "quote": "this increment to 1 by default, but the number after the second colon allows you to specify a"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "nums = [1, 2, 3, 4, 5, 6]\nprint(nums[::2], nums[1::2])\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3510156823cc": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "invalid combinations in the intermediate loop. Using one or more for... in loops, any list"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "# same list as: [n for n in range(7) if n % 2 == 0]\nevens = []\nfor n in range(7):\n    # ____\n    if n % 2 == 0: evens.append(n)\nprint(evens)\n",
+        "stdin": "",
+        "output": "[0, 2, 4, 6]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f2ee16d3b83b": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "(2). You can define a list directly in the for loop instead of using a list variable"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "2963435d5d7d": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "insert(): Inserts a specified element at a specific location."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "items = [1, 2, 3]\nitems.insert(1, 9)\nitems.append(7)\nprint(items)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "801f212e36c7": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "extend(): List1 is extended by adding the contents of List2 to the end of List1."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = [1, 2]\na.extend([3, 4])\nb = [1, 2]\nb.append([3, 4])\nprint(len(a), len(b))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ea3cdbc4be9b": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "index(): The index of the first occurrence is returned. The Start and End indexes"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "votes = [\"a\", \"b\", \"a\", \"c\", \"a\"]\nprint(votes.index(\"a\"), votes.index(\"c\"))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b85aaf7ac0b3": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "index(): The index of the first occurrence is returned. The Start and End indexes"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "votes = [\"a\", \"b\", \"a\", \"c\", \"a\"]\nprint(votes.index(\"a\"), votes.index(\"a\", 1))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5a64f452ee45": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "Ascending order should be used to sort the given data structure (both"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "names = [\"pear\", \"fig\", \"apple\"]\nnames.sort()\nnums = [2.3, 4.445, 3, 5.33]\nnums.sort(reverse=True)\nprint(names, nums)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d50a37790151": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 157,
+          "quote": "When you add or remove things, the list size changes dynamically"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "938cbbde03b9": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "is applied to all items in the iterable(s) passed to Map. It returns a new iterable that"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "dfa2e9a7a110": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 161,
+          "quote": "as the iterables. If you wish to combine data from two or more collections into a single"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = [1, 2, 3]\nb = [4, 5, 6]\nprint(list(map(lambda x, y: x * y, a, b)))\n",
+        "stdin": "",
+        "output": "[4, 10, 18]"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "64f89e86bfc8": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "the collection passed to it. Those for which the test filter returns True are included in"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "drinks = ['tea', 'coffee', 'milk', 'juice', 'ice']\nprint(list(filter(lambda d: len(d) > 3, drinks)))\n",
+        "stdin": "",
+        "output": "['coffee', 'milk', 'juice']"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "72483ede7280": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "It’s worth noting that an initialiser can be provided as an option to provide an initial"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "from functools import reduce\n\nnums = [1, 2, 3]\nprint(reduce(lambda total, n: total + n * n, nums, 10))\n",
+        "stdin": "",
+        "output": "24"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d52f0e320f27": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "Reduce() must be imported from the functoolsmodule in Python 3 to be used."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "data = [1, 2, 3, 4, 5]\nprint(reduce(lambda a, b: a + b, data))\n",
+        "stdin": "",
+        "error": "NameError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f272052530ea": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 163,
+          "quote": "It’s also worth noting that introducing a named function like is even() can pollute"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "422a536f5661": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "Reduce() accepts two parameters, the previous result and the next value in the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "from functools import reduce\n\nwords = ['map', 'filter', 'reduce']\n# ____\ncombine = lambda total, w: total + len(w)\ntotal = reduce(combine, words, 0)\nprint(total)\n",
+        "stdin": "",
+        "output": "15"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "79b929d7ad9d": {
+      "section": "mcq",
+      "sectionRef": "4.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "The reduce() function takes an iterable and applies a function on each element,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "03425886ced6": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "the last element from the list if the argument is missing. The only outcome of the pop"
+        },
+        {
+          "page": 165,
+          "quote": "The pop method is used to remove an element from a list at a specific index. As"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "lst = [10, 20, 30, 40]\nx = lst.pop()\ny = lst.pop(0)\nprint(x, y, lst)\n",
+        "stdin": "",
+        "output": "40 10 [20, 30]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "99b76ff44d4e": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "In a list, remove() deletes the first instance of a value. This method should be used"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "lst = [3, 1, 3, 2, 3]\nlst.remove(3)\nprint(lst)\n",
+        "stdin": "",
+        "output": "[1, 3, 2, 3]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "347d8acacd5d": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "If the value supplied to delete does not exist in the list, an error will be reported."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "lst = [4, 5, 6]\nlst.remove(9)\nprint(lst)\n",
+        "stdin": "",
+        "error": "ValueError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "23998cca4930": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "Del can be applied to individual items or slices in changeable collections like lists,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "nums = list(range(10))\ndel nums[2:5]\nprint(nums)\n",
+        "stdin": "",
+        "output": "[0, 1, 5, 6, 7, 8, 9]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c7b3e848a821": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "collection is removed when del is used on a collection data type like a tuple or a list"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = [1, 2, 3]\nb = a\ndel a\nprint(b)\n",
+        "stdin": "",
+        "output": "[1, 2, 3]"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a70e2ba68af9": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "when the value to be deleted is known in advance, independent of the index. This is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8a5cacb01524": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "Strings are immutable, which means you can’t change them once they’ve"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "s = 'hello'\ns[0] = 'J'\nprint(s)\n",
+        "stdin": "",
+        "error": "TypeError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2faf3dda03d1": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "value is not included in the set of values represented in a slice in Python"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "word = 'PYTHONISCOOL'\nprint(word[2:7], word[-6:])\n",
+        "stdin": "",
+        "output": "THONI ISCOOL"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "287ee960567f": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "Python will start counting from the end of a string if you"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "s = 'hello'\nprint(s[-3], s[-1], s[-5])\n",
+        "stdin": "",
+        "output": "l o h"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5e3662f11448": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "the ending index, the result is an empty string with no characters."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "w = 'HELLO'\nempty = w[3:1]\nprint(empty == '', len(empty), w[1:])\n",
+        "stdin": "",
+        "output": "True 0 ELLO"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "bf9bf4085dbb": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "circumstances. Notice how well the slicing works in the second case, because we can"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "VOWELS = 'AEIOU'\nmystr = 'STRING'\nindex = 0\nwhile index < len(mystr) and mystr[index] not in VOWELS:\n    index = index + 1\nprint(mystr[index:] + mystr[:index] + 'AY')\n",
+        "stdin": "",
+        "output": "INGSTRAY"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a018fc7c2126": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "Python will not evaluate the second part of a Boolean"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "83d5aa6c0e6f": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "in the string and False if it does not appear. This will look for a character as well as a"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "w = 'computer'\nprint('put' in w, 'mop' in w)\n",
+        "stdin": "",
+        "output": "True False"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "401ddfb829f6": {
+      "section": "mcq",
+      "sectionRef": "4.1.6",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "counting from 0, and one from the back, counting backwards from -1."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "word = 'RADAR'\nback = -1\nis_pal = True\nfor i in range(len(word) // 2):\n    if word[i] != word[back]:\n        is_pal = False\n        break\n    # ____\n    back = back - 1\nprint(word, is_pal)\n",
+        "stdin": "",
+        "output": "RADAR True"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ddd4edcff4ac": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "The two lists are equal in this situation because they have the same elements, but"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = [1, 2, 3]\nb = [1, 2, 3]\nprint(a == b, a is b)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b0e6c3997d07": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "Changes made to one alias affect the other if the aliased object is mutable:"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = [1, 2, 3]\nb = a\nb[0] = 42\nprint(a)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "421938cc29e4": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "The append method for example, updates a list, whereas the +"
+        },
+        {
+          "page": 177,
+          "quote": "The + operator creates a new list and leaves the original list unchanged."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "t1 = [1, 2]\nt2 = t1.append(3)\nt3 = t1 + [4]\nprint(t2, t1, t3)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d8c39f684303": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "The slice operator creates a new list and the assignment makes t refer to it, but"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def bad_delete_head(t):\n    t = t[1:]\n\nnums = [5, 6, 7]\nbad_delete_head(nums)\nprint(nums)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a67033547cf8": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "Write a function that builds and returns a new list as an alternative. For example,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def tail(t):\n    # ____\n    return t[1:]\n\nletters = ['a', 'b', 'c']\nrest = tail(letters)\nprint(letters, rest)\n",
+        "stdin": "",
+        "output": "['a', 'b', 'c'] ['b', 'c']"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "792a098f65d7": {
+      "section": "mcq",
+      "sectionRef": "4.1.7",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "same object with the value one, but after c = []; d = [], c and d are guaranteed to refer to"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "c = d = []\ne = []\nf = []\nc.append(1)\nprint(d, f)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "59e0efff8456": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "items in dictionaries are stored and retrieved by key rather than positional offset. While"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e0bbb5db300d": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 179,
+          "quote": "concatenation and slicing) are ineffective. Dictionary objects are the sole built-in, core"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "D = {'spam': 2, 'ham': 1, 'eggs': 3}\nprint(D + {'ice': 4})\n",
+        "stdin": "",
+        "error": "TypeError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1c0865ef03bd": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "run. If the key doesn’t exist, the get method gives a default value—None or a passed-"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "d = {'a': 1}\nprint(d.get('b'), d.get('b', 0), d.get('a', 0))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "51be90a6f4a7": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "It combines the keys and values of two dictionaries into one, overwriting"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "d1 = {'a': 1, 'b': 2}\nd2 = {'b': 20, 'c': 3}\nd1.update(d2)\nprint(sorted(d1.items()))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0d9f0e834473": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "Finally, the dictionary pop method removes a key from a dictionary"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "d = {'x': 5, 'y': 6}\nv = d.pop('x')\nprint(v, len(d))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9a8b28bb4776": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "can only assign to existing list offsets—any offset beyond the end of a list is considered"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c8d782d09728": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "We’re calculating a histogram, which is a statistical term for a collection of counters"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "word = 'banana'\nd = dict()\nfor c in word:\n    if c not in d:\n        d[c] = 1\n    else:\n        # ____\n        d[c] = d[c] + 1\nprint(sorted(d.items()))\n",
+        "stdin": "",
+        "output": "[('a', 3), ('b', 1), ('n', 2)]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7ae87489cbc9": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "understand",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "encapsulate it in a list call for similar reasons: keys returns an iterable object rather than"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "D = {'a': 1, 'b': 2}\nk = D.keys()\nprint(list(k))\n",
+        "stdin": "",
+        "output": "['a', 'b']"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b1f07c57f5d5": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "and lists also works on dictionaries, checking whether a key is stored in the dictionary, as"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "d = {'a': 1, 'b': 2}\nprint('a' in d, 1 in d)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1d49d9c9bac1": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "As seen below, a for loop may be used to iterate over all of the keys in a dictionary."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "d = {'pi': 3, 'e': 2, 'root2': 1}\ntotal = 0\nfor k in d:\n    total += len(k)\nprint(total)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ad87908b2181": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "It is also possible to use a for loop to go over the values in a dictionary (instead of"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "d = {'a': 2, 'b': 3, 'c': 5}\ntotal = 0\nfor v in d.values():\n    total += v\nprint(total)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9caa7bfbcaa0": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "first, there could be several keys that correspond to the value v. Depending on the"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "593295f601c2": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "parameters passed to the function. It will provide a list of keys from the dictionary that"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def reverse_lookup(d, v):\n    keys = []\n    for k in d:\n        if d[k] == v:\n            keys.append(k)\n    return sorted(keys)\n\nd = {'a': 1, 'b': 2, 'c': 1}\nprint(reverse_lookup(d, 1), reverse_lookup(d, 2), reverse_lookup(d, 9))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a905889ba32a": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "We raise an exception if we reach the conclusion of the loop and v does not appear"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "def reverse_lookup(d, v):\n    for k in d:\n        if d[k] == v:\n            return k\n    raise LookupError()\n\nprint(reverse_lookup({'a': 1}, 2))\n",
+        "stdin": "",
+        "error": "LookupError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e995b1a8f0b7": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "Mary’s allergy list is blank, indicating that she is not allergic to anything."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "people = {\n    'Joe': ['tree pollen', 'carrots', 'onions'],\n    'Mary': [],\n}\nprint(people['Joe'][1], len(people['Mary']))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "54f6a46e405a": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "As a result, the memoized fib function now has O(n) complexity and can"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2fe2fd525c72": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "We don’t build the memo locally since we want it to last from one fib call to the next."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "45b878c89e69": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "The answer is saved in the memo each time fib is called with a new value of n."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "memo = {}\ncalls = 0\n\ndef fib(n):\n    global calls\n    calls += 1\n    if n < 2:\n        return n\n    if n in memo:\n        return memo[n]\n    memo[n] = fib(n - 1) + fib(n - 2)\n    return memo[n]\n\nprint(fib(10), calls)\n",
+        "stdin": "",
+        "output": "55 19"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "0e1ae713a89c": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "By virtue of the assignment, x would be deemed"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "x = 10\n\ndef f():\n    x = 20\n    return x\n\ndef g():\n    global x\n    x = 30\n\nprint(f(), x, end=\" \")\ng()\nprint(f(), x)\n",
+        "stdin": "",
+        "output": "20 10 20 30"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c345976a4cc7": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "Global names must be declared only if they are assigned within a function."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "total = 0\n\ndef add(n):\n    total = total + n\n\nadd(5)\nprint(total)\n",
+        "stdin": "",
+        "error": "UnboundLocalError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "93db27e0abed": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "has been deprecated in Python 3, and all integers, including very large ones, are now of type int."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "27157d8d43be": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "A final comma is required to make a tuple with a single element:"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = ('x')\nb = ('x',)\nprint(type(a).__name__, type(b).__name__)\n",
+        "stdin": "",
+        "output": "str tuple"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a7c969a8f2fa": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "You can’t change the elements of tuples because they’re immutable. However, you"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "t = ('a', 'b', 'c')\nt[0] = 'A'\nprint(t)\n",
+        "stdin": "",
+        "error": "TypeError"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dc16e130683c": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "This statement creates a new tuple and then references it using t."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "t = ('a', 'b', 'c', 'd')\nt = ('A',) + t[1:]\nprint(t)\n",
+        "stdin": "",
+        "output": "('A', 'b', 'c', 'd')"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "17b5743ec35a": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "value is associated with its own variable. Before any of the assignments, all of the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a, b = 1, 2\na, b = b, a + b\nprint(a, b)\n",
+        "stdin": "",
+        "output": "2 3"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f27048cfe7c7": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "Divmod is a built-in function that takes two arguments and returns a tuple of two"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def split_time(minutes):\n    return minutes // 60, minutes % 60\n\nhours, mins = split_time(135)\nresult = split_time(135)\nprint(hours, mins, result)\n",
+        "stdin": "",
+        "output": "2 15 (2, 15)"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "36227f7839a8": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 198,
+          "quote": "The number of variables on the left must equal the number of values on the right:"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "x, y = (4, 5, 6)\nprint(x, y)\n",
+        "stdin": "",
+        "error": "ValueError"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e360d6e3991e": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "The values given to *args are combined to form a tuple."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def info(*args):\n    return type(args).__name__, len(args)\n\nprint(info(1, 2.0, '3'))\nprint(info())\n",
+        "stdin": "",
+        "output": "('tuple', 3)\n('tuple', 0)"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6438c8f70e5c": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "The antonym of gather is scattered. If you have a series of values, you can use the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "t = (17, 5)\nprint(divmod(*t))\n",
+        "stdin": "",
+        "output": "(3, 2)"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7225b64d816f": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "For variable length arguments, the word ‘*args’ is not necessary. Only the"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "da2872fcc85b": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "Tuples have no way of knowing whether the things inside them are mutable, which"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "cars = [\"audi\", \"bmw\"]\nt = (\"volvo\", cars)\nt[1].append(\"kia\")\nprint(t, cars)\n",
+        "stdin": "",
+        "output": "('volvo', ['audi', 'bmw', 'kia']) ['audi', 'bmw', 'kia']"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "73710f8f1465": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "This functionality lends itself to a pattern known as DSU, which stands for Decorate"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def sort_by_length(words):\n    t = []\n    for word in words:\n        t.append((len(word), word))\n    t.sort(reverse=True)\n    res = []\n    for length, word in t:\n        res.append(word)\n    return res\n\nprint(sort_by_length(['pear', 'fig', 'apple', 'kiwi']))\n",
+        "stdin": "",
+        "output": "['apple', 'pear', 'kiwi', 'fig']"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 5
+      }
+    },
+    "9b7ee0611034": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "Python has built-in functions such as sorted, which returns a new list with the same members in sorted order"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "t = (3, 1, 2)\nprint(sorted(t))\n",
+        "stdin": "",
+        "output": "[1, 2, 3]"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "9ae103a66e78": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "Del can be applied to individual items or slices in changeable collections like lists,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "List = [2.3, 4.445, 3, 5.33, 1.054, 2.5]\ndel List[0]\nprint(List)\n",
+        "stdin": "",
+        "output": "[4.445, 3, 5.33, 1.054, 2.5]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ea20ca066f94": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "Curly brackets are used to define dictionaries in Python. The key-value pairs that"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "44b841cf0882": {
+      "section": "mcq",
+      "sectionRef": "4.3.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "as tuples, which sequentially iterates through each of the key:value pairs in the dictionary,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "t = (('x', 10), ('y', 20))\nd = dict(t)\nfor k, v in d.items():\n    print(k, v * 2)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "23f21363e386": {
+      "section": "brief",
+      "sectionRef": "4.1.2",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "To get the index value of each item in the list, provide the list name as an argument"
+        },
+        {
+          "page": 155,
+          "quote": "included in brackets, where the loop generates list items and the condition filters out"
+        },
+        {
+          "page": 156,
+          "quote": "including the start index value but excluding the stop index value. Step is an optional"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "marks = [72, 35, 88, 41, 90, 56, 29, 64]\n\nprint(\"Index and mark:\")\nfor i in range(len(marks)):\n    print(i, marks[i])\n\npassed = [m for m in marks if m >= 40]\nprint(\"Passed:\", passed)\nprint(\"First three:\", marks[:3])\nprint(\"Every second:\", marks[::2])\nprint(\"Last two:\", marks[-2:])\nprint(\"Reversed:\", marks[::-1])\n",
+        "stdin": "",
+        "output": "Index and mark:\n0 72\n1 35\n2 88\n3 41\n4 90\n5 56\n6 29\n7 64\nPassed: [72, 88, 41, 90, 56, 64]\nFirst three: [72, 35, 88]\nEvery second: [72, 88, 90, 29]\nLast two: [29, 64]\nReversed: [64, 29, 56, 90, 41, 88, 35, 72]"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b187d5cf2a8a": {
+      "section": "brief",
+      "sectionRef": "4.1.4",
+      "evidence": [
+        {
+          "page": 160,
+          "quote": "is applied to all items in the iterable(s) passed to Map. It returns a new iterable that"
+        },
+        {
+          "page": 162,
+          "quote": "the collection passed to it. Those for which the test filter returns True are included in"
+        },
+        {
+          "page": 164,
+          "quote": "The reduce() function takes an iterable and applies a function on each element,"
+        },
+        {
+          "page": 164,
+          "quote": "Reduce() must be imported from the functoolsmodule in Python 3 to be used."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "from functools import reduce\n\nmarks = [45, 82, 67, 96, 38, 74]\n\ncurved = list(map(lambda m: min(m + 5, 100), marks))\npassed = list(filter(lambda m: m >= 50, curved))\ntotal = reduce(lambda running, m: running + m, passed, 0)\naverage = total // len(passed)\n\nprint(\"curved:\", curved)\nprint(\"passed:\", passed)\nprint(\"total:\", total)\nprint(\"average:\", average)\n",
+        "stdin": "",
+        "output": "curved: [50, 87, 72, 100, 43, 79]\npassed: [50, 87, 72, 100, 79]\ntotal: 388\naverage: 77"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b7dee870f641": {
+      "section": "brief",
+      "sectionRef": "4.1.7",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "Changes made to one alias affect the other if the aliased object is mutable:"
+        },
+        {
+          "page": 176,
+          "quote": "When a list is passed to a function, the function receives a reference to the list. The"
+        },
+        {
+          "page": 177,
+          "quote": "The slice operator creates a new list and the assignment makes t refer to it, but"
+        },
+        {
+          "page": 178,
+          "quote": "Write a function that builds and returns a new list as an alternative. For example,"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "a = [1, 2, 3]\nb = [1, 2, 3]\nprint(a == b, a is b)\n\nc = a\nc[0] = 42\nprint(a)\n\ndef delete_head(t):\n    del t[0]\n\ndef bad_delete_head(t):\n    t = t[1:]\n\ndef tail(t):\n    return t[1:]\n\nnums = ['a', 'b', 'c']\ndelete_head(nums)\nprint(nums)\n\nnums2 = [1, 2, 3]\nbad_delete_head(nums2)\nprint(nums2)\n\nnums3 = [1, 2, 3]\nrest = tail(nums3)\nprint(nums3, rest)\n",
+        "stdin": "",
+        "output": "True False\n[42, 2, 3]\n['b', 'c']\n[1, 2, 3]\n[1, 2, 3] [2, 3]"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "81c37a90f2a3": {
+      "section": "brief",
+      "sectionRef": "4.2.1",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "items in dictionaries are stored and retrieved by key rather than positional offset. While"
+        },
+        {
+          "page": 183,
+          "quote": "run. If the key doesn’t exist, the get method gives a default value—None or a passed-"
+        },
+        {
+          "page": 184,
+          "quote": "It combines the keys and values of two dictionaries into one, overwriting"
+        },
+        {
+          "page": 181,
+          "quote": "We’re calculating a histogram, which is a statistical term for a collection of counters"
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "3a9f0cb49791": {
+      "section": "brief",
+      "sectionRef": "4.3.3",
+      "evidence": [
+        {
+          "page": 200,
+          "quote": "mutable, and indexing is used to access their items. In a tuple, items cannot be added,"
+        },
+        {
+          "page": 201,
+          "quote": "Tuples have no way of knowing whether the things inside them are mutable, which"
+        },
+        {
+          "page": 203,
+          "quote": "Lists are more commonly used than tuples, owing to their mutability. However,"
+        },
+        {
+          "page": 203,
+          "quote": "You must use an immutable type like a tuple or string if you want to utilise a"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "67a2264d0991": {
+      "section": "case_study",
+      "sectionRef": "4.1.5",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "The pop method is used to remove an element from a list at a specific index. As"
+        },
+        {
+          "page": 166,
+          "quote": "In a list, remove() deletes the first instance of a value. This method should be used"
+        },
+        {
+          "page": 162,
+          "quote": "the collection passed to it. Those for which the test filter returns True are included in"
+        },
+        {
+          "page": 164,
+          "quote": "Reduce() must be imported from the functoolsmodule in Python 3 to be used."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "records = [0, 120, -5, 340, 0, 75, 560, 0, 210, 999]\n# index 0: blank opening entry; -5: refund typed in by mistake;\n# 0: shop closed; 999: test entry left at the end by the cashier\nprint(len(records))\n",
+        "stdin": "",
+        "output": "10"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "3b56df3edb6c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "the last element from the list if the argument is missing. The only outcome of the pop"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "records = [0, 120, -5, 340, 0, 75, 560, 0, 210, 999]\n# index 0: blank opening entry; -5: refund typed in by mistake;\n# 0: shop closed; 999: test entry left at the end by the cashier\ndel records[0]\nlast = records.pop()\nprint(last, records)\n",
+        "stdin": "",
+        "output": "999 [120, -5, 340, 0, 75, 560, 0, 210]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "f8a09ab4b98f": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "In a list, remove() deletes the first instance of a value. This method should be used"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "records = [0, 120, -5, 340, 0, 75, 560, 0, 210, 999]\n# index 0: blank opening entry; -5: refund typed in by mistake;\n# 0: shop closed; 999: test entry left at the end by the cashier\nrecords.remove(0)\nprint(records)\n",
+        "stdin": "",
+        "output": "[120, -5, 340, 0, 75, 560, 0, 210, 999]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "8afb01c74d14": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 162,
+          "quote": "the collection passed to it. Those for which the test filter returns True are included in"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "records = [0, 120, -5, 340, 0, 75, 560, 0, 210, 999]\n# index 0: blank opening entry; -5: refund typed in by mistake;\n# 0: shop closed; 999: test entry left at the end by the cashier\ndel records[0]\nrecords.pop()\nvalid = list(filter(lambda r: r > 0, records))\nprint(valid)\n",
+        "stdin": "",
+        "output": "[120, 340, 75, 560, 210]"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8a97c19c83b0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "Del can be applied to individual items or slices in changeable collections like lists,"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "records = [0, 120, -5, 340, 0, 75, 560, 0, 210, 999]\n# index 0: blank opening entry; -5: refund typed in by mistake;\n# 0: shop closed; 999: test entry left at the end by the cashier\ntail = records[-3:]\ndel records[-3:]\nprint(tail, len(records))\n",
+        "stdin": "",
+        "output": "[0, 210, 999] 7"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5324cc0de546": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "It’s worth noting that an initialiser can be provided as an option to provide an initial"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "from functools import reduce\n\nvalid = [120, 340, 75, 560, 210]\ntaxed = map(lambda r: r * 118 // 100, valid)\nprint(reduce(lambda running, r: running + r, taxed, 0))\n",
+        "stdin": "",
+        "output": "1537"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "284d94bac4ec": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "the last element from the list if the argument is missing. The only outcome of the pop"
+        },
+        {
+          "page": 162,
+          "quote": "the collection passed to it. Those for which the test filter returns True are included in"
+        },
+        {
+          "page": 164,
+          "quote": "Reduce() must be imported from the functoolsmodule in Python 3 to be used."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "from functools import reduce\n\nrecords = [0, 120, -5, 340, 0, 75, 560, 0, 210, 999]\n\ndel records[0]\ntest_entry = records.pop()\nvalid = list(filter(lambda r: r > 0, records))\nwith_tax = list(map(lambda r: r * 118 // 100, valid))\ntotal = reduce(lambda running, r: running + r, with_tax, 0)\n\nprint(\"removed test entry:\", test_entry)\nprint(\"valid:\", valid)\nprint(\"with tax:\", with_tax)\nprint(\"total:\", total)\n",
+        "stdin": "",
+        "output": "removed test entry: 999\nvalid: [120, 340, 75, 560, 210]\nwith tax: [141, 401, 88, 660, 247]\ntotal: 1537"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "49f0ef6c210b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "the last element from the list if the argument is missing. The only outcome of the pop"
+        },
+        {
+          "page": 166,
+          "quote": "In a list, remove() deletes the first instance of a value. This method should be used"
+        },
+        {
+          "page": 166,
+          "quote": "Del can be applied to individual items or slices in changeable collections like lists,"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "687036f95379": {
+      "section": "case_study",
+      "sectionRef": "4.3",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "modified anywhere; if you use a tuple, it can’t be changed. Tuples, in other words, give"
+        },
+        {
+          "page": 203,
+          "quote": "You must use an immutable type like a tuple or string if you want to utilise a"
+        },
+        {
+          "page": 190,
+          "quote": "Memoization is a useful programming method to use when writing functions that"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 5
+      }
+    },
+    "a451df7bc876": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "modified anywhere; if you use a tuple, it can’t be changed. Tuples, in other words, give"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "06580fb8b689": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "You must use an immutable type like a tuple or string if you want to utilise a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6240ea3c0b1b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "in a sequence. Both are computed by min max, which gives a tuple of two values."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e028efa7c034": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "Sort compares the first element, length, first, and breaks ties only with the second"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d4edfdde526c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "We don’t build the memo locally since we want it to last from one fib call to the next."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6b760597be49": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "modified anywhere; if you use a tuple, it can’t be changed. Tuples, in other words, give"
+        },
+        {
+          "page": 203,
+          "quote": "You must use an immutable type like a tuple or string if you want to utilise a"
+        },
+        {
+          "page": 201,
+          "quote": "Curly brackets are used to define dictionaries in Python. The key-value pairs that"
+        },
+        {
+          "page": 203,
+          "quote": "In some cases, such as a return statement, a tuple is more syntactically"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1c96d39180a0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 197,
+          "quote": "compares the first member in each sequence first. If they are equal, it moves on to the"
+        },
+        {
+          "page": 203,
+          "quote": "Sort compares the first element, length, first, and breaks ties only with the second"
+        },
+        {
+          "page": 190,
+          "quote": "principle of only computing a value in a function once."
+        },
+        {
+          "page": 192,
+          "quote": "As a result, the memoized fib function now has O(n) complexity and can"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
