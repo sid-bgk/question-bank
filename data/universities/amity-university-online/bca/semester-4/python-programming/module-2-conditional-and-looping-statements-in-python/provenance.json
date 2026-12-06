@@ -1,0 +1,1300 @@
+{
+  "source": {
+    "pdf": "python-programming.pdf",
+    "sha256": "f93899f2ec5c208c05f148cceb730b89ceceda9bc5dcccf5ceb659f308842766",
+    "pages": 256
+  },
+  "generatedAt": "2026-12-06T08:41:58.494Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "1faff373ce18": {
+      "section": "mcq",
+      "sectionRef": "2.0",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "if the test is false to begin with, the body never runs"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "count = 5\nwhile count < 3:\n    print(\"inside\")\n    count += 1\nprint(\"done\", count)\n",
+        "stdin": "",
+        "output": "done 5"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a2f4b2717617": {
+      "section": "mcq",
+      "sectionRef": "2.0",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "In Python, the for loop is a general sequence iterator that may iterate across any"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e5a76d069a72": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "if statement will execute the block of statements below it; otherwise, it will not."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "05b9b94caf0a": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "However, Python Modulo is adaptable in this situation. Integer or float operands are"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "32b7ae9304c8": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The modulo operator in Python is used to get the remainder of a division."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "ac1f0113e489": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "Here, X is divided by Y, and the remainder of that division is returned."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def is_multiple_of_three(n):\n    # ____\n    return n % 3 == 0\n\nprint(is_multiple_of_three(9), is_multiple_of_three(10))\n",
+        "stdin": "",
+        "output": "True False"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8c9a55e1dff1": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "Here, X is divided by Y, and the remainder of that division is returned."
+        },
+        {
+          "page": 63,
+          "quote": "However, Python Modulo is adaptable in this situation. Integer or float operands are"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "X = 10\nY = 4\nZ = X % Y\nprint(X, \"mod\", Y, \"=\", Z, sep=\" \")\nM = 25.0\nN = 6.0\nO = M % N\nprint(M, \"mod\", N, \"=\", O, sep=\" \")\n",
+        "stdin": "",
+        "output": "10 mod 4 = 2\n25.0 mod 6.0 = 1.0"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "28cd571296f2": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "In Python, if else elif statement is used for decision making."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "ae665ab43ea7": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "executes the block of code associated with the first test that evaluates to true, or the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "score = 72\nif score >= 50:\n    print(\"pass\")\nelif score >= 70:\n    print(\"merit\")\nelse:\n    print(\"fail\")\n",
+        "stdin": "",
+        "output": "pass"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "f4d57d75faad": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Nested if statements mean an if statement inside another if statement."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "age = 20\nhas_id = False\nif age >= 18:\n    if has_id:\n        print(\"entry\")\n    print(\"checked\")\nelse:\n    print(\"minor\")\n",
+        "stdin": "",
+        "output": "checked"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "c9c3557ea73d": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "Non-zero numbers are interpreted as True in Python."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for v in [3, 0, -2]:\n    if v:\n        print(v, \"true\")\n    else:\n        print(v, \"false\")\n",
+        "stdin": "",
+        "output": "3 true\n0 false\n-2 true"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "ae991d1d2718": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "When the condition is false, we can combine the else statement with the if statement to execute a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "0cbfe5d4571a": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "statement associated with that if is executed, and the rest of the ladder is bypassed."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "n = 15\nif n > 10:\n    print(\"big\")\nif n > 5:\n    print(\"medium\")\nelif n > 0:\n    print(\"small\")\n",
+        "stdin": "",
+        "output": "big\nmedium"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "eaf8405e864d": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "takes the form of an if test, followed by one or more optional elif"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "32ba8cdf7261": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "represent the truth value of an expression. For example, the expression 1 <= 2 is"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(7 > 3, 2 == 5, 4 != 4, 1 <= 2)\n",
+        "stdin": "",
+        "output": "True False False True"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "5e7d229c44f2": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "Values are compared using comparison operators. After computing the condition, it"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "70c983cd8fb4": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "Operands are the values on which the operation will be performed. The operation is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5a8d96ce51df": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "There are two arguments for the and operator. Unless both inputs are True, it"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = 7\nprint(a > 3 and a < 5, a > 3 and a < 10)\n",
+        "stdin": "",
+        "output": "False True"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "a8cb36e79e48": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "Unless both of its inputs are False, the or operator"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "07ca917c1515": {
+      "section": "mcq",
+      "sectionRef": "2.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "and returns the polar opposite: False for True and True for False."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "x = 5\nprint(not (x > 8), not (x > 2))\n",
+        "stdin": "",
+        "output": "True False"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "55c6a5ffe4c7": {
+      "section": "mcq",
+      "sectionRef": "2.1.4-2.1.6",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "The print() statement is not contained within the if block (unindented). As a"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "number = -4\nif number > 0:\n    print(number, \"is a positive number.\")\nprint(\"This is always printed.\")\n",
+        "stdin": "",
+        "output": "This is always printed."
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "04713ade5266": {
+      "section": "mcq",
+      "sectionRef": "2.1.4-2.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "If a condition is true, the if statement will execute a block of statements; if the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "x = 15\nif x < 15:\n    print(\"smaller\")\nelse:\n    print(\"not smaller\")\nprint(\"done\")\n",
+        "stdin": "",
+        "output": "not smaller\ndone"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5f2997598554": {
+      "section": "mcq",
+      "sectionRef": "2.1.4-2.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "none of the conditions is true, then the final else statement will be executed."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for number in [8, 0, -8]:\n    if number > 0:\n        print(\"Positive\")\n    elif number == 0:\n        print(\"Zero\")\n    else:\n        print(\"Negative\")\n",
+        "stdin": "",
+        "output": "Positive\nZero\nNegative"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "448261684377": {
+      "section": "mcq",
+      "sectionRef": "2.1.4-2.1.6",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "There are two arguments for the and operator. Unless both inputs are True, it"
+        },
+        {
+          "page": 67,
+          "quote": "none of the conditions is true, then the final else statement will be executed."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for n in [4, 10, 15, 20]:\n    if n % 2 == 0 and n % 5 == 0:\n        print(\"both\")\n    elif n % 2 == 0:\n        print(\"even\")\n    elif n % 5 == 0:\n        print(\"five\")\n    else:\n        print(\"neither\")\n",
+        "stdin": "",
+        "output": "even\nboth\nfive\nboth"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "530de4512d40": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "if the test is false to begin with, the body never runs."
+        },
+        {
+          "page": 74,
+          "quote": "optional else portion that is performed if control exits the loop without encountering a break statement."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "count = 5\nwhile count < 3:\n    print(\"inside\")\n    count += 1\nelse:\n    print(\"done\", count)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "60e692ee7eae": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "if the loop is broken out of by a break statement, a return statement (if the loop is in a function or method), or an exception is raised."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "def find(items, target):\n    for item in items:\n        if item == target:\n            return \"found\"\n    else:\n        print(\"else ran\")\n    return \"missing\"\n\nprint(find([1, 2, 3], 2), find([1, 2, 3], 9))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "910f25dada00": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "Unless the loop ends with a break statement, this variable generally corresponds to the last item visited, which is the last item in the sequence."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "total = 0\nfor n in [4, 7, 9]:\n    total += n\nprint(n, total)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "19ce708da920": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "but when control returns to the top of the loop, it will automatically be set to the next item in the sequence."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for n in [1, 2, 3]:\n    n = n * 10\n    print(n, end=\" \")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ebeb63dfa9fc": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 78,
+          "quote": "The Python programming language allows you to nest loops inside loops."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "count = 0\nfor i in range(3):\n    for j in range(4):\n        count += 1\nprint(count)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "6aadd8831500": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 78,
+          "quote": "prod = 1 >>> for item in [1, 2, 3, 4,5]: prod *= item"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "prod = 1\n# ____\nfor item in [1, 2, 3, 4, 5]:\n    prod *= item\nprint(prod)\n",
+        "stdin": "",
+        "output": "120"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "f104fe97723f": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "control is instantly restored to the top of the loop, and the boolean expression is assessed again."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8fec406b74ab": {
+      "section": "mcq",
+      "sectionRef": "2.2.2-2.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 78,
+          "quote": "Code 1: The while loop in Python with list tests if the list still has any elements."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = [1, 2, 3]\nwhile a:\n    print(a.pop(), end=\" \")\nprint(len(a))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "5e597fa5d516": {
+      "section": "mcq",
+      "sectionRef": "2.2.2-2.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "Semicolons can be used to separate numerous statements in the block that makes up the loop body"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "n = 0\nwhile n < 3: n += 1; print(\"tick\", n)\nprint(n)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "175812ec4cd9": {
+      "section": "mcq",
+      "sectionRef": "2.2.2-2.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "The for statement works with strings, lists, tuples, and other built-in iterables"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for ch in \"abc\":\n    print(ch * 2, end=\"-\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "79a90d28aacd": {
+      "section": "mcq",
+      "sectionRef": "2.2.2-2.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "Iterating by the index of sequences: It is also possible to iterate using the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "names = [\"Asha\", \"Ravi\", \"Meena\"]\nfor index in range(len(names)):\n    print(index, names[index])\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "b745d9586c9e": {
+      "section": "mcq",
+      "sectionRef": "2.2.2-2.2.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "Iterating by the index of sequences: It is also possible to iterate using the"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "loop = [10, 20, 30, 40]\ntotal = 0\nfor a in range(len(loop)):\n    total += loop[a] - a\nprint(total)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "f7374464abb3": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 84,
+          "quote": "If the break statement is present in the nested loop, only those loops that contain the break statement are terminated."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for i in range(3):\n    for j in range(3):\n        if j == 1:\n            break\n        print(i, j)\nprint(\"end\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "5412f1164d15": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "When the continue statement is used in a loop, the code inside the loop that follows the continue statement is skipped"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "x = 6\nwhile x:\n    x -= 1\n    if x % 2 != 0:\n        continue\n    print(x, end=\" \")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "68e608c78e67": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "The pass statement, as its name implies, does nothing."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for ch in \"abc\":\n    if ch == \"b\":\n        pass\n    print(ch, end=\"\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a9d158d9b9fd": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "When the continue statement is used in a loop, the code inside the loop that follows the continue statement is skipped"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "n = 5\n# ____\nwhile n > 0:\n    n -= 1\n    if n == 2:\n        continue\n    print(n, end=\" \")\n",
+        "output": "4 3 1 0",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 5
+      }
+    },
+    "0c27b89f1d79": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "When a statement is required syntactically but no command or code is to be executed, the pass statement is used in Python."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "def report():\n    # to be written later\n\nprint(\"start\")\n",
+        "fixed": "def report():\n    pass\n\nprint(\"start\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2f023570f11a": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "because continue allows you to bounce around in a programme, all of the readability and maintainability concerns that you might have heard about goto apply."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "43c2fec40256": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "The break statement causes an immediate exit from a loop."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "total = 0\nwhile True:\n    word = input()\n    if word == \"stop\":\n        break\n    total += int(word)\nprint(total)\n",
+        "stdin": "4\n6\nstop\n9\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "e3fd49dcff38": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 78,
+          "quote": "The Python programming language allows you to nest loops inside loops."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for i in range(1, 5):\n    for j in range(i):\n        print(i, end=\"\")\n    print()\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a1a2dd413df8": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "When the continue statement is used in a loop, the code inside the loop that follows the continue statement is skipped"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "for i in range(1, 15):\n    if i == 9:\n        continue\n    else:\n        print(i, end=\" \")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9c1841ca9086": {
+      "section": "mcq",
+      "sectionRef": "2.3.1-2.3.4",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "The break statement causes an immediate exit from a loop."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "variable = 9\nwhile variable > 0:\n    print(\"value\", variable)\n    variable = variable - 1\n    if variable == 4:\n        break\nprint(\"Welcome to python\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "af87a5a7eb5e": {
+      "section": "brief",
+      "sectionRef": "2.1.1",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The modulo operator in Python is used to get the remainder of a division."
+        },
+        {
+          "page": 63,
+          "quote": "However, Python Modulo is adaptable in this situation. Integer or float operands are"
+        },
+        {
+          "page": 65,
+          "quote": "When the condition is false, we can combine the else statement with the if statement to execute a"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "numbers = [13, 20, 7.5]\nfor n in numbers:\n    remainder = n % 5\n    if remainder == 0:\n        print(n, \"is a multiple of 5\")\n    else:\n        print(n, \"mod 5 =\", remainder)\n",
+        "stdin": "",
+        "output": "13 mod 5 = 3\n20 is a multiple of 5\n7.5 mod 5 = 2.5"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "36b148484103": {
+      "section": "brief",
+      "sectionRef": "2.1.2",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "executes the block of code associated with the first test that evaluates to true, or the"
+        },
+        {
+          "page": 66,
+          "quote": "Nested if statements mean an if statement inside another if statement."
+        },
+        {
+          "page": 67,
+          "quote": "statement associated with that if is executed, and the rest of the ladder is bypassed."
+        },
+        {
+          "page": 68,
+          "quote": "The body of else is executed if all of the conditions are False."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9d1e6390128a": {
+      "section": "brief",
+      "sectionRef": "2.2.1",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "Simply said, it executes a block of (usually indented) statements repeatedly as long as a test at the top continues to evaluate to a true value."
+        },
+        {
+          "page": 76,
+          "quote": "When Python performs a for loop, it assigns each item in the sequence object to the target and runs the loop body for each one."
+        },
+        {
+          "page": 75,
+          "quote": "if the loop is broken out of by a break statement, a return statement (if the loop is in a function or method), or an exception is raised."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f2575d7553c3": {
+      "section": "brief",
+      "sectionRef": "2.3.1-2.3.4",
+      "evidence": [
+        {
+          "page": 84,
+          "quote": "The break statement is used to end a loop or statement in which it appears."
+        },
+        {
+          "page": 86,
+          "quote": "it forces the loop to perform the next iteration rather than ending it."
+        },
+        {
+          "page": 87,
+          "quote": "When a statement is required syntactically but no command or code is to be executed, the pass statement is used in Python."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "def log_skip(n):\n    pass\n\n\nn = 0\nshown = []\nwhile n < 20:\n    n += 1\n    if n % 3 == 0:\n        log_skip(n)\n        continue\n    if n * n > 150:\n        break\n    shown.append(n)\nprint(\"Shown:\", shown)\nprint(\"Stopped at:\", n)\n",
+        "output": "Shown: [1, 2, 4, 5, 7, 8, 10, 11]\nStopped at: 13",
+        "stdin": ""
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "465128e18cb8": {
+      "section": "case_study",
+      "sectionRef": "2.1.1",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The modulo operator in Python is used to get the remainder of a division."
+        },
+        {
+          "page": 67,
+          "quote": "statement associated with that if is executed, and the rest of the ladder is bypassed."
+        },
+        {
+          "page": 69,
+          "quote": "There are two arguments for the and operator. Unless both inputs are True, it"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "roll_number = 47\nif roll_number % 2 == 0:\n    hall = \"Hall A\"\nelse:\n    hall = \"Hall B\"\nprint(roll_number, hall)\n",
+        "stdin": "",
+        "output": "47 Hall B"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "7320a13f6832": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The modulo operator in Python is used to get the remainder of a division."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7d33dcf0bd90": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "executes the block of code associated with the first test that evaluates to true, or the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c28e20405de8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "statement associated with that if is executed, and the rest of the ladder is bypassed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "41c128578c48": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "There are two arguments for the and operator. Unless both inputs are True, it"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a0036cf1b40f": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "The body of else is executed if all of the conditions are False."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e777550c6a71": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The modulo operator in Python is used to get the remainder of a division."
+        },
+        {
+          "page": 67,
+          "quote": "statement associated with that if is executed, and the rest of the ladder is bypassed."
+        },
+        {
+          "page": 69,
+          "quote": "There are two arguments for the and operator. Unless both inputs are True, it"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "students = [(47, 68, 82), (12, 85, 90), (33, 35, 60)]\nfor roll, marks, attendance in students:\n    if roll % 2 == 0:\n        hall = \"Hall A\"\n    else:\n        hall = \"Hall B\"\n    if marks >= 80 and attendance >= 75:\n        grade = \"A\"\n    elif marks >= 60:\n        grade = \"B\"\n    elif marks >= 40:\n        grade = \"C\"\n    else:\n        grade = \"Fail\"\n    print(roll, hall, grade)\n",
+        "stdin": "",
+        "output": "47 Hall B B\n12 Hall A A\n33 Hall B Fail"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "833e5b619153": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "statement associated with that if is executed, and the rest of the ladder is bypassed."
+        },
+        {
+          "page": 68,
+          "quote": "The body of else is executed if all of the conditions are False."
+        },
+        {
+          "page": 69,
+          "quote": "There are two arguments for the and operator. Unless both inputs are True, it"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

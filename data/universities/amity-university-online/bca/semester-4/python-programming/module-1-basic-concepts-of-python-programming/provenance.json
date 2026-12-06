@@ -1,0 +1,1774 @@
+{
+  "source": {
+    "pdf": "python-programming.pdf",
+    "sha256": "f93899f2ec5c208c05f148cceb730b89ceceda9bc5dcccf5ceb659f308842766",
+    "pages": 256
+  },
+  "generatedAt": "2026-12-06T08:30:50.079Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "cfaac91e1cc4": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "byte code (.pyc or.pyo), which the CPU can’t understand. To execute the byte codes,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e8be6277c004": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "an error occurs, the translation is instantly halted and an error notice is displayed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5f3f1b951d0c": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "others provide functionality that is too specialised to be included in the standard library,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b6bf86558765": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "OS X by simply copying the program’s file or files to the target machine. There is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4c47ca445e73": {
+      "section": "mcq",
+      "sectionRef": "1.0",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "Python is a very expressive language, so we can usually write far fewer"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "9221b3bc0ea8": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "to an imperative style, which focuses on “how to solve,” it focuses on “what to solve.”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "10e01c6c81fc": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "Instead of statements, it employs expressions. A statement is executed to assign"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "84c62cdd2dd6": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Second, they don’t have any side effects, meaning they don’t change any"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c3fa2ecb8b6c": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "is used to implement iteration in functional languages. Recursive functions call"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b99613ad1ce9": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "functions are those that accept other functions as arguments and can also return them."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9f5ed1836875": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "whereas “first-class” refers to programming language entities with no restrictions on"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "376fc6d42d43": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Partially applying or currying a function to its arguments one at a time, with each"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "021bac40cf43": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "It employs lazy evaluation, which avoids repeated evaluation by evaluating and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b6decaed6525": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Classes are user-defined data types that act as the blueprint for individual objects,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "af98361e6543": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "Encapsulation: This principle states that an object contains all important"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "197e8a11d39e": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "Inheritance: Code from other classes can be reused by classes. Developers can"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "17ac95a950aa": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "Different types of objects can pass through the same interface thanks to polymorphism."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "73c31d4e5d41": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "Object-oriented programming, on the opposite hand, models objects and therefore"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c216f0e1e96d": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "doesn’t give adequate consideration to the info that the program manipulates."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0dcb1cdc05f8": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "role correctly. This is often called information hiding, and it’s one among the foremost"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b0801bd32d40": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Attributes are defined in the class template and represent the state of an object."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "785e57c45249": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Although pseudocode is widely used, there is no set of rules for how it should be implemented."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8b32d1ab0221": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "A diamond indicates a point where a decision is made."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c09995fb6629": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "A parallelogram is a point where there is input to or output from the program."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ab6de956ce8a": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "A deployment flowchart depicts the steps and who is responsible for them. It takes the form of a matrix"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0b2384a9e83b": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "The following is a pseudocode for calculating the area of a triangle."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "base = 10\nheight = 6\narea = 0.5 * base * height\nprint(area)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "98cd96f92d79": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Step 6: Repeat steps 4 and 5 till Count exceeds the value of Num."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "num = 4\ncount = 1\ntotal = 0\nwhile count <= num:\n    total = total + count\n    count = count + 1\nprint(total)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6cdfcb0fca75": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "Indentation should be used to indicate instruction loops and branches."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c680271bf4fb": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "In Python, these values are represented by the int, float, and complex classes."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(type(10), type(4.80), type(4 + 8j))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d19a92362542": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "The plus sign (+) performs addition, a star (*) performs multiplication, and two stars (**) perform exponentiation"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(1.5 * 4, 2 ** 10)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b04792c74f00": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "There is no limit to how long an integer value can be in Python."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9e59872a0e49": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "recall",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "There is no character data type in Python; a character is a one-length string."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "ch = 'A'\nprint(type(ch), len(ch))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1224abe0040b": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "The only difference between a tuple and a list is that tuples are immutable, meaning that once created, they cannot be changed."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "t = (1, 2, 3)\nt[0] = 10\nprint(t)\n",
+        "stdin": "",
+        "error": "TypeError",
+        "output": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a5d16697b944": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "It’s very adaptable because list items don’t have to be of the same type."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "data = [10, 'py', [1, 2], 3.5]\nprint(data[2][1], data[1])\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6216c3b2a0a2": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "Note that only booleans with capital ‘T’ and ‘F’ are valid; otherwise, python will throw an error."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "a = True\nb = False\nc = true\nprint(a, b)\n",
+        "stdin": "",
+        "error": "NameError",
+        "output": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1d5e983b57aa": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "Python variables, like most other programming languages, are case-sensitive."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "total = 5\nTotal = 7\nprint(total + Total)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3ebae5f3839b": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "numbers, but they must start with a letter or an underscore."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "886858ebc548": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "Keywords are used to define the syntax rules and structure of the language, but they cannot be used as variable names."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "class = \"BCA\"\nprint(class)\n",
+        "stdin": "",
+        "fixed": "class_name = \"BCA\"\nprint(class_name)"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b3986e964317": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "After all computations and type conversions, these are the types of expressions that produce only integer results."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = 18\nb = 5.0\nc = a + int(b)\nprint(c, type(c))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f031b5702e9c": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "Bitwise Expressions: These are expressions in which computations are carried out at the bit level."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "z = 12\nw = z >> 2\nq = z << 1\nprint(w, q)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "26f109588419": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "These characters can be used when a programmer needs to do long calculations and his statements don’t fit on a single line."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "total = 1 + 2 + \\\n    3 + 4\nvalues = (10 *\n          2)\nprint(total, values)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "50a6017c76dc": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "All statements with the same right-hand distance belong to the same code block."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "n = 3\nif n > 5:\n    print('big')\n    print('checked')\nprint('end')\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5b9d87fe302c": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "Python’s use of indentation to highlight code blocks is one of its distinguishing features."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c3a8cadce1a1": {
+      "section": "mcq",
+      "sectionRef": "1.1.6",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "# 2 ** (3 ** 2) and not as (2 ** 3) ** 2"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(2 ** 2 ** 3)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "27352d334eb9": {
+      "section": "mcq",
+      "sectionRef": "1.1.6",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "# Left-right associativity 5 - 2 + 3 is calculated as # (5 - 2) + 3 and not as 5 - (2 + 3)"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(5 - 2 + 3, 5 - (2 + 3))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d152944a7059": {
+      "section": "mcq",
+      "sectionRef": "1.1.7",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "display the value or retrieve the output, they were converted to decimal."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(0b101 + 0o10 + 0x1f)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ee8d3b4bcda6": {
+      "section": "mcq",
+      "sectionRef": "1.1.7",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "True indicates a value of 1 in Python, while False represents a value of 0. Because"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "x = (2 == True)\nprint(x, True + 20, False + 20)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f0d01d141b69": {
+      "section": "mcq",
+      "sectionRef": "1.1.7",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "When a backslash is encountered within a string, the escape sequence is"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(\"C:\\\\temp\\\\new\")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ab516c0b1986": {
+      "section": "mcq",
+      "sectionRef": "1.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "If no match is detected, no lookup is performed, and the control sequence is copied unchanged."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "867ff8db1b91": {
+      "section": "mcq",
+      "sectionRef": "1.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "In Python, we can use several hashtags (#) to construct multiline comments. Every"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8b53cc30eb72": {
+      "section": "mcq",
+      "sectionRef": "1.1.7",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "Because Python ignores string literals that aren’t assigned to a variable, we can"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "\"Ignored text\"\nnote = \"Kept text\"\nprint(note)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7359d8d3fd46": {
+      "section": "mcq",
+      "sectionRef": "1.1.7",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "The numerals will be a + bj, where ‘a’ represents the real part and ‘b’ represents"
+        },
+        {
+          "page": 41,
+          "quote": "These are real numbers having both integer and fractional parts."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "print(2 + 3j, 7j, 8.0)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c87ac35be170": {
+      "section": "mcq",
+      "sectionRef": "1.1.7",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "A backslash is used as an escape character in most programming languages."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "msg = \"She said \"Hello\" today\"\nprint(msg)\n",
+        "stdin": "",
+        "fixed": "msg = \"She said \\\"Hello\\\" today\"\nprint(msg)\n"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "b9f554d1b9c7": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "A programme that runs other programmes is known as an interpreter."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b08305916f91": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "The Eval function takes an input and evaluates it to provide the required output."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d57810ab6383": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "TypeError: can only concatenate str (not “int”) to str"
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "word = \"hello\"\nprint(word + 2)\n",
+        "stdin": "",
+        "error": "TypeError"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bd9e0db956e1": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "For writing very small lines of code, interactive mode is incredibly useful."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5f33933cec63": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "When using a script file, it’s occasionally handy to be able to run the script and then switch to interactive mode. By supplying -i before the script, you can accomplish this."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "1bc167ee42f6": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "other data type we have to convert the input explicitly. For example, to convert the input to int or float we have to use the int() and float() method respectively."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "a = input()\nb = int(input())\nprint(int(a) + b, a + str(b))\n",
+        "stdin": "7\n3\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c2d71d75c676": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "We take some input from a file, a user, etc., process that information (or data, as the case may be), and then offer some output to the screen"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b7ea5315e1f3": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "The extension of a python script file is ‘.py’, or ‘.pyw’ if it is being run on a Windows machine."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7197f1bb70b8": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "If you’re coming from another language, you’ll notice there’s no semicolon at the conclusion of the statement since Python doesn’t need you to declare the line’s end."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ec876e2c63c1": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "The version number of the Python interpreter installed will be displayed, or an error will be displayed if it is not."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0153e8a8f197": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 54,
+          "quote": "It’s important to note that you don’t have to mention the extension because it will be taken care of automatically."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7ff2a606fe1b": {
+      "section": "mcq",
+      "sectionRef": "CYU",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "The term “escape sequence” refers to a group of characters (typically prefixed with an escape character) that have a non-literal meaning."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "74f9291eaaaf": {
+      "section": "brief",
+      "sectionRef": "1.1.1",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Second, they don’t have any side effects, meaning they don’t change any"
+        },
+        {
+          "page": 10,
+          "quote": "Because pure functions have no side effects or hidden I/O, functional programming"
+        },
+        {
+          "page": 10,
+          "quote": "is used to implement iteration in functional languages. Recursive functions call"
+        },
+        {
+          "page": 12,
+          "quote": "4. Performance can be harmed by immutable values and recursion."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f675710e758e": {
+      "section": "brief",
+      "sectionRef": "1.1.2",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "Encapsulation: This principle states that an object contains all important"
+        },
+        {
+          "page": 16,
+          "quote": "Inheritance: Code from other classes can be reused by classes. Developers can"
+        },
+        {
+          "page": 16,
+          "quote": "Different types of objects can pass through the same interface thanks to polymorphism."
+        },
+        {
+          "page": 16,
+          "quote": "Reusability: Because inheritance allows code to be reused, a team does not have"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "31f41a4966a8": {
+      "section": "brief",
+      "sectionRef": "1.1.3",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Step 4: Add Count with Sum and assign it to Sum."
+        },
+        {
+          "page": 18,
+          "quote": "Step 6: Repeat steps 4 and 5 till Count exceeds the value of Num."
+        },
+        {
+          "page": 19,
+          "quote": "Indentation should be used to indicate instruction loops and branches."
+        },
+        {
+          "page": 18,
+          "quote": "Because pseudo code resembles many programming languages, converting the algorithm to programmes is simple."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "num = int(input())\ncount = 1\ntotal = 0\nwhile count <= num:\n    total = total + count\n    count = count + 1\nprint(total)\n",
+        "stdin": "5",
+        "output": "15"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a9a7c3c32bb6": {
+      "section": "brief",
+      "sectionRef": "1.2.1",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "It’s also known as the REPL in Python, which stands for Read Evaluate Print Loop."
+        },
+        {
+          "page": 47,
+          "quote": "Large programmes should not be run in interactive mode."
+        },
+        {
+          "page": 48,
+          "quote": "Script mode is ideal for writing large amounts of code."
+        },
+        {
+          "page": 48,
+          "quote": "Code can be stored and reused at a later time."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a068cf5e7dc7": {
+      "section": "case_study",
+      "sectionRef": "1.1.6",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "The formula for 10 + 20 * 30 is 10 + (20 * 30), not (10 + 20) * 30."
+        },
+        {
+          "page": 37,
+          "quote": "because ‘*’ and ‘/’ have the same precedence and associativity is Left to Right"
+        },
+        {
+          "page": 36,
+          "quote": "Because the logical ‘and’ takes precedence over the logical ‘or’."
+        },
+        {
+          "page": 29,
+          "quote": "In Python, variables do not need to be declared first. They’re ready to use right away."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "tea_price = 10\ntea_qty = 4\nsnack_price = 30\nsnack_qty = 3\ntax_rate = 5\nmember = True\ncoupon = False\n\nsubtotal = tea_price * tea_qty + snack_price * snack_qty\ntax = subtotal * tax_rate / 100\ntotal = subtotal + tax\nprint(subtotal, tax, total)\n",
+        "stdin": "",
+        "output": "130 6.5 136.5"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "depth": 4
+      }
+    },
+    "e7da05e55a2f": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "The formula for 10 + 20 * 30 is 10 + (20 * 30), not (10 + 20) * 30."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "tea_price = 10\ntea_qty = 4\nsnack_price = 30\nsnack_qty = 3\namount = tea_price + snack_price * tea_qty + snack_qty\nprint(amount)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f244734618de": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Because the logical ‘and’ takes precedence over the logical ‘or’."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "member = True\ncoupon = False\nsubtotal = 130\nfirst = member or subtotal > 100 and coupon\nsecond = (member or subtotal > 100) and coupon\nprint(first, second)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1834f5e9f48e": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "semi-colon (;), and the continuation character slash () can be used to extend Python"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "subtotal = 130\ntax = 6.5\ntotal = (subtotal +\n         tax)\nprint(total)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "4414fd40b9f3": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "because ‘*’ and ‘/’ have the same precedence and associativity is Left to Right"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "pack_price = 90\nplates_in_pack = 3\nplates_ordered = 2\ncost = pack_price / plates_in_pack * plates_ordered\nprint(cost)\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8ebe44837d3e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "The formula for 10 + 20 * 30 is 10 + (20 * 30), not (10 + 20) * 30."
+        },
+        {
+          "page": 37,
+          "quote": "because ‘*’ and ‘/’ have the same precedence and associativity is Left to Right"
+        },
+        {
+          "page": 36,
+          "quote": "Because the logical ‘and’ takes precedence over the logical ‘or’."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "tea_price = 10\ntea_qty = 4\nsnack_price = 30\nsnack_qty = 3\ntax_rate = 5\nmember = True\ncoupon = False\n\nsubtotal = tea_price * tea_qty + snack_price * snack_qty\ntax = subtotal * tax_rate / 100\ntotal = (subtotal +\n         tax)\nfree_delivery = member or subtotal > 100 and coupon\nprint(\"Subtotal:\", subtotal)\nprint(\"Tax:\", tax)\nprint(\"Total:\", total)\nprint(\"Free delivery:\", free_delivery)\n",
+        "stdin": "",
+        "output": "Subtotal: 130\nTax: 6.5\nTotal: 136.5\nFree delivery: True"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "045a0a310916": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "Operator Precedence: This is used to determine which operation to perform first in an expression with multiple operators with different precedence."
+        },
+        {
+          "page": 37,
+          "quote": "Operator Associativity is used to determine whether or not an expression contains two or more operators with the same precedence."
+        },
+        {
+          "page": 38,
+          "quote": "Operators Precedence and Associativity are two main characteristics of operators that determine the evaluation order of sub-expressions in absence of brackets."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "7a6cd3019ef7": {
+      "section": "case_study",
+      "sectionRef": "1.2.2",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Python takes all the input as a string input by default. To convert it to any other data type we have to convert the input explicitly."
+        },
+        {
+          "page": 50,
+          "quote": "(Optional) Specify what to print at the end."
+        },
+        {
+          "page": 51,
+          "quote": "The version number of the Python interpreter installed will be displayed, or an error will be displayed if it is not."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "item = input()\nqty = input()\nprice = input()\ntotal = qty * price\nprint(item, total)\n",
+        "stdin": "Pen\n4\n12.5\n",
+        "error": "TypeError"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "depth": 4
+      }
+    },
+    "817e468caa8a": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Python takes all the input as a string input by default. To convert it to any other data type we have to convert the input explicitly."
+        }
+      ],
+      "verify": {
+        "expect": "runtime_error",
+        "program": "item = input()\nqty = input()\nprice = input()\ntotal = qty * price\nprint(item, total)\n",
+        "stdin": "Pen\n4\n12.5\n",
+        "error": "TypeError"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b73b28eb1627": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "other data type we have to convert the input explicitly. For example, to convert the input to int or float we have to use the int() and float() method respectively."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "item = input()\nqty = input()\nprice = input()\ntotal = int(qty) * float(price)\nprint(item, total)\n",
+        "stdin": "Pen\n4\n12.5\n",
+        "output": "Pen 50.0"
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fea2121c6598": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "(Optional) Specify how to separate the objects, if there is more than one."
+        },
+        {
+          "page": 50,
+          "quote": "(Optional) Specify what to print at the end."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "item = \"Pen\"\ntotal = 50.0\nprint(\"Item\", item, sep=\": \", end=\" | \")\nprint(\"Total\", total, sep=\": \")\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "961e43d3969c": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Python takes all the input as a string input by default. To convert it to any other data type we have to convert the input explicitly."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "qty_text = \"3\"\nqty = int(qty_text)\nprint(type(qty_text), type(qty))\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9e68221360f9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Python takes all the input as a string input by default. To convert it to any other data type we have to convert the input explicitly."
+        },
+        {
+          "page": 50,
+          "quote": "(Optional) Specify how to separate the objects, if there is more than one."
+        },
+        {
+          "page": 50,
+          "quote": "(Optional) Specify what to print at the end."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "item = input()\nqty = int(input())\nprice = float(input())\ntotal = qty * price\nprint(\"Item\", item, sep=\": \", end=\" | \")\nprint(\"Qty\", qty, sep=\": \", end=\" | \")\nprint(\"Total\", total, sep=\": \")\nprint(type(qty), type(price))\n",
+        "stdin": "Pen\n4\n12.5\n",
+        "output": "Item: Pen | Qty: 4 | Total: 50.0\n<class 'int'> <class 'float'>"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c09443904f0d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "The version number of the Python interpreter installed will be displayed, or an error will be displayed if it is not."
+        },
+        {
+          "page": 48,
+          "quote": "Step 4: Enter python “filename.py” on the command prompt."
+        },
+        {
+          "page": 53,
+          "quote": "Then, right-click anywhere in the text field and choose ‘Run Code’ from the menu, or press ‘Ctrl+Alt+N’ to execute the code."
+        },
+        {
+          "page": 54,
+          "quote": "Right-click and choose ‘Run File in Python Console’ to run this python script."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    }
+  }
+}
