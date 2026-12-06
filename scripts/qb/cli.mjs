@@ -9,6 +9,7 @@ import {
   toIdentifier, shuffle, seededRandom, parseArgs, wordCount,
 } from "./lib.mjs";
 import { checkModule, checkAcrossModules, checkCandidates, checkEvidence, loadSource, fingerprint, evidenceList, LANGUAGES } from "./checks.mjs";
+import { cleanPages, summarizeRemoved } from "./clean.mjs";
 import { applyRecallQuota, duplicateTarget, isRepairable, repairPending } from "./rules.mjs";
 import { verifyItem, auditLegacyBlock, toolchain, execute } from "./code.mjs";
 const args = parseArgs(process.argv.slice(2));
@@ -78,7 +79,7 @@ const PDF_DIR = path.join(ROOT, "pdfs");
 // Margin labels that -layout glues onto body lines ("(c) Amity University Onlineall of the…",
 // "Notes   You may compare…"). Removing them keeps sentences intact for exact-quote matching.
 const MARGIN_LABELS = [
-  [/\(c\)\s*Amity University Online/g, " "],
+  [/\(c\)\s*Amity University Online/gi, " "],
   [/^(\s*)Notes(?=\s{2,}|\s*$)/gm, "$1"],
   [/\s{2,}Notes\s*$/gm, ""],
   [/^\s*Amity Directorate of Distance & Online Education\s*$/gm, ""],
@@ -89,9 +90,23 @@ const pageBlock = (n, body) => `=== page ${n} ===\n${body.replace(/[ \t]+$/gm, "
 function pdfPages(pdf) {
   const r = spawnSync("pdftotext", ["-layout", "-enc", "UTF-8", pdf, "-"], { encoding: "utf8", maxBuffer: 512 * 1024 * 1024 });
   if (r.error || r.status !== 0) fail("pdftotext failed (install poppler/xpdf): " + (r.stderr || r.error));
-  const pages = r.stdout.split("\f").map(cleanPage);
-  if (pages.length && !pages[pages.length - 1].trim()) pages.pop();
-  return pages;
+  const raw = r.stdout.split("\f");
+  if (raw.length && !raw[raw.length - 1].trim()) raw.pop();
+  const labelled = raw.map(cleanPage);
+  // Lossless clean-up (see clean.mjs): the cleaned text is what models read; the raw text and a
+  // list of everything removed are written next to it. --raw keeps the text exactly as extracted.
+  if (args.raw) return { pages: labelled, raw, removed: [] };
+  const { pages, removed, problems } = cleanPages(labelled);
+  if (problems.length) fail("clean-up would lose words, extraction stopped:\n  " + problems.slice(0, 10).join("\n  "));
+  return { pages, raw, removed };
+}
+
+// Raw text and the removal log, so every removed string can be audited.
+function writeCleanupFiles(dir, base, extracted) {
+  fs.writeFileSync(path.join(dir, `${base}.raw.txt`), extracted.raw.map((p, i) => pageBlock(i + 1, p)).join("\n"));
+  writeJson(path.join(dir, "removed.json"), { note: "Only repeated page furniture and whitespace are removed; the words of every page are otherwise unchanged.", summary: summarizeRemoved(extracted.removed), removed: extracted.removed });
+  const wc = (a) => a.join(" ").split(/\s+/).filter(Boolean).length;
+  console.log(`Clean-up: ${extracted.removed.length} repeated header/watermark strings removed (listed in ${rel(path.join(dir, "removed.json"))}), ${wc(extracted.raw)} -> ${wc(extracted.pages)} words, verified word-for-word.`);
 }
 
 function pdfMeta(pdf, pages) {
@@ -173,7 +188,8 @@ export function detectChapters(pages) {
 function cmdExtract() {
   const pdf = args._[1];
   if (!pdf || !fs.existsSync(pdf)) fail("give the path to a PDF (put it in pdfs/)");
-  const pages = pdfPages(pdf);
+  const extracted = pdfPages(pdf);
+  const pages = extracted.pages;
   const meta = pdfMeta(pdf, pages);
 
   if (args.module) {
@@ -183,6 +199,7 @@ function cmdExtract() {
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "source.txt"), pages.map((p, i) => pageBlock(i + 1, p)).join("\n"));
     writeJson(path.join(dir, "source.json"), { module: key, ...meta, pageRange: [1, pages.length] });
+    writeCleanupFiles(dir, "source", extracted);
     warnSource(meta, key);
     console.log(`Extracted ${meta.pages} pages, ${meta.words} words -> ${rel(path.join(dir, "source.txt"))}`);
     return;
@@ -196,6 +213,7 @@ function cmdExtract() {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "full.txt"), pages.map((p, i) => pageBlock(i + 1, p)).join("\n"));
   writeJson(path.join(dir, "source.json"), { subject: subjectKey, ...meta });
+  writeCleanupFiles(dir, "full", extracted);
   warnSource(meta, subjectKey);
 
   // A split that already went through `qb split` is kept while the PDF is byte-for-byte the same.
