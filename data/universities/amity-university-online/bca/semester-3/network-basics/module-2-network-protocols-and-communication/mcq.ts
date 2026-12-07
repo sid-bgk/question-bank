@@ -533,5 +533,83 @@ export const mcq: MCQ[] = [
     ],
     "answer": "Division, substitution and combination",
     "explanation": "Block coding proceeds through **division, substitution and combination**. Sampling, quantisation and encoding are the steps of Pulse Code Modulation."
+  },
+  {
+    "question": "A payroll file meant for the accounts officer arrives promptly and with no bit changed, but it lands on a computer in the sales department. Which characteristic of effective data communication has failed?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Jitter",
+      "Accuracy",
+      "Timeliness",
+      "Data delivery"
+    ],
+    "answer": "Data delivery",
+    "explanation": "**Data delivery** requires data to reach the relevant user and destination. The file is unchanged, so accuracy has not failed."
+  },
+  {
+    "question": "In a live audio call, every packet reaches the correct listener undamaged and evenly spaced, but each one arrives several seconds late. Which characteristic of effective data communication is mainly not being met?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Accuracy",
+      "Timeliness",
+      "Data delivery",
+      "Jitter"
+    ],
+    "answer": "Timeliness",
+    "explanation": "**Timeliness** requires audio and video to be supplied without delay. Jitter concerns differences between packet arrival times, and here the packets are evenly spaced."
+  },
+  {
+    "question": "An office plans to use coaxial cable where it had earlier planned to use twisted-pair cable. Which trade-off should it expect?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Poorer data transmission at a higher cost",
+      "Better data transmission at a lower cost",
+      "Better data transmission at a higher cost",
+      "Poorer data transmission at a lower cost"
+    ],
+    "answer": "Better data transmission at a higher cost",
+    "explanation": "Compared with twisted pair, **coaxial cable** transmits data better but is more costly."
+  },
+  {
+    "question": "Which part of OSI has had the greatest effect on the development of Internet protocols?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Its X.25-based data networks",
+      "Its set of specific protocols",
+      "Its committee design method",
+      "Its abstract layered model"
+    ],
+    "answer": "Its abstract layered model",
+    "explanation": "The **abstract model** has affected Internet protocol development more than any other part of OSI."
+  },
+  {
+    "question": "Which statement correctly contrasts the physical layer with the data link layer?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The physical layer encloses data in frames; the data link layer sends raw data",
+      "The physical layer assigns packet addresses; the data link layer defines pin-outs",
+      "The physical layer controls media access; the data link layer defines connectors",
+      "The physical layer sends raw data; the data link layer encloses data in frames"
+    ],
+    "answer": "The physical layer sends raw data; the data link layer encloses data in frames",
+    "explanation": "The **physical layer** sends raw data over the media and covers connectors and pin-outs, while the **data link layer** formats the frame that encloses data."
+  },
+  {
+    "question": "Which set of functions is entirely characteristic of the OSI network layer?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Packet switching, data compression and encryption",
+      "Logical addressing, signalling and cable connectors",
+      "Routing, media access control and frame formatting",
+      "Routing, packet switching and logical addressing"
+    ],
+    "answer": "Routing, packet switching and logical addressing",
+    "explanation": "The **network layer** is characterised by routing, packet switching and logical network addresses. Each other set includes work of the data link, presentation or physical layer."
   }
 ];

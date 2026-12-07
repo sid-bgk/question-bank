@@ -4,7 +4,7 @@
     "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
     "pages": 343
   },
-  "generatedAt": "2026-12-07T13:05:48.131Z",
+  "generatedAt": "2026-12-07T13:29:11.521Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "4e81d66a5365": {
@@ -1242,6 +1242,122 @@
         "accuracy": 5,
         "completeness": 5,
         "clarity": 5
+      }
+    },
+    "216f2e0ec357": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "Data delivery: Data must be supplied to the relevant user and destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "0b0a3bad61e0": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "Timeliness: Audio and video data must be supplied without delay in a timely way; this is known as real-time data transmission."
+        },
+        {
+          "page": 79,
+          "quote": "Jitter: This is the time difference between packet arrivals."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4dc4a6c57e84": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "When compared to twisted pair, this cable transmits data better but is more costly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "56a9705bd8a2": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "The abstract model, as specified in OSI 7498 and its subsequent addenda, has affected Internet protocol development more than any other part of OSI."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9b6047222a21": {
+      "section": "mcq",
+      "sectionRef": "2.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "It is concerned with sending raw pieces of data through a physical media."
+        },
+        {
+          "page": 106,
+          "quote": "The frame that is used to enclose data is being formatted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "61999c373633": {
+      "section": "mcq",
+      "sectionRef": "2.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "Service and logical network addresses are two types of addresses. Routing. Switching packets."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
       }
     }
   }
