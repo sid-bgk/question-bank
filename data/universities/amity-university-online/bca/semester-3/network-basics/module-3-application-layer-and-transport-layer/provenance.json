@@ -4,7 +4,7 @@
     "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
     "pages": 343
   },
-  "generatedAt": "2026-12-07T14:49:47.949Z",
+  "generatedAt": "2026-12-07T15:08:18.744Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "dafa49d5d0dc": {
@@ -1951,6 +1951,230 @@
         "accuracy": 5,
         "completeness": 5,
         "clarity": 5
+      }
+    },
+    "ca5fa96b1c93": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "During the interactive FTP session, the control connection stays open."
+        },
+        {
+          "page": 144,
+          "quote": "One link is utilised for data transport, while the other is used for control."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fb6cb4c4cfc5": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "It also doesn’t enable you to send data to several recipients at the same time."
+        },
+        {
+          "page": 144,
+          "quote": "FTP allows you to send ASCII, EBCDIC, or picture files."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c0bf8010e711": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "It is mostly used to transport web page files from their originator to a computer that serves other computers on the internet as a server."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f8ac45058310": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "Passwords and file contents are transferred in clear text, allowing for unauthorised listening."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "081b95c74ecf": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "Forward DNS lookups are queries that contain a name that is turned into an IP address, whereas reverse DNS lookups are requests that contain an IP address"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "14e26eb949de": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "except instead of three-character organisational abbreviations, it uses two-character country abbreviations"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d135c26bf8a6": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "as well as a way for administrators to change pre-defined settings."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "323c4bd87a29": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "When a computer registers for an IP address with a DHCP server, the DHCP server can offer a lot of information to the host."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7242789d4289": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "It’s made for shared printers. It’s the section that takes the request and processes it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0818b311b918": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "is a collection of websites or web pages maintained on web servers and accessible through the internet by local computers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "a522985992f6": {
+      "section": "mcq",
+      "sectionRef": "3.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 161,
+          "quote": "IP is in charge of encapsulating TCP’s structured segments into packets, assigning the necessary addresses, and choosing the optimal path to the destination host."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "418feb6251ad": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "Endpoint identifiers (EIDs) are IPv4 or IPv6 addresses that are used to identify a network endpoint."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
       }
     }
   }

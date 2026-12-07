@@ -1014,5 +1014,161 @@ export const mcq: MCQ[] = [
     ],
     "answer": "Head-of-line blocking",
     "explanation": "Delivering segments strictly **in order** by segment numbering can cause **head-of-line blocking**."
+  },
+  {
+    "question": "A user logs in to a server with an FTP client and downloads three files one after another before quitting. What is true of the control connection during this time?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It is opened afresh for each file",
+      "It stays open for the whole session",
+      "It carries the contents of each file",
+      "It closes once the login is complete"
+    ],
+    "answer": "It stays open for the whole session",
+    "explanation": "The **control connection** remains open throughout the interactive FTP session; file contents travel on the separate data connection."
+  },
+  {
+    "question": "An office is checking whether FTP alone can meet its file-handling needs. Which of these needs can FTP NOT meet?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Moving picture files as well as ASCII text files",
+      "Delivering one file to many recipients at once",
+      "Letting staff send files back to the same server",
+      "Exchanging files between unlike operating systems"
+    ],
+    "answer": "Delivering one file to many recipients at once",
+    "explanation": "FTP **does not send data to several recipients at the same time**, although it works across unlike systems, moves files in both directions and handles several file types."
+  },
+  {
+    "question": "A web designer has finished the pages of a new site on her own PC. What is the typical role of FTP at this stage?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Copying the page files to the computer that will serve them",
+      "Delivering the pages to visitors as their browsers request them",
+      "Translating the site's domain name into the server's address",
+      "Formatting the page files and linking them with hyperlinks"
+    ],
+    "answer": "Copying the page files to the computer that will serve them",
+    "explanation": "FTP is mostly used to **transport web page files from their originator to the server** computer; serving pages to browsers is the work of HTTP."
+  },
+  {
+    "question": "An FTP server demands a username and password before granting access. Why may this still fail to protect an account from someone monitoring the network?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The password is checked only after the files have been sent",
+      "The password itself crosses the network as readable text",
+      "The username is accepted on the data link without a password",
+      "The login is requested for uploads but skipped for downloads"
+    ],
+    "answer": "The password itself crosses the network as readable text",
+    "explanation": "With ordinary FTP, **passwords and file contents are transferred in clear text**, so a listener can read them."
+  },
+  {
+    "question": "Which of these tasks is a forward DNS lookup?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Obtaining the host name that belongs to 132.147.165.50",
+      "Checking which name is held by a visiting client's address",
+      "Turning the address in a server's access record into a name",
+      "Obtaining the IP address for ftp.EduSoft.com"
+    ],
+    "answer": "Obtaining the IP address for ftp.EduSoft.com",
+    "explanation": "A **forward lookup** starts with a name and returns an IP address; the other tasks start with an address and are reverse lookups."
+  },
+  {
+    "question": "A website's domain name ends in a two-character abbreviation instead of a three-character organisational one. To which division of the domain name space does it belong?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Country domain",
+      "Third-level domain",
+      "Generic domain",
+      "Inverse domain"
+    ],
+    "answer": "Country domain",
+    "explanation": "A **country domain** uses two-character abbreviations, whereas generic domains use three-character organisational ones."
+  },
+  {
+    "question": "An administrator already uses SNMP to collect status reports from network devices. What else does SNMP allow the administrator to do with them?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Copy new operating system images onto them",
+      "Assign them IP addresses when they register",
+      "Change settings that were defined beforehand",
+      "Mount their file systems as if they were local"
+    ],
+    "answer": "Change settings that were defined beforehand",
+    "explanation": "Besides reporting status, **SNMP** gives administrators a way to **change pre-defined settings**."
+  },
+  {
+    "question": "A laptop joining an office network registers for an IP address, and the server that responds also offers it other information. Which protocol is at work?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "DHCP",
+      "SNMP",
+      "DNS",
+      "TFTP"
+    ],
+    "answer": "DHCP",
+    "explanation": "With **DHCP**, a computer registers for an IP address with a DHCP server, which can also offer the host further information."
+  },
+  {
+    "question": "Staff at many desks send documents to one shared output device in the office. Which protocol is designed to take these requests and process them?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "TFTP",
+      "NFS",
+      "SNMP",
+      "LPD"
+    ],
+    "answer": "LPD",
+    "explanation": "**LPD** is made for shared printers: it takes each request and processes it."
+  },
+  {
+    "question": "Which statement correctly relates the World Wide Web to the internet?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The Web is the part of the internet that carries e-mail messages",
+      "The internet is one of the services that runs on top of the Web",
+      "The Web is a body of pages on servers reached over the internet",
+      "The two are different names for the same set of linked pages"
+    ],
+    "answer": "The Web is a body of pages on servers reached over the internet",
+    "explanation": "The **Web** is a collection of web pages held on web servers and **accessible through the internet**; activities such as e-mail use the internet without being the Web."
+  },
+  {
+    "question": "A web page is travelling from a server to a browser using HTTP, TCP and IP. Which of these jobs is done by IP?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Dividing the web messages into segments",
+      "Defining the format of requests and replies",
+      "Choosing the path to the destination host",
+      "Limiting the speed at which messages are sent"
+    ],
+    "answer": "Choosing the path to the destination host",
+    "explanation": "**IP** puts TCP segments into packets, assigns addresses and **chooses the path**; message format belongs to HTTP, while segmenting and rate limiting belong to TCP."
+  },
+  {
+    "question": "A gateway is to be identified by an endpoint identifier (EID). What kind of value serves as the EID?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A URL with its path",
+      "An IPv4 or IPv6 address",
+      "A registered port number",
+      "A DNS domain name"
+    ],
+    "answer": "An IPv4 or IPv6 address",
+    "explanation": "**Endpoint identifiers** are IPv4 or IPv6 addresses used to identify a network endpoint."
   }
 ];
