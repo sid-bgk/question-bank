@@ -1430,5 +1430,135 @@ export const mcq: MCQ[] = [
     ],
     "answer": "Passive hub",
     "explanation": "**Passive hubs** transmit signals without cleaning or enhancing them."
+  },
+  {
+    "question": "One shared link must serve both VLAN-aware and VLAN-unaware devices, so it has to carry tagged as well as untagged frames. Which VLAN connection type is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Inter-VLAN link",
+      "Access link",
+      "Trunk link",
+      "Hybrid link"
+    ],
+    "answer": "Hybrid link",
+    "explanation": "A **hybrid link** combines the trunk and access links, so both kinds of device and both kinds of frame are allowed."
+  },
+  {
+    "question": "A file reaches its destination with no packet missing, but packet 3 is delivered before packet 2. Which network layer service would have prevented this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Guaranteed delivery with bounded delay",
+      "Guaranteed delivery",
+      "In-order packet delivery",
+      "Guaranteed maximum jitter"
+    ],
+    "answer": "In-order packet delivery",
+    "explanation": "The **in-order delivery** service guarantees that packets arrive in the same sequence in which they were sent; guaranteed delivery only ensures that they arrive."
+  },
+  {
+    "question": "A character-oriented protocol uses $ as its end delimiter, and the message to be sent itself contains a $. What does the sender do?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Adds a length field and leaves the $ unmarked",
+      "Inserts an escape character to mark that $ as data",
+      "Pads the frame until it reaches a fixed size",
+      "Deletes the $ and asks the receiver to restore it"
+    ],
+    "answer": "Inserts an escape character to mark that $ as data",
+    "explanation": "In **character (byte) stuffing**, an extra byte is put into the data so that a data character matching the delimiter is not taken as the end of the frame."
+  },
+  {
+    "question": "A sliding window sender has filled its transmitting window of four frames and stopped. Acknowledgements for two of the frames then arrive. What does it do?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Waits for the other two acknowledgements before sending",
+      "Advances the window and sends four more frames",
+      "Advances the window and sends two more frames",
+      "Resends all four frames and waits again"
+    ],
+    "answer": "Advances the window and sends two more frames",
+    "explanation": "The sender **advances the window** and sends further frames according to the number of acknowledgements received."
+  },
+  {
+    "question": "Sixteen stations use the bit-map protocol, and every station always has a frame waiting. What is the contention overhead per data frame?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "1 bit",
+      "4 bits",
+      "16 bits",
+      "8 bits"
+    ],
+    "answer": "1 bit",
+    "explanation": "At high load the **N-bit contention period** is shared over N frames, giving an overhead of only **1 bit** per frame."
+  },
+  {
+    "question": "The link statistics of a server show a growing count in the carrier field of its transmit statistics. Which cause should be investigated first?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A damaged or loose network cable, or a switch problem",
+      "An interrupt coalescing setting that merges packets",
+      "A set of packet filtering rules that discards traffic",
+      "A shortage of network buffer memory on the host"
+    ],
+    "answer": "A damaged or loose network cable, or a switch problem",
+    "explanation": "**Carrier** errors point to damaged or improperly connected cables and to switch issues; buffer shortage and filtering rules relate to **dropped** packets."
+  },
+  {
+    "question": "Two PCs connected to the same hub each have a large file to send to the other. Which statement describes these transfers?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Both PCs send and receive at once, as each port is a collision domain",
+      "A PC cannot send and receive at once, as transmission is half-duplex",
+      "Both PCs send at once, as the hub filters frames to the right port",
+      "The hub holds one file entirely and routes the other by IP address"
+    ],
+    "answer": "A PC cannot send and receive at once, as transmission is half-duplex",
+    "explanation": "A **hub** uses **half-duplex** transmission and keeps all its nodes in one collision domain."
+  },
+  {
+    "question": "How are the Internet and the World Wide Web related?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The Internet is the network infrastructure; the Web is software built on it",
+      "The Web is a private network that works separately from the Internet",
+      "The Web and the Internet are two names for one network infrastructure",
+      "The Web is the network infrastructure; the Internet is software built on it"
+    ],
+    "answer": "The Internet is the network infrastructure; the Web is software built on it",
+    "explanation": "The **Internet** is a network infrastructure, and the **Web** is a software architecture stacked on top of it."
+  },
+  {
+    "question": "A furniture factory uses the Internet to order timber and fittings from the companies that supply it. Which form of e-commerce is this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "B2C",
+      "G2C",
+      "C2C",
+      "B2B"
+    ],
+    "answer": "B2B",
+    "explanation": "**Business-to-Business (B2B)** is one business ordering from another, such as a manufacturer ordering parts from suppliers."
+  },
+  {
+    "question": "The bandwidth of a link is doubled, while its length and medium stay the same and no other traffic uses it. What happens to the delays of a large message?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Propagation time halves and transmission time is unchanged",
+      "Both transmission time and propagation time are halved",
+      "Neither transmission time nor propagation time changes",
+      "Transmission time halves and propagation time is unchanged"
+    ],
+    "answer": "Transmission time halves and propagation time is unchanged",
+    "explanation": "**Transmission time** is message size divided by bandwidth, while **propagation time** depends on distance and propagation speed."
   }
 ];

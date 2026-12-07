@@ -4,7 +4,7 @@
     "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
     "pages": 343
   },
-  "generatedAt": "2026-12-07T19:28:52.945Z",
+  "generatedAt": "2026-12-07T23:57:14.921Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "3a1aed222a72": {
@@ -2526,6 +2526,190 @@
         "accuracy": 4,
         "completeness": 5,
         "clarity": 5
+      }
+    },
+    "8bd736180985": {
+      "section": "mcq",
+      "sectionRef": "5.4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 325,
+          "quote": "Both VLAN- unaware and VLAN-aware devices are connected here, and both tagged and untagged frames can be sent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "679b4d9d9cb5": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 274,
+          "quote": "This service guarantees that the packets arrive at their destination in the same sequence as they were despatched."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8fe07f3e0676": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "A byte is crammed into data if it includes ED to distinguish it from ED."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "80456774a2c5": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "It advances the window and sends the following frames based on the number of acknowledgements received."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2a3caefb0f1d": {
+      "section": "mcq",
+      "sectionRef": "5.2.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 296,
+          "quote": "the N bit contention period is prorated over N frames, resulting in a frame overhead of just 1 bit."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "89728960106d": {
+      "section": "mcq",
+      "sectionRef": "5.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 305,
+          "quote": "Carrier- Damaged or improperly connected network cables, as well as switch issues."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1a4e83a96278": {
+      "section": "mcq",
+      "sectionRef": "5.4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 322,
+          "quote": "Half-duplex transmission is used. Collisions can occur during the configuration of transmission"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "069871aea7da": {
+      "section": "mcq",
+      "sectionRef": "5.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 328,
+          "quote": "one (the Internet) a network infrastructure and the other (the Web) a software architecture stacked on top of it"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2b9c34be1465": {
+      "section": "mcq",
+      "sectionRef": "5.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 329,
+          "quote": "B2B - Business-to-Business Car manufacturer ordering tires from suppliers"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d558be3894ba": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 336,
+          "quote": "The ratio of the connection length (distance) to the propagation speed over the communication medium can be used to compute propagation time."
+        },
+        {
+          "page": 336,
+          "quote": "The length of time it takes for a message to be transmitted is determined by its size and the channel’s bandwidth."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
       }
     }
   }
