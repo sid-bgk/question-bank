@@ -1365,5 +1365,135 @@ export const mcq: MCQ[] = [
     ],
     "answer": "RIP",
     "explanation": "**RIP**, along with ARPANET, is one of the most common applications of distance vector routing."
+  },
+  {
+    "question": "A program sends a packet to an address in the 127.x.x.x range. For what purpose is this range assigned?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Multicasting",
+      "Research",
+      "Loopback",
+      "Broadcasting"
+    ],
+    "answer": "Loopback",
+    "explanation": "The **127.x.x.x** range is set aside for loopback IP addresses."
+  },
+  {
+    "question": "In a distance vector network, one router sends and processes its updates at moments quite different from those of the others, and the algorithm still operates. Which property of the algorithm allows this?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It is iterative",
+      "It is asynchronous",
+      "It is non-adaptive",
+      "It is hierarchical"
+    ],
+    "answer": "It is asynchronous",
+    "explanation": "The algorithm is **asynchronous**: its nodes do not have to function in lockstep. Iterative refers to repeating until no more information can be exchanged."
+  },
+  {
+    "question": "How do flooding and the distance vector algorithm differ in their classification as routing methods?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Flooding is non-adaptive, while distance vector is dynamic",
+      "Flooding is dynamic, while distance vector is non-adaptive",
+      "Flooding is distributed, while distance vector is centralised",
+      "Flooding is iterative, while distance vector is non-iterative"
+    ],
+    "answer": "Flooding is non-adaptive, while distance vector is dynamic",
+    "explanation": "Flooding is a **non-adaptive** strategy, whereas the distance vector algorithm is a **dynamic** one."
+  },
+  {
+    "question": "What does a router do when it applies load shedding?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It stops accepting data from its upstream node",
+      "It throws away packets that it cannot handle",
+      "It sends a message asking the source to slow down",
+      "It refuses to set up any new virtual circuit"
+    ],
+    "answer": "It throws away packets that it cannot handle",
+    "explanation": "**Load shedding** means a router swamped with packets simply discards some. The other actions are the choke packet, admission and backpressure techniques."
+  },
+  {
+    "question": "Which of the following is a loopback address?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "127.45.3.9",
+      "126.0.0.1",
+      "128.0.0.1",
+      "192.0.2.126"
+    ],
+    "answer": "127.45.3.9",
+    "explanation": "The whole **127.x.x.x** range is assigned to loopback."
+  },
+  {
+    "question": "A host has the IPv4 address 191.200.14.7. To which address class does it belong?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Class C",
+      "Class B",
+      "Class D",
+      "Class A"
+    ],
+    "answer": "Class B",
+    "explanation": "The first octet 191 lies in the **Class B** range of 128 to 191; Class C begins at 192."
+  },
+  {
+    "question": "An administrator wants IPv6 packets to be marked with their priority so that routers can favour essential traffic. Which part of the header carries this marking?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Last two bits of the Traffic Class field",
+      "All the bits of the Next Header field",
+      "All the bits of the Flow Label field",
+      "First six bits of the Traffic Class field"
+    ],
+    "answer": "First six bits of the Traffic Class field",
+    "explanation": "The **differentiated services** portion, the first six bits of Traffic Class, indicates priority; the last two bits are for congestion notification."
+  },
+  {
+    "question": "A device has two NICs on two separate broadcast domains, and both NICs show the same link-local IPv6 address. How should this be judged?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Acceptable, as the address is valid only within its own broadcast domain",
+      "A fault, as one device is allowed to hold only one IPv6 address",
+      "Acceptable, as routers translate it to a new address on each domain",
+      "A fault, as every link-local address must be unique across the whole Internet"
+    ],
+    "answer": "Acceptable, as the address is valid only within its own broadcast domain",
+    "explanation": "A **link-local** address is valid only inside its broadcast domain, so it may repeat on another domain; routers do not route it."
+  },
+  {
+    "question": "In which of these situations is an ICMP parameter problem message sent to the source?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A router finds a header checksum mismatch and discards the packet",
+      "A router finds that the host has a better first hop available",
+      "A receiving site finds that packets are arriving too fast for it",
+      "A router discards a datagram whose time to live reached zero"
+    ],
+    "answer": "A router finds a header checksum mismatch and discards the packet",
+    "explanation": "A **parameter problem** message follows a header checksum mismatch. The other situations call for source quench, time exceeded and redirect."
+  },
+  {
+    "question": "The first 16 bits of an IP address form its network portion and the rest form its host portion. What is its subnet mask in binary notation?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "00000000.00000000.11111111.11111111",
+      "11111111.00000000.00000000.00000000",
+      "11111111.11111111.00000000.00000000",
+      "11111111.11111111.11111111.00000000"
+    ],
+    "answer": "11111111.11111111.00000000.00000000",
+    "explanation": "Mask bits are **turned on (1)** for network bits and off (0) for host bits, giving sixteen 1s followed by sixteen 0s."
   }
 ];

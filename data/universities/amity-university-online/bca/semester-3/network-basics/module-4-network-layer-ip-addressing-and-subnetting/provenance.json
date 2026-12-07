@@ -4,7 +4,7 @@
     "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
     "pages": 343
   },
-  "generatedAt": "2026-12-07T17:21:43.119Z",
+  "generatedAt": "2026-12-07T19:03:26.117Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "cc24df695614": {
@@ -2584,6 +2584,206 @@
         "accuracy": 5,
         "completeness": 5,
         "clarity": 5
+      }
+    },
+    "a3f7c4e32e64": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "Loopback IP addresses are assigned to the 127.x.x.x IP range."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e3b11385940b": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "It is asynchronous in that it does not require all of its nodes to function in lockstep"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ad051f96c46a": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Flooding is a non-adaptive routing strategy that works on the following principle:"
+        },
+        {
+          "page": 218,
+          "quote": "A dynamic algorithm is the Distance Vector Algorithm."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c303d3e4d5e": {
+      "section": "mcq",
+      "sectionRef": "4.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "The load shedding concept asserts that when a router is swamped with packets"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e9901c0727a2": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "Loopback IP addresses are assigned to the 127.x.x.x IP range."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ca12d6a6a7f8": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "Class B IP addresses range from 128.0.x.x to 191.255.x.x."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a5252dd86a06": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "Differentiated services - the first six bits of the"
+        },
+        {
+          "page": 247,
+          "quote": "traffic class field are used to indicate the current packet’s importance/priority."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ebca69cc318b": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "or even the same device could have the same link-local"
+        },
+        {
+          "page": 248,
+          "quote": "A link-local IPv6 address is one that is only valid within the broadcast domain"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ea773d378372": {
+      "section": "mcq",
+      "sectionRef": "4.4.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "computed header checksum must match the\nreceived header checksum"
+        },
+        {
+          "page": 250,
+          "quote": "ICMP extracts the source IP from the rejected packet and sends a parameter\n             problem message to the source."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2f1329be8a41": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 257,
+          "quote": "The\nallocated subnet mask bit will be turned on if the IP bit belongs to the network portion."
+        },
+        {
+          "page": 257,
+          "quote": "If\nthe IP bit corresponds to the host portion, the assigned subnet mask bit is disabled."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
       }
     }
   }
