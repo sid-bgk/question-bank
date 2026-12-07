@@ -1,0 +1,2532 @@
+{
+  "source": {
+    "pdf": "network-basics.pdf",
+    "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
+    "pages": 343
+  },
+  "generatedAt": "2026-12-07T19:28:52.945Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "3a1aed222a72": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 272,
+          "quote": "The data connection layer hides the underlying hardware features and portrays itself to the top layer as a communication medium."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "43cf66491fe0": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 272,
+          "quote": "The Data Link Layer receives data from hardware in the form of electrical impulses, assembles it into a recognised frame format, and passes it on to the top layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7218f14f8e23": {
+      "section": "mcq",
+      "sectionRef": "5.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 273,
+          "quote": "On the connection, the hardware address is presumed to be unique. At the moment of manufacture, it is programmed into hardware."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2427ac54b6ac": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 274,
+          "quote": "With this service, the time between two consecutive transmissions at the sender is the same as the time between their receipt at the destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "26daaf91f2fb": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "Frames are detected by the station by checking for a particular sequence of bits that indicates the start of the frame, i.e. SFD"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "29ca0f6b3adf": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "Internal fragmentation occurs when the data size is smaller than the frame size."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1713b9968693": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "To show the frame’s length, we may add a length field to the frame."
+        },
+        {
+          "page": 275,
+          "quote": "The issue with this is that the length field can get corrupted at any time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a6084ae8052f": {
+      "section": "mcq",
+      "sectionRef": "5.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "The issue here is that ED can appear in the data. This can be resolved by using the following methods:"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3809cf1149d2": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 277,
+          "quote": "Furthermore, if the ACK does not come within the specified time limit (time-out), the sender resends the frame and waits for the ACK."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c192495c08d9": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 278,
+          "quote": "These protocols feature built-in techniques that limit the rate at which data is sent without needing the receiver’s acknowledgement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "338e4173364f": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "The sender sends a series of frames without waiting for an acknowledgement. It waits for acknowledgement when its transmitting window has been full."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8facabc328a0": {
+      "section": "mcq",
+      "sectionRef": "5.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 279,
+          "quote": "However, it can only be utilised effectively if retransmission is not costly, such as in fibre optics, and the retransmission time is short in comparison to the application’s needs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "30bf4feddd6b": {
+      "section": "mcq",
+      "sectionRef": "5.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "In the case of odd parity, the parity bit value is 0 if the number of 1s is odd. The parity bit value is 1 if the number of 1s is even."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "89ad6886cc26": {
+      "section": "mcq",
+      "sectionRef": "5.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "If the count of 1s is even in an even parity check, the frame is approved; otherwise, it is refused."
+        },
+        {
+          "page": 280,
+          "quote": "The parity check is only good for detecting single bit errors."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c772dab0b549": {
+      "section": "mcq",
+      "sectionRef": "5.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 281,
+          "quote": "Here, the sender divides the data segment by the divisor in binary. The remaining CRC bits are then appended to the end of the data segment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0f6071b02234": {
+      "section": "mcq",
+      "sectionRef": "5.1.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 281,
+          "quote": "CRC is a binary division of the data bits being communicated by a specified divisor"
+        },
+        {
+          "page": 281,
+          "quote": "agreed upon by the communication system. Polynomials are used to create the divisor."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bdbe91367770": {
+      "section": "mcq",
+      "sectionRef": "5.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 284,
+          "quote": "Physical addresses, unlike Layer 3 logical addresses, are not hierarchical and do not specify which network the device is connected to."
+        },
+        {
+          "page": 284,
+          "quote": "The device will continue to work with the same Layer 2 physical address even if it is transferred to a different subnet."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4f1c49b6f254": {
+      "section": "mcq",
+      "sectionRef": "5.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 284,
+          "quote": "the intermediary device - a router - will decapsulate the original frame, construct a new frame for the packet, and deliver it to the new segment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3f110d66deea": {
+      "section": "mcq",
+      "sectionRef": "5.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 285,
+          "quote": "There’s always the chance that a frame with a decent CRC result is in fact corrupt. When the CRC is determined, errors in bits may cancel each other out."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "574daf631c63": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 286,
+          "quote": "Furthermore, if two devices are separated by a significant distance, a significant amount of time is lost waiting for ACKs, resulting in an increase in overall transmission time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "685b60b53236": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 287,
+          "quote": "the sequence numbers will be 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 0, 1,"
+        },
+        {
+          "page": 287,
+          "quote": "The binary sequence 00, 01, 10, 11 is generated by using two bits in the sequence number."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6b237cbfbda3": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 287,
+          "quote": "The receiving window’s size refers to the maximum number of frames the receiver may accept at one time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4987fb29dc51": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 288,
+          "quote": "If a frame’s acknowledgment is not received within the specified time, all frames following that frame are retransmitted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "39f744b76b29": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 288,
+          "quote": "Only the incorrect or missing frames are retransmitted in this case, while the good frames are received and buffered."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4148bc4697c7": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 288,
+          "quote": "Packet-over-SONET (POS) is a protocol for converting IP packets into SONET frames. Point-to-Point Protocol (PPP) is used on IP routers to accomplish this technique."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1e2b22827e7f": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 289,
+          "quote": "Scrambling is the technique of encoding digital 1s and 0s into a line in such a way that the number of 1s density requirements are met."
+        },
+        {
+          "page": 289,
+          "quote": "Timing recovery or network synchronisation are the key reasons for implementing a 1s density requirement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "142c92b58714": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 289,
+          "quote": "A device called a Digital Subscriber Line Access Multiplexer accepts the data bits at the end office (DSLAM)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f129e7e52ea4": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 290,
+          "quote": "The frequency of voice transmission is less than 4 KHz. As a result, data transfer occurs at the same time as speech transmission."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b83643a18f89": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 290,
+          "quote": "Upstream communication is carried out on the frequency bands 26.075 kHz to 137.825 kHz, whereas downstream communication is carried out on the frequency ranges 138–1104 kHz."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ea0c7fb222b9": {
+      "section": "mcq",
+      "sectionRef": "5.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 290,
+          "quote": "Frequency Division Multiplexing (FDM) is a simple and efficient channel bandwidth allotment technique that may be employed if the number of users is minimal and does not change over time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2d3f697cb910": {
+      "section": "mcq",
+      "sectionRef": "5.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 291,
+          "quote": "Carrier Sense: Before transmitting, a station can detect if a channel is already occupied."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "565e8b93a1ce": {
+      "section": "mcq",
+      "sectionRef": "5.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 292,
+          "quote": "A node collects information from other nodes before commencing transmission to establish which station has the authority to communicate."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "07f0fe6d6bce": {
+      "section": "mcq",
+      "sectionRef": "5.2.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 292,
+          "quote": "Channelization is a collection of techniques for dividing available bandwidth across several nodes for simultaneous data transport."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b5274597f69c": {
+      "section": "mcq",
+      "sectionRef": "5.2.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 293,
+          "quote": "If the waiting time is not random, the same frames will collide again."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "73734e12087f": {
+      "section": "mcq",
+      "sectionRef": "5.2.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 294,
+          "quote": "When the initial bit of a fresh frame overlaps with the last bit of a nearly finished frame, both frames are destroyed and must be retransmitted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "100ad82bf9ae": {
+      "section": "mcq",
+      "sectionRef": "5.2.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "the station must wait until the start of the following time slot."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "67a6bab675a6": {
+      "section": "mcq",
+      "sectionRef": "5.2.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "There is still a chance of collision in slotted ALOHA if two stations try to send at the same time slot’s commencement"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0d34f2b03bc0": {
+      "section": "mcq",
+      "sectionRef": "5.2.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 293,
+          "quote": "The Slotted Aloha protocol divides the time interval into distinct slots, each of which corresponds to one frame’s worth of time. To avoid collisions, this approach necessitates synchronisation between the transmitting nodes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8bba98ec05db": {
+      "section": "mcq",
+      "sectionRef": "5.2.8",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "If no acknowledgement is received after a certain number of attempts, the station abandons the transmission plan."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3ba7784072d9": {
+      "section": "mcq",
+      "sectionRef": "5.2.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 295,
+          "quote": "Each contention period in the bitmap protocol technique has exactly N slots. If a station needs to deliver a frame, it sends a 1 bit in the appropriate slot."
+        },
+        {
+          "page": 295,
+          "quote": "Since everyone agrees on who goes next, there will never be any crashes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "327d3ee11d07": {
+      "section": "mcq",
+      "sectionRef": "5.2.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 296,
+          "quote": "Different station addresses are ORed together in this manner to determine the priority of transmission."
+        },
+        {
+          "page": 296,
+          "quote": "Station 0001 notices the 1MSB in another station’s address and realises it is fighting for the channel with a higher numbered station, so it opts out for the current round."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7ba3263734d6": {
+      "section": "mcq",
+      "sectionRef": "5.2.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 296,
+          "quote": "Under light load, act as if you’re in the ALOHA programme."
+        },
+        {
+          "page": 296,
+          "quote": "Under excessive load, behave like the bitmap scheme."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4d7cfe0af5e5": {
+      "section": "mcq",
+      "sectionRef": "5.2.10",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "It has a high frequency in the 5GHz band, which makes it difficult for signals to penetrate walls and other obstacles."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4d212ffdd469": {
+      "section": "mcq",
+      "sectionRef": "5.2.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "802.11g is backward compatible with 802.11b devices due to its dual characteristics."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "70714b8a4c38": {
+      "section": "mcq",
+      "sectionRef": "5.2.10",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "Several Input/Multiple Output (MIMO) technologies is used, with multiple antennas on both the transmitter and receiver ends."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9879e613623c": {
+      "section": "mcq",
+      "sectionRef": "5.2.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 298,
+          "quote": "It offers extremely high bandwidth (up to 600Mbps) and signal coverage."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "687e5d9e12eb": {
+      "section": "mcq",
+      "sectionRef": "5.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 301,
+          "quote": "The types of encoding (how the 0s and 1s in a signal are encoded) are defined by the Physical Layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "48d27ad9a866": {
+      "section": "mcq",
+      "sectionRef": "5.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 301,
+          "quote": "As Ethernet employs the same data-link layer standard across all channels, it may serve as a single LAN technology"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c8803d9314eb": {
+      "section": "mcq",
+      "sectionRef": "5.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 302,
+          "quote": "The least significant bit of the first byte is always 0 since the Source Address is always an individual address (Unicast)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ccf3fb0e0fda": {
+      "section": "mcq",
+      "sectionRef": "5.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 302,
+          "quote": "If the data length is less than the minimum length, which is 46 bytes, padding 0’s are appended to bring it up to the minimum length."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9e10ed98ef79": {
+      "section": "mcq",
+      "sectionRef": "5.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 302,
+          "quote": "Destination Address – A 6-byte field containing the MAC address"
+        },
+        {
+          "page": 302,
+          "quote": "Source Address — This is a 6-byte field"
+        },
+        {
+          "page": 302,
+          "quote": "The length of an Ethernet transmission is indicated by a 2-byte field called length."
+        },
+        {
+          "page": 302,
+          "quote": "CRC stands for Cyclic Redundancy Check and is a four-byte field."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5ae4d99121b2": {
+      "section": "mcq",
+      "sectionRef": "5.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 303,
+          "quote": "Duration is a two-byte field that indicates how long the frame and its acknowledgement will occupy the channel."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9a828e1407bb": {
+      "section": "mcq",
+      "sectionRef": "5.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "If the channel is not in use, the station waits an Inter-frame gap (IFG) before sending the frame."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "66f687ddf290": {
+      "section": "mcq",
+      "sectionRef": "5.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "It is used in both Infrastructure BSS (basic service set) and Independent BSS"
+        },
+        {
+          "page": 304,
+          "quote": "It is exclusively used in the Infrastructure BSS."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d2dd7f74a87a": {
+      "section": "mcq",
+      "sectionRef": "5.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "Point Coordination Feature (PCF) is an optional function."
+        },
+        {
+          "page": 304,
+          "quote": "It’s utilised for centralised channel access that’s free of congestion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0b7eb2ccc31c": {
+      "section": "mcq",
+      "sectionRef": "5.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "The switch backplane requires 2 times the number of ports multiplied by the speed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8c63cf38755c": {
+      "section": "mcq",
+      "sectionRef": "5.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 305,
+          "quote": "On a switched LAN, the number of collisions should always be zero. Non- zero indicates that the appropriate duplex mode is not being negotiated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f83184effc85": {
+      "section": "mcq",
+      "sectionRef": "5.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 305,
+          "quote": "The frames might be substantially larger in bytes and still have a significantly lower latency with 1,000 times the speed. Additionally, the CPU would be interrupted less frequently."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "cf5bad861640": {
+      "section": "mcq",
+      "sectionRef": "5.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 306,
+          "quote": "Change the parameters to the highest possible level to maximise throughput while perhaps increasing latency."
+        },
+        {
+          "page": 307,
+          "quote": "This is suitable for servers connected to high-speed LANs, but not for personal computers with slower connections."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "880935194eb1": {
+      "section": "mcq",
+      "sectionRef": "5.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 306,
+          "quote": "Several packets in a quick succession can be merged into a single interrupt and handed up to the CPU, giving the CPU extra time to run the application."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "932b13aa8ece": {
+      "section": "mcq",
+      "sectionRef": "5.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "while segmentation offload should increase performance on a high-speed LAN, it is more likely to degrade performance on a multi-hop WAN link."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "24ef4a391c5c": {
+      "section": "mcq",
+      "sectionRef": "5.3.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 309,
+          "quote": "ARP is used to convert a 32-bit logical address (IPv4 address) to a 48-bit physical address (MAC address)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1925bb727a79": {
+      "section": "mcq",
+      "sectionRef": "5.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 309,
+          "quote": "The device A first checks its internal list, known as the ARP cache (table), to see if the device B’s IP address already contains its MAC address."
+        },
+        {
+          "page": 309,
+          "quote": "When device A acquires the MAC address of device B, the information is stored in the ARP cache (table)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "39ccff5a5a3c": {
+      "section": "mcq",
+      "sectionRef": "5.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 309,
+          "quote": "Note that while the ARP request message is broadcast, the ARP response message is unicast."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6ba320d2cce9": {
+      "section": "mcq",
+      "sectionRef": "5.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 309,
+          "quote": "When device A wishes to connect with device B via a network, the stored information is utilised instead of broadcasting a message over the network."
+        },
+        {
+          "page": 309,
+          "quote": "The ARP cache is used to improve network performance. It saves the device’s IP address as well as its MAC address."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "498acf758a79": {
+      "section": "mcq",
+      "sectionRef": "5.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 309,
+          "quote": "The device’s IP and MAC address are manually inserted into an ARP table in this method."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a4e8dda24bec": {
+      "section": "mcq",
+      "sectionRef": "5.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 309,
+          "quote": "When the source device submits an ARP broadcast request, the dynamic entries are produced automatically. These entries aren’t permanent and are cleared on a regular basis."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8ab1a5d0265e": {
+      "section": "mcq",
+      "sectionRef": "5.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 309,
+          "quote": "Note that the ARP request is only sent when both the source and destination devices are connected to the same network."
+        },
+        {
+          "page": 309,
+          "quote": "If the MAC address of device B is not found in the database, device A sends an ARP broadcast message to the network"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "afcc176963ca": {
+      "section": "mcq",
+      "sectionRef": "5.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 311,
+          "quote": "The devices are not linked to one another, and the communications are sent to the Central Node. The central node is in charge of sending the message to the correct location."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7fcc81506a68": {
+      "section": "mcq",
+      "sectionRef": "5.4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 315,
+          "quote": "The switch tables do not need to be configured during installation or when a host is removed from one of the LAN segments."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c601d9a0248c": {
+      "section": "mcq",
+      "sectionRef": "5.4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 315,
+          "quote": "The pace of frames arriving at any of the switch’s output interfaces may briefly surpass that interface’s connection capability."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f8ded0008a41": {
+      "section": "mcq",
+      "sectionRef": "5.4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 316,
+          "quote": "If the destination address is on the same network as the packet’s originator, the packet does not need to be forwarded to other networks, lowering network traffic even more."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "25ef7d8b2da5": {
+      "section": "mcq",
+      "sectionRef": "5.4.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 317,
+          "quote": "Switches store MAC addresses in a lookup table, whereas routers store IP addresses in the routing table."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7bcacf2c6173": {
+      "section": "mcq",
+      "sectionRef": "5.4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 317,
+          "quote": "Except for VLAN implementation, every port on the router has its own broadcast domain, while the switch has just one broadcast domain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e0bbe03a4d97": {
+      "section": "mcq",
+      "sectionRef": "5.4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 315,
+          "quote": "A host/router addresses a frame to another host/router (rather than the switch) and cheerfully transmits it into the LAN"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3ad4b220e1c5": {
+      "section": "mcq",
+      "sectionRef": "5.4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 318,
+          "quote": "Internal communication between LAN nodes is the only type of traffic that does not flow via the gateway."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1806207502a5": {
+      "section": "mcq",
+      "sectionRef": "5.4.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 319,
+          "quote": "The ability to function at any layer of the OSI model distinguishes a gateway from other network devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ee5eccef9471": {
+      "section": "mcq",
+      "sectionRef": "5.4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 319,
+          "quote": "Data can travel in both directions using bidirectional gateways. They can be used as tools for synchronisation."
+        },
+        {
+          "page": 319,
+          "quote": "Changes to the source node are replicated to the destination node, but not the other way around."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "902b88d45baa": {
+      "section": "mcq",
+      "sectionRef": "5.4.3",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 320,
+          "quote": "Repeaters are network devices that amplify or regenerate an incoming signal before retransmitting it at the physical layer of the OSI model."
+        },
+        {
+          "page": 320,
+          "quote": "The attenuated signal is amplified and then retransmitted by repeaters."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "02552576d9e8": {
+      "section": "mcq",
+      "sectionRef": "5.4.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 321,
+          "quote": "When a data frame arrives at a port, it is broadcast to all other ports, regardless of whether it is intended for a specific destination device."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5e6b4b9148a3": {
+      "section": "mcq",
+      "sectionRef": "5.4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 322,
+          "quote": "As a result, the collision domain of all nodes connected via the hub remains the same."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3e86d94275e6": {
+      "section": "mcq",
+      "sectionRef": "5.4.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 323,
+          "quote": "Intelligent Hubs are active hubs that offer extra network management features."
+        },
+        {
+          "page": 323,
+          "quote": "Before broadcasting, active hubs enhance and regenerate incoming electrical impulses. They have their own power source"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cf14312c63b8": {
+      "section": "mcq",
+      "sectionRef": "5.4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 323,
+          "quote": "Inter Vlan routing is required to forward packets to various VLANs (from one VLAN to another) or the broadcast domain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "19e4b1b6946e": {
+      "section": "mcq",
+      "sectionRef": "5.4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 323,
+          "quote": "VLAN 2-1001: This is a standard VLAN numbering scheme. These VLANs may be created, edited, and deleted."
+        },
+        {
+          "page": 323,
+          "quote": "VLAN 1002-1005: For fddi and token rings, these are the CISCO defaults. These VLANs are not able to be removed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9a56be6daffa": {
+      "section": "mcq",
+      "sectionRef": "5.4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 323,
+          "quote": "VLAN 0 and VLAN 4095 are reserved VLANs that can’t be viewed or utilised."
+        },
+        {
+          "page": 323,
+          "quote": "VLAN 1002-1005: For fddi and token rings, these are the CISCO defaults. These VLANs are not able to be removed. Vlan 1006-4094 is the Vlan’s expanded range."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "3f0e332c13d0": {
+      "section": "mcq",
+      "sectionRef": "5.4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 324,
+          "quote": "As you can see, Vlan 2 has been allocated to fa0/0, fa0/2, and Vlan 3 has been assigned to fa0/1."
+        },
+        {
+          "page": 323,
+          "quote": "A broadcast domain is a network segment where if a device broadcasts a packet, it will be received by all devices in the same broadcast domain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ea00ac7b0b3b": {
+      "section": "mcq",
+      "sectionRef": "5.4.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 325,
+          "quote": "VLAN-unaware devices are connected to a VLAN-aware bridge through an access link. The access link’s frames must all be untagged."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "930b09f01eba": {
+      "section": "mcq",
+      "sectionRef": "5.4.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 325,
+          "quote": "VLAN eliminates the need to send such traffic to irrelevant locations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d528030dd1d1": {
+      "section": "mcq",
+      "sectionRef": "5.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 329,
+          "quote": "C2C - Consumer-to-Consumer  Auctioning second-hand products on line"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1fe954c1559a": {
+      "section": "mcq",
+      "sectionRef": "5.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 330,
+          "quote": "An access point (AP) works on the second OSI layer, the data link layer, and can function as a bridge"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4b7993d9dfcc": {
+      "section": "mcq",
+      "sectionRef": "5.5.3",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 334,
+          "quote": "are network appliances that monitor harmful activity, log information about it, take action to stop it, and then report it."
+        },
+        {
+          "page": 332,
+          "quote": "Intrusion detection appliances, for example, are devices that detect and report on unauthorised traffic."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "22ed68b3b3d3": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 334,
+          "quote": "“Bandwidth” refers to “capacity,” whereas “Speed” refers to “transfer rate.” More bandwidth does not imply faster performance."
+        },
+        {
+          "page": 334,
+          "quote": "Consider the situation where the tap pipe has been doubled in width but the water rate remains the same"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7b1ba14e85c9": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 334,
+          "quote": "The bandwidth of analogue equipment is measured in cycles per second, or Hertz (Hz)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e775b2d2dad4": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 335,
+          "quote": "Throughput is an actual measurement of how fast we can deliver data, whereas bandwidth is a prospective measurement of a network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9272caa15354": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 335,
+          "quote": "Throughput = (12, 000 x 10,000) / 60 = 2 Mbps"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "020a91079c93": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 335,
+          "quote": "Latency (also known as delay) is defined as the whole time it takes for a full"
+        },
+        {
+          "page": 336,
+          "quote": "first bit of the message is sent out from the source and ending with the time the final bit of the message is delivered at the destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "832a8bdd0391": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 336,
+          "quote": "The ratio of the connection length (distance) to the propagation speed over the communication medium can be used to compute propagation time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9bfda0a5dde5": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 336,
+          "quote": "The length of time it takes for a message to be transmitted is determined by its size and the channel’s bandwidth."
+        },
+        {
+          "page": 336,
+          "quote": "determined by its size and the channel’s bandwidth. Message size / Bandwidth = Transmission time"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "246e28427b76": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 336,
+          "quote": "The processing delay is the time it takes the router to determine where to transmit the packet."
+        },
+        {
+          "page": 336,
+          "quote": "These expenses are mostly determined by the protocol’s complexity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fc95e030b5af": {
+      "section": "mcq",
+      "sectionRef": "5.5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 338,
+          "quote": "A jitter buffer can be used in a network, on a router or switch, or on a computer to mitigate the impacts of jitter."
+        },
+        {
+          "page": 338,
+          "quote": "Each packet is supplied at a regular interval from the buffer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "10ae6fd2312c": {
+      "section": "mcq",
+      "sectionRef": "5.5.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 338,
+          "quote": "Startup configuration files (startup-config) are used to configure software"
+        },
+        {
+          "page": 338,
+          "quote": "you’d use the configure terminal EXEC command to update the running configuration, but not the copy running-config startup-config EXEC command to preserve it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fea3f6045ebe": {
+      "section": "mcq",
+      "sectionRef": "5.5.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 338,
+          "quote": "use the copy running-config startup-config EXEC command to save the running configuration file to the startup configuration"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "532aaa549ec2": {
+      "section": "mcq",
+      "sectionRef": "5.5.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 339,
+          "quote": "because they are not saved in NVRAM or in the active copy of the configuration file."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1bbb6bb5dec2": {
+      "section": "mcq",
+      "sectionRef": "5.5.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 339,
+          "quote": "The startup configuration file is loaded when you configure from memory."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c338f302db09": {
+      "section": "mcq",
+      "sectionRef": "5.5.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 341,
+          "quote": "The performance of files in which the same commands are used frequently but the numerical arguments change from command to command will benefit the most."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a5e6b95c7d0e": {
+      "section": "mcq",
+      "sectionRef": "5.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 274,
+          "quote": "Guaranteed delivery with bounded delay: This service ensures that the packet arrives within a defined host-to-host delay bound."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1f55b134acc8": {
+      "section": "mcq",
+      "sectionRef": "5.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 288,
+          "quote": "Synchronous optical networking (SONET) is a physical layer protocol for sending numerous digital bit streams via optical fibre lines"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5dd5580d845f": {
+      "section": "mcq",
+      "sectionRef": "5.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 305,
+          "quote": "An Ethernet frame containing more than 1500 bytes of payload is known as a jumbo frame."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5853fd4b5709": {
+      "section": "mcq",
+      "sectionRef": "5.3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 311,
+          "quote": "The central node is in charge of sending the message to the correct location. It is the most extensively used LAN architecture."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "45a1401fe0a3": {
+      "section": "mcq",
+      "sectionRef": "5.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 331,
+          "quote": "These hubs transmit signals to the grid without being cleaned or enhanced, and there is no way to extend the distance between nodes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "da127e9e4f75": {
+      "section": "brief",
+      "sectionRef": "5.1.1",
+      "evidence": [
+        {
+          "page": 272,
+          "quote": "The data connection layer hides the underlying hardware features and portrays itself to the top layer as a communication medium."
+        },
+        {
+          "page": 273,
+          "quote": "Protocols, flow control, and error control are all covered under logical link control."
+        },
+        {
+          "page": 273,
+          "quote": "Data-link layer encapsulates packets from the Network Layer into Frames."
+        },
+        {
+          "page": 273,
+          "quote": "The data-link layer offers mechanisms such as CSMA/CD that enable many systems to access a shared medium."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f71a5dd959a6": {
+      "section": "brief",
+      "sectionRef": "5.1.3",
+      "evidence": [
+        {
+          "page": 275,
+          "quote": "Frames are detected by the station by checking for a particular sequence of bits that indicates the start of the frame"
+        },
+        {
+          "page": 275,
+          "quote": "As the frame is fixed in size, there is no need to give borders; the frame’s length serves as a delimiter."
+        },
+        {
+          "page": 275,
+          "quote": "To signify the frame’s end, we can use an ED (pattern). In Token Ring, it’s used."
+        },
+        {
+          "page": 275,
+          "quote": "When a frame is made up of characters, this method is used. A byte is crammed into data if it includes ED to distinguish it from ED."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "70cd3e27fac2": {
+      "section": "brief",
+      "sectionRef": "5.1.6",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "The parity check is performed by adding an additional bit to the data called the"
+        },
+        {
+          "page": 280,
+          "quote": "The received frames are accepted if the result is zero; else, they are discarded."
+        },
+        {
+          "page": 281,
+          "quote": "CRC is a binary division of the data bits being communicated by a specified divisor"
+        },
+        {
+          "page": 281,
+          "quote": "The data unit is presumed to be correct and accepted if there is no residual."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "58670e351af1": {
+      "section": "brief",
+      "sectionRef": "5.2.2",
+      "evidence": [
+        {
+          "page": 285,
+          "quote": "The transmitter will send one frame at a time to the recipient in this method."
+        },
+        {
+          "page": 279,
+          "quote": "both the transmitter and the receiver have finite-sized buffers called windows."
+        },
+        {
+          "page": 288,
+          "quote": "If a frame’s acknowledgment is not received within the specified time, all frames following that frame are retransmitted."
+        },
+        {
+          "page": 288,
+          "quote": "Only the incorrect or missing frames are retransmitted in this case, while the good frames are received and buffered."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "7123826cfae8": {
+      "section": "brief",
+      "sectionRef": "5.2.8",
+      "evidence": [
+        {
+          "page": 293,
+          "quote": "The stations broadcast frames anytime they have data to send in pure ALOHA."
+        },
+        {
+          "page": 293,
+          "quote": "If the waiting time is not random, the same frames will collide again."
+        },
+        {
+          "page": 294,
+          "quote": "Stations can only send a frame at the start of a slot, and each slot can only send one frame."
+        },
+        {
+          "page": 295,
+          "quote": "As the risks of colliding are lowered to half, slotted ALOHA still has an advantage over pure ALOHA."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f6eee5123b5f": {
+      "section": "brief",
+      "sectionRef": "5.3.1",
+      "evidence": [
+        {
+          "page": 301,
+          "quote": "The Ethernet frame begins with a seven-byte preamble."
+        },
+        {
+          "page": 302,
+          "quote": "The greatest amount of data that may be stored is 1500 bytes. If the data length is less than the minimum length, which is 46 bytes"
+        },
+        {
+          "page": 302,
+          "quote": "CRC stands for Cyclic Redundancy Check and is a four-byte field."
+        },
+        {
+          "page": 302,
+          "quote": "The Ethernet IEEE 802.3 frame size ranges from 64 bytes to 1518 bytes, including data length (46 to 1500 bytes)."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f22b3a6b03d6": {
+      "section": "brief",
+      "sectionRef": "5.3.4",
+      "evidence": [
+        {
+          "page": 308,
+          "quote": "is an address mapping mechanism that converts a logical address (IP address) used at the network layer to a physical address (MAC address) used at the data link layer."
+        },
+        {
+          "page": 309,
+          "quote": "If the MAC address of device B is not found in the database, device A sends an ARP broadcast message to the network"
+        },
+        {
+          "page": 309,
+          "quote": "Note that while the ARP request message is broadcast, the ARP response message is unicast."
+        },
+        {
+          "page": 309,
+          "quote": "When the source device submits an ARP broadcast request, the dynamic entries are produced automatically. These entries aren’t permanent and are cleared on a regular basis."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "889566f4cd2b": {
+      "section": "brief",
+      "sectionRef": "5.4.1",
+      "evidence": [
+        {
+          "page": 315,
+          "quote": "create tables of which addresses have arrived on which interfaces or connections using the source and destination addresses in packets."
+        },
+        {
+          "page": 317,
+          "quote": "Routers operate on the OSI model’s Layer 3 (Network), whereas network switches operate on the OSI model’s Layer 2 (Data Link Layer)."
+        },
+        {
+          "page": 317,
+          "quote": "The Router will provide NAT, NetFlow, and QoS services, but the Switch will not."
+        },
+        {
+          "page": 326,
+          "quote": "Switch Table: Switch filtering and forwarding are done with a switch table."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f8f4a85d6ed5": {
+      "section": "brief",
+      "sectionRef": "5.4.6",
+      "evidence": [
+        {
+          "page": 323,
+          "quote": "Virtual LAN (VLAN) is a notion that allows us to separate devices logically on layer 2 networks (data link layer)."
+        },
+        {
+          "page": 324,
+          "quote": "the kind of connection is determined by whether the connected devices are VLAN-aware (devices that understand VLAN formats and membership) or VLAN-unaware"
+        },
+        {
+          "page": 325,
+          "quote": "VLANs may be used to build broadcast domains, obviating the requirement for costly routers."
+        },
+        {
+          "page": 325,
+          "quote": "VLAN eliminates the need to send such traffic to irrelevant locations."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f4ee296d090e": {
+      "section": "brief",
+      "sectionRef": "5.5.4",
+      "evidence": [
+        {
+          "page": 336,
+          "quote": "The time it takes for a bit to travel from its source to its destination is known as propagation time."
+        },
+        {
+          "page": 336,
+          "quote": "The length of time it takes for a message to be transmitted is determined by its size and the channel’s bandwidth."
+        },
+        {
+          "page": 336,
+          "quote": "Queuing time is the amount of time it takes for a packet to sit in the router."
+        },
+        {
+          "page": 336,
+          "quote": "The processing delay is the time it takes the router to determine where to transmit the packet."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "ed965bf646b4": {
+      "section": "case_study",
+      "sectionRef": "5.4.6",
+      "evidence": [
+        {
+          "page": 323,
+          "quote": "Virtual LAN (VLAN) is a notion that allows us to separate devices logically on layer 2 networks (data link layer)."
+        },
+        {
+          "page": 325,
+          "quote": "VLAN-unaware devices are connected to a VLAN-aware bridge through an access link."
+        },
+        {
+          "page": 323,
+          "quote": "VLAN 1: This is the switch’s default VLAN. VLAN is enabled on all switch ports by default."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "36de9baa6623": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 323,
+          "quote": "VLAN 1: This is the switch’s default VLAN. VLAN is enabled on all switch ports by default."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "17aa57e6ab31": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 324,
+          "quote": "Switchport ranges, for example, can be allocated to needed vlans."
+        },
+        {
+          "page": 324,
+          "quote": "Switch(config)#int range fa0/0-2 Switch(config-if)#switchport mode access Switch(config-if) #switchport access Vlan 2"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e06af3ad6263": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 325,
+          "quote": "VLAN awareness is required for all devices connected to a trunk link. A specific header called tagged frames should be appended"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cc64e1f31ac3": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 324,
+          "quote": "We’ve created VLANs, but the most crucial step is to allocate switch ports to them."
+        },
+        {
+          "page": 323,
+          "quote": "A broadcast domain is a network segment where if a device broadcasts a packet, it will be received by all devices in the same broadcast domain."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9a844200ef39": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 323,
+          "quote": "Configuration — Creating VLANs is as simple as setting a vlan-id and a VLAN name."
+        },
+        {
+          "page": 324,
+          "quote": "We’ve created VLANs, but the most crucial step is to allocate switch ports to them."
+        },
+        {
+          "page": 324,
+          "quote": "Switchport ranges, for example, can be allocated to needed vlans."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "2f01066be93b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 325,
+          "quote": "but we can regulate broadcast domains, set up firewalls, and restrict access by creating VLANs."
+        },
+        {
+          "page": 325,
+          "quote": "The number of minor broadcast domains may be raised using Vlan, which are easier to manage than larger broadcast domains."
+        },
+        {
+          "page": 333,
+          "quote": "An antivirus programme is a programme that detects and removes dangerous malware."
+        },
+        {
+          "page": 332,
+          "quote": "a unique name and password to a network resource is the most popular and straightforward method of safeguarding it."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
