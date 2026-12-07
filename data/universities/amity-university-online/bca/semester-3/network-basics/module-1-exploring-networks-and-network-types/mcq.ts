@@ -936,5 +936,83 @@ export const mcq: MCQ[] = [
     ],
     "answer": "136.229.201.16",
     "explanation": "Each of the four bytes is converted to decimal separately, giving **136.229.201.16**."
+  },
+  {
+    "question": "A building owner is comparing one converged network with several separate networks. Which of the following is a saving in operational cost, as distinct from capital cost?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Only one infrastructure has to be bought for voice and data traffic",
+      "Only one set of cabling has to be laid, not a set for every system",
+      "Only one infrastructure has to be built, in place of several of them",
+      "Only one network has to be maintained, so one contractor can be hired"
+    ],
+    "answer": "Only one network has to be maintained, so one contractor can be hired",
+    "explanation": "**Operational** costs fall because a single network has to be maintained. Building, buying and laying one infrastructure are savings in capital cost."
+  },
+  {
+    "question": "A new server has no operating system, and the administrator wants to install the NOS from a shared drive on another computer. What does the administrator need in order to begin?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "A boot management tool to choose a partition at start-up",
+      "A multiboot installation to hold a temporary second system",
+      "A disc with basic network capabilities to start the machine",
+      "An upgrade installation to keep the existing network settings"
+    ],
+    "answer": "A disc with basic network capabilities to start the machine",
+    "explanation": "Installing over the network needs network connectivity. A machine without an operating system can be started from **a disc with basic network capabilities**."
+  },
+  {
+    "question": "Before installing a NOS on many servers, a team copies the distribution CD to a shared hard drive and installs over the network. Why does this save time?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The existing settings of each server are then carried over",
+      "The system and data partitions are then created in advance",
+      "The installer's questions are then answered without a person",
+      "The network is faster than even the quickest CD-ROM drives"
+    ],
+    "answer": "The network is faster than even the quickest CD-ROM drives",
+    "explanation": "Copying the disc to a shared drive helps because **the network is faster** than CD-ROM drives. Answering the installer's questions automatically is the job of a setup script."
+  },
+  {
+    "question": "A server has been set up for multiboot with two operating systems, each on its own partition. How will the two systems operate?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Both are active together, sharing a single set of system files",
+      "Only one is active at a time, selected when the computer starts",
+      "Both are active together, each serving users from its partition",
+      "Only the one installed last can start, the other holding data"
+    ],
+    "answer": "Only one is active at a time, selected when the computer starts",
+    "explanation": "A multiboot installation holds several operating systems, but **only one can be active at any one time**; it is selected at start-up."
+  },
+  {
+    "question": "A company wants each administrator to have a personal password for its routers, but does not want those passwords defined separately on every router. Which arrangement fits?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Enable Management Plane Protection on one interface",
+      "Set a single password for all users on the VTY lines",
+      "Authenticate the users through an authentication server",
+      "Specify the user-specific passwords locally on each router"
+    ],
+    "answer": "Authenticate the users through an authentication server",
+    "explanation": "An **authentication server** can provide the authentication; the alternative for user-specific passwords is to define them locally on each router."
+  },
+  {
+    "question": "A device already stores several passwords in plain text for supported applications. An administrator then activates AES password encryption and configures the master key. What happens to those existing passwords?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "They stay in plain text until each is entered again",
+      "They are saved in type-6 encrypted form",
+      "They are deleted and must be created afresh",
+      "They become unreadable until the key is removed"
+    ],
+    "answer": "They are saved in type-6 encrypted form",
+    "explanation": "After AES encryption is activated and the master key configured, **existing as well as new** plain text passwords for supported applications are saved in type-6 form."
   }
 ];
