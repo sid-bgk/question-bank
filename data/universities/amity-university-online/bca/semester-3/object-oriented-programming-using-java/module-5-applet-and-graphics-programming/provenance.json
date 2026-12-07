@@ -1,0 +1,1338 @@
+{
+  "source": {
+    "pdf": "object-oriented-programming-using-java.pdf",
+    "sha256": "80aba8dd9b7b4bede1d173c7fdf56fd556aa3e94748c906a32614924bcbb663d",
+    "pages": 253
+  },
+  "generatedAt": "2026-12-07T06:50:22.571Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "103609413a37": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "This class must be defined as public, because it will be used by code that is exterior the program."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "72eea50c5cc8": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Applets work together with the end-user (either directly or indirectly) with the help of AWT, not with the help of console-based I/O classes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ee6a02ed901f": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "the window in which the applet is running may be hide by another window and then unhide. paint( ) is also called when the applet starts execution."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cf7ffda0fd54": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "apply",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "void drawString(String message, int a, int b) Here, message is the string to be output starting at a,b."
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "import java.awt.Graphics;\n\npublic class Main {\npublic void paint(Graphics a) {\n    a.drawString(10, 10, \"A Simple Java Applet\");\n}\n\n    public static void main(String[] args) {\n    }\n}\n",
+        "fixed": "import java.awt.Graphics;\n\npublic class Main {\npublic void paint(Graphics a) {\n    a.drawString(\"A Simple Java Applet\", 10, 10);\n}\n\n    public static void main(String[] args) {\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "be0bb38e80dc": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "an applet starts execution when the name of its class is passed or invoked to an applet viewer or to a network browser."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "8192d98f32f7": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "developer can test your compiled applet just by opening the applet viewer with your Java language source code file."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ed5ede37dfbb": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "Whereas init( ) is called once—the first time when an applet is loaded—start( ) is called all time an applet’s HTML document is showed"
+        },
+        {
+          "page": 215,
+          "quote": "your applet desires to be detached completely from memory. At this point, developer should free up any resources"
+        },
+        {
+          "page": 215,
+          "quote": "The stop( ) method is invoked when a web browser exits the HTML document including the applet"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class LifeDemo {\n    public void init() {\n        System.out.print(\"init \");\n    }\n    public void start() {\n        System.out.print(\"start \");\n    }\n    public void stop() {\n        System.out.print(\"stop \");\n    }\n    public void destroy() {\n        System.out.print(\"destroy \");\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        LifeDemo d = new LifeDemo();\n        d.init();\n        d.start();\n        d.stop();\n        d.start();\n        d.stop();\n        d.destroy();\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "746f376af2cb": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "understand",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "public void paint(Graphics g) { infomsgdemo(“paint “ + ++painted); g.drawLine(a[0],b[0],a[1],b[1]); g.drawLine(a[1],b[1],a[2],b[2]); g.drawLine(a[2],b[2],a[0],b[0]);"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Graphics {\n    void drawLine(int x1, int y1, int x2, int y2) {\n        System.out.println(x1 + \",\" + y1 + \" \" + x2 + \",\" + y2);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Graphics g = new Graphics();\n        int[] a = {1, 2, 3};\n        int[] b = {4, 5, 6};\ng.drawLine(a[0], b[0], a[1], b[1]);\ng.drawLine(a[1], b[1], a[2], b[2]);\n/* ____ */ g.drawLine(a[2], b[2], a[0], b[0]);\n    }\n}\n",
+        "output": "1,4 2,5\n2,5 3,6\n3,6 1,4"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "812f3cac7337": {
+      "section": "mcq",
+      "sectionRef": "5.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "your applet desires to be detached completely from memory. At this point, developer should free up any resources the applet may be utilizing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6bf40c32e64d": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "the index holding the HTML file that initiated the applet (the document base) and the index from which the applet’s class file was loaded (the code base)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "978062ed0163": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "showDocument() method has no return value and throws no exception if it fails to execute, so need to use it cautiously."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7967f25a1166": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "Developer can also identify a name, which causes the document to be revealed in a new browser window by that name."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d0d6be46f71a": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "It returns the value of the particular parameter in the form of a String object."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    static String getParameter(String name) {\n        return name.equals(\"width\") ? \"30\" : \"12\";\n    }\n\n    public static void main(String[] args) {\nString width = getParameter(\"width\");\nString height = getParameter(\"height\");\nSystem.out.println(width + height);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "a4998fed0fa8": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "The status window also makes an excellent debugging help, because it gives developer a straightforward way to output information about your applet."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f422f229f1bb": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "public void paint(Graphics g) { a += “ Inside paint( ).”; g.drawString(a, 10, 30);"
+        },
+        {
+          "page": 214,
+          "quote": "the window in which the applet is running may be hide by another window and then unhide."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "class Sample {\n    String a;\n\n    void init() {\n        a = \"init\";\n    }\n\n    void start() {\n        a += \" start\";\n    }\n\n    void paint() {\n        a += \" paint\";\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Sample s = new Sample();\n        s.init();\n        s.start();\n        s.paint();\n        s.paint();\n        System.out.println(s.a);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "04e36ec804c7": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "Inside run( ), the characters in the string contained in s are frequently rotated left."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\nString s = \"BANNER\";\nfor (int i = 0; i < 2; i++) {\n    char c = s.charAt(0);\n    s = s.substring(1, s.length());\n    s += c;\n}\nSystem.out.println(s);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a0077d263fc8": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "a.start( ) calls a method declared by Thread, which causes run( ) to begin executing. It does not basis a call to the version of start( ) declared by Applet."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "15dfe1e5fa82": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 224,
+          "quote": "Java Application is just like a Java language program that executes on a fundamental operating system with the support of a virtual machine."
+        },
+        {
+          "page": 224,
+          "quote": "An applet is a Java language program that can be entrenched into a web page. It runs within the web browser and works at user side."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4af081af48ea": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "carry out each APPLET tag that it finds in a separate window, while web browsers will permit many applets on a single page."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a6ae5e02dd35": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "the applet’s executable class file. If not specified, the HTML"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0b3e12f9ae92": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 225,
+          "quote": "NAME is an optional attribute used to specify a name for the applet instance. It helps other applets locate and communicate with it using methods like getApplet()."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b3705b50b927": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 226,
+          "quote": "String iURL = this.getParameter(“image”); if(iURL == null) { iURL = “java.jpg”;"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    static String getParameter(String name) {\n        return name.equals(\"picture\") ? \"logo.jpg\" : null;\n    }\n\n    public static void main(String[] args) {\nString iURL = getParameter(\"image\");\nif (iURL == null) {\n    iURL = \"java.jpg\";\n}\nSystem.out.println(iURL);\n    }\n}\n"
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "bf01349cedf9": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "code-error",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "Expression for Java.awt.Graphics class is: public abstract class Graphics extends Object"
+        }
+      ],
+      "verify": {
+        "expect": "compile_error",
+        "program": "import java.awt.Graphics;\n\npublic class Main {\n    public static void main(String[] args) {\n        Graphics gp = new Graphics();\n    }\n}\n",
+        "fixed": "import java.awt.Graphics;\n\npublic class Main {\n    public static void main(String[] args) {\n        Graphics gp = null;\n        System.out.println(gp);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a31a459d5369": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "When a graphics object is made that surpass the dimensions of the window, output is without human intervention clipped to fit into applet window."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8bc0a1154cac": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "Draws the text using the current color and font. x specifies the left position, and y specifies the baseline of the string."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a814ae57b9d9": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "Draws the outline of an oval inside the specified rectangle. If width equals height, it forms a circle."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "74a24726a32c": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "int width, int height, int Draws a filled arc (pie-shaped section)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e8b98ad09310": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "Draws a 3D rectangle (raised or lowered height, boolean raised) effect)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "12aad8285082": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "Objects are drawn and filled in the at present selected graphics color, which is always black by default."
+        },
+        {
+          "page": 232,
+          "quote": "if(a%2==0) { gs.fillOval(90,a*50+10,50,50); gs.setColor(Color.black); } else { gs.drawOval(90,a*50+10,50,50); gs.setColor(Color.red);"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        String color = \"black\";\n        for (int a = 1; a <= 4; a++) {\n            if (a % 2 == 0) {\n                System.out.print(\"fill-\" + color + \" \");\n                color = \"black\";\n            } else {\n                System.out.print(\"draw-\" + color + \" \");\n                color = \"red\";\n            }\n        }\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "bf4b42f6ac17": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 232,
+          "quote": "for(int a=1;a<=4;a++) { if(a%2==0) { gs.fillOval(90,a*50+10,50,50); gs.setColor(Color.black); }"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        for (int a = 1; a <= 4; a++) {\n            if (a % 2 == 0) {\n                System.out.print((a * 50 + 10) + \" \");\n            }\n        }\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9145ef1bdebc": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "int numSlices = 20; int degrees = (int) (360.0 / numSlices); int startAngle = 0;"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        int numSlices = 7;\n        int degrees = (int) (360.0 / numSlices);\n        int startAngle = 0;\n        int slice = 1;\n        while (slice <= numSlices) {\n            if (slice != 1) {\n                startAngle = startAngle + degrees;\n            }\n            slice++;\n        }\n        System.out.println(startAngle + \" \" + (startAngle + degrees));\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d0c4b16be28d": {
+      "section": "mcq",
+      "sectionRef": "5.2",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "int xpoints[] = {30, 200, 30, 200, 30}; int ypoints[] = {30, 30, 200, 200, 30};"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        int[] xpoints = {30, 200, 30, 200, 30};\n        int[] ypoints = {30, 30, 200, 200, 30};\n        for (int i = 0; i < 4; i++) {\n            boolean flat = ypoints[i] == ypoints[i + 1];\n            boolean upright = xpoints[i] == xpoints[i + 1];\n            System.out.print(flat ? \"H \" : upright ? \"V \" : \"D \");\n        }\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ddbe6d14ebd4": {
+      "section": "mcq",
+      "sectionRef": "5.3a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 233,
+          "quote": "AWT is heavy weight i.e. its components are using the resources of underlying operating system (OS)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f901d61bd06a": {
+      "section": "mcq",
+      "sectionRef": "5.3a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "Other Container objects can be stocked within a Container. This makes it a multi-tiered containment structure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "aef949b6d279": {
+      "section": "mcq",
+      "sectionRef": "5.3a",
+      "level": "understand",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "The Container class is a child class for Component."
+        },
+        {
+          "page": 234,
+          "quote": "The Panel class is an actual subclass of Container."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        Class<?> c = java.awt.Panel.class;\n        while (c != Object.class) {\n            System.out.print(c.getSimpleName() + \" \");\n            c = c.getSuperclass();\n        }\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "49b43b000ea1": {
+      "section": "mcq",
+      "sectionRef": "5.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "Panel is the superclass for Applet. When screen output is heading for an applet,"
+        },
+        {
+          "page": 234,
+          "quote": "a Panel is a window that does not enclose any of these title bar, menu bar, or border."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "46eee932f25b": {
+      "section": "mcq",
+      "sectionRef": "5.3a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "A top-level window is not included within any other object; it sits in a straight line on the monitor."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4a7f8ee58a86": {
+      "section": "mcq",
+      "sectionRef": "5.3a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "This communication warns end-users that the window they see was initiated by an applet and not by software executing on their computer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "779a0ed8cd1f": {
+      "section": "mcq",
+      "sectionRef": "5.3a",
+      "level": "understand",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "// register this object to receive its own mouse events addMouseListener(this); addMouseMotionListener(this);"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.awt.*;\nimport java.awt.event.*;\n\n@SuppressWarnings(\"serial\")\nclass SampleFrame extends Frame\n        implements MouseListener, MouseMotionListener {\n    SampleFrame(String title) {\n        super(title);\n        addMouseListener(this);\n        addMouseMotionListener(this);\n    }\n    // listener methods follow\n    @Override\n    public void mouseClicked(MouseEvent me) {\n    }\n    @Override\n    public void mouseEntered(MouseEvent me) {\n    }\n    @Override\n    public void mouseExited(MouseEvent me) {\n    }\n    @Override\n    public void mousePressed(MouseEvent me) {\n    }\n    @Override\n    public void mouseReleased(MouseEvent me) {\n    }\n    @Override\n    public void mouseDragged(MouseEvent me) {\n    }\n    @Override\n    public void mouseMoved(MouseEvent me) {\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"compiled\");\n    }\n}\n",
+        "output": "compiled",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "650feb18f86a": {
+      "section": "mcq",
+      "sectionRef": "5.3a",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 238,
+          "quote": "public void mouseDragged(MouseEvent me) { // save coordinates msX = me.getX(); msY = me.getY(); mvX = me.getX();"
+        },
+        {
+          "page": 239,
+          "quote": "public void mouseMoved(MouseEvent me) { // save coordinates mvX = me.getX(); mvY = me.getY();"
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "public class Main {\n    static String s = \"\";\n    static int msX = 10, msY = 40, mvX = 0, mvY = 0;\n\n    static void mouseDragged(int x, int y) {\n        msX = x;\n        msY = y;\n        mvX = x;\n        mvY = y;\n        s = \"*\";\n    }\n\n    static void mouseMoved(int x, int y) {\n        mvX = x;\n        mvY = y;\n    }\n\n    public static void main(String[] args) {\n        mouseDragged(30, 50);\n        mouseMoved(70, 90);\n        System.out.println(s + \" \" + msX + \",\" + msY + \" \" + mvX + \",\" + mvY);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "19027527453b": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "If no invoke to setLayout( ) is made, then the default layout manager is utilized automatically."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "2e7590819c41": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "It has 4 narrow, fixed-width components at the edges and one large area in the center. The four sides are known to as north, south, east, and west."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.awt.*;\n\npublic class Main extends Panel {\n    private static final long serialVersionUID = 1L;\n\n    public void init() {\nsetLayout(new BorderLayout());\nadd(new Button(\"Print\"), BorderLayout.SOUTH);\nadd(new Label(\"Report\"), BorderLayout.NORTH);\nadd(new TextArea(), BorderLayout.CENTER);\n    }\n\n    public static void main(String[] args) {\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a5845cca0e54": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "The first statement creates the default layout, which enter components at center and leaves five pixels of space between each component."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a5faf12cea88": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "In all cases, when a line is filled till the end, layout moves to the next line."
+        },
+        {
+          "page": 243,
+          "quote": "The second statement lets developer to specify how each line is needs to be aligned."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.awt.*;\n\npublic class Main extends Panel {\n    private static final long serialVersionUID = 1L;\n\n    public void init() {\nsetLayout(new FlowLayout(FlowLayout.LEFT));\nfor (int i = 1; i <= 6; i++) {\n    add(new Checkbox(\"Option \" + i));\n}\n    }\n\n    public static void main(String[] args) {\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a84a778e17e8": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "apply",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "wish to disable the layout manager and position components manually then he/she recquire pass null for Obj."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.awt.*;\n\npublic class Main extends Panel {\n    private static final long serialVersionUID = 1L;\n\n    public void init() {\nsetLayout(null);\n/* ____ */\nButton ok = new Button(\"OK\");\nok.setBounds(20, 30, 80, 25);\nadd(ok);\n    }\n\n    public static void main(String[] args) {\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "249e0ab8b302": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "apply",
+      "kind": "code-concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "Either nR or nC can be zero. Specifying nR as zero result-in unlimited-length columns."
+        },
+        {
+          "page": 245,
+          "quote": "The second statements create a grid layout with the particular number of rows and columns."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.awt.*;\n\npublic class Main extends Panel {\n    private static final long serialVersionUID = 1L;\n\n    public void init() {\nsetLayout(new GridLayout(0, 3));\nfor (int i = 1; i <= 8; i++) {\n    add(new Button(\"Item \" + i));\n}\n    }\n\n    public static void main(String[] args) {\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "07cb108c0472": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "This panel have to have CardLayout selected as its layout manager. The cards that shape the deck are also characteristically objects of type Panel."
+        },
+        {
+          "page": 246,
+          "quote": "Developer then adds these panels to the panel for which CardLayout is the layout manager."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bb4888391b8d": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "understand",
+      "kind": "code-complete",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "Here, d is a reference to the container that kept the cards, and cN is the name of a card."
+        },
+        {
+          "page": 246,
+          "quote": "The show( ) method shows the card whose name is passed in cN."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import java.awt.*;\n\npublic class Main {\n    public static void main(String[] args) {\nCardLayout cardLO = new CardLayout();\nPanel osCards = new Panel();\nosCards.setLayout(cardLO);\nosCards.add(new Panel(), \"Windows\");\nosCards.add(new Panel(), \"Other\");\n/* ____ */\ncardLO.show(osCards, \"Other\");\n        System.out.println(osCards.getComponent(1).isVisible());\n    }\n}\n",
+        "output": "true",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f77ca96daea6": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "apply",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "Both next( ) and previous( ) without human intervention cycle back to the top or bottom of the d , respectively."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import java.awt.*;\n\npublic class Main {\n    public static void main(String[] args) {\nCardLayout layout = new CardLayout();\nPanel deck = new Panel();\ndeck.setLayout(layout);\nString[] names = {\"Login\", \"Menu\", \"Help\"};\nfor (String name : names) {\n    Panel card = new Panel();\n    card.setName(name);\n    deck.add(card, name);\n}\nlayout.last(deck);\nlayout.next(deck);\nlayout.next(deck);\n        for (Component c : deck.getComponents()) {\n            if (c.isVisible()) {\n                System.out.println(c.getName());\n            }\n        }\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "af0ef37243c4": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "recall",
+      "kind": "code-output",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "int gridwidth Specifies the width of the component in terms of cells. Default is 1."
+        },
+        {
+          "page": 247,
+          "quote": "double weightx Determines horizontal space distribution. Default is 0.0."
+        }
+      ],
+      "verify": {
+        "expect": "output",
+        "program": "import java.awt.*;\n\npublic class Main {\n    public static void main(String[] args) {\nGridBagConstraints gbc = new GridBagConstraints();\nSystem.out.println(gbc.gridwidth + \" \" + gbc.gridheight + \" \" + gbc.weightx);\n    }\n}\n",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4d65d0ee8ff7": {
+      "section": "mcq",
+      "sectionRef": "5.3b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "double weightx Determines horizontal space distribution. Default is 0.0. Higher values allocate more space."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "040a29ef1d00": {
+      "section": "mcq",
+      "sectionRef": "5.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "An excellent place to set the foreground and background colors is inside the init( ) method."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "75a10ed54d05": {
+      "section": "brief",
+      "sectionRef": "5.1a",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "The init( ) method is the first method which is invoked. This is where developer should initialize the variables which will be used in program."
+        },
+        {
+          "page": 214,
+          "quote": "So, if a end-user leaves a web page and return back, the applet resumes running from start( )."
+        },
+        {
+          "page": 215,
+          "quote": "The stop( ) method is invoked when a web browser exits the HTML document including the applet"
+        },
+        {
+          "page": 215,
+          "quote": "your applet desires to be detached completely from memory. At this point, developer should free up any resources the applet may be utilizing."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "public class Main {\n    static class LifeCycle {\n        int painted;\n\n        void init() {\n            painted = 0;\n            System.out.println(\"init\");\n        }\n\n        void start() {\n            System.out.println(\"start\");\n        }\n\n        void paint() {\n            System.out.println(\"paint \" + ++painted);\n        }\n\n        void stop() {\n            System.out.println(\"stop\");\n        }\n\n        void destroy() {\n            System.out.println(\"destroy\");\n        }\n    }\n\n    public static void main(String[] args) {\n        LifeCycle applet = new LifeCycle();\n        applet.init();\n        applet.start();\n        applet.paint();\n        applet.stop();    // user leaves the page\n        applet.start();   // user returns\n        applet.paint();\n        applet.stop();\n        applet.destroy();\n    }\n}\n",
+        "output": "init\nstart\npaint 1\nstop\nstart\npaint 2\nstop\ndestroy",
+        "mainClass": "Main"
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c5f5a824dc30": {
+      "section": "brief",
+      "sectionRef": "5.2",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "int width, int height, int Draws a filled arc (pie-shaped section)."
+        },
+        {
+          "page": 233,
+          "quote": "int numSlices = 20; int degrees = (int) (360.0 / numSlices); int startAngle = 0;"
+        },
+        {
+          "page": 227,
+          "quote": "Objects are drawn and filled in the at present selected graphics color, which is always black by default."
+        },
+        {
+          "page": 232,
+          "quote": "public class PieAppletWhile extends Applet { public void paint (Graphics gp)"
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "public class Main {\n    public static void main(String[] args) {\n        int x = 50, y = 50;\n        int w = 100, h = 100;\n        int numSlices = 6;\n        int degrees = (int) (360.0 / numSlices);\n        int startAngle = 0;\n        int slice = 1;\n        while (slice <= numSlices) {\n            if (slice != 1) {\n                startAngle = startAngle + degrees;\n            }\n            String color = (slice % 2 == 0) ? \"yellow\" : \"red\";\n            System.out.println(\"setColor(\" + color + \") fillArc(\" + x + \", \" + y + \", \"\n                    + w + \", \" + h + \", \" + startAngle + \", \" + degrees + \")\");\n            slice++;\n        }\n    }\n}\n",
+        "output": "setColor(red) fillArc(50, 50, 100, 100, 0, 60)\nsetColor(yellow) fillArc(50, 50, 100, 100, 60, 60)\nsetColor(red) fillArc(50, 50, 100, 100, 120, 60)\nsetColor(yellow) fillArc(50, 50, 100, 100, 180, 60)\nsetColor(red) fillArc(50, 50, 100, 100, 240, 60)\nsetColor(yellow) fillArc(50, 50, 100, 100, 300, 60)",
+        "stdin": ""
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "96ff737dd62b": {
+      "section": "brief",
+      "sectionRef": "5.3a",
+      "evidence": [
+        {
+          "page": 234,
+          "quote": "Component is a conceptual class that contains all of the characteristics of a visual component."
+        },
+        {
+          "page": 234,
+          "quote": "The Container class is a child class for Component. It has multiple methods that permits other Component objects to be encapsulate in it."
+        },
+        {
+          "page": 234,
+          "quote": "a Panel is a window that does not enclose any of these title bar, menu bar, or border."
+        },
+        {
+          "page": 235,
+          "quote": "It is a subclass of Window and unilike panel it has a title bar, menu bar, borders, and resizing corners."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b60bb3068391": {
+      "section": "case_study",
+      "sectionRef": "5.3b",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "The CardLayout class is exclusive between the other layout managers in that it stores quite a few diverse layouts."
+        },
+        {
+          "page": 242,
+          "quote": "The LayoutManagers are used to position components in a defined manner."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.awt.*;\n\npublic class Main {\n    static CardLayout layout = new CardLayout();\n    static Panel deck = new Panel();\n\n    static void addPage(String name) {\n        Panel page = new Panel();\n        page.setName(name);\n        // TODO: add this page to the deck under its name\n    }\n\n    static void press(String command) {\n        // TODO: handle \"next\", \"back\", \"home\" and \"fees\"\n    }\n\n    static String visiblePage() {\n        for (Component c : deck.getComponents()) {\n            if (c.isVisible()) {\n                return c.getName();\n            }\n        }\n        return \"none\";\n    }\n\n    public static void main(String[] args) {\n        deck.setLayout(layout);\n        addPage(\"Search\");\n        addPage(\"Fees\");\n        addPage(\"Help\");\n        String[] presses = {\"next\", \"next\", \"next\", \"back\", \"fees\", \"home\"};\n        for (String command : presses) {\n            press(command);\n            System.out.println(command + \" -> \" + visiblePage());\n        }\n    }\n}",
+        "stdin": ""
+      },
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "46052af5bb03": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "The BorderLayout class executes a common layout style for top-level windows. It has 4 narrow, fixed-width components at the edges and one large area in the center."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "757893a0aea4": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "The second statements create a grid layout with the particular number of rows and columns."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "408f00571c41": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "Specifies how a component is resized if it is smaller than its cell."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "13bdf1f31349": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "int gridwidth Specifies the width of the component in terms of cells. Default is 1."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7b6172c3f96a": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "Here, N is a string that identifies the name of the card whose panel is specified by paneldemo."
+        },
+        {
+          "page": 246,
+          "quote": "After developer has created a deck, developer program activates a card by invoking one of the following methods declared by CardLayout:"
+        },
+        {
+          "page": 246,
+          "quote": "Both next( ) and previous( ) without human intervention cycle back to the top or bottom of the d , respectively."
+        }
+      ],
+      "verify": {
+        "expect": "runs",
+        "program": "import java.awt.*;\n\npublic class Main {\n    static CardLayout layout = new CardLayout();\n    static Panel deck = new Panel();\n\n    static void addPage(String name) {\n        Panel page = new Panel();\n        page.setName(name);\n        deck.add(page, name);\n    }\n\n    static void press(String command) {\n        if (command.equals(\"next\")) {\n            layout.next(deck);\n        } else if (command.equals(\"back\")) {\n            layout.previous(deck);\n        } else if (command.equals(\"home\")) {\n            layout.first(deck);\n        } else if (command.equals(\"fees\")) {\n            layout.show(deck, \"Fees\");\n        }\n    }\n\n    static String visiblePage() {\n        for (Component c : deck.getComponents()) {\n            if (c.isVisible()) {\n                return c.getName();\n            }\n        }\n        return \"none\";\n    }\n\n    public static void main(String[] args) {\n        deck.setLayout(layout);\n        addPage(\"Search\");\n        addPage(\"Fees\");\n        addPage(\"Help\");\n        String[] presses = {\"next\", \"next\", \"next\", \"back\", \"fees\", \"home\"};\n        for (String command : presses) {\n            press(command);\n            System.out.println(command + \" -> \" + visiblePage());\n        }\n    }\n}",
+        "output": "next -> Fees\nnext -> Help\nnext -> Search\nback -> Help\nfees -> Fees\nhome -> Search",
+        "stdin": ""
+      },
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "baf4584311e5": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "It has 4 narrow, fixed-width components at the edges and one large area in the center."
+        },
+        {
+          "page": 245,
+          "quote": "GridLayout puts out components in a 2-D grid."
+        },
+        {
+          "page": 246,
+          "quote": "Developer then adds these panels to the panel for which CardLayout is the layout manager."
+        },
+        {
+          "page": 247,
+          "quote": "The location and size of each component in a grid bag are defined by a set of constraints associated to it."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}
