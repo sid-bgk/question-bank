@@ -4,7 +4,7 @@
     "sha256": "3b875275e1e60b31f51f337679e0f030010864aeecd60a9060772c96ef6e0234",
     "pages": 328
   },
-  "generatedAt": "2026-12-08T04:56:30.292Z",
+  "generatedAt": "2026-12-08T05:10:49.427Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "eccc8ee5e6c9": {
@@ -2347,6 +2347,451 @@
       "review": {
         "accuracy": 5,
         "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9c75f6ebccfc": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Spam messages and phishing attempts are frequently delivered via compromised e-mail systems using an otherwise trusted e-mail address."
+        },
+        {
+          "page": 64,
+          "quote": "Management, operational, and technological protections are required to ensure that the mail system, its enabling environment, and the data handled by it"
+        },
+        {
+          "page": 62,
+          "quote": "The most damaging effect of cybercrime is the loss of customer and shareholder trust,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "0993a160ba35": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "E-mail spoofing is a typical social engineering attack in which one person or programme successfully impersonates another by altering the sender information displayed in e-mails"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e4469500406e": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "Digital rights management and data leakage prevention solutions can be used to prevent the unintended leakage and exfiltration of sensitive data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "fc1839b16f35": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "risk assessments, configuration management and change control, and contingency planning, are critical to the efficient operation"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "0f207abe93d6": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Periodic security testing of the mail system confirms that protective measures are implemented correctly, operating as intended and producing the desired outcome"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0f0f8f578114": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "The most damaging effect of cybercrime is the loss of customer and shareholder trust,"
+        },
+        {
+          "page": 62,
+          "quote": "cybercrime costs small businesses disproportionately more than big businesses."
+        },
+        {
+          "page": 62,
+          "quote": "the longer a breach goes unnoticed, the greater the financial effect."
+        },
+        {
+          "page": 63,
+          "quote": "infringement, or 4% of a company’s global annual revenue, whichever is greater."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3a394e923494": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "businesses should implement and deliver security awareness and training."
+        },
+        {
+          "page": 65,
+          "quote": "Even if the actual e-mail data isn’t encrypted, most businesses should at the very least encrypt the user login session."
+        },
+        {
+          "page": 66,
+          "quote": "The mail administrator should back up the mail server on a regular basis"
+        },
+        {
+          "page": 66,
+          "quote": "Malware scanning and spam filtering capabilities at the mail client and mail system levels are required by organisations."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "1d67442c1937": {
+      "section": "case_study",
+      "sectionRef": "2.3.1",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "Spam is increasingly being used to spread malware, either by directly putting an infected programme or document in the spam or by connecting to a website with malicious information."
+        },
+        {
+          "page": 109,
+          "quote": "The phish’s links take the victim to a website that looks exactly like the actual organization’s login page, prompting them to submit their credentials, which are then forwarded to the phisher."
+        },
+        {
+          "page": 101,
+          "quote": "A Trojan horse can capture your passwords by monitoring keystrokes, hijack your webcam, and steal whatever sensitive data you have on your computer once it has gained access to it."
+        },
+        {
+          "page": 97,
+          "quote": "Theft of intellectual property includes stealing trade secrets, databases, digital music and movies, electronic documents and books, software, and other such items."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "7715036800fb": {
+      "section": "case_study",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "Replay: The passive capture of a data stream and subsequent retransmission by a third party to achieve an unlawful effect."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "bb32ad78c0fe": {
+      "section": "case_study",
+      "sectionRef": "2.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "Spear-Phishing is a type of phishing that goes a step further by targeting organisations or persons who are likely to have access to high-value assets."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "5857540f1922": {
+      "section": "case_study",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "This agreement covers the 146 members of the World Trade Organization (WTO)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "567296d63354": {
+      "section": "case_study",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "rather than focusing on detection, the emphasis in dealing with passive attacks is on prevention."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e46bbcdc9d7c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "Spam is increasingly being used to spread malware, either by directly putting an infected programme or document in the spam or by connecting to a website with malicious information."
+        },
+        {
+          "page": 109,
+          "quote": "to entice victims to open them, such as posing as a receipt for an expensive order that the victim never placed."
+        },
+        {
+          "page": 101,
+          "quote": "A Trojan horse can capture your passwords by monitoring keystrokes, hijack your webcam, and steal whatever sensitive data you have on your computer once it has gained access to it."
+        },
+        {
+          "page": 109,
+          "quote": "The phish’s links take the victim to a website that looks exactly like the actual organization’s login page, prompting them to submit their credentials, which are then forwarded to the phisher."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "20c43b0ca928": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 97,
+          "quote": "Theft of intellectual property includes stealing trade secrets, databases, digital music and movies, electronic documents and books, software, and other such items."
+        },
+        {
+          "page": 97,
+          "quote": "Copyrights, trademarks, trade secrets, and patents are four legal areas in which it"
+        },
+        {
+          "page": 97,
+          "quote": "It is also a crime that cannot be contained by district, state, or national borders. As a result, domestic and international enforcement measures are required to combat these crimes."
+        },
+        {
+          "page": 98,
+          "quote": "on the other hand, prompted the formation of a number of international treaties on intellectual property rights."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "2f6b2984937d": {
+      "section": "case_study",
+      "sectionRef": "2.3.4",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "You download an application, usually freeware or shareware, and it instals adware without your consent or knowledge."
+        },
+        {
+          "page": 115,
+          "quote": "Sensitive information is frequently found on the system clipboard."
+        },
+        {
+          "page": 126,
+          "quote": "The attacker alters the ARP tables to either pretend to be the gateway or the target device in an MITM attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "e9ebcc720ef6": {
+      "section": "case_study",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "Tracks your online activity and collects personal information about you so it can serve you personalised adverts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1434a762a5a6": {
+      "section": "case_study",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "Before being forwarded to the target programme for processing, software key loggers collect keyboard events and record keystroke data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c23b5cdada92": {
+      "section": "case_study",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "and scanning files on the system’s discs for strings that match the format of an email address are all common approaches for harvesting email addresses"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "36842b69b345": {
+      "section": "case_study",
+      "sectionRef": "2.3.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "passes it to the machine with the MAC address connected to that IP address, according to the machine’s ARP database (which contains the legitimate information)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6b534558bbbb": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Information regarding the bundle of undesirable software products in the package you’re about to download is buried in the text that no one reads."
+        },
+        {
+          "page": 116,
+          "quote": "Because spyware isn’t always well-written and tested, infected systems are frequently proven to be unreliable."
+        },
+        {
+          "page": 112,
+          "quote": "Adware may use more intrusive ways and infect you with more serious malware, such as spyware banking Trojans, bots, and so on."
+        },
+        {
+          "page": 116,
+          "quote": "The malware operator can use these backdoors to take control of the machine or command it to download and run arbitrary apps."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "517099b27701": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "If you’re not using it, lock it up, password guard it, or disconnect it from the network."
+        },
+        {
+          "page": 120,
+          "quote": "Consider installing a rollback programme, an antivirus programme, a firewall, and an anti–Trojan horse application to further safeguard oneself."
+        },
+        {
+          "page": 112,
+          "quote": "Ad blockers prohibit advertisements from appearing in a browser, reducing the risk of clicking on something dangerous and preventing drive-by downloads."
+        },
+        {
+          "page": 113,
+          "quote": "Make sure your browser, operating system, and applications are all up to date with the latest security patches."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
         "clarity": 5
       }
     }
