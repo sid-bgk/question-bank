@@ -4,7 +4,7 @@
     "sha256": "3b875275e1e60b31f51f337679e0f030010864aeecd60a9060772c96ef6e0234",
     "pages": 328
   },
-  "generatedAt": "2026-12-08T11:45:58.748Z",
+  "generatedAt": "2026-12-08T12:34:42.727Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "06f7f60d3e6b": {
@@ -2649,6 +2649,90 @@
         "accuracy": 5,
         "completeness": 5,
         "clarity": 5
+      }
+    },
+    "011faa82743c": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "Numbers and propositions are examples of abstract items that cannot causally interact with material objects and hence cannot be owned or possessed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "5afd8937f181": {
+      "section": "mcq",
+      "sectionRef": "3.2.6a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "The Act addressed a variety of issues, including the incorporation of electronic signatures, the inclusion of a larger number of cyber offences, data protection and privacy concerns"
+        },
+        {
+          "page": 169,
+          "quote": "An Act to provide legal recognition for transactions carried out by means of electronic data exchange and other forms of electronic communication"
+        },
+        {
+          "page": 170,
+          "quote": "and issues linked to the use of digital/cyber media for terrorism."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "763425041839": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 142,
+          "quote": "Software that has been secured via software engineering can detect, prevent, withstand, and recover from hostile attacks."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "571207582f47": {
+      "section": "mcq",
+      "sectionRef": "3.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "when conducting a risk assessment, a cyber lawyer must assist in directing the assessment and reducing potential liabilities."
+        },
+        {
+          "page": 166,
+          "quote": "Internal Practices: Every organisation in the information age requires the assistance of a cybersecurity attorney to assist in the risk assessment process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
       }
     }
   }

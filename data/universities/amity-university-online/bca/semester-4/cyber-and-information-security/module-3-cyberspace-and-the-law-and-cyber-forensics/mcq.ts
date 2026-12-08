@@ -1430,5 +1430,57 @@ export const mcq: MCQ[] = [
     ],
     "answer": "Contract law lets the parties build their own payment criteria",
     "explanation": "Contract law governs these royalties, and **freedom of contract** lets the parties build the criteria for payment."
+  },
+  {
+    "question": "What is the core claim of the critique that \"information is not property\"?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Only governments may own intangible works",
+      "Information is too cheap to deserve protection",
+      "Abstract objects cannot be possessed or owned",
+      "Information is used up once a person reads it"
+    ],
+    "answer": "Abstract objects cannot be possessed or owned",
+    "explanation": "Critics argue that **abstract items** cannot causally interact with material objects and hence cannot be owned or possessed."
+  },
+  {
+    "question": "The IT Act was substantially revised in 2008. Which of the following was NOT new work of that revision, because the original Act of 2000 had already set out to do it?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Taking up concerns of data protection and privacy",
+      "Bringing electronic signatures into the statute",
+      "Dealing with the use of digital media for terrorism",
+      "Giving legal recognition to electronic commerce"
+    ],
+    "answer": "Giving legal recognition to electronic commerce",
+    "explanation": "Legal recognition of **electronic commerce** was the purpose of the original 2000 Act; the others were addressed by the 2008 revision."
+  },
+  {
+    "question": "A hostile attack gets past the outer defences of an application, yet the application goes on working correctly while the attack is still in progress. Which capability of securely engineered software does this show?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Ability to prevent attacks",
+      "Ability to detect attacks",
+      "Ability to recover from attacks",
+      "Ability to withstand attacks"
+    ],
+    "answer": "Ability to withstand attacks",
+    "explanation": "Continuing to work while under attack is **withstanding** it; recovery comes after harm or disruption."
+  },
+  {
+    "question": "A cybersecurity lawyer helps to direct a company's risk assessment so that the company's possible liabilities are reduced. Which part of the lawyer's portfolio is mainly at work?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Thorough knowledge of the litigation landscape",
+      "Understanding of how government bodies work",
+      "Understanding of the client's internal practices",
+      "Knowledge of international laws and treaties"
+    ],
+    "answer": "Understanding of the client's internal practices",
+    "explanation": "Helping with the **risk assessment** falls under the client's **internal practices**."
   }
 ];
