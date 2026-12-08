@@ -1,0 +1,2790 @@
+{
+  "source": {
+    "pdf": "network-basics.pdf",
+    "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
+    "pages": 343
+  },
+  "generatedAt": "2026-12-07T19:03:26.117Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "cc24df695614": {
+      "section": "mcq",
+      "sectionRef": "4.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 201,
+          "quote": "The transport layer (host computer) should be protected against the number, type, and topologies of subnets that are used."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "06babe28f487": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "Multiplexing allows the transport entity to make several end-to-end transport connections to the network connection for optimal network link utilisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7234a1f3768c": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "The receiving transport entity uses the transport connection endpoint identifier (TCEPI), which is connected to each TSDU by the transmitting transport entity, to identify the numerous TSDUs"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "018ec60ecbf1": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "When the network provider’s quality of service is less than the desired quality of service, or when higher resilience against network connection failures is required, the transport entity splits the data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "36ab559ad4d0": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "Splitting necessitates re-sequencing since it causes TSDUs to be reordered"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "57338730a793": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 203,
+          "quote": "The accelerated data transfer has its own control flow, and it may provide all of the data queues with the highest priority."
+        },
+        {
+          "page": 203,
+          "quote": "It’s a user-selectable or provider-selectable service. The amount of octets of user data is limited to 16."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7dba6071d54c": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 204,
+          "quote": "The concatenation allows several TPDUs to be mapped to a single NSDU."
+        },
+        {
+          "page": 204,
+          "quote": "Concatenation is used to increase the efficiency of network service consumption."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "415850571da6": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "Content-error TPDUs are discarded and considered as lost"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "aff40203b46f": {
+      "section": "mcq",
+      "sectionRef": "4.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "When there are protocol failures, the connection is relinquished, and when there are signal failure faults, the network connection is reassigned and resynchronized."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "82c3070e29eb": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 205,
+          "quote": "As individual packets are injected into the network and routed separately when connectionless service is provided, packets are commonly referred to as Datagrams"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6020f202547c": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 206,
+          "quote": "A chose to deliver packet 4 through a different route for whatever reason. The routing table was changed due to the traffic bottleneck on the ACE path."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e333a656f526": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 206,
+          "quote": "the data stream is sent through a packet switched network, giving the user the impression that the sender and receiver are on a dedicated channel."
+        },
+        {
+          "page": 206,
+          "quote": "Here, a virtual route is built. Other connections, however, might be utilising this way as well."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "84b04687ce37": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "Prior to communication, resource allocation is required. As a result, network resources are frequently underutilised."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "907cc4dc4a4c": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "Before the transmission, all there is no previous resource Path resources such as buffers, allocation for the individual packets. processors, and bandwidth When a packet arrives at a router, are reserved. All data packets resources are assigned on a first-"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "579f506034f3": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 208,
+          "quote": "The entire source and destination addressing and route are addresses are included in each Header decided. As a result, each datagram packet. packet just includes the VC"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "102dce7f5fa0": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 208,
+          "quote": "Datagram networks are much Complexity header information. cheaper to install and maintain."
+        },
+        {
+          "page": 208,
+          "quote": "Virtual circuits are more User Datagram Protocol (UDP) is expensive in terms of a protocol that governs datagram"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "45fdbe1ad2ed": {
+      "section": "mcq",
+      "sectionRef": "4.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 208,
+          "quote": "Also, they are less reliable than (ATM) communications, as in virtual circuits due to error-prone making telephone calls. dynamic resource allocation"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3cdd3de4ae45": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Forwarding - The router takes packets from its input ports, verifies their headers, does some basic duties such as verifying checksums"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8e0ba569a3e4": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "it performs several key functions, including terminating the physical link at the router"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5fc9d2f67b34": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "This method uses a CPU to copy packets from input ports and transmit them to the appropriate output port."
+        },
+        {
+          "page": 212,
+          "quote": "It functions as a standard CPU, with input and output ports that serve as input and output devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "16b8eddd7307": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "The input port places a specific token on the packet and transfers it to the bus after receiving it"
+        },
+        {
+          "page": 213,
+          "quote": "The packets are visible to all output ports, however they will be sent to the output port with the token, which is scraped off by that output port and the packet is forwarded."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3e66945a5af0": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "queuing buffers are generated when several packets must be communicated over the same output port"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "160f7bfa4498": {
+      "section": "mcq",
+      "sectionRef": "4.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "Routing Processor — This component executes routing protocols and functions similarly to a standard CPU."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4a98fcf6f98f": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 213,
+          "quote": "It asserts that if router J is on the best path from router I to router K, then the best way from J to K is likewise on the best path."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "1b182f9f4e32": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 214,
+          "quote": "from a tree rooted at the destination. This tree is known as a sink tree"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "540356bdf2a5": {
+      "section": "mcq",
+      "sectionRef": "4.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "As there are no loops in the sink tree, each packet will arrive in a finite and bounded number of hops."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "aea6fc4bf213": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "The goal of shortest path algorithms is to discover a path between any two vertices along the edges with the least number of weights."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "7a186a295665": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "the distance to itself to 0; and an array dist[] of size |V| (number of nodes) with all values except dist[s]."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "49ef01b37a12": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 215,
+          "quote": "If dist[v] is greater than (dist[u] + edge u-weight), v’s then update dist[v] to dist[u] +"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "a449579b3194": {
+      "section": "mcq",
+      "sectionRef": "4.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 216,
+          "quote": "Q is an array that contains all of the graph’s nodes. Q will become empty when the"
+        },
+        {
+          "page": 216,
+          "quote": "The visited nodes will be added to an empty set, S. When the process is finished, S"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bea19273d7dd": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "when a data packet arrives at a router, it is delivered to all outbound lines except the one on which it arrived."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1ae432c11d6c": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "It’s highly durable. Even if a high number of routers fail, the packets find a way to"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "da15ffe49f25": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "If just one destination requires the packet, it is inefficient since it sends the data"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7bb28059d3ef": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Unless certain efforts are taken to damp packet creation, flooding tends to produce"
+        },
+        {
+          "page": 218,
+          "quote": "Unwanted and duplicate data packets might jam the network. Other data packets"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "6de26f9755f2": {
+      "section": "mcq",
+      "sectionRef": "4.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Selective flooding is when routers broadcast incoming packets just along pathways that are roughly in the appropriate direction, rather than all available paths."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "df3012af0915": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "cost way from v to y after going from x to v, the path cost will be c(x,v)+dv (y)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6518286ce55a": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 219,
+          "quote": "By assuming that the cost of each link is one unit, the distance vector routing"
+        },
+        {
+          "page": 219,
+          "quote": "The cost of distance vector routing is determined by the number of hops."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a552205cdb3f": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "In divisive hierarchical algorithms, on the other hand, all the data points are viewed"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "22b797230a28": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 220,
+          "quote": "First, treat each data point as if it were a single cluster."
+        },
+        {
+          "page": 220,
+          "quote": "we’ll link two closet datapoints to build a large cluster. As a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "57e22fc7dea4": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 221,
+          "quote": "Step 5: Finally, after creating a single large cluster, dendrograms will be utilised to"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "66025462c378": {
+      "section": "mcq",
+      "sectionRef": "4.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 223,
+          "quote": "All of the interfaces are down, and no IP addresses or routes are assigned to any"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2bcd9ae8a890": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 227,
+          "quote": "This is referred to as provisioning, and it takes place over a"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "91543a6b3f2b": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 228,
+          "quote": "EL will be more appealing if queuing is included in the weight used for short path"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "65d1b1e29aeb": {
+      "section": "mcq",
+      "sectionRef": "4.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "This does not happen if the load is disregarded and just bandwidth"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3e57bc13f217": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "Congestion control rules with an open loop are used to prevent congestion before it"
+        },
+        {
+          "page": 230,
+          "quote": "After congestion has occurred, closed loop congestion control techniques are employed"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f37a0283ef6a": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "has been lost or damaged, the packet must be resent. The network may become more"
+        },
+        {
+          "page": 229,
+          "quote": "Retransmission times must be designed to avoid congestion while still being able"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e3008ade0ad3": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "As a result, the Selective Repeat Window should be used since it transmits the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4473cc76b973": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "creating a virtual network connection if there is a probability of congestion or if the"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d6d51069b4ec": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "packets from reaching it from upstream nodes. This might lead the upstream node"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2d2d0fbdf25a": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "There is no communication between the congested nodes and"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "163907c90853": {
+      "section": "mcq",
+      "sectionRef": "4.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "choke packet and explicit signalling is that with explicit signalling, the signal is contained in"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1002daeedf2a": {
+      "section": "mcq",
+      "sectionRef": "4.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "fair queuing. However, if these efforts fail to alleviate the congestion, load shedding will"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e1a6483b0b3b": {
+      "section": "mcq",
+      "sectionRef": "4.4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 235,
+          "quote": "You can connect your computer directly to the modem instead of using the router if you don’t require the Internet to be available to wireless objects or users on your network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9363d3c804da": {
+      "section": "mcq",
+      "sectionRef": "4.4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 236,
+          "quote": "When source and destination networks of the same kind must be linked through a network of a different type, a technique known as tunnelling is utilised."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "37fe44d7b950": {
+      "section": "mcq",
+      "sectionRef": "4.4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "The IP packet is subsequently inserted into an Ethernet frame, which is directed to the multiprotocol router M1."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "490d874aff8a": {
+      "section": "mcq",
+      "sectionRef": "4.4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "The IP packet in this scenario does not have to deal with the WAN, and neither do the hosts A and B. IP and WAN packets will be understood by the multiprotocol routers"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3d9b9b561c5f": {
+      "section": "mcq",
+      "sectionRef": "4.4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "It is difficult to reverse the fragmentation process. As each fragment has become an individual datagram, reassembling pieces is normally done by the destination host."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d9ec073d2cce": {
+      "section": "mcq",
+      "sectionRef": "4.4.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 238,
+          "quote": "network 1’s G2 recombines all fragments formed by G1 before delivering them to network 2. As a result, the subsequent network is unaware of the fragmentation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e07db0d55d69": {
+      "section": "mcq",
+      "sectionRef": "4.4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 238,
+          "quote": "When a network’s exit fragment recombines fragments, it must know when it has received all fragments."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ac57effb6e4e": {
+      "section": "mcq",
+      "sectionRef": "4.4.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "As each fragment must have its own header, total overhead rises as a result of"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "ec812ded8207": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 239,
+          "quote": "The network component of each host on the network is the same, but the host half must differ."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "399b87c3b3ef": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "they cannot be given to hosts, i.e. the first IP of a network is network number and the last IP is reserved for Broadcast IP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e604d420a67c": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "there can be 126 networks (27-2) and 16777214 hosts (224-2)."
+        },
+        {
+          "page": 241,
+          "quote": "16384 (214) Network addresses and 65534 (216-2) Host addresses make up Class B."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "efd6eb91c7d1": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "2097152 (221) Network addresses and 254 (28-2) Host addresses are assigned to Class C."
+        },
+        {
+          "page": 241,
+          "quote": "16384 (214) Network addresses and 65534 (216-2) Host addresses make up Class B."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5de6e16b1e84": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "The following is the format for a Class B IP address: 10 NNNNNN.NNNNNNNN. HHHHHHHH.HHHHHHHH"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "28b7ea5b7fa9": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "As data in multicasting is not intended for a specific host, there is"
+        },
+        {
+          "page": 242,
+          "quote": "no need to extract the host address from the IP address, thus Class D has no subnet"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "92fbf686fd60": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "The range of IP addresses in this class is 240.0.0.0 to 255.255.255.254."
+        },
+        {
+          "page": 242,
+          "quote": "This IP Class is exclusively for research and development (R&D) or study"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "36a93697c5ec": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 242,
+          "quote": "We utilise Colon-Hexa representation in IPv6. There are eight groups, each of which represents two bytes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "be1fdf29f954": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "Fortunately, each block’s preceding zeroes may be ignored."
+        },
+        {
+          "page": 245,
+          "quote": "If you have a series of zero-valued blocks, you can express them as a single empty block (two consecutive columns)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e7bee4d74af1": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "This can clearly only be done once, because if you do it twice in the same address, you’ll have no idea how to get the address back to its “regular” condition."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e8a30e8bdaa8": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "we can’t reduce the way it’s kept in the computer’s memory: it’ll always take up 128 bits and be considered as a 128-bit number."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cc271c958622": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "an IP address is related to the network interface (NIC), and a host can have numerous addresses if it has several NICs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7d88cc0ffaaf": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 246,
+          "quote": "a router cannot remember a distinct route for each prefix; instead, it should just know how"
+        },
+        {
+          "page": 247,
+          "quote": "to reach Asian prefixes, American prefixes, and so on, saving a lot of memory and processing resources on the router."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8460f0da320e": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 245,
+          "quote": "Any packet having a Link-local address will be dropped by the router."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bdc56ffc77a2": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 243,
+          "quote": "An Anycast Address is a number that is assigned to a collection of interfaces. Only one member interface will receive any packet sent to an anycast"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5c2a8ac65965": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "We also totally replaced broadcasts by utilising the multicast address idea."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "53d17eef3e2a": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "the NIC’s MAC address is separated into two parts (OUI on the left, NIC specific on the right), then FFFE is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "29fd3b39b6ba": {
+      "section": "mcq",
+      "sectionRef": "4.4.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 249,
+          "quote": "Since IP lacks a built-in method for transmitting error and control messages, Error"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9fdf4f80bd05": {
+      "section": "mcq",
+      "sectionRef": "4.4.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 251,
+          "quote": "Then R1 will send a redirect message to the host, informing it that"
+        },
+        {
+          "page": 251,
+          "quote": "the best path to the destination is to go directly through R2."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "20948c58b7cb": {
+      "section": "mcq",
+      "sectionRef": "4.4.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 253,
+          "quote": "IP multicasting allows many recipients to share the same source. This implies that for all destinations, just one set of data packets is sent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2fec7f384ee5": {
+      "section": "mcq",
+      "sectionRef": "4.4.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 253,
+          "quote": "The issue is how to handle all acknowledgements: ACK-implosions would be"
+        },
+        {
+          "page": 253,
+          "quote": "There is no such thing as multicast-TCP. Why?"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "1aec57cfd4b9": {
+      "section": "mcq",
+      "sectionRef": "4.4.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 253,
+          "quote": "Use forward error correcting codes to send redundant information so that lost"
+        },
+        {
+          "page": 253,
+          "quote": "information may be recomputed from the data received (FEC)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "98009b5202fd": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "If we place more than 16000000 hosts in a single network to best use available addresses, that network would never run owing to broadcast and collision."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "903bfd0a2494": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "You may limit the number of routers that network traffic must transit through by creating a subnet. To allow traffic to go the shortest distance feasible"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "554eb0646b21": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "An IP address is unclear without a subnet mask, and a subnet mask is merely a number without an IP address."
+        },
+        {
+          "page": 256,
+          "quote": "In an IP address, the subnet mask is used to separate the network and host portions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "882d96c89f07": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 259,
+          "quote": "Classful IP addressing does not allow for a reduction in the number of hosts per network or an increase in the number of networks per IP class."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "46df13453d0a": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 259,
+          "quote": "If one MSB (Most Significant Bit) is borrowed from the host bits of the second octet and appended to the Network address, two Subnets (21=2) are created, each having (223-2) 8388606 hosts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f3759193c852": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 260,
+          "quote": "Sub-netting cannot be accomplished using more than 30 bits as Network Bits since these two IP addresses cannot be given to hosts, resulting in fewer than two hosts per subnet."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "341e030fb314": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "Subnet address: the result of the subnet mask AND the IP address supplied"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3bccdbbf1640": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "Total number of hosts per subnet: 2(32 – mask bits) – 2"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "18ae47d8a6cd": {
+      "section": "mcq",
+      "sectionRef": "4.5.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 261,
+          "quote": "If it was /16, the network portion would be the first two octets in the formation, while the host portion would be the final two sets of octets in the formation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "79a28eeec3c0": {
+      "section": "mcq",
+      "sectionRef": "4.5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "Option (a) requires half as many layer 3 interfaces as option (b), allowing for easier scaling."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dce67b3b062f": {
+      "section": "mcq",
+      "sectionRef": "4.5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "Use distinct physical or logical links to segregate IPv4 and IPv6"
+        },
+        {
+          "page": 264,
+          "quote": "Option (b) is most typically utilised to work around network equipment constraints."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "404503d6a15a": {
+      "section": "mcq",
+      "sectionRef": "4.5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 264,
+          "quote": "Pinging an interface with merely a link-local address from a device that is not physically connected to the connection is not feasible."
+        },
+        {
+          "page": 264,
+          "quote": "To debug, log onto a device that is directly connected to the device in question and run the ping command from there."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a13fdf7ef640": {
+      "section": "mcq",
+      "sectionRef": "4.5.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 265,
+          "quote": "The first is when the static route is indirect (or multi- hop). The static route is redistributed into another routing protocol in the second case."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "69aee0518327": {
+      "section": "mcq",
+      "sectionRef": "4.5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 266,
+          "quote": "If v6 connection fails locally without v4 connectivity failing as well, v6 routes will continue to be exchanged, resulting in a blackhole."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7b873a1bac3f": {
+      "section": "mcq",
+      "sectionRef": "4.5.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 267,
+          "quote": "which employ two routing protocols, have the advantage of providing a clear distinction between IPv4 and IPv6 routing. As a result, an issue with one protocol or set of routes is unlikely to have an impact on the other."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "48e40635c5b0": {
+      "section": "mcq",
+      "sectionRef": "4.5.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 267,
+          "quote": "Humans can differentiate IPv6 subnets more easily when prefix lengths are multiples of four."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f4bd6c1f4a92": {
+      "section": "mcq",
+      "sectionRef": "4.5.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 267,
+          "quote": "Prefix length and CIDR masking both function in the same way. The length of the prefix specifies how many bits of the address are used to define the network"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "031749bb46a2": {
+      "section": "mcq",
+      "sectionRef": "4.5.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 268,
+          "quote": "In assignments bigger than /64, the first /64 is normally used for LAN, while the rest is subdivided for things like a VPN tunnel, DMZ, or a guest network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "745884c7f1cc": {
+      "section": "mcq",
+      "sectionRef": "4.5.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 268,
+          "quote": "IPv4 hosts use ARP broadcast messages to discover each other on a local segment, whereas IPv6 hosts use Neighbor Discovery Protocol (NDP) messages."
+        },
+        {
+          "page": 268,
+          "quote": "NDP performs neighbour discovery, router solicitations, and route redirection by sending specific ICMPv6 packets to reserved multicast addresses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4797a50512b0": {
+      "section": "mcq",
+      "sectionRef": "4.5.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 268,
+          "quote": "Instead of DHCP, Router Advertisement (RA) messages are used to locate IPv6 routers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "05e926284199": {
+      "section": "mcq",
+      "sectionRef": "4.5.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 268,
+          "quote": "A routed IPv6 subnet is sent to a DHCP6 client via delegation."
+        },
+        {
+          "page": 269,
+          "quote": "Prefix delegation can be provided by a router at the edge of a large network to other routers inside the network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "b4b747b211be": {
+      "section": "mcq",
+      "sectionRef": "4.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "There are no other options for communicating in the event of router failures or network congestion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "0b30a65c2b2a": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "A dynamic algorithm is the Distance Vector Algorithm. ARPANET and RIP are two of the most common applications."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ed5d76b00f9b": {
+      "section": "brief",
+      "sectionRef": "4.1.2",
+      "evidence": [
+        {
+          "page": 202,
+          "quote": "Multiplexing allows the transport entity to make several end-to-end transport connections to the network connection for optimal network link utilisation."
+        },
+        {
+          "page": 203,
+          "quote": "Splitting refers to the sending of TPDUs from one transport connection via several network connections."
+        },
+        {
+          "page": 203,
+          "quote": "The transport entity splits the transport service data unit into numerous transport protocol data units, each with its own header including a PCI identifier"
+        },
+        {
+          "page": 204,
+          "quote": "The concatenation allows several TPDUs to be mapped to a single NSDU."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9e793bef7d68": {
+      "section": "brief",
+      "sectionRef": "4.1.5",
+      "evidence": [
+        {
+          "page": 207,
+          "quote": "A virtual path between the source and destination systems is constructed in virtual circuits, and data packets are transported from the source to the destination."
+        },
+        {
+          "page": 207,
+          "quote": "each data packet, known as a datagram, has sufficient header information to allow it to be independently routed to the destination"
+        },
+        {
+          "page": 208,
+          "quote": "Also, they are less reliable than (ATM) communications, as in virtual circuits due to error-prone making telephone calls. dynamic resource allocation"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "55c97812e216": {
+      "section": "brief",
+      "sectionRef": "4.2.1",
+      "evidence": [
+        {
+          "page": 212,
+          "quote": "Routing - Routing is the process by which a router determines the optimal path for a packet to take to reach its destination."
+        },
+        {
+          "page": 212,
+          "quote": "Switching Fabric — This is the router’s brain, and it links the input and output ports."
+        },
+        {
+          "page": 213,
+          "quote": "Output Port - This is the section of the router from which packets are sent out."
+        },
+        {
+          "page": 213,
+          "quote": "Routing Processor — This component executes routing protocols and functions similarly to a standard CPU."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "5c0f8f14c4d7": {
+      "section": "brief",
+      "sectionRef": "4.2.4",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "when a data packet arrives at a router, it is delivered to all outbound lines except the one on which it arrived."
+        },
+        {
+          "page": 217,
+          "quote": "Selective flooding is when routers broadcast incoming packets just along pathways that are roughly in the appropriate direction, rather than all available paths."
+        },
+        {
+          "page": 217,
+          "quote": "All nodes that are related to each other, whether directly or indirectly, are visited."
+        },
+        {
+          "page": 217,
+          "quote": "Unless certain efforts are taken to damp packet creation, flooding tends to produce"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "74c207e727eb": {
+      "section": "brief",
+      "sectionRef": "4.3.3",
+      "evidence": [
+        {
+          "page": 229,
+          "quote": "occurs. The source or the destination is in charge of congestion control."
+        },
+        {
+          "page": 230,
+          "quote": "After congestion has occurred, closed loop congestion control techniques are employed"
+        },
+        {
+          "page": 230,
+          "quote": "Backpressure is a congestion control strategy that spreads in the reverse direction of"
+        },
+        {
+          "page": 230,
+          "quote": "A choke packet is a message delivered by a node to the source"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b855500c3b91": {
+      "section": "brief",
+      "sectionRef": "4.4.2",
+      "evidence": [
+        {
+          "page": 237,
+          "quote": "Gateways use this approach to split up or divide big packets into smaller fragments."
+        },
+        {
+          "page": 238,
+          "quote": "This fragmentation is carried out by one network and is invisible to all subsequent"
+        },
+        {
+          "page": 238,
+          "quote": "All pieces of a packet are sent through the exit gateway, where they are recombined at the destination host."
+        },
+        {
+          "page": 239,
+          "quote": "As each fragment must have its own header, total overhead rises as a result of"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "d969d7e3112b": {
+      "section": "brief",
+      "sectionRef": "4.4.5",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "they cannot be given to hosts, i.e. the first IP of a network is network number and the last IP is reserved for Broadcast IP."
+        },
+        {
+          "page": 242,
+          "quote": "2097152 (221) Network addresses and 254 (28-2) Host addresses are assigned to Class C."
+        },
+        {
+          "page": 242,
+          "quote": "The IP address range for Class D is 224.0.0.0 to 239.255.255.255. Multicasting is"
+        },
+        {
+          "page": 241,
+          "quote": "Class A addresses only comprise IP addresses ranging from 1.x.x.x to 126.x.x.x."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 4,
+        "clarity": 4
+      }
+    },
+    "076173e47038": {
+      "section": "brief",
+      "sectionRef": "4.4.7",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "only unicast and multicast are preserved, while broadcast is removed. We then add"
+        },
+        {
+          "page": 249,
+          "quote": "We also totally replaced broadcasts by utilising the multicast address idea."
+        },
+        {
+          "page": 249,
+          "quote": "it’s a unicast address that’s been allocated to a number"
+        },
+        {
+          "page": 248,
+          "quote": "A link-local IPv6 address is one that is only valid within the broadcast domain (it is"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "6ff7d5392a2b": {
+      "section": "brief",
+      "sectionRef": "4.5.1",
+      "evidence": [
+        {
+          "page": 256,
+          "quote": "IP Subnetting is the process of breaking up a big IP network into smaller ones. Subnetting divides a single huge IP network into numerous tiny manageable networks."
+        },
+        {
+          "page": 257,
+          "quote": "The allocated subnet mask bit will be turned on if the IP bit belongs to the network portion."
+        },
+        {
+          "page": 258,
+          "quote": "There are two types of special addresses in each network: network address and broadcast address."
+        },
+        {
+          "page": 258,
+          "quote": "For example, if a network has six legitimate hosts, the network’s block size is eight"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "1316dcb2f30e": {
+      "section": "brief",
+      "sectionRef": "4.5.2",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "The subnet mask is obtained by setting the specified number of bits out of 32 to 1"
+        },
+        {
+          "page": 263,
+          "quote": "Subnet address: the result of the subnet mask AND the IP address supplied"
+        },
+        {
+          "page": 263,
+          "quote": "Address for broadcasting: By setting the host bits to 1 and leaving the network bits alone, the IP address may be created."
+        },
+        {
+          "page": 263,
+          "quote": "Total number of hosts per subnet: 2(32 – mask bits) – 2"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "66de60be1678": {
+      "section": "case_study",
+      "sectionRef": "4.3.3",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "Choke Packet Technique: The choke packet technique may be used on both virtual"
+        },
+        {
+          "page": 230,
+          "quote": "The backpressure approach can only be used on virtual"
+        },
+        {
+          "page": 231,
+          "quote": "The application should provide priority classes to their packets to signify their"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "13e21ef8aa73": {
+      "section": "case_study",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "The backpressure approach can only be used on virtual"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "34ed1957d74d": {
+      "section": "case_study",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "the source if resource use exceeds the threshold value defined by the administrator,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c0d1b1cc91f4": {
+      "section": "case_study",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "Only when a packet must be sent, or a timer expires should the recipient provide an acknowledgement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "d02be6cbf0a6": {
+      "section": "case_study",
+      "sectionRef": "4.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "other hand, a fresh packet is more significant than an old one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3dc560ed1803": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 230,
+          "quote": "Choke Packet Technique: The choke packet technique may be used on both virtual"
+        },
+        {
+          "page": 230,
+          "quote": "send acknowledgement for N packets. Only when a packet must be sent, or a timer"
+        },
+        {
+          "page": 230,
+          "quote": "fair queuing. However, if these efforts fail to alleviate the congestion, load shedding will"
+        },
+        {
+          "page": 227,
+          "quote": "This is referred to as provisioning, and it takes place over a"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "20a24b01c192": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "is named wine (old is better than new) and the multimedia policy is called milk (new is"
+        },
+        {
+          "page": 231,
+          "quote": "determining a packet’s class, one or more header bits are necessary."
+        },
+        {
+          "page": 231,
+          "quote": "sender’s cooperation is required to execute such an intelligent discard policy."
+        },
+        {
+          "page": 228,
+          "quote": "Congestion collapse can be avoided with a better method for"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 4
+      }
+    },
+    "418a92b9ff23": {
+      "section": "case_study",
+      "sectionRef": "4.5.2",
+      "evidence": [
+        {
+          "page": 258,
+          "quote": "Subnetting eligible bits start at 25 in class C network space and Subnetting always runs from left to right without missing any bits."
+        },
+        {
+          "page": 263,
+          "quote": "Total number of hosts per subnet: 2(32 – mask bits) – 2"
+        },
+        {
+          "page": 263,
+          "quote": "Subnet address: the result of the subnet mask AND the IP address supplied"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "48f03cbfca10": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 258,
+          "quote": "2 (22 = 4) Subnetting eligible host bits is required to generate 4 subnets."
+        },
+        {
+          "page": 263,
+          "quote": "The subnet mask is obtained by setting the specified number of bits out of 32 to 1"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1e8fdd74cf12": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "Address for broadcasting: By setting the host bits to 1 and leaving the network bits alone, the IP address may be created."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "117dee2652fc": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 258,
+          "quote": "These two addresses can’t be allocated to a single network host."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "05ecfc9da9a6": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "Subnet address + 1 for the first host ID (adding one to the binary representation of the subnet address)"
+        },
+        {
+          "page": 263,
+          "quote": "Subnet address + Number of Hosts = Last Host ID."
+        },
+        {
+          "page": 263,
+          "quote": "Total number of hosts per subnet: 2(32 – mask bits) – 2"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e97af66161b9": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "Total number of hosts per subnet: 2(32 – mask bits) – 2"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2b0c53ab0ef6": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 258,
+          "quote": "Subnetting eligible bits start at 25 in class C network space and Subnetting always runs from left to right without missing any bits."
+        },
+        {
+          "page": 263,
+          "quote": "Total number of hosts per subnet: 2(32 – mask bits) – 2"
+        },
+        {
+          "page": 263,
+          "quote": "Subnet address: the result of the subnet mask AND the IP address supplied"
+        },
+        {
+          "page": 259,
+          "quote": "This procedure is commonly used to free up more public IPv4 addresses and to divide networks for better administration and security."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9e14f2514b28": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 263,
+          "quote": "Total number of hosts per subnet: 2(32 – mask bits) – 2"
+        },
+        {
+          "page": 263,
+          "quote": "Subnetting is the division of a big block of addresses into many contiguous sub- blocks and the assignment of these sub-blocks to several smaller networks."
+        },
+        {
+          "page": 258,
+          "quote": "These two addresses can’t be allocated to a single network host."
+        },
+        {
+          "page": 262,
+          "quote": "You’ll learn how to provide each router interface its own IP address and subnet."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a3f7c4e32e64": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "Loopback IP addresses are assigned to the 127.x.x.x IP range."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e3b11385940b": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 218,
+          "quote": "It is asynchronous in that it does not require all of its nodes to function in lockstep"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ad051f96c46a": {
+      "section": "mcq",
+      "sectionRef": "4.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 217,
+          "quote": "Flooding is a non-adaptive routing strategy that works on the following principle:"
+        },
+        {
+          "page": 218,
+          "quote": "A dynamic algorithm is the Distance Vector Algorithm."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c303d3e4d5e": {
+      "section": "mcq",
+      "sectionRef": "4.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 231,
+          "quote": "The load shedding concept asserts that when a router is swamped with packets"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e9901c0727a2": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "Loopback IP addresses are assigned to the 127.x.x.x IP range."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ca12d6a6a7f8": {
+      "section": "mcq",
+      "sectionRef": "4.4.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 241,
+          "quote": "Class B IP addresses range from 128.0.x.x to 191.255.x.x."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a5252dd86a06": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 247,
+          "quote": "Differentiated services - the first six bits of the"
+        },
+        {
+          "page": 247,
+          "quote": "traffic class field are used to indicate the current packet’s importance/priority."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ebca69cc318b": {
+      "section": "mcq",
+      "sectionRef": "4.4.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 248,
+          "quote": "or even the same device could have the same link-local"
+        },
+        {
+          "page": 248,
+          "quote": "A link-local IPv6 address is one that is only valid within the broadcast domain"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ea773d378372": {
+      "section": "mcq",
+      "sectionRef": "4.4.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 250,
+          "quote": "computed header checksum must match the\nreceived header checksum"
+        },
+        {
+          "page": 250,
+          "quote": "ICMP extracts the source IP from the rejected packet and sends a parameter\n             problem message to the source."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2f1329be8a41": {
+      "section": "mcq",
+      "sectionRef": "4.5.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 257,
+          "quote": "The\nallocated subnet mask bit will be turned on if the IP bit belongs to the network portion."
+        },
+        {
+          "page": 257,
+          "quote": "If\nthe IP bit corresponds to the host portion, the assigned subnet mask bit is disabled."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    }
+  }
+}

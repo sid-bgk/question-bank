@@ -1,0 +1,2181 @@
+{
+  "source": {
+    "pdf": "network-basics.pdf",
+    "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
+    "pages": 343
+  },
+  "generatedAt": "2026-12-07T15:08:18.744Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "dafa49d5d0dc": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "For FTP, the data port is 20 and the control port is 21."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "61e9bbc3f8d8": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "The Trivial File Transfer Protocol (TFTP) is a stripped-down, stock version of FTP that you should use if you know exactly what you’re looking for and where to get it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "04ab6eee6bfd": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "It allows remote computers to mount file systems across a network and interact with them as if they were locally mounted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8785f4f0e601": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "It is the capacity to service requests, not the type of system, its size, or its computational capability, that distinguishes a machine as a server."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "18e36643fa7b": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "The browser sends an HTTP/HTTPS request to the WEB Server’s IP address (provided by DNS server)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9fc4b70f3280": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 142,
+          "quote": "The second process, which acts as a Client, creates a socket as well, but instead of waiting for an incoming request, it processes ‘requests first.’"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "888d2fd6c971": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 142,
+          "quote": "Data is sent from the remote host to the server stub, where it is unmarshalled."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a61e4670447d": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "The Client and Server capacities can be modified independently."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a2cc3d176416": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "The user agent (UA) composes the message, generates the envelope, and inserts the message inside it."
+        },
+        {
+          "page": 146,
+          "quote": "This mail is transferred across the internet through a mail transfer agent (MTA)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2a4360b6b8aa": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "whereas the header contains information like the sender and recipient addresses. The header also contains descriptive information, such as the message’s subject."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b82fe9541365": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "After writing an email, the mail client uses SMTP on TCP port 25 to send the finished message to the SMTP server."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a01f34ccb6c6": {
+      "section": "mcq",
+      "sectionRef": "3.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "If the recipient’s email address’s domain name differs from the sender’s domain name, MSA will forward the message to the Mail Transfer Agent (MTA)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "858621287b2b": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "When mapping an address to a name, the inverse domain is employed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "855b683bf3e2": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "HTTP is easier to use than FTP since it just utilises one connection to transport data, with no control connection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "28de4a1266a5": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "HTTP communications are delivered quickly, whereas SMTP messages are saved and sent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1200ecb229fb": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "neither the client nor the server keep track of information between web page requests."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e535ddbdb7dd": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "Both the client and the server must define the content type in the MIME-type header."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0cd380c56cbe": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "The data being transported through HTTPS would be unrecognisable if it were intercepted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d07109b76dfa": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "If the port number is used, it must be placed between the host and the route and separated from the host by a colon."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9ae1dc2a5025": {
+      "section": "mcq",
+      "sectionRef": "3.1.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Lossless formats, on the other hand, capture more of the original file’s integrity while still having higher file sizes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "ae24ea60671a": {
+      "section": "mcq",
+      "sectionRef": "3.1.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 161,
+          "quote": "TCP breaks down HTTP communications into segments, which are then transmitted to the destination client. It’s also in charge of limiting the amount and speed with which messages are sent"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "88f5da7f81de": {
+      "section": "mcq",
+      "sectionRef": "3.1.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "POP3 sends everything to the client mailbox (Outlook) and empties the mail server, whereas IMAP syncs the server and client inboxes, keeping emails up to date on all devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8eabbb740187": {
+      "section": "mcq",
+      "sectionRef": "3.1.10",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "IMAP uses TCP port 993 as a secure socket for secure and encrypted communication."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cf7051a4bba1": {
+      "section": "mcq",
+      "sectionRef": "3.1.10",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "SMTP utilises TCP port 25, while for secure communication, it uses TCP port 465 (SSL) or TCP port 587 (TLS)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5b79cfacb2f4": {
+      "section": "mcq",
+      "sectionRef": "3.1.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "TCP port 23 is used by the Telnet server, while TCP port 22 is used by SSH (the secure version of Telnet)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "77baf638705a": {
+      "section": "mcq",
+      "sectionRef": "3.1.10",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "or SFTP, which uses SSH TCP port 22 for secure connections."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7d762346dc97": {
+      "section": "mcq",
+      "sectionRef": "3.1.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 165,
+          "quote": "client’s Layer 4 selects a random dynamic TCP port as the source port"
+        },
+        {
+          "page": 165,
+          "quote": "and port 80 as the destination port to create a TCP socket for the HTTP service."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "889233e25fb6": {
+      "section": "mcq",
+      "sectionRef": "3.1.10",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "As of UDP’s minimal overhead, DNS can serve a large number of client requests fast."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6ddd23a8c414": {
+      "section": "mcq",
+      "sectionRef": "3.1.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "The third level, which is identified by sub-domains and can include mail.ccnahub.com"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a6c61c2cbc69": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "This layer encapsulates the IP datagram into the frames after they have been sent"
+        },
+        {
+          "page": 171,
+          "quote": "This is also where IP addresses are translated into physical addresses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c56ca9f230cf": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "The two, however, have fundamentally distinct frameworks and architecture, and the Transmission Control Protocol/Internet Protocol was introduced before the OSI Model."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "dd01d9073c39": {
+      "section": "mcq",
+      "sectionRef": "3.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "Registered Ports (typically used by software developers to identify a specific port for their programme) are 1024 to 49151"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4250df7c3521": {
+      "section": "mcq",
+      "sectionRef": "3.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "993 TCP IMAP4 over SSL (encrypted transmission) Official 995 TCP POP3 over SSL (encrypted transmission) Official"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "26b55ebced2c": {
+      "section": "mcq",
+      "sectionRef": "3.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 174,
+          "quote": "123 UDP NTP (Network Time Protocol) - used for time Official"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e7c2049a563a": {
+      "section": "mcq",
+      "sectionRef": "3.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "514 TCP rsh protocol - used to execute non-interactive commandline commands on a remote system"
+        },
+        {
+          "page": 175,
+          "quote": "514 UDP syslog protocol - used for system logging"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a3c200bf2199": {
+      "section": "mcq",
+      "sectionRef": "3.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "The Queue may also be used as a full-fledged JMS Queue, with features such as guaranteed delivery, acknowledgements, and retries."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e9f123bc7fd7": {
+      "section": "mcq",
+      "sectionRef": "3.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "The establishment of an intermediate Queue as a mechanism of contact between services decouples services by isolating them from implementation concerns such as the service’s programmatic interfaces."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b911605ed84e": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "Before transferring a segment, UDP Connectionless Protocol does not need handshaking between sending and receiving transport layer entities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e43bdab0ce60": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "It adds nothing to IP except for the multiplexing/demultiplexing function and some minimal error checking."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "46e352b584ce": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "it either retries the query or alerts the calling programme that it can’t get a response."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fb49b097e961": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "As RIP updates are delivered on a regular basis (usually every 5 minutes), any updates that are lost will be replaced by more current updates"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b323095dbd25": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "TCP’s congestion management also has a negative impact on real-time applications like internet phone and video conferencing."
+        },
+        {
+          "page": 183,
+          "quote": "UDP, as previously stated, has no congestion control."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "171c2c8a1f65": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "This is possible if the application’s dependability is built in"
+        },
+        {
+          "page": 183,
+          "quote": "application processes can interact consistently without being constrained by TCP’s congestion-control mechanism’s transmission-rate limits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b8da36c4de3c": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "The transport layer segment is encapsulated in an IP datagram by the network layer, which then makes a best-effort delivery attempt to the receiving host."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e9f997d9ec40": {
+      "section": "mcq",
+      "sectionRef": "3.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "A UDP socket is completely identifiable by a two-tuple consisting of a destination IP address and a destination port number"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8df1e9d8dece": {
+      "section": "mcq",
+      "sectionRef": "3.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "the source port number from Host A is utilised as “return address” at Host B"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "54dd8657d7ec": {
+      "section": "mcq",
+      "sectionRef": "3.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "is transported independently of other data packets and can travel along a variety of pathways to reach its final destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d40cea57c1fc": {
+      "section": "mcq",
+      "sectionRef": "3.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 184,
+          "quote": "Any data left in the buffer is transferred before the connection is closed with orderly release."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a8b14534db5f": {
+      "section": "mcq",
+      "sectionRef": "3.2.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "To put it another way, the network, in addition to the receiver, determines the size of the sender’s window."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "17315a375e4e": {
+      "section": "mcq",
+      "sectionRef": "3.2.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "The cwnd(congestion window) grows in size additively. cwnd = cwnd + 1 after each RTT"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5e3d5b5ae0fc": {
+      "section": "mcq",
+      "sectionRef": "3.2.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "(a) The size of ssthresh is lowered to half that of the current window."
+        },
+        {
+          "page": 185,
+          "quote": "(b) Change cwnd to 1 (c) Restart the slow start phase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "e7566e1daa62": {
+      "section": "mcq",
+      "sectionRef": "3.2.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "(a) The ssthresh value is reduced to half the size of the current window."
+        },
+        {
+          "page": 185,
+          "quote": "(b) set cwnd=ssthresh (c) begin the congestion avoidance phase."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 4
+      }
+    },
+    "9e3cc055d5ed": {
+      "section": "mcq",
+      "sectionRef": "3.2.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "Situation 1: Retransmission due to Timeout — The likelihood of congestion is considerable in this case."
+        },
+        {
+          "page": 185,
+          "quote": "Situation 2: Retransmission owing to three Acknowledgement Duplicates — Congestion is less likely in this case."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0547361e04f1": {
+      "section": "mcq",
+      "sectionRef": "3.2.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "Only the requirement to retransmit a segment can lead a sender to believe that congestion has occurred."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7e63f8e36d57": {
+      "section": "mcq",
+      "sectionRef": "3.2.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "Induced traffic is traffic that is generated at a specific link (or path) as a result of traffic generated at nearby connections (or pathways)."
+        },
+        {
+          "page": 186,
+          "quote": "This generated traffic has an impact on the transport layer protocol’s throughput."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2d103b29f412": {
+      "section": "mcq",
+      "sectionRef": "3.2.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "Congestion can sometimes be a local activity, but reliability and flow control are end-to-end activities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dcbef6494d80": {
+      "section": "mcq",
+      "sectionRef": "3.2.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "Traditional network congestion detection strategies, such as packet loss and retransmission timeout, are ineffective in detecting network congestion in ad hoc wireless networks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "24989e7f4ec8": {
+      "section": "mcq",
+      "sectionRef": "3.2.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "For the transport layer to adapt to the changing network environment in ad hoc wireless networks, cross-layer interaction with lower levels such as the network layer and the MAC layer is critical."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "74501aa23d88": {
+      "section": "mcq",
+      "sectionRef": "3.2.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "A host number of 0 (zero) is used to refer to the network itself as a matter of convention."
+        },
+        {
+          "page": 188,
+          "quote": "In other words, a Class B address’s first octet is in the range 128 to 191."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8350b0867eb8": {
+      "section": "mcq",
+      "sectionRef": "3.2.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "In other words, a Class A address’s first octet is in the range 1 to 126."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6eeaaebd7f97": {
+      "section": "mcq",
+      "sectionRef": "3.2.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "A 16-bit network address plus a 16-bit local or host address make up a Class B address."
+        },
+        {
+          "page": 188,
+          "quote": "In other words, a Class B address’s first octet is in the range 128 to 191."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "be8783295576": {
+      "section": "mcq",
+      "sectionRef": "3.2.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "A Class C address is likely suitable if the business is small and the network will have fewer than 256 hosts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "336b0cc0021b": {
+      "section": "mcq",
+      "sectionRef": "3.2.10",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "For example, a company can have a single Internet network address that is visible to people outside the company yet divide its network into departmental subnets within."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6cab15d62680": {
+      "section": "mcq",
+      "sectionRef": "3.2.10",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "The target is presumed to be available directly through one of the local interfaces if the result is all zeros."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0b38c1c2d9a7": {
+      "section": "mcq",
+      "sectionRef": "3.2.11",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "Two incoming segments will be forwarded to two distinct sockets, each with a different source IP address or source port number."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "85696f26e0ac": {
+      "section": "mcq",
+      "sectionRef": "3.2.11",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "Today’s web servers frequently use only one process and construct a new thread with a new connection socket for each new client connection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e0f8ad32fc76": {
+      "section": "mcq",
+      "sectionRef": "3.2.11",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "For each request/response, a new TCP connection is made and terminated if it is a non-persistent connection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0a340b182eef": {
+      "section": "mcq",
+      "sectionRef": "3.2.12",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "The transmitter is sending messages at a pace of 10 per second, while the receiver is receiving messages at a rate of 5 per second."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9f4e8b24adb0": {
+      "section": "mcq",
+      "sectionRef": "3.2.12",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "TCP will keep resending if there is no flow control, and the situation on the computer network will deteriorate."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "614342cbffc8": {
+      "section": "mcq",
+      "sectionRef": "3.2.12",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "The window size hits 0 when a TCP end can no longer accept any more messages."
+        },
+        {
+          "page": 193,
+          "quote": "The recipient of a message with window size zero should refrain from sending any more messages. Until it receives another message with a nonzero window size."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2761a5b55c01": {
+      "section": "mcq",
+      "sectionRef": "3.2.13",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "UDP and TCP’s most basic task is to expand IP’s delivery service between two end systems to a delivery service between two processes executing on those end systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c3c1f59c6bff": {
+      "section": "mcq",
+      "sectionRef": "3.2.13",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "Transport layer protocols are implemented in end systems but not in network routers, as seen in the diagram above."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "da1e5cc43f8a": {
+      "section": "mcq",
+      "sectionRef": "3.2.14",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "In TCP, error detection and repair are accomplished using three basic tools: checksum, acknowledgement, and time-out."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5d2762bdd316": {
+      "section": "mcq",
+      "sectionRef": "3.2.14",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "when the timer matures, the earliest outstanding segment is retransmitted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4253061292ec": {
+      "section": "mcq",
+      "sectionRef": "3.2.14",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "They temporarily store them and mark them as out-of-order segments until the missing segment is delivered."
+        },
+        {
+          "page": 196,
+          "quote": "TCP ensures that data is provided to the process in the correct sequence."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a1dc4e0315b7": {
+      "section": "mcq",
+      "sectionRef": "3.2.14",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "It’s worth noting that segments that don’t use sequence numbers, such as ACKs, don’t get retransmitted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "06398b4fcec9": {
+      "section": "mcq",
+      "sectionRef": "3.2.11",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "The task of collecting data chunks from various sockets at the source host, encapsulating each data chunk with header information to produce segments"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "db622cc71ae0": {
+      "section": "mcq",
+      "sectionRef": "3.2.13",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 199,
+          "quote": "This is usually done through the use of segment numbering, with the receiver passing them to the application in order. This can cause head-of-line"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "07eb12d7a9dc": {
+      "section": "brief",
+      "sectionRef": "3.1.2",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "The client-server paradigm is a distributed application structure that divides tasks or labour between servers, who supply a resource or service, and clients, who request that service."
+        },
+        {
+          "page": 142,
+          "quote": "In this paradigm, the Server process establishes a socket on a well-known (or"
+        },
+        {
+          "page": 142,
+          "quote": "The arguments are then packaged (marshalled) and sent to the other side of the network using a system call."
+        },
+        {
+          "page": 142,
+          "quote": "Data is sent from the remote host to the server stub, where it is unmarshalled."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f44e94ecee78": {
+      "section": "brief",
+      "sectionRef": "3.1.3",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "By creating two connections between hosts, the FTP protocol solves these issues. One link is utilised for data transport, while the other is used for control."
+        },
+        {
+          "page": 144,
+          "quote": "The server control process and the server data transmission process are the two processes that make up the server."
+        },
+        {
+          "page": 138,
+          "quote": "For FTP, the data port is 20 and the control port is 21."
+        },
+        {
+          "page": 145,
+          "quote": "Passwords and file contents are transferred in clear text, allowing for unauthorised listening."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "f7984530ad6c": {
+      "section": "brief",
+      "sectionRef": "3.1.6",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "HTTP is a stateless protocol, which means that the client and server only know each other for the duration of the current request."
+        },
+        {
+          "page": 151,
+          "quote": "HTTPS is the same as HTTP, but it encrypts data via a secure socket layer (SSL)."
+        },
+        {
+          "page": 151,
+          "quote": "A transaction is started by the client submitting a request message to the server."
+        },
+        {
+          "page": 151,
+          "quote": "You may examine the security certificate that authenticates the website by clicking the lock icon."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0c6136d677c3": {
+      "section": "brief",
+      "sectionRef": "3.1.10",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "TCP port 23 is used by the Telnet server, while TCP port 22 is used by SSH (the secure version of Telnet)."
+        },
+        {
+          "page": 166,
+          "quote": "The File Transfer Protocol (FTP) makes use of two TCP ports: 20 for data and 21 for control."
+        },
+        {
+          "page": 166,
+          "quote": "service uses UDP port 69 to transfer firmware and operating system images such as Cisco IOS from a PC to a switch or router."
+        },
+        {
+          "page": 166,
+          "quote": "SSH TCP port 22 is also used by the Secure Copy Protocol (SCP) service"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "5c362b7b2527": {
+      "section": "brief",
+      "sectionRef": "3.2.5",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "It adds nothing to IP except for the multiplexing/demultiplexing function and some minimal error checking."
+        },
+        {
+          "page": 182,
+          "quote": "DNS uses UDP to avoid TCP’s connection formation latency."
+        },
+        {
+          "page": 183,
+          "quote": "As a result of the lack of congestion management in UDP, large loss rates between sender and receiver might occur, as well as the crowding out of TCP sessions"
+        },
+        {
+          "page": 183,
+          "quote": "while utilising UDP, an application can have dependable data transfer."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "05333074d17c": {
+      "section": "brief",
+      "sectionRef": "3.2.8",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "To put it another way, the network, in addition to the receiver, determines the size of the sender’s window."
+        },
+        {
+          "page": 185,
+          "quote": "The cwnd(congestion window) grows in size additively. cwnd = cwnd + 1 after each RTT"
+        },
+        {
+          "page": 185,
+          "quote": "(b) Change cwnd to 1 (c) Restart the slow start phase."
+        },
+        {
+          "page": 185,
+          "quote": "(b) set cwnd=ssthresh (c) begin the congestion avoidance phase."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "728d80eff611": {
+      "section": "brief",
+      "sectionRef": "3.2.11",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "The task of collecting data chunks from various sockets at the source host, encapsulating each data chunk with header information to produce segments"
+        },
+        {
+          "page": 190,
+          "quote": "Demultiplexing is the process of transmitting data from a transport-layer segment to the right socket."
+        },
+        {
+          "page": 183,
+          "quote": "A UDP socket is completely identifiable by a two-tuple consisting of a destination IP"
+        },
+        {
+          "page": 191,
+          "quote": "Two incoming segments will be forwarded to two distinct sockets, each with a different source IP address or source port number."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3e01bf639d6b": {
+      "section": "brief",
+      "sectionRef": "3.2.14",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "In TCP, error detection and repair are accomplished using three basic tools: checksum, acknowledgement, and time-out."
+        },
+        {
+          "page": 196,
+          "quote": "A segment is retransmitted in current implementations on one of two occasions: when the retransmission timer expires or when the sender gets three duplicate ACKs."
+        },
+        {
+          "page": 196,
+          "quote": "They temporarily store them and mark them as out-of-order segments until the missing segment is delivered."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "ab424d1d784b": {
+      "section": "brief",
+      "sectionRef": "3.1.5",
+      "level": "understand",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "DNS is a directory service that maps a host’s name to its numerical address on a"
+        },
+        {
+          "page": 148,
+          "quote": "country domains, and inverse domains are the three divisions of the domain"
+        },
+        {
+          "page": 149,
+          "quote": "DNS uses a distributed database to keep track of the names of all the hosts on the"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2bbdc9dad9d5": {
+      "section": "case_study",
+      "sectionRef": "3.1.4",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "A user composes an electronic mail message using a Mail User Agent to send an e-mail (MUA)."
+        },
+        {
+          "page": 147,
+          "quote": "incoming server (Mail Delivery Agent), which stores the e-mail and waits for the user to retrieve it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "a557c8d0825c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "To get the destination domain, it looks for the MX record in the Domain Name System."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2bc66c273c29": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "incoming server (Mail Delivery Agent), which stores the e-mail and waits for the user to retrieve it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2ba4fb0f9a15": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "If the recipient address is incorrect, the receiving server will respond with an error message."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "52350fa5d548": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "The mail gateway may be used to send emails to users without using the TCP/IP protocol, and this is accomplished by using the relaying system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d154e5561cdb": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 147,
+          "quote": "After writing an email, the mail client uses SMTP on TCP port 25 to send the finished message to the SMTP server."
+        },
+        {
+          "page": 147,
+          "quote": "MTA connects to the exchange server to send the message after the record has been found."
+        },
+        {
+          "page": 148,
+          "quote": "MUA may be used to retrieve email saved in MDA (Mail User Agent)."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "d76b0c86f6b2": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "If the recipient address is incorrect, the receiving server will respond with an error message."
+        },
+        {
+          "page": 147,
+          "quote": "The mail gateway may be used to send emails to users without using the TCP/IP protocol, and this is accomplished by using the relaying system."
+        },
+        {
+          "page": 146,
+          "quote": "It can transmit one or many recipients a single message."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "8f98cf24f050": {
+      "section": "case_study",
+      "sectionRef": "3.2.13",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "The application developer must choose one of these two transport protocols when creating a network application."
+        },
+        {
+          "page": 194,
+          "quote": "Transport-layer multiplexing and demultiplexing is the process of extending host-to-host delivery to process-to-process delivery."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "443616f26472": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "TCP guarantees that data is transmitted accurately and in order from the sending process to the receiving process by using flow control, sequence numbers, acknowledgements, and timers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "abbb33871534": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "UDP, like IP, is an unreliable service in that it cannot ensure that data supplied by one process will reach the target process intact."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c2b7f6d476a0": {
+      "section": "case_study",
+      "level": "apply",
+      "evidence": [
+        {
+          "page": 190,
+          "quote": "The transport layer evaluates these fields at the receiving end to identify the receiving socket and then routes the segment to that socket."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "17d53bf9350e": {
+      "section": "case_study",
+      "level": "understand",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "As a result of the lack of congestion management in UDP, large loss rates between sender and receiver might occur, as well as the crowding out of TCP sessions"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ad274c6c1501": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "TCP (Transmission Control Protocol) offers the calling programme with a dependable, connection-oriented service."
+        },
+        {
+          "page": 194,
+          "quote": "UDP only provides two transport-layer services: process-to-process data transfer and error checking."
+        },
+        {
+          "page": 183,
+          "quote": "This is possible if the application’s dependability is built in (for example, b adding acknowledgement and retransmission"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "7b22de4ee749": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 196,
+          "quote": "To generate the transport layer segment, divide the application messages into smaller chunks and add a transport-header to each chunk."
+        },
+        {
+          "page": 196,
+          "quote": "The network layer takes the transport-layer segment from the datagram and transfers it up to the transport layer on the receiving side."
+        },
+        {
+          "page": 195,
+          "quote": "Transport layer protocols are implemented in end systems but not in network routers, as seen in the diagram above."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "ca5fa96b1c93": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "During the interactive FTP session, the control connection stays open."
+        },
+        {
+          "page": 144,
+          "quote": "One link is utilised for data transport, while the other is used for control."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fb6cb4c4cfc5": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "It also doesn’t enable you to send data to several recipients at the same time."
+        },
+        {
+          "page": 144,
+          "quote": "FTP allows you to send ASCII, EBCDIC, or picture files."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c0bf8010e711": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "It is mostly used to transport web page files from their originator to a computer that serves other computers on the internet as a server."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f8ac45058310": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "Passwords and file contents are transferred in clear text, allowing for unauthorised listening."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "081b95c74ecf": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "Forward DNS lookups are queries that contain a name that is turned into an IP address, whereas reverse DNS lookups are requests that contain an IP address"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "14e26eb949de": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "except instead of three-character organisational abbreviations, it uses two-character country abbreviations"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d135c26bf8a6": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "as well as a way for administrators to change pre-defined settings."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "323c4bd87a29": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "When a computer registers for an IP address with a DHCP server, the DHCP server can offer a lot of information to the host."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7242789d4289": {
+      "section": "mcq",
+      "sectionRef": "3.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "It’s made for shared printers. It’s the section that takes the request and processes it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0818b311b918": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 153,
+          "quote": "is a collection of websites or web pages maintained on web servers and accessible through the internet by local computers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "a522985992f6": {
+      "section": "mcq",
+      "sectionRef": "3.1.9",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 161,
+          "quote": "IP is in charge of encapsulating TCP’s structured segments into packets, assigning the necessary addresses, and choosing the optimal path to the destination host."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "418feb6251ad": {
+      "section": "mcq",
+      "sectionRef": "3.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "Endpoint identifiers (EIDs) are IPv4 or IPv6 addresses that are used to identify a network endpoint."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    }
+  }
+}

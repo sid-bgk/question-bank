@@ -1,0 +1,1967 @@
+{
+  "source": {
+    "pdf": "network-basics.pdf",
+    "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
+    "pages": 343
+  },
+  "generatedAt": "2026-12-07T12:52:19.296Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "b3d56665fd5c": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "(IoE) connects people, processes, data, and things to make networked relationships more useful and meaningful."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7864dfe6ff7f": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "IM delivers a written record of the exchange, similar to e-mail. IM communications, on the other hand, are received promptly, although e-mail messages"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "82dc6df949fe": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "Wikis are collaboratively edited and viewed web pages that may be edited and seen by a group of individuals. A wiki is a communal production, but a blog is more"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "48cbb47a8c3f": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "Podcasting is an audio-based media that allows users to record and convert audio for later use. Podcasting allows anyone to reach a large audience with their recordings."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2663da8f0e53": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "Extranets, or extended internetworks, are created by businesses to give suppliers, vendors, and consumers restricted access to corporate data in order to verify order status, inventories, and component lists."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "26161b241624": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "When the meaning of the message recognised by the recipient matches the meaning intended by the sender, communication between persons is considered successful."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5614551cf510": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "A confirmation that a communication has been received and comprehended is required if it provides a significant information or notion."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "edb899ccf315": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Internal elements impacting network communication success include: - the message’s size; - the message’s complexity; - the message’s significance."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d08646e88271": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Some norms can be assumed since many of our human communication protocols are implicit or engrained in our cultures. It is vital to be considerably more precise"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "53bd15bf1418": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Converged networks, unlike dedicated networks, may offer audio, video streams, text, and images to a variety of devices through the same communication channel and network topology"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8e04a4751087": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "Multiple pathways between the source and destination of a message are required in these networks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d10f729776fa": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "The call was dropped if any connection or device in the circuit failed. To reconnect, a fresh call with a new circuit has to be established."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5b72d0423413": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "Even if no communication occurs between the parties on either end of the connection once a circuit is formed, the circuit stays linked and resources are spent until one of the parties disconnects the call."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1ca0b4709539": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "with each message block including addressing information to indicate the originating location and eventual destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f197076948ed": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "The routing function can dynamically determine the next best accessible path if a previously utilised path is no longer available. The few packets that may be lost can be"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "23642d0a3c9d": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "The quality and consistency of messages conveyed over a connection-oriented network can be assured since resources at multiple switching sites are allocated to supplying a restricted number of circuits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "801cc77929f5": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "A scalable network can swiftly grow to handle additional users and applications while maintaining the performance of the service currently being supplied to existing users."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4c300797dcc4": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "the Internet has a hierarchical layered structure. As a result, network traffic meant for local or regional services no longer has to pass via a central distribution point."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "02635a7a6d08": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "The memory queues will fill up and packets will be discarded if the number of packets queued continues to grow."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "47b24949af32": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "Prioritize time-sensitive communication services such as telephone and video"
+        },
+        {
+          "page": 29,
+          "quote": "Reduce the priority of online page retrieval or email for non-time-sensitive"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "647929960f50": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "Physically protecting devices that enable network connectivity, as well as preventing unwanted access to the management software that resides on them, are all part of safeguarding a network infrastructure."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "263e88dfce09": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "Data integrity refers to the confidence that data has not been tampered with during transmission from source to destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "1f663ff842ab": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "These dangers can be mitigated by constructing completely redundant network infrastructures with minimal single points of failure."
+        },
+        {
+          "page": 31,
+          "quote": "For authorised users, availability is having the certainty of"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7e74c68b746e": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "Data confidentiality means that data may only be accessed and read by the intended and authorised recipients—individuals, processes, or devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "10f3acb3db1e": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "The network switch may deliver power to a device in addition to transferring bits of data, eliminating the requirement for an electrical outlet."
+        },
+        {
+          "page": 36,
+          "quote": "There are a variety of ways to provide power over data cable, but one of the most frequent is termed Power over Ethernet (PoE)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1b62fec40a1a": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "with LAN covering the smallest, MAN covering a bigger area than LAN, and WAN covering the biggest of all."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "78a2c4c4e5ec": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "LAN is found in local sites such as workplaces, colleges, schools, groupings of buildings, and corporate organisations since it spans a limited local region."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "cd82854a73f0": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "As security cannot be implemented at every point of the network in widely dispersed places, it becomes simpler for unauthorised individuals to get access to the network"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "357094f2a1ef": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "Leased lines are reserved circuits in the service provider’s network that connect geographically isolated workplaces for private voice and/or data networking."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "961323ad4166": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "Transmission lines are used to transfer data between devices, whereas routers link two or more transmission lines."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "6ee356383cae": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 54,
+          "quote": "However, connecting two devices directly point to point is impractical."
+        },
+        {
+          "page": 54,
+          "quote": "The solution is to link each gadget to a communication network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "197bdb533361": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "A peer-to-peer network is one in which all computers are connected and have the same privileges and obligations for data processing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "af3bd348bff8": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 46,
+          "quote": "Client/Server Network Disadvantages: Client/Server networks are expensive since they require a server with a lot of memory."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "747d99c00cc5": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 47,
+          "quote": "These can be employer-purchased gadgets, employee-purchased devices, or a combination of the two. BYOD refers to any device, regardless of ownership, that is used anywhere."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5324c94f5c16": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "A firm pays a service charge to the cloud provider in exchange for using the cloud’s hardware and software."
+        },
+        {
+          "page": 49,
+          "quote": "The user’s computer must communicate with the cloud using software, such as a web browser, and the cloud’s network will handle the rest."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "bf4c6c27f8bf": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Instead, they are handled by the cloud’s network of computers. The user’s hardware and software needs are reduced."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "fd9f7335f7bb": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "In a nutshell, the way data packets transit the Physical Topology or the path they take."
+        },
+        {
+          "page": 50,
+          "quote": "The term “physical topology” refers to the spatial layout of devices, such as cables, device placement, and their arrangement on the workstation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d772cd6fce87": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 50,
+          "quote": "As the communication channel is not shared in this topology, the devices monopolise it, and no mechanism for device identification is"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e55783d9eb39": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "When a main line or trunk fails, the entire network is brought to a halt"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "fad0bc100dc4": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "It’s simple to add and remove derives from the topology, and it’s done without disrupting the rest of the network or causing shutdowns."
+        },
+        {
+          "page": 52,
+          "quote": "This also makes troubleshooting a breeze in the event of a breakdown."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "063ac4b86205": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "Although the ring topology is unidirectional, two rings are frequently used for bidirectional communication or as a backup in the event of a breakdown."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "4edbfa02d891": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "Flooding: In flooding, data from a source is sent to all network nodes; it is more reliable than routing, but it adds to the network’s burden."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2847a769ae0e": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 52,
+          "quote": "Mesh topology is created by connecting each and every network device with a point-to-point link."
+        },
+        {
+          "page": 53,
+          "quote": "As there are so many connections, installation costs are considerable, and setup is challenging."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "455cb87edf21": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "Tree topology, also known as hierarchical topology, is a type of hybrid topology that combines Star and Bus topologies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "35cd0d237ca6": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "There are one less point-to-point connections than hardware parts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8c6ede181ef1": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "This collection of topologies contributes to the creation of a hybrid with quick fault detection and debugging, scalability, network flexibility, and dependability."
+        },
+        {
+          "page": 53,
+          "quote": "However, this results in a more complicated design and more installation effort."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "595bd92c522e": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "Translates requests and answers between the client and the server in a three-tier architecture."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "aa1e9fcfb46f": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 58,
+          "quote": "The systems also control which file and directory services a certain user has access to, as well as who may access the network remotely"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "13cf62006756": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 59,
+          "quote": "Servers are expensive. 2. For most procedures, the user must rely on a central site."
+        },
+        {
+          "page": 59,
+          "quote": "The system can readily accommodate new technologies and hardware upgrades. 4. Remote server access is accessible from a variety of places and platforms."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "32d5f6d16668": {
+      "section": "mcq",
+      "sectionRef": "1.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "you may do an upgrade installation, which replaces the old operating system with the new one while keeping as much of the old operating system’s settings as feasible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "717ecb1a6b6b": {
+      "section": "mcq",
+      "sectionRef": "1.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "To support two operating systems on a single partition, the operating systems must engage in a dangerous shell game with crucial system files, shifting or renaming them each time the machine is restarted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "632446bfa04a": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "Kernel: Manages how hardware resources are used to satisfy software needs and communicates between the hardware and software of a computer in the middle circle."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "28a5f472d16b": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "Cisco IOS is saved in Flash memory. 2. Non-volatile storage that is not lost when the power is turned off."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e6374328e02e": {
+      "section": "mcq",
+      "sectionRef": "1.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The majority of routers contain five VTY ports, numbered 0 to 4."
+        },
+        {
+          "page": 64,
+          "quote": "The router lines are configured as follows: Router (config) # line con 0 Router (config) # line aux 0 Router (config) # line vty 0 4"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "540371fd0969": {
+      "section": "mcq",
+      "sectionRef": "1.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "for example, Router# configure terminal Step 3: It switches to the host configuration mode of the control plane. for example, Router(config)# control-plane host"
+        },
+        {
+          "page": 65,
+          "quote": "Step 4: It sets up the interface as a management interface that accepts management protocols and determines which management protocols are permitted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f5fcd2851216": {
+      "section": "mcq",
+      "sectionRef": "1.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Enable the AES password encryption capability without the master keys, however encryption will not begin until the master is accessible in the system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e54e68edd2f7": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "As a single host can execute many network apps at once, each application must be recognised by another host connecting with the targeted application."
+        },
+        {
+          "page": 68,
+          "quote": "transport-layer “port,” which acts as the end-point application identification in a host, is a conceptual port rather than an actual or physical one."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fec8c7ee3cb5": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "At the link level, a MAC address is only known locally."
+        },
+        {
+          "page": 68,
+          "quote": "At the network level, an IP address might be known globally."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c2f8651b8c81": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "Class C begins with 110, followed by a network ID of 21 bits and an 8-bit host ID."
+        },
+        {
+          "page": 69,
+          "quote": "Class D begins with 1110 and ends with 28 bits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "b88350d4c0c4": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "Class D begins with 1110 and ends with 28 bits. Class D is solely used for multicast addressing"
+        },
+        {
+          "page": 69,
+          "quote": "Class E begins with 1111 and ends with 28 bits. Only network experiments are allowed in Class E."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "dd4bf6da3d30": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "A subnet mask—logic AND function—is used to calculate the subnetting number. A field of all 0s for the host ID and a field of all 1s for the remaining field make"
+        },
+        {
+          "page": 70,
+          "quote": "The target IP address is 190.155.16.16, and the router’s subnet mask is 255.255.255.0, yielding 190.155.16.0."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "c5e252d41714": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "The original IP address’s host ID is partitioned into subnet ID and host ID in this method"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "48010d14b2f0": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "Giving a specific class C address space to a certain university campus, on the other hand, does not ensure that all of the addresses inside the space will be used, and hence some addresses may be wasted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d61e306ace3a": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "The router uses the longest-prefix-match approach to pick between the two entries when routing a packet that matches both of these entries."
+        },
+        {
+          "page": 71,
+          "quote": "The longer prefix must then be the eligible match, according to the CIDR protocol."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e74eab206846": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "A CIDR approach known as supernetting allows a single routing record to represent a collection of neighbouring addresses."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "314c79982cf3": {
+      "section": "mcq",
+      "sectionRef": "1.3.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "It’s important to note that you won’t be able to resize the partition afterwards."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2c9bab0dbd8c": {
+      "section": "mcq",
+      "sectionRef": "1.3.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "useful in cases where computers lie behind a firewall and in which only one computer can make DNS queries outside that firewall on behalf of all the internal computers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "100a7486baca": {
+      "section": "mcq",
+      "sectionRef": "1.3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "It holds information that it obtains from other authoritative servers and reuses that information until the information expires."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "fe1eb2954685": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "handle four key features, as depicted, in order to fulfil user expectations: a. Fault tolerance, b. Scalability, c. Quality of service (QoS) and d. Security"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c638548340c9": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "The amount of bits that can be sent in a single second, or bits per second, is the unit of measurement for network bandwidth (bps)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "10f7e1fff75c": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 51,
+          "quote": "are connected to the central switch, also known as the network’s root, through a dedicated connection"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d28483b62474": {
+      "section": "mcq",
+      "sectionRef": "1.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "136.229.201.16 is the decimal equivalent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2708e1bf2d3e": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "A converged network saves money on capital costs since it uses a single infrastructure rather than many infrastructures."
+        },
+        {
+          "page": 37,
+          "quote": "As just a single network needs to be maintained, operational costs are minimised because only one contractor can be hired."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "dc07be92fc53": {
+      "section": "mcq",
+      "sectionRef": "1.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "For this strategy to operate, the server machine must have network connectivity."
+        },
+        {
+          "page": 60,
+          "quote": "If not, you can use a disc with basic network capabilities to start the machine."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "9cc45e2522fd": {
+      "section": "mcq",
+      "sectionRef": "1.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "transfer the distribution CD to a shared hard drive first to save time. That’s because the network is faster than even the quickest CD-ROM drives."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3c698cbd3576": {
+      "section": "mcq",
+      "sectionRef": "1.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "Of fact, at any one time, only one of these operating systems may be active."
+        },
+        {
+          "page": 60,
+          "quote": "Then, when you start the computer, you may use a boot management tool to select which partition you wish to boot from."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d9b73e89ab89": {
+      "section": "mcq",
+      "sectionRef": "1.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "The authentication server may also be used to give authentication or the user specific password can be specified locally on a router."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b91e36d3031c": {
+      "section": "mcq",
+      "sectionRef": "1.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "all freshly created and existing plain text passwords for the supported programmes are saved in type-6 encrypted"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "61dd61fe5d25": {
+      "section": "brief",
+      "sectionRef": "1.1.4",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "The call was dropped if any connection or device in the circuit failed. To reconnect, a fresh call with a new circuit has to be established."
+        },
+        {
+          "page": 25,
+          "quote": "Circuit-switched technology was not ideal for the Internet because of the cost of creating numerous other channels with adequate capacity"
+        },
+        {
+          "page": 26,
+          "quote": "The routing function can dynamically determine the next best accessible path if a previously utilised path is no longer available."
+        },
+        {
+          "page": 27,
+          "quote": "The quality and consistency of messages conveyed over a connection-oriented network can be assured since resources at multiple switching sites are allocated"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "49b4530ffc87": {
+      "section": "brief",
+      "sectionRef": "1.1.4",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "The packet-switched network design does not ensure that all packets that make up a message will arrive on time, in the right order, or even at all."
+        },
+        {
+          "page": 29,
+          "quote": "the demand for network capacity may exceed the available bandwidth, resulting in network congestion."
+        },
+        {
+          "page": 29,
+          "quote": "Time-sensitive communication, such as voice transmissions, is categorised differently from communication that can withstand delays, such as file transfers."
+        },
+        {
+          "page": 30,
+          "quote": "Unwanted communication: Reduce the importance of unwanted communication, such as peer-to-peer file sharing or live entertainment."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2a9e6ed4f8c5": {
+      "section": "brief",
+      "sectionRef": "1.2.2",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "with LAN covering the smallest, MAN covering a bigger area than LAN, and WAN covering the biggest of all."
+        },
+        {
+          "page": 41,
+          "quote": "MAN has a larger network reach than LAN but is smaller than WAN."
+        },
+        {
+          "page": 42,
+          "quote": "The Internet is an example of the world’s largest WAN."
+        },
+        {
+          "page": 43,
+          "quote": "The full-time maintenance of connections necessitates the appointment of technicians and managers."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3952b02ec94d": {
+      "section": "brief",
+      "sectionRef": "1.2.3",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "Peer-to-peer networks are ideal for small groups of up to ten machines."
+        },
+        {
+          "page": 45,
+          "quote": "It’s simple to set up and maintain because each computer runs independently."
+        },
+        {
+          "page": 46,
+          "quote": "As a single server manages the shared resources in a Client/Server network, security is improved."
+        },
+        {
+          "page": 46,
+          "quote": "The centralised system is housed in a Client/Server network. As a result, we can easily back up the data."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "de56e76446ad": {
+      "section": "brief",
+      "sectionRef": "1.3.4",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Type-6 encryption is often known as AES password encryption."
+        },
+        {
+          "page": 66,
+          "quote": "Enable the advanced encryption standard option and set the master encryption keys, which are also used to decode and encrypt the password, to begin employing type-6 encryption."
+        },
+        {
+          "page": 66,
+          "quote": "To migrate a device configuration to other devices, either decrypt the configuration before transferring it to another device or set the same master keys on each device"
+        },
+        {
+          "page": 66,
+          "quote": "If a master key is deleted, type 6 encryption is disabled, and all type 6 encrypted passwords are rendered unreadable"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "3a22228c1aeb": {
+      "section": "brief",
+      "sectionRef": "1.3.5",
+      "evidence": [
+        {
+          "page": 69,
+          "quote": "The original IP address’s host ID is partitioned into subnet ID and host ID in this method"
+        },
+        {
+          "page": 70,
+          "quote": "the classful addressing scheme, which includes classes A, B, C, D, and E, uses the address space inefficiently."
+        },
+        {
+          "page": 70,
+          "quote": "is a very flexible protocol that uses a variable-length prefix to represent the network ID and the remaining bits"
+        },
+        {
+          "page": 71,
+          "quote": "A CIDR approach known as supernetting allows a single routing record to represent a collection of neighbouring addresses."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "261c7bb01eaf": {
+      "section": "case_study",
+      "sectionRef": "1.2.3",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "A peer-to-peer network is one in which all computers are connected and have the"
+        },
+        {
+          "page": 48,
+          "quote": "outlining the usage of personal devices on business networks, regulations for how and what such devices can access, and procedures for dealing with lost or stolen devices."
+        },
+        {
+          "page": 48,
+          "quote": "a company must first assess its collaboration needs and then evaluate which technologies best satisfy those needs."
+        },
+        {
+          "page": 49,
+          "quote": "Cloud computing refers to any subscription-based or pay-per-use service delivered in real time via the Internet that expands IT capabilities without needing additional infrastructure, people training, or software licence."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "ff6c9525321a": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "Peer-to-peer networks are ideal for small groups of up to ten machines."
+        },
+        {
+          "page": 44,
+          "quote": "this might cause issues if the computer with the resource is down."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "b0dea8dc7b4b": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "outlining the usage of personal devices on business networks, regulations for how and what such devices can access, and procedures for dealing with lost or stolen devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "18512d28c5e8": {
+      "section": "case_study",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "Mobile and remote-access devices are rarely subjected to the same level of inspection and supervision as company-provided desktop and laptop PCs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0c29c6120918": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "Cloud computing refers to any subscription-based or pay-per-use service delivered in real time via the Internet that expands IT capabilities without needing additional infrastructure, people training, or software licence."
+        },
+        {
+          "page": 50,
+          "quote": "Using a web browser, users may access information at any"
+        },
+        {
+          "page": 50,
+          "quote": "Hardware and application cost savings can be put to better"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "20aa581f65dd": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 48,
+          "quote": "a company must first assess its collaboration needs and then evaluate which technologies best satisfy those needs."
+        },
+        {
+          "page": 48,
+          "quote": "a business must be able to prioritise traffic as well as properly monitor and control the performance of collaboration tools."
+        },
+        {
+          "page": 48,
+          "quote": "to guarantee that business data stays safe, a firm must examine security needs for collaboration"
+        },
+        {
+          "page": 48,
+          "quote": "End users have high expectations for application performance to be consistent across time, place, and device."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a487079afddf": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 49,
+          "quote": "The utilisation of computer resources (hardware and software) offered as a service through a network is known as cloud computing."
+        },
+        {
+          "page": 49,
+          "quote": "Cloud computing refers to any subscription-based or pay-per-use service delivered in real time via the Internet that expands IT capabilities without needing additional infrastructure, people training, or software licence."
+        },
+        {
+          "page": 50,
+          "quote": "Cloud computing allows businesses to move their IT investment from one-time capital expenditures to continuous operating costs."
+        },
+        {
+          "page": 50,
+          "quote": "Hardware and application cost savings can be put to better"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3b7747afd51f": {
+      "section": "case_study",
+      "sectionRef": "1.3.4",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "To migrate a device configuration to other devices, either decrypt the configuration before transferring it to another device or set the same master keys on each device"
+        },
+        {
+          "page": 66,
+          "quote": "Disable the functionality of AES password encryptions, destroy a master key, and decode all type 6 passwords before downgrading from Cisco NX-OS 5.2"
+        },
+        {
+          "page": 65,
+          "quote": "It sets up the interface as a management interface that accepts management protocols and determines which management protocols are permitted."
+        },
+        {
+          "page": 66,
+          "quote": "Users with administrative privileges can only change the AES password encryption feature, as well as the accompanying decryption or encryption commands as well as"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "718981cd9894": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "To migrate a device configuration to other devices, either decrypt the configuration before transferring it to another device or set the same master keys on each device"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "186e1617e89f": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Disable the functionality of AES password encryptions, destroy a master key, and decode all type 6 passwords before downgrading from Cisco NX-OS 5.2"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "9994d7855caa": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "It sets up the interface as a management interface that accepts management protocols and determines which management protocols are permitted."
+        },
+        {
+          "page": 65,
+          "quote": "the protocol is the management protocol you’d like to allow on that"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "646d352dc9ba": {
+      "section": "case_study",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "If a master key is deleted, type 6 encryption is disabled, and all type 6 encrypted passwords are rendered unreadable;"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "ae494783b874": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Only these management interfaces are authorised to send and receive device management communications."
+        },
+        {
+          "page": 65,
+          "quote": "The management plane is a logical channel for all traffic relevant to routing platform administration."
+        },
+        {
+          "page": 65,
+          "quote": "management packet flood on the routing and switching interface is avoided from reaching the CPU."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c371b0a78cb8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "The CTY port is used to setup a router when it is brand new and does not yet have an IP address configured."
+        },
+        {
+          "page": 63,
+          "quote": "The AUX port will only be used to access a router if you are locked out of a"
+        },
+        {
+          "page": 63,
+          "quote": "The VTY line is the router’s virtual terminal line, which is primarily used to regulate"
+        },
+        {
+          "page": 64,
+          "quote": "The password authentication can be specified for each of the aforementioned line"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    }
+  }
+}

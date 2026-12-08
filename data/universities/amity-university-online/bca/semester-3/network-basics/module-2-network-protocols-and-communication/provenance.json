@@ -1,0 +1,1364 @@
+{
+  "source": {
+    "pdf": "network-basics.pdf",
+    "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
+    "pages": 343
+  },
+  "generatedAt": "2026-12-07T13:29:11.521Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "4e81d66a5365": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "Accuracy: The data should be sent precisely and without any mistakes via the communication mechanism. During transmission, data may get damaged, reducing the accuracy of the data given."
+        },
+        {
+          "page": 79,
+          "quote": "Data delivery: Data must be supplied to the relevant user and destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "27f3ec5167a0": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "Half-duplex communication is a two-way or bidirectional connection in which both devices may transmit and receive data but not at the same time."
+        },
+        {
+          "page": 81,
+          "quote": "When one device sends data, the other just receives data, and vice versa. Consider the walkie-talkie."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3e3abd36fecc": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "The signal is carried via the inner core of the coaxial cable, while the outside shield serves as a ground."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1c3342d886e2": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "Cladding: This is the material that covers the core and reflects light back to it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "515c5cb4a955": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "These are standards that have not been certified by any organisation but have been adopted as standards due to their widespread application."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2ff3632c0dbe": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "100Base-FX is an acronym that stands for “100Base-FX (using fibre optic cable)"
+        },
+        {
+          "page": 87,
+          "quote": "Other Ethernet standards, such as 10Base-FL, 10Base-FB, and 10Base-FP for\nfibre optic networks"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c538a2063c7b": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "Each Ethernet device checks each frame to see whether it was meant for it by\n             comparing the Ethernet address to the address in the frame header, and then reads or\n             discards the frame as necessary."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "12ec93bd984a": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "However, it’s\n             feasible that two devices will execute this test at roughly the same time and broadcast\n             at the same time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c8cfc68d3a3a": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "Instead, they employ the full-duplex Ethernet\nprotocol, which allows for simultaneous sending and receiving between two points\nwithout the need for listening."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ca3cc68366c4": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "Connection rendezvous, flow control, retransmission of lost data, and other basic\n   data flow management are all handled by the Host-to-Host Layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a91583184097": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "The Internet Layer is in charge of transporting data through a network of physical\n   networks that connect a source and destination equipment."
+        },
+        {
+          "page": 91,
+          "quote": "The Network Access Layer is in charge of transmitting data over the hardware medium\n   currently in use."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2b0934e3f057": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "Hardware and software are used to implement the data connection and physical layers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "615d1965cd6b": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "It extracts the network layer protocol’s address from the header. 3. It also regulates the flow of information."
+        },
+        {
+          "page": 101,
+          "quote": "A Media Access Control Layer connects the Logical Link Control layer to the physical layer of the network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "137fdc0ee106": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "Based on network circumstances, service priority, and other considerations, it calculates the optimum way to transport data from source to destination."
+        },
+        {
+          "page": 101,
+          "quote": "Routers are layer 3 devices that offer routing services inside an internetwork."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "6e7e0316f855": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "it separates it into numerous segments and assigns a sequence number to each segment, which uniquely identifies it."
+        },
+        {
+          "page": 103,
+          "quote": "The transport layer reassembles the message based on its sequence numbers after it has arrived at its destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "19823420a15f": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "Users and application processes can access network services through an application layer, which acts as a window."
+        },
+        {
+          "page": 105,
+          "quote": "Although an application layer is not an application, it performs the duties of the application layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "58111dafe819": {
+      "section": "mcq",
+      "sectionRef": "2.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "The new protocol will be above the OSI model’s Network layer, and if connection-oriented message delivery is required, it will be above the OSI model’s Transport layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "27ef12e7cfd7": {
+      "section": "mcq",
+      "sectionRef": "2.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "As a DHCP client, the machine that connects to the computer network. It makes a request to the server for the IP address."
+        },
+        {
+          "page": 110,
+          "quote": "In this situation, the internet router serves as a DHCP server."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e100a5550ad6": {
+      "section": "mcq",
+      "sectionRef": "2.2.3",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "IP stands for Internet Protocol and is a layer 3 protocol in the OSI architecture. IP makes advantage of the data link layer’s functions while also providing services to the transport layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6a6c4cf9830f": {
+      "section": "mcq",
+      "sectionRef": "2.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "This layer is responsible for the functions of the OSI model’s top three layers: Application, Presentation, and Session Layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3388be29a065": {
+      "section": "mcq",
+      "sectionRef": "2.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "It does data segmentation and sequencing. It also features an acknowledgement function and uses a flow control method to govern data flow."
+        },
+        {
+          "page": 113,
+          "quote": "It is a very effective protocol, but because of these qualities, it has a lot of overhead."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0d0c4b9f4c45": {
+      "section": "mcq",
+      "sectionRef": "2.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "It’s utilised to synchronise all of our computers’ clocks to a single common time source."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "434a7e65c8bf": {
+      "section": "mcq",
+      "sectionRef": "2.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "The datagram is sent up to the Network layer after the Network Interface layer removes the Ethernet header."
+        },
+        {
+          "page": 115,
+          "quote": "TCP (in this example) takes out the TCP header and delivers the data up to the Application layer in the Transport layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9c0b71743ed9": {
+      "section": "mcq",
+      "sectionRef": "2.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "The OSI model's network layer offers both In the TCP/IP paradigm, the Network connection-oriented and connectionless layer offers connectionless service."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "8fe4a9c2e7f4": {
+      "section": "mcq",
+      "sectionRef": "2.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 116,
+          "quote": "OSI is a protocol-independent general The TCP/IP paradigm is built on common standard that serves as a communication protocols that the Internet has grown up"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1c80491dee4a": {
+      "section": "mcq",
+      "sectionRef": "2.2.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "The OSI model explicitly specifies Services, interfaces, and protocols are services, interfaces, and protocols, as not explicitly separated in TCP/IP."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1c0cff078281": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "There is no means for sending information back to the sender (No mechanism for acknowledgement)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4f6ab13d1ca6": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "The start bit is usually ‘0,’ whereas the end bit is usually ‘1.’"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "014226850e31": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 123,
+          "quote": "Only one data byte may be transferred at a time, and messages are delivered at unpredictable intervals."
+        },
+        {
+          "page": 123,
+          "quote": "For instance, data entered into a computer using a keyboard."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d35b11a60121": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 124,
+          "quote": "We need n-transmission lines for n-bits. As a result, the network becomes more complicated, yet the transmission speed remains high."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "96edc0a0de04": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "However, the signal on separate cables might take different times, and so not all bits are received at the same time, necessitating a waiting interval for synchronisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f5f4372ff9a2": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "Furthermore, because more pins are required, the ports and slots become bigger, making it unsuitable for tiny, embedded devices."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4c5e3cd8b608": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "Furthermore, because there are no nearby parallel lines, the signal is not influenced by problems like cross talk and interference from adjoining lines"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "256fbdc84e35": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 129,
+          "quote": "It’s made up of two simplex lines that can transmit data in both directions at the same time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "40267c694446": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 131,
+          "quote": "When a different bit is detected, NRZ-L changes voltage level, whereas NRZ-I changes voltage when a 1 is found."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9282c804e97d": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "Bit 1 is represented by varying positive and negative voltages, whereas binary 0 is represented by zero voltage."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2ffb16b2d9a8": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 132,
+          "quote": "In even-parity, for example, one parity bit is inserted to make the frame’s count of 1s even."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "866f0bc30aab": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "Slash notation, mB/nB, is used to indicate block coding. Where n > m, an m-bit block is replaced by an n-bit block."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "213662b8d0f5": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "The sample rate must be at least two times the signal’s maximum frequency, according to the Nyquist Theorem."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "26d6cccce6c2": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "The quantisation is carried out between the maximum and least amplitude values. Approximation of the immediate analogue value called quantisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "571fc2dd4c2e": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 133,
+          "quote": "Three phases are\ninvolved in block coding: division, substitution, and combination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d8ae18ef623d": {
+      "section": "brief",
+      "sectionRef": "2.1.1",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "Data communication is the process of sending data or information between two devices across a transmission channel, such as a computer network."
+        },
+        {
+          "page": 79,
+          "quote": "The following four key factors determine the efficacy of any data transmission system:"
+        },
+        {
+          "page": 79,
+          "quote": "It’s the route that the communication takes to go from sender to recipient. It can be wired or wireless, and both have several variants."
+        },
+        {
+          "page": 80,
+          "quote": "When someone gives data (the sender), it must also be intelligible by the recipient; otherwise, the data is useless."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "aa854d31f85d": {
+      "section": "brief",
+      "sectionRef": "2.1.5",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "10Base5, often known as Thicknet, was the initial version of Ethernet technology.\nUntil 10Base2 Thinnet was introduced in the 1980s, the industry utilised Thicknet."
+        },
+        {
+          "page": 87,
+          "quote": "Fast Ethernet boosts regular Ethernet speeds to 100 Mbps, while Gigabit\nEthernet boosts speeds to 1,000 Mbps."
+        },
+        {
+          "page": 88,
+          "quote": "Fast Ethernet technology evolved in the mid-1990s, achieving its design aims of\nimproving standard Ethernet performance while avoiding the need to fully re-cable\nexisting Ethernet networks."
+        },
+        {
+          "page": 87,
+          "quote": "10 Gigabit Ethernet (10,000 Mbps) networks\nare presently powering the networks of some enterprises, data centres, and Internet2\nentities"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "a80e86388047": {
+      "section": "brief",
+      "sectionRef": "2.1.7",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "Protocol layering is a strategy for simplifying networking designs by splitting them\ninto functional levels and assigning protocols to accomplish the tasks of each tier."
+        },
+        {
+          "page": 91,
+          "quote": "Simple protocols with a few well-defined duties are the result of protocol stacking.\nThe protocols can then be put together to form a functional whole."
+        },
+        {
+          "page": 94,
+          "quote": "Prevents changes in technology or capabilities in one layer from affecting layers\n                above and below."
+        },
+        {
+          "page": 94,
+          "quote": "The higher-level layers cannot control all aspects of the lower layers, so they cannot\n                change the transfer system if it is beneficial"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2e7e375e72f5": {
+      "section": "brief",
+      "sectionRef": "2.2.1",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "It is in charge of transmitting packets to the Network layer of the receiving device."
+        },
+        {
+          "page": 101,
+          "quote": "A Media Access Control Layer connects the Logical Link Control layer to the physical layer of the network."
+        },
+        {
+          "page": 101,
+          "quote": "The header and trailer are added to the frame by the Data link layer. The hardware destination and source addresses are included in the frame header."
+        },
+        {
+          "page": 101,
+          "quote": "data link layer protocols are used to determine which device has control of the channel at any particular time."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "bf450b711db8": {
+      "section": "brief",
+      "sectionRef": "2.2.4",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "In the OSI model, this layer is a mix of the Data Link Layer and the Physical Layer."
+        },
+        {
+          "page": 112,
+          "quote": "This layer performs the same duties as the Network layer of the OSI model."
+        },
+        {
+          "page": 113,
+          "quote": "This layer is similar to the OSI model’s transport layer. It is in charge of end-to-end communication and error-free data transfer."
+        },
+        {
+          "page": 113,
+          "quote": "This layer is responsible for the functions of the OSI model’s top three layers: Application, Presentation, and Session Layer."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "790cedd23bca": {
+      "section": "brief",
+      "sectionRef": "2.3.1",
+      "evidence": [
+        {
+          "page": 122,
+          "quote": "The synchronous transmission mode is a method of communication in which bits are transferred one after the other without any pauses or start/stop bits."
+        },
+        {
+          "page": 123,
+          "quote": "Only one data byte may be transferred at a time, and messages are delivered at unpredictable intervals."
+        },
+        {
+          "page": 123,
+          "quote": "As of the gaps between separate blocks of data, data transmission may be slower."
+        },
+        {
+          "page": 135,
+          "quote": "transmission offers the advantage of fast speed and does not have the overhead of additional header and footer bits compared to that of asynchronous transmission."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "0f54cf32d2aa": {
+      "section": "brief",
+      "sectionRef": "2.3.4",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "There are two ways to do it: line coding and block coding. Line coding is required for all communications, but block coding is optional."
+        },
+        {
+          "page": 132,
+          "quote": "Positive, negative, and zero voltage levels are used in bipolar encoding."
+        },
+        {
+          "page": 133,
+          "quote": "Where n > m, an m-bit block is replaced by an n-bit block. Three phases are involved in block coding: division, substitution, and combination."
+        },
+        {
+          "page": 133,
+          "quote": "Pulse Code Modulation is used to transform analogue waves into digital data (PCM)."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "36758f27ad0d": {
+      "section": "case_study",
+      "sectionRef": "2.1.5",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "In Ethernet\nnetworking, a repeater connects numerous cables and enables for longer distances to\nbe covered."
+        },
+        {
+          "page": 89,
+          "quote": "A bridge device connects an Ethernet network to another form of network,\nsuch as a wireless network."
+        },
+        {
+          "page": 88,
+          "quote": "When these so-called collisions happen, both\n             transmissions fail, forcing both transmitting devices to retransmit."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "90d7ad5af4a3": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "In Ethernet\nnetworking, a repeater connects numerous cables and enables for longer distances to\nbe covered."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "9f19d779483b": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "A bridge device connects an Ethernet network to another form of network,\nsuch as a wireless network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "eb6fb94305f9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "Fast Ethernet boosts regular Ethernet speeds to 100 Mbps, while Gigabit\nEthernet boosts speeds to 1,000 Mbps."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ee4534c57d47": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "When these so-called collisions happen, both\n             transmissions fail, forcing both transmitting devices to retransmit."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9597e9bd7039": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "However, it’s\n             feasible that two devices will execute this test at roughly the same time and broadcast\n             at the same time."
+        },
+        {
+          "page": 88,
+          "quote": "To calculate the\n             suitable waiting duration between retransmissions, Ethernet employs an algorithm\n             based on random delay times."
+        },
+        {
+          "page": 89,
+          "quote": "Instead, they employ the full-duplex Ethernet\nprotocol, which allows for simultaneous sending and receiving between two points\nwithout the need for listening."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "76748092f227": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 89,
+          "quote": "The reach of Ethernet cables is restricted, and small spans (as little as 100"
+        },
+        {
+          "page": 89,
+          "quote": "A bridge device connects an Ethernet network to another form of network,\nsuch as a wireless network. An Ethernet hub is a common form of repeater equipment."
+        },
+        {
+          "page": 87,
+          "quote": "10 Gigabit Ethernet (10,000 Mbps) networks\nare presently powering the networks of some enterprises, data centres, and Internet2\nentities, despite the fact that they aren’t available to the typical consumer."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "c9e3482e7787": {
+      "section": "case_study",
+      "sectionRef": "2.2.1",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "When transferring data in a series, the session layer inserts certain checkpoints."
+        },
+        {
+          "page": 105,
+          "quote": "Different computers employ different encoding methods, and the presentation layer is in charge of ensuring compatibility between them."
+        },
+        {
+          "page": 103,
+          "quote": "data must be sent from source to destination not just from one machine to another, but also from one process to another."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "dc0db0f33f33": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "If a data transmission fault happens in the midst of the process, the transmission will be restarted from the checkpoint."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "59719e08e890": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "Encryption: To guarantee privacy, encryption is required. Encryption is the process of changing information sent by the sender into a different format"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e4903dec2102": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "The transport layer inserts a header with the service-point address, also known as a port address."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fa7685c94a66": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "data link layer protocols are used to determine which device has control of the channel at any particular time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "111075778e06": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "The Session layer is responsible for establishing, maintaining, and synchronising communication between devices."
+        },
+        {
+          "page": 104,
+          "quote": "If a data transmission fault happens in the midst of the process, the transmission will be restarted from the checkpoint."
+        },
+        {
+          "page": 105,
+          "quote": "Different computers employ different encoding methods, and the presentation layer is in charge of ensuring compatibility between them."
+        },
+        {
+          "page": 105,
+          "quote": "Encryption: To guarantee privacy, encryption is required. Encryption is the process of changing information"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2acc468fa0e8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "The network layer’s job is to send data from one computer to another, while the transport layer’s job is to get the information to the right process."
+        },
+        {
+          "page": 102,
+          "quote": "Routing is a significant component of the network layer that identifies the best optimum path from the source to the destination among many paths."
+        },
+        {
+          "page": 101,
+          "quote": "Error control is accomplished by adding a computed value CRC (Cyclic Redundancy Check) to the Data Link Layer’s trailer"
+        },
+        {
+          "page": 103,
+          "quote": "it separates it into numerous segments and assigns a sequence number to each segment"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "216f2e0ec357": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "Data delivery: Data must be supplied to the relevant user and destination."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "0b0a3bad61e0": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "Timeliness: Audio and video data must be supplied without delay in a timely way; this is known as real-time data transmission."
+        },
+        {
+          "page": 79,
+          "quote": "Jitter: This is the time difference between packet arrivals."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4dc4a6c57e84": {
+      "section": "mcq",
+      "sectionRef": "2.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 82,
+          "quote": "When compared to twisted pair, this cable transmits data better but is more costly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "56a9705bd8a2": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "The abstract model, as specified in OSI 7498 and its subsequent addenda, has affected Internet protocol development more than any other part of OSI."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9b6047222a21": {
+      "section": "mcq",
+      "sectionRef": "2.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "It is concerned with sending raw pieces of data through a physical media."
+        },
+        {
+          "page": 106,
+          "quote": "The frame that is used to enclose data is being formatted."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "61999c373633": {
+      "section": "mcq",
+      "sectionRef": "2.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "Service and logical network addresses are two types of addresses. Routing. Switching packets."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    }
+  }
+}
