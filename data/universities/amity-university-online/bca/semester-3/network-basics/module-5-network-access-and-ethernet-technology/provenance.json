@@ -4,7 +4,7 @@
     "sha256": "6679dc1e13bf4dc386d7d9ec8238c30d0fe63799820af9ddac30f48050778ebd",
     "pages": 343
   },
-  "generatedAt": "2026-12-07T23:57:14.921Z",
+  "generatedAt": "2026-12-08T04:06:45.119Z",
   "generator": "generate-questions skill + qb",
   "items": {
     "3a1aed222a72": {
@@ -2710,6 +2710,216 @@
         "clarity": 5,
         "distractors": 4,
         "depth": 4
+      }
+    },
+    "a28fc10b5df7": {
+      "section": "mcq",
+      "sectionRef": "5.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 304,
+          "quote": "Otherwise, it waits for a period of back-off before restarting the process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d455aa4d0a18": {
+      "section": "mcq",
+      "sectionRef": "5.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 278,
+          "quote": "because of the increased complexity at the sender and receiver, and since each frame must be recognised separately, this approach is employed less frequently"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2439cdd99a57": {
+      "section": "mcq",
+      "sectionRef": "5.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 280,
+          "quote": "then complements it. The received frames are accepted if the result is zero; else, they are discarded."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "9098a140f5cb": {
+      "section": "mcq",
+      "sectionRef": "5.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 286,
+          "quote": "Stop and Wait ARQ uses Window Size 1 for Sliding Window Protocol."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "71a513be73c9": {
+      "section": "mcq",
+      "sectionRef": "5.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 292,
+          "quote": "Random access methods give all connected nodes the same priority. If the transmission channel is idle, any node can send data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9f191b91d315": {
+      "section": "mcq",
+      "sectionRef": "5.2.9",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 297,
+          "quote": "Everyone may attempt for each space like aloha if there isn’t a lot of traffic. Only a small number of people may compete for each slot when there is a lot of"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0eb3ab1bfff6": {
+      "section": "mcq",
+      "sectionRef": "5.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 302,
+          "quote": "a 32-bit data hash code that is formed by combining the Destination Address, Source Address, Length, and Data fields."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b03e556fd78b": {
+      "section": "mcq",
+      "sectionRef": "5.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 301,
+          "quote": "allows the sender and receiver to synchronise their bits."
+        },
+        {
+          "page": 302,
+          "quote": "SFD denotes the start of the frame’s future bits, which is the destination address."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "43bff18b366b": {
+      "section": "mcq",
+      "sectionRef": "5.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 312,
+          "quote": "The source node sends out a signal that is transmitted across the Bus cable to all of the other nodes."
+        },
+        {
+          "page": 312,
+          "quote": "If the MAC Address or IP Address of the receiver matches, the signal can be accepted"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b29c5dad3375": {
+      "section": "mcq",
+      "sectionRef": "5.4.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 326,
+          "quote": "they do not check the frame’s payload field. As a result, they can assist in the switching of any type of packet from the network layer above."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4d9d70c2b267": {
+      "section": "mcq",
+      "sectionRef": "5.4.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 326,
+          "quote": "Filtering: It is the switch function that determines whether a frame should be forwarded to some interface or should just be dropped."
+        },
+        {
+          "page": 326,
+          "quote": "Forwarding: It is the switch function that determines the interfaces to which a frame should be directed"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
       }
     }
   }

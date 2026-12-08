@@ -1560,5 +1560,148 @@ export const mcq: MCQ[] = [
     ],
     "answer": "Transmission time halves and propagation time is unchanged",
     "explanation": "**Transmission time** is message size divided by bandwidth, while **propagation time** depends on distance and propagation speed."
+  },
+  {
+    "question": "In CSMA/CA, the timer started after sending a frame expires and no acknowledgement has arrived. What does the station do?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Drops the frame after this single unsuccessful attempt",
+      "Resends the frame at once without sensing the channel",
+      "Treats the frame as delivered and sends the next one",
+      "Waits for a back-off period and restarts the process"
+    ],
+    "answer": "Waits for a back-off period and restarts the process",
+    "explanation": "Without a timely acknowledgement the station waits a **back-off** period before starting the procedure again."
+  },
+  {
+    "question": "A designer of a very simple device accepts extra retransmissions and chooses Go-Back-N ARQ over Selective Repeat ARQ. What best justifies the choice?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Selective Repeat needs more complex sender and receiver logic",
+      "Selective Repeat makes the sender stop and wait after each frame",
+      "Selective Repeat cannot be used along with a sliding window",
+      "Selective Repeat resends more frames after every single error"
+    ],
+    "answer": "Selective Repeat needs more complex sender and receiver logic",
+    "explanation": "**Selective Repeat** retransmits less but adds complexity at both ends, since each frame must be recognised separately."
+  },
+  {
+    "question": "A checksum receiver adds the incoming segments and the checksum in 1’s complement arithmetic and gets the 4-bit sum 1111. What does it do next?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Complements it to 0000 and discards the data",
+      "Complements it to 0000 and accepts the data",
+      "Keeps it as 1111 and accepts the data",
+      "Keeps it as 1111 and discards the data"
+    ],
+    "answer": "Complements it to 0000 and accepts the data",
+    "explanation": "The receiver **complements** the sum; 1111 becomes 0000, and a **zero** result means the data is accepted."
+  },
+  {
+    "question": "A sliding window ARQ sender is configured with a window size of 1. Which behaviour does it then show?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It behaves as Stop-and-Wait ARQ",
+      "It buffers several later frames while resending one",
+      "It sends frames continuously without any acknowledgement",
+      "It behaves as rate-based flow control"
+    ],
+    "answer": "It behaves as Stop-and-Wait ARQ",
+    "explanation": "**Stop-and-Wait ARQ** is the sliding window protocol with window size 1: one frame is sent, then the sender waits."
+  },
+  {
+    "question": "On a certain network all nodes have the same priority, and any node with data sends as soon as the channel is idle, following no set order. Which category of multiple access protocol is in use?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Controlled access",
+      "Static channel allocation",
+      "Channelization",
+      "Random access"
+    ],
+    "answer": "Random access",
+    "explanation": "**Random access** gives every node equal priority and imposes no timing or sequence; controlled access first establishes which station has authority to send."
+  },
+  {
+    "question": "How does the adaptive tree walk protocol change the competition for a slot as traffic grows?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It lets fewer stations compete for each slot",
+      "It gives every station its own slot in each round",
+      "It lets all stations compete but lengthens each slot",
+      "It lets more stations compete for each slot"
+    ],
+    "answer": "It lets fewer stations compete for each slot",
+    "explanation": "With little traffic every station may try, as in ALOHA; under **heavy traffic** only a **small number** may compete for each slot."
+  },
+  {
+    "question": "Noise corrupts one bit in each of several IEEE 802.3 frames. In which case is the damaged part outside what the CRC value is computed from?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "The bit lies in the source address",
+      "The bit lies in the length field",
+      "The bit lies in the destination address",
+      "The bit lies in the preamble"
+    ],
+    "answer": "The bit lies in the preamble",
+    "explanation": "The **CRC** is formed from the destination address, source address, length and data fields, not the preamble."
+  },
+  {
+    "question": "How do the roles of the preamble and the start of frame delimiter (SFD) differ in an IEEE 802.3 frame?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Preamble lets the receiver synchronise; SFD marks that the address comes next",
+      "Preamble carries the destination address; SFD carries the source address",
+      "Preamble detects damaged frames; SFD pads frames that are too short",
+      "Preamble marks that the address comes next; SFD lets the receiver synchronise"
+    ],
+    "answer": "Preamble lets the receiver synchronise; SFD marks that the address comes next",
+    "explanation": "The **preamble** lets the receiver lock on and synchronise bits, while the **SFD** signals that the destination address follows."
+  },
+  {
+    "question": "In a bus LAN, PC-A transmits a message meant for PC-C. What happens at PC-B, which is attached to the same cable?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It must hold a token before the signal can pass it",
+      "The signal never reaches it, as the cable delivers only to PC-C",
+      "The signal reaches it, but it does not accept the message",
+      "It accepts the message and then forwards it to PC-C"
+    ],
+    "answer": "The signal reaches it, but it does not accept the message",
+    "explanation": "On a **bus** the signal is carried to all nodes, and it is accepted only where the receiver’s **MAC or IP address** matches."
+  },
+  {
+    "question": "Why can a data link layer bridge carry many different kinds of network layer packets?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "It does not examine the payload of the frame",
+      "It translates each payload into a common protocol",
+      "It keeps a separate routing table for each protocol",
+      "It rebuilds each packet with a new network address"
+    ],
+    "answer": "It does not examine the payload of the frame",
+    "explanation": "A bridge moves frames hop by hop and **does not check the payload**, so the network layer protocol inside does not matter."
+  },
+  {
+    "question": "A switch receives one frame and decides it should be dropped. For another frame, it picks the outgoing interface and moves the frame there. Which switch functions are these, in order?",
+    "codeBlock": "",
+    "language": "",
+    "options": [
+      "Routing, then forwarding",
+      "Forwarding, then filtering",
+      "Filtering, then routing",
+      "Filtering, then forwarding"
+    ],
+    "answer": "Filtering, then forwarding",
+    "explanation": "**Filtering** decides whether a frame is passed on or dropped; **forwarding** chooses the interface and moves the frame to it."
   }
 ];
