@@ -1,0 +1,1865 @@
+{
+  "source": {
+    "pdf": "cyber-and-information-security.pdf",
+    "sha256": "3b875275e1e60b31f51f337679e0f030010864aeecd60a9060772c96ef6e0234",
+    "pages": 328
+  },
+  "generatedAt": "2026-12-08T04:27:36.887Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "55130ed10e5a": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "The term “integrity” refers to the accuracy and completeness of data. This means that data cannot be altered without permission."
+        },
+        {
+          "page": 8,
+          "quote": "updated to reflect the individual’s status as JOB LEFT so that data is comprehensive and accurate"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d4ff675c01e3": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "The capacity to access our data when we need it is referred to as availability. A power outage, operating system or application difficulties"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "619c8d9adced": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "computer security seeks to keep a system running as it should (as defined by security policies), whereas computer forensics (particularly network or intrusion forensics) aims to explain how a policy was broken."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "decd74158d3f": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Security rules and processes that manage user behaviour, such as how users are verified, their level of access, and how IT staff members apply changes to the infrastructure, are referred to as administrative security controls."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7a5a47def657": {
+      "section": "mcq",
+      "sectionRef": "1.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "You may for example, give administrators complete network access but prohibit them access to certain confidential folders or prevent their personal devices from connecting to the network."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bafec48ff06b": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "The credit-card details are stored in the merchant computer’s database when the credit-card details are received and validated in order to execute the order and later obtain payments."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5a2bd4ed568a": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "For criminals, the speed of computers makes many attacks worthwhile."
+        },
+        {
+          "page": 13,
+          "quote": "They are very efficient and content when performing normal, mundane, and repetitive chores."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "86f5913be343": {
+      "section": "mcq",
+      "sectionRef": "1.1.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "Collecting information about people and then (mis)using it has become a major issue in recent years. Data mining programmes collect, process, and tabulate"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "3773c33409f5": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "This is a logical entity at the centre of the computer system. It is primarily in charge of all decisions about access controls."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2500b0360591": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "TCB was characterised in this context as a combination of hardware, software, and firmware that enforces the system’s security policy. The higher the assurance, the smaller the TCB."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "04c03af9f096": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Objects, such as files, drives, and printers, are passive data repositories or destinations. Subjects are active entities that operate on behalf of other users, such as users, processes, or threads."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "74ec64349f2f": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "the Bell–LaPadula paradigm solely discusses information confidentiality or secrecy. It makes no mention of the issue of information integrity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2db82ca1ed68": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "A system is secure in this concept simply because no one knows about its existence or contents. This strategy will not last long because there are numerous ways for an adversary to learn about it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "77675633827f": {
+      "section": "mcq",
+      "sectionRef": "1.1.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 15,
+          "quote": "Each host’s security is enforced separately under this method. This is a fairly safe strategy, but the problem is that it is difficult to scale."
+        },
+        {
+          "page": 15,
+          "quote": "Rather than individual host security, the focus of this strategy is on controlling network access to various hosts and their services. This is a model that is both efficient and scalable."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a3bc7c97210c": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "There are two more: access control and availability, which are not specific to a message but are tied to the entire system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0f7baac226f5": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "A secret email communication sent by A to B that is accessed by C without the permission or knowledge of A and B is an example of this."
+        },
+        {
+          "page": 17,
+          "quote": "Interception is the term for this type of attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "e1cd05a35ed5": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "A real-life example would be a user C impersonating user A and sending a funds transfer request to bank B (from A’s account to C’s account)."
+        },
+        {
+          "page": 18,
+          "quote": "This concept is depicted in the diagram below. Fabrication is the term for this type of attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1c22f424d74a": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "B would like to know that the cheque was written by A and not by someone impersonating A."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "64a0d938487d": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "External consistency— Ensures that the data in the database is accurate and consistent with reality."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "3f23c2f405df": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "Preventing authorised users from making inadvertent or unauthorised changes to data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b66591df3913": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "Role management is concerned with the user side (which users are allowed to do what), whereas rule management is concerned with the resources side"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ee1e7f9c08ec": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "A subset of an access-control matrix is an Access Control List (ACL)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "87b1b0e2cbc2": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "Property: This is where we discover who owns the data. We also discuss who has authority over access."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3c0aa497de8e": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "security services implement security regulations and are implemented by security mechanisms."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "248cbda5969e": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Second, the service must ensure that the connection is not disrupted in such a way that a third party can impersonate one of the two legitimate parties"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "027b5314ba0d": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "Peer entity authentication: Allows the identification of a peer entity in an association to be verified."
+        },
+        {
+          "page": 21,
+          "quote": "ensure that an entity isn’t attempting a masquerade or an unauthorised replay of a previously established connection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5eabf8211787": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "It does not give any protection against data unit duplication or change."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "316f5b190602": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "ensures that messages are received exactly as they were sent, with no duplicate,"
+        },
+        {
+          "page": 22,
+          "quote": "deals with individual messages without respect for the greater context."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4a4879c69f74": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "when a communication is received, the sender can demonstrate that the message was received by the supposed receiver."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "057eaac53fe8": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "It is reliant on proper system resource management and control, as well as access control and other security services."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "773008e68f34": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 22,
+          "quote": "An attempt to gain unauthorised access to information resources or services, or to injure or damage information systems, is referred to as a security attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6d7e4bf435f6": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 23,
+          "quote": "When breaches are linked to unlawful access to confidential data, they discovered a significantly significant unfavourable market reaction. Other forms of security breaches, on the other hand, elicited no substantial market reaction"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4cfe371f220a": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "Taking a client’s IP address and impersonating the customer in order to entice you into submitting sensitive information or money."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "513dae12bdb0": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "A distributed-denial-of-service (DDoS) attack uses botnets to seize devices and deliver traffic from many sources to bring a network down."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b2eeaf9ef273": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "DDoS attacks, on the other hand, might be used as a smokescreen for other attacks taking place behind the scenes."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "6313c9aa5f1e": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 24,
+          "quote": "Spear phishing, on the other hand, is focused on a single individual. The hacker may have undertaken research on the recipient prior to spear phishing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4edc37703a46": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "Logic bombs are malicious software programmes that are launched in response to a certain event, such as a date and time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d8993f0f344f": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "They can be flaws in the system’s hardware or software, as well as flaws in the policies and processes in place, as well as flaws in the system’s users."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "044f900beb11": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "To reduce this risk, create a patch management schedule that ensures all new system patches are applied as soon as they are issued."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "cf6660ef3337": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "When the software is allowed to write more data into the buffer than the memory allotment allows, the problem arises."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "906064e14198": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "A semi colon will be injected by the malicious attacker, indicating the conclusion of one instruction and the beginning of another"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "f542fca6c331": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 29,
+          "quote": "Directory traversal vulnerabilities occur when file paths are not checked due to incorrect input validation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "85103b6087e7": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "The attacker will either retrieve the data or alter the client credentials to remove the need for authentication."
+        },
+        {
+          "page": 30,
+          "quote": "attackers can modify data after the check has been done or totally remove client-side checks from the system."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "63eb75c09bb9": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "Attacks on critical infrastructure are frequently caused by poorly designed networks that do not employ a defense-in-depth strategy. The lack of several levels of security and the usage of flat networks with no perimeters or zones"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "fa75e4b28126": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "The majority of unstructured threats are made up of novice hackers who use readily available hacking tools like shell scripts and password crackers."
+        },
+        {
+          "page": 33,
+          "quote": "Even unstructured threats that are merely used to test and challenge a hacker’s abilities can cause significant damage to an organisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9548f06b392b": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 33,
+          "quote": "When someone having an account on a server or physical access to the network has allowed access to the network, internal dangers exist."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "0c556c9a9c06": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "Risk, in a broader sense, is the likelihood of an event resulting in certain losses"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2e3ee6151e2b": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "To retrieve sensitive information, malicious third parties modify SQL “queries”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "346eabc087aa": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "occur when a group infects websites that a specific organisation frequently visits."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b7011d2da52d": {
+      "section": "mcq",
+      "sectionRef": "1.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "Trojan malware disguises itself as genuine software in order to deliver its payload."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4724047dbe22": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "Because passive attacks do not affect the data, they are extremely difficult to detect."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "28bbb8340a89": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "The adversary might track the location and identity of communicating hosts, as well as the frequency and length of messages sent and received."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ba6212c801d8": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 37,
+          "quote": "Sensitive or confidential information may be contained in a phone conversation, an electronic mail message, or a transmitted file."
+        },
+        {
+          "page": 37,
+          "quote": "We want to keep the substance of these transmissions hidden from an adversary."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2683a1d9002a": {
+      "section": "mcq",
+      "sectionRef": "1.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "A replay attack involves a user capturing a sequence of events or data units and re-sending them."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b922f6cdc334": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "A security model is a statement that lays out the requirements for properly supporting and implementing a certain security policy."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1c726732390f": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Pervasive security mechanisms: Mechanisms that are independent of any OSI security service or protocol layer."
+        },
+        {
+          "page": 39,
+          "quote": "Some OSI security services may be provided by including it into the relevant protocol layer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "a81e8140351b": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Traffic Padding: Traffic Padding is the practice of inserting bits into gaps in a data stream to thwart traffic analysis."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2b75eae66443": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "allows the data unit’s recipient to prove the data unit’s source and integrity, as well as defend against forging"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "81e2ec66c724": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Routing Control: Allows the selection of certain physically secure paths for specific data, as well as routing adjustments, particularly when a security breach is detected."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e235a947b767": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "On the information to be sent, a security-related transformation is performed."
+        },
+        {
+          "page": 41,
+          "quote": "Some top-secret information shared by the two protagonists and, hopefully, unknown to the adversary."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0053cff79b61": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "The second line of defence consists of a number of internal controls that monitor activities and analyse saved data in an attempt to detect the existence of undesirable intruders"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1f570196cd9b": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Service threats: Exploit service weaknesses in computers to prevent genuine users from using them."
+        },
+        {
+          "page": 41,
+          "quote": "Information access threats: Intercept or change data on behalf of users who are not supposed to have access to it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "991bbec0142c": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "The IESG makes the choice of which RFCs become Internet standards, based on the IETF’s proposal."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "1c810d132c66": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "During the six-month term, if the draught has not progressed to the status of an RFC, it is removed from the directory."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "bfa14468f7eb": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "The emphasis on operating experience here is a fundamental difference between these criteria and those used for international standards from the ITU."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "75066a429752": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "A specification must have at least two independent and interoperable implementations with sufficient operating experience before it can be upgraded to Draft Standard level."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "9ab3e24cc660": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "Applicability statement (AS): An AS defines how and under what conditions one or more TSs can be used to support a specific Internet capability."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "328e8d2d37b6": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 45,
+          "quote": "An Experimental RFC can be used to publish a protocol or other specification that is not yet suitable for standardisation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "112670e30c54": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "There are a slew of RFCs that will never become Internet standards."
+        },
+        {
+          "page": 42,
+          "quote": "A document in this series could be anything from a meeting report to a standard specification"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "898669fd8b79": {
+      "section": "mcq",
+      "sectionRef": "1.1.4",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 17,
+          "quote": "Confidentiality refers to the protection of sensitive information from unauthorised disclosure."
+        },
+        {
+          "page": 17,
+          "quote": "or unintentional, such as due to the negligence or inexperience of those managing the data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "767c3b8d47a4": {
+      "section": "mcq",
+      "sectionRef": "1.1.5",
+      "level": "understand",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 21,
+          "quote": "The protection of transmitted data from passive attacks is known as confidentiality."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5e8394dc391c": {
+      "section": "mcq",
+      "sectionRef": "1.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "Stealth viruses are viruses that take control of your computer and then utilise obfuscation techniques to evade detection"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "cf0b63aba5fc": {
+      "section": "mcq",
+      "sectionRef": "1.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "Brute forcing their way into a network by guessing employee credentials is a frequent approach used by attackers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "89b9b1b3aa6d": {
+      "section": "mcq",
+      "sectionRef": "1.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "Notarization is the use of a trusted third party to ensure that a data exchange has particular qualities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9810ecce12f9": {
+      "section": "mcq",
+      "sectionRef": "1.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 44,
+          "quote": "a document must remain a Proposed Standard for at least six months and a Draft Standard for at least four months."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3789a19969c3": {
+      "section": "brief",
+      "sectionRef": "1.1.1",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Data that is stored on the network or that is in transit across, into, or out of the network is protected by technical security mechanisms."
+        },
+        {
+          "page": 11,
+          "quote": "Security rules and processes that manage user behaviour, such as how users are verified, their level of access"
+        },
+        {
+          "page": 11,
+          "quote": "Viruses, ransomware, worms, and trojans are all examples of dangerous software that antivirus and antimalware software protects against."
+        },
+        {
+          "page": 11,
+          "quote": "Firewalls operate as a barrier between untrusted external networks and your trusted internal network, as their name implies."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "20c21acd7cd7": {
+      "section": "brief",
+      "sectionRef": "1.1.4",
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "A and B would also like to ensure that the contents of the check are not tampered with"
+        },
+        {
+          "page": 17,
+          "quote": "A secret email communication sent by A to B that is accessed by C without the permission or knowledge of A and B is an example of this. Interception is the term for this type of attack."
+        },
+        {
+          "page": 18,
+          "quote": "This update is also unknown to User A. Modification is the term for this type of attack."
+        },
+        {
+          "page": 16,
+          "quote": "signature will be used by the court of law to prevent A from refuting this allegation and settling the dispute."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "4797b460b85c": {
+      "section": "brief",
+      "sectionRef": "1.1.5",
+      "evidence": [
+        {
+          "page": 20,
+          "quote": "A security service is defined by X.800 as a service offered by a protocol layer"
+        },
+        {
+          "page": 21,
+          "quote": "The protection of transmitted data from passive attacks is known as confidentiality."
+        },
+        {
+          "page": 22,
+          "quote": "Nonrepudiation forbids either the sender or the receiver from disputing a communication that has been sent."
+        },
+        {
+          "page": 22,
+          "quote": "X.800 considers availability to be a quality that can be linked to a variety of security services."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "004f9af37aa1": {
+      "section": "brief",
+      "sectionRef": "1.2.2",
+      "evidence": [
+        {
+          "page": 28,
+          "quote": "In the lack of input validation, the attacker is able to perform unwanted functions."
+        },
+        {
+          "page": 28,
+          "quote": "When the software is allowed to write more data into the buffer than the memory allotment allows, the problem arises."
+        },
+        {
+          "page": 28,
+          "quote": "Data is injected from an untrusted source, and data is part of a string that the programme executes as a command."
+        },
+        {
+          "page": 29,
+          "quote": "Critical files, such as programmes, libraries, and crucial data, can be accessed, overwritten, or created by the attacker."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a3719dbd1996": {
+      "section": "brief",
+      "sectionRef": "1.2.4",
+      "evidence": [
+        {
+          "page": 36,
+          "quote": "The publication of message contents and traffic analysis are two types of passive assaults."
+        },
+        {
+          "page": 37,
+          "quote": "As a result, while dealing with passive attacks, the emphasis is on prevention rather than detection."
+        },
+        {
+          "page": 37,
+          "quote": "Active attacks are divided into four categories: masquerade, replay, message modification, and denial of service."
+        },
+        {
+          "page": 38,
+          "quote": "Rather, the purpose is to detect active attacks and recover from any resulting disruptions or delays."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "f5808e7585e8": {
+      "section": "brief",
+      "sectionRef": "1.3.3",
+      "evidence": [
+        {
+          "page": 42,
+          "quote": "During that period, the IESG may approve the draft’s publication as an RFC (Request for Comment)."
+        },
+        {
+          "page": 43,
+          "quote": "When the IESG approves the publication of an Internet Draft document as an RFC with a Proposed Standard status, the procedure begins."
+        },
+        {
+          "page": 44,
+          "quote": "A specification must have at least two independent and interoperable implementations with sufficient operating experience before it can be upgraded to Draft Standard level."
+        },
+        {
+          "page": 44,
+          "quote": "The specification is given an STD number as well as an RFC number at this point."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "b1bad93b71f2": {
+      "section": "case_study",
+      "sectionRef": "1.2.3",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "A vulnerability is a flaw in a system that allows an adversary to compromise its information assurance."
+        },
+        {
+          "page": 31,
+          "quote": "In other words, a threat is a potential hazard that could exploit a weakness."
+        },
+        {
+          "page": 34,
+          "quote": "Risk, in a broader sense, is the likelihood of an event resulting in certain losses"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "3948a106aaa8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "In other words, a threat is a potential hazard that could exploit a weakness."
+        },
+        {
+          "page": 26,
+          "quote": "A vulnerability is a flaw in a system that allows an adversary to compromise its information assurance."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2f4a2e8e1dd9": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "Because the vulnerability has not yet been reported to the system vendor, there is no known fix."
+        },
+        {
+          "page": 27,
+          "quote": "Cybercriminals might use unpatched vulnerabilities to launch attacks and steal sensitive data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4c24b141b781": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 31,
+          "quote": "Without correctly set firewalls, unauthorised data will be able to travel between networks without being checked."
+        },
+        {
+          "page": 31,
+          "quote": "there are numerous cases of connections to and from remote facilities failing to pass through the firewall"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "3e2eafb48797": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 30,
+          "quote": "an attacker can capture usernames and passwords if it is sent over the network without adequate encryption."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "281cbe26a8b8": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "However, using this hardware and software will not protect the network against assaults."
+        },
+        {
+          "page": 27,
+          "quote": "To reduce this risk, create a patch management schedule that ensures all new system patches are applied as soon as they are issued."
+        },
+        {
+          "page": 30,
+          "quote": "Access control rules in security zones can offer an extra layer of security by limiting the amount of traffic allowed in and out of the"
+        },
+        {
+          "page": 25,
+          "quote": "Make sure you have a unique password for each of your accounts—and that each of these passwords is complex"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "4989c2c72481": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "Any danger of financial loss, disruption, or damage to an organization’s reputation resulting from a failure of its information technology systems is referred to as “cyber"
+        },
+        {
+          "page": 35,
+          "quote": "Phishing scams are an older type of assault that rely on social engineering to succeed."
+        },
+        {
+          "page": 25,
+          "quote": "Hackers can frequently guess passwords through social engineering or brute force attacks."
+        },
+        {
+          "page": 36,
+          "quote": "It limits access to features (in part or whole) unless a “ransom” is paid to third parties once it is installed."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "6c5dd8749bbe": {
+      "section": "case_study",
+      "sectionRef": "1.3.1",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "To achieve secure transmission, a trustworthy third party may be required."
+        },
+        {
+          "page": 41,
+          "quote": "Develop methods for secret information transfer and sharing."
+        },
+        {
+          "page": 38,
+          "quote": "Denial of Service (DoS) attacks try to prevent legitimate users from obtaining services for which they are qualified."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "6c3c15e987e1": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "Message modification entails some modification to the original message."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "227d23f2d5c1": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "an illegal user may submit a large number of login requests to a server using various user ids in a short period of time, flooding the network"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "7e979349526e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Alternatively, a third party may be required to arbitrate between the two parties about the legitimacy of a message transmission."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "16c6b05a16d0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "Develop methods for secret information transfer and sharing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "38b65a7f7911": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 39,
+          "quote": "allows the data unit’s recipient to prove the data unit’s source and integrity, as well as defend against forging"
+        },
+        {
+          "page": 39,
+          "quote": "Notarization: Notarization is the use of a trusted third party to ensure that a data exchange has particular qualities."
+        },
+        {
+          "page": 39,
+          "quote": "Encipherment: The application of mathematical methods to change data into a form that is difficult to understand."
+        },
+        {
+          "page": 40,
+          "quote": "Security Recovery: Responds to requests from mechanisms like event handling and management functions and performs recovery activities."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "77b00ed48475": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 41,
+          "quote": "An encryption key for example, is used in conjunction with the transformation to scramble the message before transmission and then unscramble it at the other end."
+        },
+        {
+          "page": 41,
+          "quote": "A third entity for example, could be in charge of transmitting the secret information to the two protagonists while keeping it hidden from any adversary."
+        },
+        {
+          "page": 41,
+          "quote": "Specify a protocol that the two principals will employ to achieve a certain security service by combining the security algorithm and the secret information."
+        },
+        {
+          "page": 42,
+          "quote": "The first category may be described as a gatekeeper role."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    }
+  }
+}

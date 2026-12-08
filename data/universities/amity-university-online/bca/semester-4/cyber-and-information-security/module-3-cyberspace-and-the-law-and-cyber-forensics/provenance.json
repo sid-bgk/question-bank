@@ -1,0 +1,2739 @@
+{
+  "source": {
+    "pdf": "cyber-and-information-security.pdf",
+    "sha256": "3b875275e1e60b31f51f337679e0f030010864aeecd60a9060772c96ef6e0234",
+    "pages": 328
+  },
+  "generatedAt": "2026-12-08T12:34:42.727Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "06f7f60d3e6b": {
+      "section": "mcq",
+      "sectionRef": "3.0",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "The forensic method is also used to collect data from a crashed server, failed drive, reformatted operating system (OS), or other situation when a system has unexpectedly stopped working."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8f49e21a2be8": {
+      "section": "mcq",
+      "sectionRef": "3.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "The collecting of information in a secure manner is the first step in digital forensics."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "430cbe6360dc": {
+      "section": "mcq",
+      "sectionRef": "3.0",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "Data recovery with legal compliance criteria to make the material admissible in judicial processes is essentially what computer forensics — also known as computer forensic science — is all about."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ccc67b3f7e6e": {
+      "section": "mcq",
+      "sectionRef": "3.1.1a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "System engineering skills are also crucial, ranging from business process analysis to software engineering to evaluation and testing; yet, they are insufficient because they only deal with error and mischance rather than malice."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6014e444d2b8": {
+      "section": "mcq",
+      "sectionRef": "3.1.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "There’s a mechanism: the cyphers, access controls, hardware tamper-resistance, and other gear you put together to put the policy into effect."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1eb17f0e729f": {
+      "section": "mcq",
+      "sectionRef": "3.1.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "There’s assurance: the level of trust you can put in any individual mechanism."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e9692c4a8f83": {
+      "section": "mcq",
+      "sectionRef": "3.1.1a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "Finally, there’s motivation: the motivation for those defending and maintaining the system to do their jobs well, as well as the motivation for attackers to try to circumvent your policies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7074b6ea07c4": {
+      "section": "mcq",
+      "sectionRef": "3.1.1a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "According to popular belief, software engineering ensures that certain things happen (“John can read this file”), whereas security ensures that they don’t (“The Chinese government can’t read this file”)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2aa45b7d693e": {
+      "section": "mcq",
+      "sectionRef": "3.1.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "Vulnerability avoidance: The system is built in such a way that vulnerabilities are not possible. If there isn’t a network for example, an external attack isn’t possible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7e8db33c73a2": {
+      "section": "mcq",
+      "sectionRef": "3.1.1b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 140,
+          "quote": "Exposure limitation: The system is set up in such a way that the negative implications of a successful assault are kept to a minimum. A backup policy for example, enables for the restoration of corrupted data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "441076ed6d90": {
+      "section": "mcq",
+      "sectionRef": "3.1.1b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "Modifiability: This refers to the amount of work necessary to make changes to the software’s functionalities in order to improve their efficiency."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6b7050aeb126": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 142,
+          "quote": "Security should be integrated into all phases of the SDLC under the DevSecOps development paradigm, with every department and stakeholder responsible for the system’s security."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "bd6a82b110a4": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "Its essential structure is made up of five key functions. They are responsible for identifying, protecting, detecting, responding, and recovering."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "68294a3cda80": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "Asset management, business environment, governance, risk assessment, risk management strategy, and supply chain risk management are among the categories covered by the identify function."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f3c249d4b4e6": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "protect function. Identity management and access control, awareness and training, data security, information protection processes and procedures, maintenance, and protective technology are among these categories."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "add8cc4d2355": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "In the case of a cyberattack, a security breach, or any cybersecurity catastrophe, recovery activities implement strategies for cyber resilience and maintain business continuity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "20c7a286879e": {
+      "section": "mcq",
+      "sectionRef": "3.1.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 144,
+          "quote": "They would deface websites or take down servers to irritate or simply challenge other cyber specialists to prove they could do it, not for financial gain (Hallam-Baker, 2008)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9fc16e48ad6f": {
+      "section": "mcq",
+      "sectionRef": "3.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "It is the firm’s responsibility to protect its infrastructure from theft and erasure in the cloud."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c34b369bca09": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "Activities aimed at identifying, describing, and documenting hazards and potential causes of risk are referred to as risk identification. Two factors should be kept in mind in this regard."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2b32e04bb1c6": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "recall",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "The process of discovering, assessing, evaluating, and addressing your organization’s cybersecurity hazards is known as cybersecurity risk management."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "19337f32b122": {
+      "section": "mcq",
+      "sectionRef": "3.1.1b",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 141,
+          "quote": "Accuracy: This refers to the degree to which all Software functionalities are stated without ambiguity or misinterpretation."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c66379a87e25": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "apply",
+      "kind": "check-your-understanding",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "A trademark is a symbol that distinguishes one company’s goods or services from those of other companies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "122fef429b54": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 148,
+          "quote": "to determine the current state of the protection programme (security) in an effort to identify deficiencies and even excesses, in order to make recommendations for improvement based on proven methods,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "d54593e9b338": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "they’re all aiming for the same thing: identifying security flaws, dangers, deficiencies, and even excesses, and then devising a strategy to remedy the issues"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "dccf57c18420": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "lacks previous security data (e.g., past incident reports) on which to build the baseline, he or she will be at a disadvantage and will have to start from beginning."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "fa5183ddfe99": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "Relationships with external stakeholders, as well as the appropriate sociological, legal, regulatory, and financial environment, are all part of the external context."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2c310b8acca9": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "Only by evaluating the party can one decide what assets are held, how crucial, important, or valuable they are, and how much security they require."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6dec392940b7": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "because the same risk assessment may contain different types of assets, we may need to establish multiple consequence scales, one for each type of asset."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2fbdf8b4ca04": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "there are three elements that must exist in order for there to be risk: asset, vulnerability, and threat."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "be77bce6e120": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "Burglars and careless employees are examples of human threat sources, whereas natural disasters such as lightning or flooding are examples of non-human threat sources. An example of an intangible threat source is malware."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "444797ae0f0f": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "The risk level is calculated by combining the likelihood and the consequence."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bd01ab10e90a": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "Only by evaluating the party in question can the impact or severity of an occurrence be judged."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e2b73272b5bb": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "Interviews and brainstorming sessions to acquire expert viewpoints, inspection of logs or other statistical and historical data, and utilisation of existing repositories are examples of such procedures."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "313b2eaa87ee": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "Risk analysis refers to efforts aimed at estimating and determining the magnitude of recognised risks."
+        },
+        {
+          "page": 151,
+          "quote": "Risk evaluation refers to actions that involve comparing risk analysis results to risk evaluation criteria in order to identify which hazards should be treated."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "9dd2ee8d63fb": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "Risks with similar threat sources, threats, vulnerabilities, and/or assets may be managed similarly."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f0ba1218955b": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "We might eliminate a low risk if it is very cheap to do so, even if the risk is acceptable in theory."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5c43e918532f": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "Improved intrusion detection or tighter access control for example, may reduce illegal access, but the combined effect of the two cannot be expected to equal the total of their individual effects."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2efc856eadd3": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "Accepting the risk after making an informed decision is known as risk retention."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7b97435e0f74": {
+      "section": "mcq",
+      "sectionRef": "3.1.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 151,
+          "quote": "To emphasise the fact that risks can both decrease and rise as a"
+        },
+        {
+          "page": 152,
+          "quote": "This is especially true for risk management strategies that include taking or increasing risk in order to pursue a business opportunity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ae0aa55dbc53": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "A risk management framework should be used to ensure that a risk management process is adequate, efficient, and effective. This framework, in turn, should adhere to risk management’s fundamental principles."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "248fa4960c7f": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "Review controls: analysing how successful controls are at managing risks on a regular basis, and adding or changing controls as needed"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2d18d7255673": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "Assess risk: Analyzing identified risks to determine how probable they are to have an influence on the organisation, as well as the potential impact"
+        },
+        {
+          "page": 154,
+          "quote": "Control risk: Identify strategies, procedures, technology, or other steps that can assist the organisation in reducing risk."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "fd896bef784e": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "Consequences are the negative outcomes that emerge as a result of threats exploiting vulnerabilities."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "5104ee93eb96": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "Begin by naming all of your assets and ranking them in order of significance."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "619faabf5b0f": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 155,
+          "quote": "Encryption, firewalls, threat hunting software, and engaging automation for better system efficiency are examples of technological risk mitigation strategies."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b2e5fff5d0a7": {
+      "section": "mcq",
+      "sectionRef": "3.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "change is unavoidable, so your team will need to keep an eye on things to ensure internal controls stay in line with IT risk."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "840a29286f6c": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "the Internet, websites, emails, and even electronic gadgets such as cell phones, ATM machines, and so on are all included in cyber space."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "72867ae7b249": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 157,
+          "quote": "It emphasises the publication and storage of accumulated knowledge for societal preservation and access."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1bbf8c9b0ad3": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Identity is nothing more than a set of qualities that are either inherent or given to you by someone else."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "c1f5c17f947d": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Within the digital identification architecture, there is no mechanism for determining the relationship between data in cyberspace and the real-world recipient or sender at the no-link point."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6c4d19347146": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "The no-link point simply means that there is no obligatory link between cyberspace and the actual world; nevertheless, this does not rule out the possibility of a secondary, non-mandated method of identifying identification"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ac994e8c0182": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "for those without access, link architecture is equivalent to no-link architecture."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4f7481ffa524": {
+      "section": "mcq",
+      "sectionRef": "3.2.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 159,
+          "quote": "There is no persistent link between the giver of the information and the recipient of the information with ephemeral anonymity; this is similar to anonymous leafleting."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "9fa45bfe02e8": {
+      "section": "mcq",
+      "sectionRef": "3.2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "The electronic communication of commercial documents between company partners is referred to as EDI."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a4eecd4bfbb3": {
+      "section": "mcq",
+      "sectionRef": "3.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "The four types of e governance are G2C, G2B, G2G, and G2E, in which the government transacts with the said groups electronically."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "146e1b4f29c9": {
+      "section": "mcq",
+      "sectionRef": "3.2.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 164,
+          "quote": "The penalty is either a fine of Rs 1 lakh or imprisonment for up to two years, or both."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "296117da45bc": {
+      "section": "mcq",
+      "sectionRef": "3.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "they must have a cybersecurity lawyer examine and sign off on the communication message before it is sent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6f8dcd2d0f8b": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "The state has the authority to make laws that apply to specific people and situations"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7f314ca33596": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "It is the ability of the state to bring a person or item before civil or criminal courts or administrative tribunals, whether or not the state is a party to the proceedings."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c96b6eea7895": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "A state’s law, on the other hand, can be executed by officers with the authorization of the relevant state officials. Without consent, everything from an arrest"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "97bf302250cc": {
+      "section": "mcq",
+      "sectionRef": "3.2.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 168,
+          "quote": "determining whether a court has personal jurisdiction over a person entails determining whether it would be just for the court to make a judgement against that individual."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "5031abe702b8": {
+      "section": "mcq",
+      "sectionRef": "3.2.6a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "The bill also changed the definition of “intermediary” to include telecom service providers, network service providers, internet service providers, web hosting service providers, search engines, online payment sites, online auction sites"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b6bdd5d5065c": {
+      "section": "mcq",
+      "sectionRef": "3.2.6b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "The sender’s private key is used to encrypt the hash result produced."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 5,
+        "depth": 3
+      }
+    },
+    "cc25f5cd25bd": {
+      "section": "mcq",
+      "sectionRef": "3.2.6b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "The message to be signed with a digital signature is outlined and then processed with the help of a hash function algorithm."
+        },
+        {
+          "page": 172,
+          "quote": "The Digital Signature is then added to the message, which is then sent via the internet to the recipient."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "3ccffdf01622": {
+      "section": "mcq",
+      "sectionRef": "3.2.6b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "The recipient is confident of the message’s authenticity and integrity if the sender’s message is successfully decrypted using his public key and the hash result is computed and compared"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "e406df10aaaa": {
+      "section": "mcq",
+      "sectionRef": "3.2.6b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 171,
+          "quote": "For the protection of electronic documents, the IT Act of 2000 acknowledges public key cryptography."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "7ff0381243a3": {
+      "section": "mcq",
+      "sectionRef": "3.2.6b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "The moment of dispatch is defined as the point at which an individual sends an electronic record and it enters a computer outside of the sender’s control."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "55fc77d75dcc": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "Copyright includes performing artists’ rights in their performances, phonogram makers’ rights in their recordings, and broadcasters’ rights in their radio and television shows."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "23b2ce4a4dc2": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "The expression must also be “non-utilitarian” or “non-functional” in character, which further restricts the scope of what can be protected."
+        },
+        {
+          "page": 175,
+          "quote": "utilitarian products, or products that are beneficial for work, fall under the jurisdiction of patents."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "d5554d007676": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "making technical information about the invention publicly available in the published patent document."
+        },
+        {
+          "page": 176,
+          "quote": "IP rights on confidential knowledge that can be sold or licenced are known as trade secrets."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "13914ab8701c": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "signs that are applied to items that have a specific geographical origin and that have attributes, a reputation, or features that are fundamentally due to that location."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "09ee99884403": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 177,
+          "quote": "One could argue that the core of ownership is power — the ability to prohibit others from particular actions involving the relevant entity — rather than physical control or possession."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d1c17aeeb929": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "numerous moral justifications for intellectual property were proposed, including personality-based, utilitarian, and Lockean justifications."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "be77c49adde3": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "Except for copyright, which is global in nature in the sense that it is immediately available in all countries of the Berne Convention, IPR are generally territorial or geographically based rights"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "863943a2365e": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "All intellectual property rights, with the exception of copy rights and trade secrets, must be renewed on a regular basis."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f876ed08b794": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "Licensing of trade marks on a compulsory basis is not permissible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "54290bbd66ce": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 180,
+          "quote": "the original registration and each subsequent renewal shall be for a period of not less than seven years, with the registration being renewable forever."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6e9df69a82e7": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "However, patents can only be granted to inventions that have a practical application."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4a44c0dac75d": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "and they safeguard the appearance of items. These rights are given to products that stand out because of their unique shape or pattern."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f8d6aff8f043": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "Innovating companies also have more resources to spend in the next generation of creative activities because they collect a higher percentage of the advantages of their innovative activity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e88d98a4afff": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 182,
+          "quote": "weakening intellectual property rules and enforcement forcing companies to transfer the rights to their intellectual property or technology, or stealing intellectual property outright."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "de1911bbc9a8": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 183,
+          "quote": "The ownership of a physical object differs from the ownership of the copyright embodied in the object."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c0d84493d1e0": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "The basic norm is that any IP developed by employees belongs to the corporation. The IP, on the other hand, must be created while they are employed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "812218c29553": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "They are not consensual in nature, but they have the effect of binding, in some ways, even people who have no relationship with the intellectual property owner."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "370f08ff4d1e": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 186,
+          "quote": "Because IPRs are private rights, the individual who owns the right and is harmed by the claimed infringement must seek redress."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "58644dbf638a": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "it is frequently preferable to approach the suspected infringer in a polite manner first to see if a reasonable solution can be achieved without resorting to legal remedies."
+        },
+        {
+          "page": 187,
+          "quote": "If the plaintiff fails to establish infringement, he may be held accountable for damages for the wrongful warning and subsequent action."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "302ac800407e": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "In a civil lawsuit, the defendant’s guilt may be determined on the basis of a preponderance of the evidence, while in a criminal case, the defendant’s guilt must be proven beyond a reasonable doubt."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "771d607d1d80": {
+      "section": "mcq",
+      "sectionRef": "3.3.3",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 187,
+          "quote": "When violation is serious, intentional, and on a large scale, criminal legal processes are frequently used."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "96d95a4ff63f": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 188,
+          "quote": "Counterfeiting is the act of replicating or emulating genuine items, usually to a lower quality, in order to profit from the better market worth of the mimicked product."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "19b8e1774649": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "In most cases, this is not a viable argument for commercial use of a copyrighted work."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "766438611857": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "academic use (such as teaching the material or research)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b085895357e7": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "when combined with the passage of time and other circumstances, causes prejudice to the defendant and serves as a bar in a court of equity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0e48861ba590": {
+      "section": "mcq",
+      "sectionRef": "3.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 190,
+          "quote": "permits a party to identify a registered item as a component of a more sophisticated product by its trademarked name without danger of being held accountable for infringement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "caf06e82407a": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "Each “stick” has the right to be kept by the copyright owner, to be transferred individually to one or more individuals, or to be transferred collectively to one or more people."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2f1b38686f3f": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "The basic goal of copyright is to encourage and compensate authors to create new works by providing property rights and making those works available for public enjoyment."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "fa33629fb949": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "it’s crucial to note that creators are under no duty to make their copyrighted works available."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "761a45eea49c": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "To achieve the originality criteria, a work just needs to show a minimal level of ingenuity."
+        },
+        {
+          "page": 191,
+          "quote": "There is no requirement that the work be fresh, unique, innovative, or ingenious (as under patent law)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a4331d19bbd2": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "A work must be fixed in a physical medium of expression to meet the fixation requirement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "fba05aff2ab1": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "A simple grant of the right to sell and publish the copyrighted work, on the other hand, is a publishing right, not a copyright transfer."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "92d8719260c7": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "In the case of unassigned rights, the assignor is also recognised as the Copyright owner."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4434a83fe4d7": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "Copyright Assignment/Transfer is only legitimate if it is written and signed by the assignor or their duly authorised agent or representative, according to Section 19."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5200c1524bd7": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "If the regional scope of the transfer is not specified, it would be applied across India."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8e3912b4c92b": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "the Board may revoke the transfer after receiving a complaint from the assignor and conducting such inquiry as it deems necessary."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "a19dd31692b6": {
+      "section": "mcq",
+      "sectionRef": "3.3.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 192,
+          "quote": "If the Copyright owner dies without leaving a will, the Copyright will be passed on to his or her personal representative as part of the estate."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "a50ee4bf6108": {
+      "section": "mcq",
+      "sectionRef": "3.3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 193,
+          "quote": "IP, unlike tangible property, can be licenced to multiple users in various locations at the same time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1e28b54dccc6": {
+      "section": "mcq",
+      "sectionRef": "3.3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "While patents are usually easy to find and keep track of, certain know-how isn’t."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8a3d93bb14ec": {
+      "section": "mcq",
+      "sectionRef": "3.3.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "The most typical precaution against such possible loss is a non-disclosure agreement (NDA)."
+        },
+        {
+          "page": 194,
+          "quote": "Typically, an NDA is offered as a stand-alone legal tool that comes before licence discussions."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c626037df868": {
+      "section": "mcq",
+      "sectionRef": "3.3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 194,
+          "quote": "owner of a trade secret cannot “let the cat out of the bag,” and a potential licensee will not want to “purchase a pig in a poke.”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "3b6b266fe626": {
+      "section": "mcq",
+      "sectionRef": "3.3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 181,
+          "quote": "The permission is granted for a term of ten to twenty-five years. The design must be registered either on a national level"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "83a3ed67c3ff": {
+      "section": "mcq",
+      "sectionRef": "3.3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 195,
+          "quote": "state contract law governs royalty payments for trade secrets; the principle of “freedom of contract” permits the parties to “build the criteria"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c4e720ba3ea2": {
+      "section": "brief",
+      "sectionRef": "3.0",
+      "evidence": [
+        {
+          "page": 138,
+          "quote": "Computer forensics is the use of investigation and analytical techniques to collect and preserve evidence from a specific computing equipment in a way that may be presented in court."
+        },
+        {
+          "page": 138,
+          "quote": "Computer forensics’ purpose is to conduct a structured investigation and maintain a recorded chain of evidence to determine exactly what happened on a computing device and who was accountable."
+        },
+        {
+          "page": 138,
+          "quote": "The data or system is next examined to see if it was altered, how it was altered, and who made the changes."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2f2c03f8cd0b": {
+      "section": "brief",
+      "sectionRef": "3.1.1a",
+      "evidence": [
+        {
+          "page": 139,
+          "quote": "Good security engineering necessitates the coordination of four factors. There’s policy, which outlines what you’re expected to accomplish."
+        },
+        {
+          "page": 139,
+          "quote": "There’s assurance: the level of trust you can put in any individual mechanism."
+        },
+        {
+          "page": 139,
+          "quote": "Many systems, on the other hand, fail because their creators safeguard the wrong things, or the correct things in the wrong way."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "5e6e9495c5ef": {
+      "section": "brief",
+      "sectionRef": "3.1.3",
+      "evidence": [
+        {
+          "page": 143,
+          "quote": "The NIST Cybersecurity Framework (NIST CF) for example, is a set of standards and best practices. Its essential structure is made up of five key functions."
+        },
+        {
+          "page": 143,
+          "quote": "Cybersecurity teams must have a comprehensive awareness of the company’s most valuable assets and resources."
+        },
+        {
+          "page": 143,
+          "quote": "Anomalies and occurrences, continuous security monitoring, and early detection methods are all examples of detect categories."
+        },
+        {
+          "page": 144,
+          "quote": "In the case of a cyberattack, a security breach, or any cybersecurity catastrophe, recovery activities implement strategies for cyber resilience and maintain business continuity."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "d620a1c5613c": {
+      "section": "brief",
+      "sectionRef": "3.1.6",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "The context establishment step is the first stage in preparing for the following activities, and it entails documenting both the external and internal context relevant to the assessment in issue."
+        },
+        {
+          "page": 151,
+          "quote": "The risk level is calculated by combining the likelihood and the consequence."
+        },
+        {
+          "page": 151,
+          "quote": "Risk evaluation refers to actions that involve comparing risk analysis results to risk evaluation criteria in order to identify which hazards should be treated."
+        },
+        {
+          "page": 152,
+          "quote": "Risk treatment can be divided into four categories: risk reduction, risk retention, risk avoidance, and risk sharing."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "6d8394d2647b": {
+      "section": "brief",
+      "sectionRef": "3.2.1",
+      "evidence": [
+        {
+          "page": 158,
+          "quote": "Within the digital identification architecture, there is no mechanism for determining the relationship between data in cyberspace and the real-world recipient or sender at the no-link point."
+        },
+        {
+          "page": 158,
+          "quote": "This suggests that verifying the real-world identity of the sender and receiver of data in cyberspace is a requirement of the architecture."
+        },
+        {
+          "page": 159,
+          "quote": "for those without access, link architecture is equivalent to no-link architecture."
+        },
+        {
+          "page": 159,
+          "quote": "Both types of anonymity are useful in certain situations, but persistent anonymity is more likely to be effective in general."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "ab002beefc22": {
+      "section": "brief",
+      "sectionRef": "3.2.5",
+      "evidence": [
+        {
+          "page": 167,
+          "quote": "Because a transaction in cyberspace involves three parties: the user, the service provider, and the person/business with whom the transaction is conducted"
+        },
+        {
+          "page": 167,
+          "quote": "there are three types of jurisdiction. These are prescriptive jurisdiction, adjudicative jurisdiction, and enforcement jurisdiction."
+        },
+        {
+          "page": 168,
+          "quote": "there may be instances where the state has the authority to prescribe but not the authority to adjudicate."
+        },
+        {
+          "page": 168,
+          "quote": "The legislation that rules the court must provide it authority to assert jurisdiction over the parties to the case"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "a27e42e1b9eb": {
+      "section": "brief",
+      "sectionRef": "3.2.6b",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "The sender’s private key is used to encrypt the hash result produced."
+        },
+        {
+          "page": 172,
+          "quote": "When the message is received at the receiver’s end, he decrypts it using the sender’s public key."
+        },
+        {
+          "page": 173,
+          "quote": "The Controller’s responsibilities include overseeing the activities of the Certifying Authorities, defining their roles, certifying their keys, establishing standards for them"
+        },
+        {
+          "page": 173,
+          "quote": "individual can also apply to the Controller for a licence to issue Electronic Signature Certificates in India"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "8a45a18dcdaf": {
+      "section": "brief",
+      "sectionRef": "3.3.2",
+      "evidence": [
+        {
+          "page": 178,
+          "quote": "These are monopoly rights, which means that no one can use them without the permission of the right holder."
+        },
+        {
+          "page": 178,
+          "quote": "IPR are generally territorial or geographically based rights"
+        },
+        {
+          "page": 179,
+          "quote": "It establishes minimum criteria for the protection and enforcement of intellectual property rights in member nations"
+        },
+        {
+          "page": 179,
+          "quote": "India, as a developing country, has a five-year transition time (from January 1, 1995) to implement the Agreement’s terms (until January 1, 2000)."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "8a7808b2f769": {
+      "section": "brief",
+      "sectionRef": "3.3.4",
+      "evidence": [
+        {
+          "page": 189,
+          "quote": "The defendant has the ability to demonstrate and establish that the owner’s copyright is void."
+        },
+        {
+          "page": 189,
+          "quote": "According to the fair use concept, a copyrighted work must be used in a valid and legal manner that does not infringe on the holder’s rights."
+        },
+        {
+          "page": 190,
+          "quote": "Only used by a court where a plaintiff who is ordinarily entitled to relief has acted in such a way that the public interest in punishing the plaintiff outweighs"
+        },
+        {
+          "page": 190,
+          "quote": "This is only true if the party does not mislead the public into believing the goods being offered is legitimately marketed by the trademark owner."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 4
+      }
+    },
+    "a3521dd7de99": {
+      "section": "brief",
+      "sectionRef": "3.3.5",
+      "evidence": [
+        {
+          "page": 191,
+          "quote": "A work must be fixed in a physical medium of expression to meet the fixation requirement."
+        },
+        {
+          "page": 191,
+          "quote": "To achieve the originality criteria, a work just needs to show a minimal level of ingenuity."
+        },
+        {
+          "page": 192,
+          "quote": "Copyright Assignment/Transfer is only legitimate if it is written and signed by the assignor or their duly authorised agent or representative"
+        },
+        {
+          "page": 192,
+          "quote": "the Board may revoke the transfer after receiving a complaint from the assignor and conducting such inquiry as it deems necessary."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "e732e8409d86": {
+      "section": "brief",
+      "sectionRef": "3.1.5",
+      "evidence": [
+        {
+          "page": 146,
+          "quote": "Security teams don’t always have the resources to get a comprehensive picture of their whole threat landscape, replete with context."
+        },
+        {
+          "page": 146,
+          "quote": "Due to a skills shortage in the industry and analyst fatigue, security leaders are having difficulty attracting competent personnel"
+        },
+        {
+          "page": 148,
+          "quote": "It can modify its appearance regularly, making it difficult to detect by anti-malware software."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2fd42dfecfc0": {
+      "section": "brief",
+      "sectionRef": "3.2.3",
+      "evidence": [
+        {
+          "page": 163,
+          "quote": "As a result, we need rigorous rules to protect users’ rights, property rights, copyright, data protection, and so on."
+        },
+        {
+          "page": 164,
+          "quote": "The IT Act, which gives legal status to e-commerce transactions and Electronic Data Interchange (EDI), has revolutionised the commercial sector."
+        },
+        {
+          "page": 164,
+          "quote": "provides for compensation if a corporation fails to utilise reasonable security methods to secure sensitive data"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "eda5b6738c79": {
+      "section": "brief",
+      "sectionRef": "3.3.3",
+      "evidence": [
+        {
+          "page": 185,
+          "quote": "When founders create an IP before their company is incorporated, they own the IP rather than the company."
+        },
+        {
+          "page": 185,
+          "quote": "Consultants almost usually hold IP ownership rights to anything they develop unless there is a documented contract that transfers ownership."
+        },
+        {
+          "page": 187,
+          "quote": "in a criminal case, the defendant’s guilt must be proven beyond a reasonable doubt."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "cf12df344ada": {
+      "section": "case_study",
+      "sectionRef": "3.1.6",
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "identifying security flaws, dangers, deficiencies, and even excesses, and then devising a strategy to remedy the issues with specific recommendations"
+        },
+        {
+          "page": 152,
+          "quote": "Risk treatment can be divided into four categories: risk reduction, risk retention, risk avoidance, and risk sharing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "07563585237d": {
+      "section": "case_study",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "A vulnerability is a defect, shortcoming, or deficiency in an asset that can be exploited by a threat to harm it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5b9030b30f23": {
+      "section": "case_study",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "Transferring the risk, or parts of it, to another party, such as through insurance or subcontracting, is known as risk sharing."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "481522a45b52": {
+      "section": "case_study",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 150,
+          "quote": "the repercussions of a service’s availability could be expressed in terms of downtime."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "524685a3a9d4": {
+      "section": "case_study",
+      "sectionRef": "3.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "Risk avoidance simply means avoiding the behaviour that causes the risk, which is sometimes the only way to avoid unacceptable dangers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "0b8132ba91c5": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 152,
+          "quote": "An examination of the costs and benefits of the selected treatments should be used to determine which treatments to implement."
+        },
+        {
+          "page": 152,
+          "quote": "We can reduce risk by lowering the probability and/ or severity of occurrences."
+        },
+        {
+          "page": 152,
+          "quote": "Risk avoidance simply means avoiding the behaviour that causes the risk, which is sometimes the only way to avoid unacceptable dangers."
+        },
+        {
+          "page": 152,
+          "quote": "Accepting the risk after making an informed decision is known as risk retention."
+        },
+        {
+          "page": 156,
+          "quote": "As new vendors are brought on board, make sure to examine and document security and compliance policies."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3e561dc53a5e": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 156,
+          "quote": "change is unavoidable, so your team will need to keep an eye on things to ensure internal controls stay in line with IT risk."
+        },
+        {
+          "page": 156,
+          "quote": "To stay ahead of any gaps, know what technology your internal teams use and how they utilise it."
+        },
+        {
+          "page": 153,
+          "quote": "all functions must have clearly defined roles and be assigned particular duties."
+        },
+        {
+          "page": 149,
+          "quote": "If you don’t keep track of security incident reports and their consequences, you won’t be able to properly manage a security programme."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "53efe5d58570": {
+      "section": "case_study",
+      "sectionRef": "3.2.6b",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "If it was sent using an information system that was programmed by the originator or on his behalf to send the electronic record automatically."
+        },
+        {
+          "page": 173,
+          "quote": "the electronic record “shall be deemed to have been never sent by the originator unless such acknowledgment has been received.”"
+        },
+        {
+          "page": 176,
+          "quote": "An industrial design is the decorative or aesthetic aspect of a product."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "depth": 4
+      }
+    },
+    "15558bd8113d": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "the electronic record “shall be deemed to have been never sent by the originator unless such acknowledgment has been received.”"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "ef1599bcecb7": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "the location of dispatch is the sender’s place of business, and the place of receipt is the receiver’s place of business."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "78b999a5ffed": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 172,
+          "quote": "If it was sent using an information system that was programmed by the originator or on his behalf to send the electronic record automatically."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e854fb8da494": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "IP rights on confidential knowledge that can be sold or licenced are known as trade secrets."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "586b4af109b6": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 175,
+          "quote": "rights only apply to tangible expressions and derivatives of such expressions, not to abstract ideas themselves."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "61baab8c08e3": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 173,
+          "quote": "the electronic record “shall be deemed to have been never sent by the originator unless such acknowledgment has been received.”"
+        },
+        {
+          "page": 172,
+          "quote": "If it was sent using an information system that was programmed by the originator or on his behalf to send the electronic record automatically."
+        },
+        {
+          "page": 164,
+          "quote": "provides for compensation if a corporation fails to utilise reasonable security methods to secure sensitive data such as passwords, debit or credit card numbers"
+        },
+        {
+          "page": 166,
+          "quote": "when conducting a risk assessment, a cyber lawyer must assist in directing the assessment and reducing potential liabilities."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "56256f4a25b0": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "An industrial design is the decorative or aesthetic aspect of a product."
+        },
+        {
+          "page": 176,
+          "quote": "IP rights on confidential knowledge that can be sold or licenced are known as trade secrets."
+        },
+        {
+          "page": 175,
+          "quote": "Original works of writing fixed in any physical medium of expression are protected by copyright"
+        },
+        {
+          "page": 175,
+          "quote": "rights only apply to tangible expressions and derivatives of such expressions, not to abstract ideas themselves."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "011faa82743c": {
+      "section": "mcq",
+      "sectionRef": "3.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 176,
+          "quote": "Numbers and propositions are examples of abstract items that cannot causally interact with material objects and hence cannot be owned or possessed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "5afd8937f181": {
+      "section": "mcq",
+      "sectionRef": "3.2.6a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 170,
+          "quote": "The Act addressed a variety of issues, including the incorporation of electronic signatures, the inclusion of a larger number of cyber offences, data protection and privacy concerns"
+        },
+        {
+          "page": 169,
+          "quote": "An Act to provide legal recognition for transactions carried out by means of electronic data exchange and other forms of electronic communication"
+        },
+        {
+          "page": 170,
+          "quote": "and issues linked to the use of digital/cyber media for terrorism."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "763425041839": {
+      "section": "mcq",
+      "sectionRef": "3.1.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 142,
+          "quote": "Software that has been secured via software engineering can detect, prevent, withstand, and recover from hostile attacks."
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "571207582f47": {
+      "section": "mcq",
+      "sectionRef": "3.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 166,
+          "quote": "when conducting a risk assessment, a cyber lawyer must assist in directing the assessment and reducing potential liabilities."
+        },
+        {
+          "page": 166,
+          "quote": "Internal Practices: Every organisation in the information age requires the assistance of a cybersecurity attorney to assist in the risk assessment process."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    }
+  }
+}

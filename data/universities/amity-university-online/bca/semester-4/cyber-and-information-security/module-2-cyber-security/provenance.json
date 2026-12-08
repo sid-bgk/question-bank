@@ -1,0 +1,2799 @@
+{
+  "source": {
+    "pdf": "cyber-and-information-security.pdf",
+    "sha256": "3b875275e1e60b31f51f337679e0f030010864aeecd60a9060772c96ef6e0234",
+    "pages": 328
+  },
+  "generatedAt": "2026-12-08T05:10:49.427Z",
+  "generator": "generate-questions skill + qb",
+  "items": {
+    "eccc8ee5e6c9": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "“Cyber security is primarily about people, processes, and technologies collaborating to cover the full range of threat reduction, vulnerability reduction,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "146b51ce6745": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "Standard steps to ensure confidentiality include the following: ●● Data encryption ●● Two-factor authentication ●● Biometric verification ●● Security tokens"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "27d8f0f66749": {
+      "section": "mcq",
+      "sectionRef": "2.1.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "Man-in-the-Middle (MITM) attacks, cracking improperly encrypted data, and disclosing sensitive data are all frequent methods for confidentiality to be jeopardised."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "a1e7e828bfd2": {
+      "section": "mcq",
+      "sectionRef": "2.1.2a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "Trojan (software which contains hidden features that threaten the device is not able to propagate without the user’s help)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2ef9d2ed927c": {
+      "section": "mcq",
+      "sectionRef": "2.1.2a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "Rootkits (software which allows masking the presence of malicious software on a device)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "442862210acb": {
+      "section": "mcq",
+      "sectionRef": "2.1.2a",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 57,
+          "quote": "Backdoor (software which contains hidden functions and opens computer communication ports)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "6068ca3535e0": {
+      "section": "mcq",
+      "sectionRef": "2.1.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 58,
+          "quote": "The second generation of ransomware is software that locks and encrypts the user’s private and confidential data rather than blocking access to the user’s computer account."
+        },
+        {
+          "page": 57,
+          "quote": "The first version of ransomware was a programme that locked customers out of their"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "5a1d3b39fedd": {
+      "section": "mcq",
+      "sectionRef": "2.1.2a",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 58,
+          "quote": "The most serious threat posed by ransomware is the loss of critical data, and data availability is not guaranteed even after the ransom is paid."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "fff4e306f76e": {
+      "section": "mcq",
+      "sectionRef": "2.1.2a",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 58,
+          "quote": "Scam (for example: you’ve inherited money from an American related) ●● Hoax (chain messages)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "8029d83dee8c": {
+      "section": "mcq",
+      "sectionRef": "2.1.2b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 59,
+          "quote": "Pharming is an attack on an internet provider’s DNS server, causing the user to be unaware that he is visiting a false website"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4739cdca1898": {
+      "section": "mcq",
+      "sectionRef": "2.1.2b",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "The repercussions of infecting a computer with malware or another malicious programme are the biggest hazards to a user who is using compromised software."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "be7752f1b484": {
+      "section": "mcq",
+      "sectionRef": "2.1.2b",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "The first “legal” objective is to analyse the network in order to improve it or to look for undesired or malfunctioning communication."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "626a58d5e191": {
+      "section": "mcq",
+      "sectionRef": "2.1.2b",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 60,
+          "quote": "The goal of the assault is to disable or overburden server communication channels by sending queries or demanding responses in such large volumes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "a32dfad0c765": {
+      "section": "mcq",
+      "sectionRef": "2.1.2c",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "For Financial Gain: This is the most common reason for an attack on a company."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "af7e02486863": {
+      "section": "mcq",
+      "sectionRef": "2.1.2c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "When they disagree with their targets, they tend to attack them, such as by disrupting their website. They are less technical than other categories of attackers"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "40782d94c4e5": {
+      "section": "mcq",
+      "sectionRef": "2.1.2c",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 61,
+          "quote": "each organisation is different, depending on the date and duration of the breach, as well as the industry in which it works."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "57858945365b": {
+      "section": "mcq",
+      "sectionRef": "2.1.2c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "the longer a breach goes unnoticed, the greater the financial effect."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8b9636e4313c": {
+      "section": "mcq",
+      "sectionRef": "2.1.2c",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "Violations can result in fines of up to 20 million Euros per"
+        },
+        {
+          "page": 63,
+          "quote": "infringement, or 4% of a company’s global annual revenue, whichever is greater."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2ea2df1df0ca": {
+      "section": "mcq",
+      "sectionRef": "2.1.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "Even if the actual e-mail data isn’t encrypted, most businesses should at the very least encrypt the user login session."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "92fc536d4789": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "Drive-by downloads are harmful content that is automatically downloaded onto an endpoint without any user engagement."
+        },
+        {
+          "page": 67,
+          "quote": "All it takes is a visit to a rogue website or a genuine one that has been hacked."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "3d73c38f008a": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "The attacker hides the genuine click action behind hidden iframes, text boxes, or style sheets, fooling the user into thinking they’re clicking on something harmless"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c38ff686ea92": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "it is frequently traded on underground markets and can be used to obtain access to business networks, especially since 60% of internet users reuse passwords across several accounts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "282e43685fd6": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "the attacker injects coinmining JavaScript into a website, which subsequently runs in the victim’s browser as they visit the site, robbing them of their computational resources."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "035ba1648302": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "While browser-based crypto mining does not represent a threat to data or IP security, it can slow down operations, consume more CPU and other resources, and increase organisational costs."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a2b8564d067c": {
+      "section": "mcq",
+      "sectionRef": "2.1.5",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "By using a disguised pop-under window, certain types allow infected sites to continue mining even when the browser seems to be closed."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "141011354546": {
+      "section": "mcq",
+      "sectionRef": "2.1.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 68,
+          "quote": "Hacking a computer simply refers to gaining access to another person’s computer without their consent."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "46daac3123b5": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "Masquerader: A person who is not permitted to use a computer and who exploits a legitimate user’s account by circumventing the system’s access rules."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "2b9f8cb27b90": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "A misfeasor is a genuine user who gains access to data, programmes, or resources for which he or she has not been granted permission, or who has been granted permission but is abusing his or her privileges."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "73133cb8a720": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 70,
+          "quote": "Clandestine user: A person who gains supervisory control of a system and utilises it to avoid auditing and access controls or suppress audit collection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "cf8654b6e280": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 72,
+          "quote": "Criminal hackers, on the other hand, frequently have specific targets in mind, or at least classes of targets, whereas traditional hackers hunt for targets of opportunity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "067045bdfa3b": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 72,
+          "quote": "Only the value of a function depending on the user’s password is stored by the system. When a user enters a password, the system converts it and compares it to the previously stored value."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ddf2e6eff179": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 73,
+          "quote": "A narrow interpretation of intruder behaviour, on the other hand, will result in an increase in false negatives, or intruders who are not identified as invaders."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "447e0307864e": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "This type of insider is generally aware of security and/or IT policies, but chooses to disregard them, putting the firm at danger."
+        },
+        {
+          "page": 74,
+          "quote": "Allowing someone to “piggyback” through a secure entrance point, misplacing or losing a portable storage device"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2469f12dee35": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "Collusive Threats: When one or more insiders work together with an external threat actor to compromise an organisation, this danger subtype emerges."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "94c2dca660bf": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 75,
+          "quote": "Third-party risks can be direct, in which specific individuals behave in a way that compromises the targeted business, or indirect, in which system vulnerabilities expose resources"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "f7630c951032": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "You should educate your personnel about security issues and seek to increase employee satisfaction to counteract negligence and address the motivations of hostile activity."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "1d510920fd29": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 77,
+          "quote": "are circumvented because the namejacked domains are set up using non-trademarked names and have a purpose other than selling the domain name back to a person."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "92a13ce9815e": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 77,
+          "quote": "In the latter situation, you must show that the squatter is impersonating your goods or services. The court uses the “likely of confusion” standard in such circumstances."
+        },
+        {
+          "page": 77,
+          "quote": "likely to cause confusion among the general public or end users as to whether the domain or the products and services displayed on the website belong to another person"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b268ced1bbf5": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 78,
+          "quote": "a domain name registrant does not have any legal right to use that particular domain name simply by registering it; he could still be responsible for trademark infringement."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "16a82ccb7cd6": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "This also doesn’t protect you against domains with misspellings or confusingly similar marks."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "a9e1df343f79": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "A registered trademark serves as prima facie proof of ownership of a mark or trade name, and it can be used as evidence in an infringement or eviction action brought by the owner."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "12af63c296a5": {
+      "section": "mcq",
+      "sectionRef": "2.2.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "The entire procedure takes roughly 45 days and is completed entirely online."
+        },
+        {
+          "page": 79,
+          "quote": "The costs are around US $1000, which is a fraction of the cost of litigation in ordinary courts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "45adc450612c": {
+      "section": "mcq",
+      "sectionRef": "2.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 79,
+          "quote": "Cyber stalking is a type of stalking that begins online and then spreads to the real world when the offender learns the victim’s personal information and follows them"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "26d448916fd1": {
+      "section": "mcq",
+      "sectionRef": "2.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 80,
+          "quote": "The harasser may flood a person’s mailbox with thousands of unwanted messages in order to render the account worthless. Mail bombing is the term for it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "56282d6594f2": {
+      "section": "mcq",
+      "sectionRef": "2.2.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 80,
+          "quote": "A cyber stalker may engage in flaming, in which he abuses the user via live chat."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "bf244608274f": {
+      "section": "mcq",
+      "sectionRef": "2.2.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 81,
+          "quote": "The harassers’ motivation is to brag about their abilities to themselves and their pals. They don’t have a personal vendetta against the victim"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e132ff3aedbf": {
+      "section": "mcq",
+      "sectionRef": "2.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "the deceiver successfully convinces the target to accept an inaccurate version of reality as true, with the goal of leading the target to act in a way that favours the deceiver."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "ec7da0e48624": {
+      "section": "mcq",
+      "sectionRef": "2.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "In email messages for example, body language, voice inflections, and many other cues are lost, allowing “spoofing,” in which a message looks to come from someone other than the author."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "fd99c8f3073d": {
+      "section": "mcq",
+      "sectionRef": "2.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 83,
+          "quote": "Web sites and email addresses can appear and disappear quickly, making it impossible to assign responsibility in cyberspace."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "2ef231f93abd": {
+      "section": "mcq",
+      "sectionRef": "2.2.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 84,
+          "quote": "They typically disseminate false and fraudulent information in order to cause dramatic price"
+        },
+        {
+          "page": 85,
+          "quote": "increases in thinly traded stocks or stocks of shell companies (the ‘pump’), then sell off their holdings of those stocks (the ‘dump’)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1432601f63a9": {
+      "section": "mcq",
+      "sectionRef": "2.2.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "Recruiting new investors is how investors generate money. The scheme quickly runs out of fresh investors, and the majority of the players lose their money."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "2100752ff536": {
+      "section": "mcq",
+      "sectionRef": "2.2.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "the creation of counterfeit or surrogate identities, misleading advertising, and other intentionally deceptive representations with fraudulent purposes are not usually considered content crimes"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "5053749a2d53": {
+      "section": "mcq",
+      "sectionRef": "2.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 87,
+          "quote": "A trapdoor is similar to a rear door. It is capable of circumventing the authentication scheme."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "a271770b6e0f": {
+      "section": "mcq",
+      "sectionRef": "2.2.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 88,
+          "quote": "This method discusses how to use a neural network to detect unknown dangers by training the algorithm and applying it to any software to check its specific behaviour."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "4f54d3842c5f": {
+      "section": "mcq",
+      "sectionRef": "2.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "Attacks that impair non-essential services or are primarily a financial burden would not be allowed."
+        },
+        {
+          "page": 91,
+          "quote": "it must result in violence against people or property, or at the very least create enough harm to cause fear."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "874230d1631d": {
+      "section": "mcq",
+      "sectionRef": "2.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "Cyber terrorism’s organisational goal comprises functions such as recruiting, incitement training, fundraising, communication, planning, and espionage, among others."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "b7c442c969c9": {
+      "section": "mcq",
+      "sectionRef": "2.2.6",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 92,
+          "quote": "Terrorists utilise computer technology and the Internet to cause destruction or damage to tangible property or assets, as well as death or harm to humans."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "5a8488d9a95a": {
+      "section": "mcq",
+      "sectionRef": "2.2.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 90,
+          "quote": "The definition of cyber terrorism in this study is separated into two categories: intent-based and effect- based."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "481cdff599a6": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 95,
+          "quote": "there is some evidence that criminals may commit classic theft-related crimes with the primary goal of getting their victims’ personal information"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "6bb7b451a67e": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 97,
+          "quote": "Organizations continue to lose intellectual property, partly due to poor security, but also due to a failure to react rapidly enough to new technology."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "95fee3805497": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "Authenticating any user, most typically as a username and password, is the first step in network security."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "168925a86e2d": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "it may fail to check for potentially destructive information such as computer worms or Trojans that are transferred across the network. Antivirus software or an intrusion prevention system"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "2f7ea0441dc1": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "An anomaly-based intrusion detection system can also monitor network traffic, such as wire traffic, and log it for auditing and high-level analysis afterwards."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "577301b17d43": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "some component of a legitimate message or data stream is altered, or messages are delayed or reordered."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d264ef226720": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 102,
+          "quote": "A DDoS assault is far more difficult for the victim to find and defend against since it originates from so many different IP addresses at the same time."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c0bf53507d2a": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 103,
+          "quote": "B assumes the message is from person A and encrypts it using the attacker’s public key before sending it back to A. However, the attacker intercepts the message again, opens it with the private key"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "3015db0070cf": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "is centred on working with feature attributes already available in the target system, rather than creating new files or payloads."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "8e7581e36e7e": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "Swarm assaults are defined by the infection of several devices at the same time, each of which will later perform distinct attacking activities based on their role within the bot-coordinated attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7500acf80892": {
+      "section": "mcq",
+      "sectionRef": "2.3.2",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 101,
+          "quote": "Rogue security software is malicious software that deceives users into thinking they have network security difficulties, most commonly a computer virus, or that their security measures are out of date."
+        },
+        {
+          "page": 101,
+          "quote": "Both of these scenarios result in the installation of malware on your machine."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "b7183de3bc5c": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "Another sort of malware is a worm, which is a standalone programme that spreads through network sharing and flaws."
+        },
+        {
+          "page": 107,
+          "quote": "a virus is not self-contained and must infect a host file in order to spread."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "7b53f6c945b9": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "The virus may go from dormancy, where it waits for a triggering event, to propagation, where it leverages exploits to spread to new hosts"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "748524fff2ca": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "Even though the same attacker host attempts many infections, the content of the exploit packet changes, indicating polymorphic malware."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "af3604eb404b": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "Conficker uses sophisticated encryption, digital signatures, and powerful hash techniques to prevent infected hosts from being hijacked by third parties."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "19b528953d8d": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "modifies the autorun.inf file’s “shell execute” keyword to the string “Open folder to view files,” deceiving users into launching the autorun application."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "bed718bf2d1b": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 105,
+          "quote": "identify other vulnerable sites via open NetBIOS network shares and brute force password attempts utilising a list of over 240 popular passwords."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "52e93bc0234f": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 106,
+          "quote": "To prevent rollback, it deletes all restore points prior to infection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "03f69f4b5abe": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "it inevitably occurs whenever a medium permits people to send a large number of messages without having to pay per message."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "5f4cce3d6183": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 108,
+          "quote": "Because it’s impossible to establish whether a particular message was sent in bulk or not, a common alternative description is unsolicited commercial e-mail"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "82dd55afbaf9": {
+      "section": "mcq",
+      "sectionRef": "2.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "their CAN SPAM statute only prohibits fraudulent commercial e-mail or e-mail sent after the receiver has requested that the sender stop."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 4
+      }
+    },
+    "7478993f4ded": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "Legitimate free services and programmes frequently make money through internet advertising, which is typically integrated into the software"
+        },
+        {
+          "page": 110,
+          "quote": "This sort of adware displays a slew of unwelcome advertising that aren’t linked to the user’s current web page."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "8bb76b1c9f50": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 110,
+          "quote": "If a normal user tries to uninstall the malicious app, it’s likely that only the shortcut is uninstalled."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "003c72445af5": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Information regarding the bundle of undesirable software products in the package you’re about to download is buried in the text that no one reads. That permission document is what permits adware companies to operate lawfully."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "157158a684f1": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "Changes your Internet browser settings without your permission or knowledge - adware programmes that do this are known as browser hijackers."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "719048e8f9fa": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "Spyware is not defined as software that is installed after the user has read and agreed to a clear privacy policy or an End-User License Agreement (EULA)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "14ae489ac3e6": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "Those with physical access to computer systems for lawful purposes are considered trusted insiders. Employees, contractors, temporary labour, and cleaning crews are just a few examples."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "f4af87c8d1a7": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "Despite the fact that the PStore is encrypted, the data owner’s login credentials are used to control access to it. Because most spyware runs under the security profile of the currently logged-on user, spyware can collect this data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d2ec81c23c00": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "The need for physical access to install and retrieve the device and its data is one restriction of hardware-based keylogger units."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2c131d35d161": {
+      "section": "mcq",
+      "sectionRef": "2.3.4",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "Droppers are a type of malware that is designed to transmit other malware to the client it is attempting to infect."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "69897cbae246": {
+      "section": "mcq",
+      "sectionRef": "2.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "Viruses infiltrate a system invisibly, whereas Trojan horses infiltrate a system by fooling a user."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "568e40a09372": {
+      "section": "mcq",
+      "sectionRef": "2.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 117,
+          "quote": "The rootkit infects a PC’s master boot record (MBR), which is located in the first sector of the hard drive. Because this sector is loaded before anything else, including Windows, this Trojan is almost invisible to software-based security systems."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "efee14af61e4": {
+      "section": "mcq",
+      "sectionRef": "2.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 118,
+          "quote": "Even if the drive is wiped, the infection cycle begins again the next time the BIOS module is run. As a result, Mebromi can withstand a hard drive change."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "20a0fc3d4422": {
+      "section": "mcq",
+      "sectionRef": "2.3.5",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "While a firewall won’t be able to stop a Trojan horse from infecting your computer, it can monitor and shut down external traffic coming via any open ports."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e3cc9939ef53": {
+      "section": "mcq",
+      "sectionRef": "2.3.5",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 121,
+          "quote": "Because access control-based security models cannot impose constraints on information propagation, the authors advocated using information flow security-based enforcement techniques to reduce such violations."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "b9244f9b68ff": {
+      "section": "mcq",
+      "sectionRef": "2.3.6",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 122,
+          "quote": "Because HTTP is the most widely used protocol for outgoing network data, spyware has the highest chance of blending in with the rest."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "871c4918415f": {
+      "section": "mcq",
+      "sectionRef": "2.3.6",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 124,
+          "quote": "Botnets are made up of three basic components: bots, command and control (C&C) servers, and botmasters."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "2b151af9fe57": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 124,
+          "quote": "IP spoofing is the fabrication of IP packets with the source addresses of someone else."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "4278c42fa0d7": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 124,
+          "quote": "Because the responses are misdirected when the source IP address is forged, you won’t be able to establish a normal network connection."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "4f0d103fb223": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "Because routers just need to check the packet’s destination IP address to make routing decisions, IP address spoofing is possible."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d72ed6c2a4e8": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "Because the sequence and acknowledgement numbers are unavailable, this is a more complicated assault."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "c878e8b543c9": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 125,
+          "quote": "They fake source IP addresses to make tracing and stopping the DoS as difficult as possible to prolong the attack’s effectiveness."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "063561b377f0": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "recall",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "ARP is a LAN protocol that is used when a node has the IP address of a local destination and wishes to know the destination’s MAC address."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "22ae3b2b397f": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "The attacker may send many faked ARP reply packets to overwrite the legitimate ARP reply packet delivered by the gateway"
+        },
+        {
+          "page": 126,
+          "quote": "In the ARP protocol, the most recent reply takes precedence over the oldest."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "43300053305b": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "by sending faked ARP reply packets to the gateway in order to alter the gateway’s ARP table and compel all packets destined for the victim from outside the LAN to be received by the attacker."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "1da8406318ea": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "If the attacker drops the packets, the victim will be unable to browse the Internet as a result of a DoS assault."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "add87219f054": {
+      "section": "mcq",
+      "sectionRef": "2.3.7",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "This is because the packet will be dropped by the attacker machine’s network layer if it is not intended for it."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "43131af31efc": {
+      "section": "mcq",
+      "sectionRef": "2.3.8",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "Using a packet capturing tool like Wireshark, the attacker sniffs the connection and collects all data packets between the user and the server before launching the DOS assault."
+        },
+        {
+          "page": 127,
+          "quote": "at which point the attacker disguises himself as a valid user and sends an acknowledgment to the server"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "e506d57dc8c2": {
+      "section": "mcq",
+      "sectionRef": "2.3.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 128,
+          "quote": "He or she can only read data between the user and the server while the session is ongoing; if the user logs out or the server resets the connection for any reason"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "212261974740": {
+      "section": "mcq",
+      "sectionRef": "2.3.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "The degradation-of-service attack is a variation of this form of saturation that uses ‘pulsing zombies’ to degrade the service by periodically saturating the websites at a low intensity with the goal of slowing down"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "da020f8badce": {
+      "section": "mcq",
+      "sectionRef": "2.3.8",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 130,
+          "quote": "Zombies are also employed for fraud against sites with pay-per-click contextual adverts, falsely inflating the amount of hits"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "761ca4aa6f1d": {
+      "section": "mcq",
+      "sectionRef": "2.3.1",
+      "level": "understand",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "The lack of uniformity in these rules, on the other hand, prompted the formation of a number of international treaties on intellectual property rights."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 2
+      }
+    },
+    "a872f2e92ef8": {
+      "section": "mcq",
+      "sectionRef": "2.1.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "Mistyping an email address and sending a valuable business document to a competitor, unknowingly or inadvertently clicking on a hyperlink"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "d8c425206fd5": {
+      "section": "brief",
+      "sectionRef": "2.1.1",
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "Confidentiality: The protection of data from unauthorised access is referred to as confidentiality."
+        },
+        {
+          "page": 55,
+          "quote": "Information integrity relates to preventing unauthorised parties from altering it."
+        },
+        {
+          "page": 55,
+          "quote": "The term “availability” refers to the ability of authorised parties to access information when it is needed."
+        },
+        {
+          "page": 54,
+          "quote": "In addition to financial damages, a data breach can harm a company’s brand irreparably."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "8cee9e250987": {
+      "section": "brief",
+      "sectionRef": "2.1.2b",
+      "evidence": [
+        {
+          "page": 58,
+          "quote": "Phishing is a form of social engineering that is unlawful in cyberspace."
+        },
+        {
+          "page": 59,
+          "quote": "Pharming is an attack on an internet provider’s DNS server, causing the user to be unaware that he is visiting a false website"
+        },
+        {
+          "page": 59,
+          "quote": "Spear phishing is a type of phishing assault that targets a specific person."
+        },
+        {
+          "page": 59,
+          "quote": "are all threats that can lead to identity theft, financial loss, and existential difficulties."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "0fdfb727f4be": {
+      "section": "brief",
+      "sectionRef": "2.1.4",
+      "evidence": [
+        {
+          "page": 63,
+          "quote": "these messages become like postcards that can be read, copied, and manipulated at any point along these channels."
+        },
+        {
+          "page": 63,
+          "quote": "E-mail is commonly the subject of assaults because it is extensively used, generally understood, and utilised to connect with untrustworthy, external entities."
+        },
+        {
+          "page": 64,
+          "quote": "An attacker could for example, collect users’ passwords once the mail server has been compromised,"
+        },
+        {
+          "page": 64,
+          "quote": "Unintentional acts by authorized users: Not all security risks are deliberate."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "c89d3cfdeb8f": {
+      "section": "brief",
+      "sectionRef": "2.1.7",
+      "evidence": [
+        {
+          "page": 74,
+          "quote": "An insider threat is the possibility that an insider will use their allowed access or particular knowledge of a company to harm it."
+        },
+        {
+          "page": 74,
+          "quote": "Insider dangers are mostly caused by two types of activity: inadvertent and purposeful. Negligent and accidental activities are two types of unintentional actions."
+        },
+        {
+          "page": 75,
+          "quote": "Insiders might purposefully cause harm to a company for personal gain or to address a personal grievance."
+        },
+        {
+          "page": 75,
+          "quote": "Clearly document organisational policies so that they may be enforced and misconceptions can be avoided."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2b5edb35b046": {
+      "section": "brief",
+      "sectionRef": "2.2.1",
+      "evidence": [
+        {
+          "page": 76,
+          "quote": "cyber squatting is the act of registering, trading in, or utilising a domain name with the bad faith goal of profiting from the goodwill of another’s trademark."
+        },
+        {
+          "page": 78,
+          "quote": "The notion of passing off is used to decide cybersquatting cases in India. In India, there is no law prohibiting cybersquatting."
+        },
+        {
+          "page": 79,
+          "quote": "Obtaining a trademark registration is the most effective way of securing interest in a specific mark or domain."
+        },
+        {
+          "page": 79,
+          "quote": "ICANN policy calls for online arbitration by the National Arbitration Forum or the WIPO (World Intellectual Property Organization) Arbitration and Mediation Centre to resolve disputes."
+        }
+      ],
+      "review": {
+        "accuracy": 4,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "1dd0f4ee69fd": {
+      "section": "brief",
+      "sectionRef": "2.2.6",
+      "evidence": [
+        {
+          "page": 91,
+          "quote": "carried out to intimidate or compel a government or its citizens in the pursuit of political or social goals."
+        },
+        {
+          "page": 91,
+          "quote": "it must result in violence against people or property, or at the very least create enough harm to cause fear."
+        },
+        {
+          "page": 92,
+          "quote": "Cyber terrorism’s organisational goal comprises functions such as recruiting, incitement training, fundraising, communication, planning, and espionage, among others."
+        },
+        {
+          "page": 92,
+          "quote": "Pure cyber terrorism is defined as a goal that aims to achieve the same or similar consequences as traditional terrorism."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "58dcc901fe1d": {
+      "section": "brief",
+      "sectionRef": "2.3.2",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "After users have been authenticated, a firewall enforces access policies, such as which services they are authorised to access."
+        },
+        {
+          "page": 98,
+          "quote": "To ensure privacy, communication between two hosts via a network can be encrypted."
+        },
+        {
+          "page": 102,
+          "quote": "A DoS attack is when a single machine and its internet connection flood a website with packets"
+        },
+        {
+          "page": 103,
+          "quote": "Man-in-the-middle attacks are cyber-attacks that allow an attacker to listen in on two targets’ conversations."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9d51a6763881": {
+      "section": "brief",
+      "sectionRef": "2.3.3",
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "a virus is not self-contained and must infect a host file in order to spread."
+        },
+        {
+          "page": 107,
+          "quote": "Another sort of malware is a worm, which is a standalone programme that spreads through network sharing and flaws."
+        },
+        {
+          "page": 106,
+          "quote": "Conficker.C starts a thread that disables important host security services like anti- malware software, Windows defender, and Windows services that distribute security upgrades."
+        },
+        {
+          "page": 106,
+          "quote": "Modern malware has a tendency to have all of the necessary capabilities to transmit, defend, and update itself."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "4d4a753c9183": {
+      "section": "brief",
+      "sectionRef": "2.3.4",
+      "evidence": [
+        {
+          "page": 113,
+          "quote": "Spyware is a type of harmful software (spyware) that gathers data from your computer without your permission."
+        },
+        {
+          "page": 113,
+          "quote": "The primary motivation for online criminals to use spyware is to steal personal information for financial crimes"
+        },
+        {
+          "page": 115,
+          "quote": "software key loggers collect keyboard events and record keystroke data."
+        },
+        {
+          "page": 116,
+          "quote": "Spyware wastes system resources as well as network traffic by monitoring and reporting user behaviour."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "35d92a1d1f77": {
+      "section": "brief",
+      "sectionRef": "2.3.7",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "In the ARP protocol, the most recent reply takes precedence over the oldest. As a result, the faked IP/MAC mapping will be saved in the ARP cache on the victim system."
+        },
+        {
+          "page": 126,
+          "quote": "If the attacker, on the other hand, redirects the traffic to its intended destination, the attack is known as an MITM attack."
+        },
+        {
+          "page": 126,
+          "quote": "To modify this, the attacking machine’s operating system must enable a feature known as forwarding."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "2224dda42729": {
+      "section": "brief",
+      "sectionRef": "2.3.8",
+      "evidence": [
+        {
+          "page": 127,
+          "quote": "An attacker attacks an existing active session between a user and a server using active session hijacking."
+        },
+        {
+          "page": 128,
+          "quote": "In passive session hijacking, the attacker places himself between the valid user and the server"
+        },
+        {
+          "page": 128,
+          "quote": "Active Session Hijacking and Passive Session Hijacking are combined in Hybrid Session Hijacking."
+        },
+        {
+          "page": 128,
+          "quote": "Non-Blind spoofing attack in which the attacker is on the same network as the victim and is on the same subnet as the victim"
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "9c75f6ebccfc": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "Spam messages and phishing attempts are frequently delivered via compromised e-mail systems using an otherwise trusted e-mail address."
+        },
+        {
+          "page": 64,
+          "quote": "Management, operational, and technological protections are required to ensure that the mail system, its enabling environment, and the data handled by it"
+        },
+        {
+          "page": 62,
+          "quote": "The most damaging effect of cybercrime is the loss of customer and shareholder trust,"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "0993a160ba35": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "E-mail spoofing is a typical social engineering attack in which one person or programme successfully impersonates another by altering the sender information displayed in e-mails"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "e4469500406e": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 65,
+          "quote": "Digital rights management and data leakage prevention solutions can be used to prevent the unintended leakage and exfiltration of sensitive data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "fc1839b16f35": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "risk assessments, configuration management and change control, and contingency planning, are critical to the efficient operation"
+        }
+      ],
+      "review": {
+        "grounded": 4,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "0f207abe93d6": {
+      "section": "case_study",
+      "sectionRef": "2.1.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 66,
+          "quote": "Periodic security testing of the mail system confirms that protective measures are implemented correctly, operating as intended and producing the desired outcome"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 2
+      }
+    },
+    "0f0f8f578114": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "The most damaging effect of cybercrime is the loss of customer and shareholder trust,"
+        },
+        {
+          "page": 62,
+          "quote": "cybercrime costs small businesses disproportionately more than big businesses."
+        },
+        {
+          "page": 62,
+          "quote": "the longer a breach goes unnoticed, the greater the financial effect."
+        },
+        {
+          "page": 63,
+          "quote": "infringement, or 4% of a company’s global annual revenue, whichever is greater."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "3a394e923494": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 64,
+          "quote": "businesses should implement and deliver security awareness and training."
+        },
+        {
+          "page": 65,
+          "quote": "Even if the actual e-mail data isn’t encrypted, most businesses should at the very least encrypt the user login session."
+        },
+        {
+          "page": 66,
+          "quote": "The mail administrator should back up the mail server on a regular basis"
+        },
+        {
+          "page": 66,
+          "quote": "Malware scanning and spam filtering capabilities at the mail client and mail system levels are required by organisations."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "1d67442c1937": {
+      "section": "case_study",
+      "sectionRef": "2.3.1",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "Spam is increasingly being used to spread malware, either by directly putting an infected programme or document in the spam or by connecting to a website with malicious information."
+        },
+        {
+          "page": 109,
+          "quote": "The phish’s links take the victim to a website that looks exactly like the actual organization’s login page, prompting them to submit their credentials, which are then forwarded to the phisher."
+        },
+        {
+          "page": 101,
+          "quote": "A Trojan horse can capture your passwords by monitoring keystrokes, hijack your webcam, and steal whatever sensitive data you have on your computer once it has gained access to it."
+        },
+        {
+          "page": 97,
+          "quote": "Theft of intellectual property includes stealing trade secrets, databases, digital music and movies, electronic documents and books, software, and other such items."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "7715036800fb": {
+      "section": "case_study",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 100,
+          "quote": "Replay: The passive capture of a data stream and subsequent retransmission by a third party to achieve an unlawful effect."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "bb32ad78c0fe": {
+      "section": "case_study",
+      "sectionRef": "2.3.3",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "Spear-Phishing is a type of phishing that goes a step further by targeting organisations or persons who are likely to have access to high-value assets."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "5857540f1922": {
+      "section": "case_study",
+      "sectionRef": "2.3.1",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 98,
+          "quote": "This agreement covers the 146 members of the World Trade Organization (WTO)."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "567296d63354": {
+      "section": "case_study",
+      "sectionRef": "2.3.2",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 99,
+          "quote": "rather than focusing on detection, the emphasis in dealing with passive attacks is on prevention."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "e46bbcdc9d7c": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 109,
+          "quote": "Spam is increasingly being used to spread malware, either by directly putting an infected programme or document in the spam or by connecting to a website with malicious information."
+        },
+        {
+          "page": 109,
+          "quote": "to entice victims to open them, such as posing as a receipt for an expensive order that the victim never placed."
+        },
+        {
+          "page": 101,
+          "quote": "A Trojan horse can capture your passwords by monitoring keystrokes, hijack your webcam, and steal whatever sensitive data you have on your computer once it has gained access to it."
+        },
+        {
+          "page": 109,
+          "quote": "The phish’s links take the victim to a website that looks exactly like the actual organization’s login page, prompting them to submit their credentials, which are then forwarded to the phisher."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "20c43b0ca928": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 97,
+          "quote": "Theft of intellectual property includes stealing trade secrets, databases, digital music and movies, electronic documents and books, software, and other such items."
+        },
+        {
+          "page": 97,
+          "quote": "Copyrights, trademarks, trade secrets, and patents are four legal areas in which it"
+        },
+        {
+          "page": 97,
+          "quote": "It is also a crime that cannot be contained by district, state, or national borders. As a result, domestic and international enforcement measures are required to combat these crimes."
+        },
+        {
+          "page": 98,
+          "quote": "on the other hand, prompted the formation of a number of international treaties on intellectual property rights."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    },
+    "2f6b2984937d": {
+      "section": "case_study",
+      "sectionRef": "2.3.4",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "You download an application, usually freeware or shareware, and it instals adware without your consent or knowledge."
+        },
+        {
+          "page": 115,
+          "quote": "Sensitive information is frequently found on the system clipboard."
+        },
+        {
+          "page": 126,
+          "quote": "The attacker alters the ARP tables to either pretend to be the gateway or the target device in an MITM attack."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "depth": 4
+      }
+    },
+    "e9ebcc720ef6": {
+      "section": "case_study",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "Tracks your online activity and collects personal information about you so it can serve you personalised adverts."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 4,
+        "depth": 3
+      }
+    },
+    "1434a762a5a6": {
+      "section": "case_study",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 115,
+          "quote": "Before being forwarded to the target programme for processing, software key loggers collect keyboard events and record keystroke data."
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 4,
+        "distractors": 3,
+        "depth": 3
+      }
+    },
+    "c23b5cdada92": {
+      "section": "case_study",
+      "sectionRef": "2.3.4",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 114,
+          "quote": "and scanning files on the system’s discs for strings that match the format of an email address are all common approaches for harvesting email addresses"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "36842b69b345": {
+      "section": "case_study",
+      "sectionRef": "2.3.7",
+      "level": "apply",
+      "kind": "concept",
+      "evidence": [
+        {
+          "page": 126,
+          "quote": "passes it to the machine with the MAC address connected to that IP address, according to the machine’s ARP database (which contains the legitimate information)"
+        }
+      ],
+      "review": {
+        "grounded": 5,
+        "clarity": 5,
+        "distractors": 4,
+        "depth": 4
+      }
+    },
+    "6b534558bbbb": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 111,
+          "quote": "Information regarding the bundle of undesirable software products in the package you’re about to download is buried in the text that no one reads."
+        },
+        {
+          "page": 116,
+          "quote": "Because spyware isn’t always well-written and tested, infected systems are frequently proven to be unreliable."
+        },
+        {
+          "page": 112,
+          "quote": "Adware may use more intrusive ways and infect you with more serious malware, such as spyware banking Trojans, bots, and so on."
+        },
+        {
+          "page": 116,
+          "quote": "The malware operator can use these backdoors to take control of the machine or command it to download and run arbitrary apps."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 5,
+        "clarity": 5
+      }
+    },
+    "517099b27701": {
+      "section": "case_study",
+      "evidence": [
+        {
+          "page": 120,
+          "quote": "If you’re not using it, lock it up, password guard it, or disconnect it from the network."
+        },
+        {
+          "page": 120,
+          "quote": "Consider installing a rollback programme, an antivirus programme, a firewall, and an anti–Trojan horse application to further safeguard oneself."
+        },
+        {
+          "page": 112,
+          "quote": "Ad blockers prohibit advertisements from appearing in a browser, reducing the risk of clicking on something dangerous and preventing drive-by downloads."
+        },
+        {
+          "page": 113,
+          "quote": "Make sure your browser, operating system, and applications are all up to date with the latest security patches."
+        }
+      ],
+      "review": {
+        "accuracy": 5,
+        "completeness": 4,
+        "clarity": 5
+      }
+    }
+  }
+}
